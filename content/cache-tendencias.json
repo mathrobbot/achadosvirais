@@ -1,56 +1,190 @@
 {
- "updated": "2026-12-16T17:59:52.296Z",
+ "updated": "2026-12-16T18:59:07.168Z",
  "searches": [
   {
-   "term": "fisiculturismo",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Músculo: Morre aos 30 anos a fisiculturista Amélie Trisson",
-     "url": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/morre-aos-30-anos-a-fisiculturista-amelie-trisson.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Dos gramados aos palcos: ex-jogador de clube tradicional migra para o fisiculturismo e sonha com o Mr. Olympia",
-     "url": "https://ge.globo.com/sc/noticia/2026/12/14/dos-gramados-aos-palcos-ex-jogador-de-clube-tradicional-migra-para-o-fisiculturismo-e-sonha-com-o-mr-olympia.ghtml",
-     "source": "ge"
-    }
-   ]
-  },
-  {
-   "term": "cr7",
+   "term": "atropelamento",
    "traffic": "200+",
    "news": [
     {
-     "title": "Cristiano Ronaldo Jr. vai oficializar seu primeiro contrato profissional com o Al-Nassr",
-     "url": "https://diariodopoder.com.br/esporte/e07-esporte/cristiano-ronaldo-jr-vai-oficializar-seu-primeiro-contrato-profissional-com-o-al-nassr",
-     "source": "Diário do Poder"
+     "title": "Homem é vítima de atropelamento no Magalhães",
+     "url": "https://agoralaguna.com.br/2026/12/homem-e-vitima-de-atropelamento-no-magalhaes/",
+     "source": "Agora Laguna"
     },
     {
-     "title": "Filho de CR7 pode assinar contrato milionário com o Al Nassr",
-     "url": "https://esporte.ig.com.br/futebol/2026-12-16/filho-de-cr7-pode-assinar-contrato-milionario-com-o-al-nassr.html",
-     "source": "iG Esportes"
+     "title": "Idoso sofre traumatismo cranioencefálico e fratura após acidente em Nova Bandeirantes",
+     "url": "https://www.gazetadigital.com.br/editorias/policia/idoso-sofre-traumatismo-cranioencefalico-e-fratura-apos-acidente-em-nova-bandeirantes/868181",
+     "source": "Gazeta Digital"
     }
    ]
   },
   {
-   "term": "girona x alavés",
+   "term": "coolritiba",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Com Tove Lo, Jão e Anitta, Coolritiba abre venda de ingressos",
+     "url": "https://muraldoparana.com.br/com-tove-lo-jao-e-anitta-coolritiba-abre-venda-de-ingressos/",
+     "source": "Mural do Paraná"
+    },
+    {
+     "title": "Festival Coolritiba abre venda de passaportes para a edição 2027 nesta sexta-feira",
+     "url": "https://topview.com.br/grands/festival-coolritiba-abre-venda-de-passaportes-para-a-edicao-2027-nesta-sexta-feira/",
+     "source": "RIC Mais"
+    }
+   ]
+  },
+  {
+   "term": "inflação",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Focus - Relatório de Mercado",
+     "url": "https://www.bcb.gov.br/publicacoes/focus",
+     "source": "Banco Central do Brasil"
+    },
+    {
+     "title": "Fim da 6x1: mudança de jornada pode impactar em até 0,3 ponto no IPCA de 2027, projetam economistas",
+     "url": "https://www.estadao.com.br/economia/fim-6x1-mudanca-escala-impacto-ipca-2027-economistas/",
+     "source": "Estadão"
+    }
+   ]
+  },
+  {
+   "term": "real sociedad",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Girona x Alavés hoje: onde assistir ao vivo, horário e prévia da Copa do Rei",
-     "url": "https://imprensa24h.com.br/girona-x-alaves-hoje-onde-assistir-ao-vivo-horario-e-previa-da-copa-do-rei/",
-     "source": "Imprensa 24h"
-    },
-    {
-     "title": "Girona x Alavés coloca invencibilidade à prova na Copa del Rey",
-     "url": "https://www.spacemoney.com.br/esportes/girona-x-alaves-copa-del-rey/",
+     "title": "Reus x Real Sociedad define vaga nas oitavas da Copa del Rey",
+     "url": "https://www.spacemoney.com.br/esportes/reus-x-real-sociedad-copa-del-rey/",
      "source": "SpaceMoney"
+    }
+   ]
+  },
+  {
+   "term": "aek atenas",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Atromitos x AEK hoje: onde assistir ao vivo, horário e prévia do Campeonato Grego",
+     "url": "https://imprensa24h.com.br/atromitos-x-aek-hoje-onde-assistir-ao-vivo-horario-e-previa-do-campeonato-grego-2/",
+     "source": "Imprensa 24h"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Google libera busca sem IA após pressão de pais e escolas dos EUA",
+   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-libera-busca-sem-ia-apos-pressao-de-pais-e-escolas-dos-eua/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T18:37:24.000Z",
+   "desc": "Com a mudança, escolas poderão controlar recursos de IA por grupos e séries, em meio a preocupações sobre aprendizagem e autonomia",
+   "deal": false
+  },
+  {
+   "title": "Hora de turbinar seu PC: seleção de memórias RAM DDR5 em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-turbinar-seu-pc-selecao-de-memorias-ram-ddr5-em-promocao-na-amazon-19/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T18:36:22.000Z",
+   "desc": "Se o seu computador está travando na hora dos jogos ou das tarefas pesadas, talvez seja hora de investir em mais memória RAM. Separamos três boas opções de módulos DDR5 disponíveis na Amazon para quem quer melhorar o desempenho da máquina sem complicação. Confira: xQuant Memória RAM Gamer DDR5 8GB, 5200 MHz, CL40,…",
+   "deal": true
+  },
+  {
+   "title": "E o 18A-P? Intel Nova Lake deve usar processo N2P da TSMC na maior parte da CPU",
+   "url": "https://canaltech.com.br/hardware/e-o-18a-p-intel-nova-lake-deve-usar-processo-n2p-da-tsmc-na-maior-parte-da-cpu/",
+   "source": "Canaltech",
+   "date": "2026-12-16T18:36:00.000Z",
+   "desc": "Uma das grandes criações recentes da Intel é o processo de fabricação 18A. Essa litografia chegou com os servidores Xeon 6+ (Clearwater Forest) e os Core Ultra 300 (Panther Lake) para notebooks, entregando um salto importante em desempenho e eficiência. Para a futura família de processadores Nova Lake (Core Ultra…",
+   "deal": false
+  },
+  {
+   "title": "Spotify prepara grande redesign no perfil com botões de mensagem e compartilhamento",
+   "url": "https://canaltech.com.br/apps/spotify-prepara-grande-redesign-no-perfil-com-botoes-de-mensagem-e-compartilhamento/",
+   "source": "Canaltech",
+   "date": "2026-12-16T18:30:00.000Z",
+   "desc": "O Spotify está desenvolvendo uma reformulação das páginas de perfil dos usuários, com mudanças no visual e na organização dos recursos. A novidade foi identificada pelo site Android Authority em uma análise do código da versão 9.2.12.1356 do aplicativo para Android. A nova interface substitui o cabeçalho alinhado à…",
+   "deal": false
+  },
+  {
+   "title": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
+   "url": "https://tecnoblog.net/responde/o-que-significa-smart-no-ar-condicionado-veja-os-recursos-que-tornam-o-ac-inteligente-de-verdade/",
+   "source": "Tecnoblog",
+   "date": "2026-12-16T18:28:47.000Z",
+   "desc": "Saiba quais recursos definem um ar-condicionado conectado de verdade e o que deixa o aparelho fora da categoria",
+   "deal": false
+  },
+  {
+   "title": "Câmara aprova urgência de projeto que regulamenta IA no Brasil",
+   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/camara-aprova-urgencia-de-projeto-que-regulamenta-ia-no-brasil/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T18:28:41.000Z",
+   "desc": "Proposta prevê obrigações para empresas de tecnologia, proteção de direitos autorais e regras mais rígidas para sistemas considerados de alto risco",
+   "deal": false
+  },
+  {
+   "title": "Ataque hacker derruba avião? Entenda o que realmente pode acontecer",
+   "url": "https://olhardigital.com.br/2026/12/16/seguranca/entenda-se-ataque-hacker-pode-derrubar-aviao/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T18:22:22.000Z",
+   "desc": "Aviões têm camadas de proteção e backups, mas falhas em sistemas de apoio, comunicações e terceiros viram dor de cabeça no dia a dia",
+   "deal": false
+  },
+  {
+   "title": "Quem vai impedir que a Lua se transforme em um “Velho Oeste”?",
+   "url": "https://olhardigital.com.br/2026/12/16/ciencia-e-espaco/quem-vai-impedir-que-a-lua-se-transforme-em-um-velho-oeste/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T18:21:52.000Z",
+   "desc": "A corrida pela exploração da Lua avança, mas a falta de regras claras pode transformar o satélite em palco de disputas geopolíticas",
+   "deal": false
+  },
+  {
+   "title": "Motorola signature 27: conheça o sistema de câmeras que conquistou 173 pontos no DXOMARK",
+   "url": "https://tecnoblog.net/publieditoriais/motorola-signature-27-conheca-o-sistema-de-cameras-que-conquistou-173-pontos-no-dxomark/",
+   "source": "Tecnoblog",
+   "date": "2026-12-16T18:19:07.000Z",
+   "desc": "Smartphone ultra premium da Motorola traz recursos inéditos como Action Sensor, e é equipado com sensor Sony LYTIA de 50 MP, teleobjetiva de 200 MP e zoom de até 100x.",
+   "deal": false
+  },
+  {
+   "title": "Google lança IA de cibersegurança com acesso restrito",
+   "url": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
+   "source": "Tecnoblog",
+   "date": "2026-12-16T18:12:52.000Z",
+   "desc": "Gemini Titanium ajudou pesquisadores a identificar mais de 100 falhas desconhecidas em 48 horas, segundo a empresa.",
+   "deal": true
+  },
+  {
+   "title": "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-dar-um-upgrade-no-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon-20/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T18:11:22.000Z",
+   "desc": "Se o seu computador anda travando ou o espaço em disco está acabando, este é o momento certo para agir. Reunimos três opções de SSDs NVMe com interface PCIe Gen4 em promoção na Amazon — modelos confiáveis, com boa velocidade de leitura e transferência, ideais para quem quer tirar o máximo do hardware sem complicação.…",
+   "deal": true
+  },
+  {
+   "title": "Vivo vira o jogo contra Claro e TIM e bate recorde de portabilidade",
+   "url": "https://canaltech.com.br/telecom/vivo-vira-o-jogo-contra-claro-e-tim-e-bate-recorde-de-portabilidade/",
+   "source": "Canaltech",
+   "date": "2026-12-16T18:03:26.000Z",
+   "desc": "A Vivo assumiu a liderança do saldo de portabilidade numérica no Brasil em novembro de 2026, superando a Claro pela primeira vez desde julho de 2024. A operadora registrou um resultado positivo de 54 mil linhas, o melhor desempenho em quase quatro anos, de acordo com relatório da XP Research baseado em dados da…",
+   "deal": false
+  },
+  {
+   "title": "Roblox revela os jogos mais populares de 2026 no Brasil e no mundo",
+   "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/roblox-jogos-mais-jogados-2026-brasil-mundo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T18:00:00.000Z",
+   "desc": "Brookhaven RP lidera os rankings nacional e global, enquanto jogos com participação de desenvolvedores brasileiros estão entre os maiores sucessos da plataforma",
+   "deal": false
+  },
+  {
+   "title": "SpaceX prepara voo da Starship com tentativa de recuperação inédita",
+   "url": "https://olhardigital.com.br/2026/12/16/ciencia-e-espaco/spacex-prepara-voo-da-starship-com-tentativa-de-recuperacao-inedita/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T17:54:38.000Z",
+   "desc": "Com transmissão ao vivo do Olhar Digital, 16º teste da Starship terá janela de 75 minutos, melhorias térmicas e foco em reuso",
+   "deal": false
+  },
   {
    "title": "Claude permite criar widgets personalizados no iPhone e Android",
    "url": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
@@ -58,6 +192,14 @@
    "date": "2026-12-16T17:48:48.000Z",
    "desc": "Recurso está em beta para assinantes Pro, Max e Ultra. Widgets que consultam a IA consomem a cota do plano.",
    "deal": false
+  },
+  {
+   "title": "Mouses gamer sem fio em promoção: três opções para elevar sua performance",
+   "url": "https://olhardigital.com.br/2026/12/16/reviews/mouses-gamer-sem-fio-em-promocao-tres-opcoes-para-elevar-sua-performance/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T17:46:22.000Z",
+   "desc": "Se você está em busca de um mouse gamer que entregue precisão, leveza e conectividade sem fio, chegou a hora certa. Reunimos três opções em promoção na Amazon que atendem desde quem quer um modelo híbrido versátil até quem prioriza o menor peso possível na mão. Confira a seleção abaixo e escolha o que melhor […]",
+   "deal": true
   },
   {
    "title": "Relógio com \"hora atômica\" e carga solar chega às lojas; veja preço",
@@ -76,27 +218,11 @@
    "deal": true
   },
   {
-   "title": "Câmara aprova urgência de projeto que cria regras para uso de inteligência artificial no Brasil",
-   "url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T17:20:00.000Z",
-   "desc": "A Câmara dos Deputados aprovou nesta quarta-feira (16) a urgência para um projeto de lei que cria regras para uso de inteligência artificial (IA) no Brasil. O relator da proposta, deputado Aguinaldo Ribeiro (PP-PB), sinalizou mudanças no projeto aprovado pelo Senado em 2024, mas ainda não divulgou seu parecer com a…",
-   "deal": false
-  },
-  {
    "title": "Indicado ao GOTY, 007 First Light chega de graça ao catálogo do Amazon Luna",
    "url": "https://canaltech.com.br/games/indicado-ao-goty-007-first-light-chega-de-graca-ao-catalogo-do-amazon-luna/",
    "source": "Canaltech",
    "date": "2026-12-16T17:14:00.000Z",
    "desc": "A Amazon anunciou nesta terça-feira (15) que o indicado a Jogo do Ano pelo The Game Awards 2026, 007: First Light, chegou ao catálogo do serviço de streaming de jogos via nuvem Luna. Neste ano, o serviço recebeu diversos títulos de peso, entre eles: Warhammer 40,000: Space Marine II, Mouse: P.I. For Hire, LEGO Star…",
-   "deal": false
-  },
-  {
-   "title": "Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T17:06:13.000Z",
-   "desc": "Google faz acordo e escolas dos Estados Unidos poderão fazer buscas sem usar modo de IA. REUTERS / Dado Ruvic O Google vai pagar US$1 bilhão e permitir que pais e escolas dos Estados Unidos utilizem seu mecanismo de busca online sem o modo de inteligência artificial ativado para encerrar um caso que tramita na…",
    "deal": false
   },
   {
@@ -116,52 +242,12 @@
    "deal": false
   },
   {
-   "title": "PlayStation anuncia ofertas de Natal com jogos a partir de R$ 59,90 e descontos de até R$ 700",
-   "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/playstation-ofertas-natal-2026-jogos-ps5-ps4-acessorios/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T17:00:00.000Z",
-   "desc": "Promoções incluem PlayStation VR2, controles DualSense, headsets e jogos em mídia física para PS5 e PS4 até 24 de dezembro",
-   "deal": true
-  },
-  {
-   "title": "Hora de equipar seu setup: notebooks e acessórios em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-equipar-seu-setup-notebooks-e-acessorios-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T16:56:22.000Z",
-   "desc": "Se você está pensando em trocar de notebook ou simplesmente quer proteger melhor o que já tem, a Amazon reúne agora uma seleção interessante de produtos na categoria de notebooks e ultrabooks. São três opções que vão desde capas de proteção até máquinas completas com Windows 11, para diferentes perfis de uso. Dá uma…",
-   "deal": true
-  },
-  {
    "title": "Governo sanciona novo imposto sobre big techs; veja o que muda",
    "url": "https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/",
    "source": "Tecnoblog",
    "date": "2026-12-16T16:32:13.000Z",
    "desc": "Cide-Digital começa a valer em abril de 2027 e incide sobre receitas com publicidade, intermediação e exploração de dados.",
    "deal": false
-  },
-  {
-   "title": "Notebooks Gamer em promoção: confira uma seleção com ótimos processadores e placas dedicadas",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/notebooks-gamer-em-promocao-confira-uma-selecao-com-otimos-processadores-e-placas-dedicadas/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T16:31:22.000Z",
-   "desc": "Se você está de olho em um notebook gamer para elevar sua experiência nos jogos — ou simplesmente quer uma máquina mais robusta para trabalho e entretenimento —, a Amazon reúne boas opções com hardware sólido e preços competitivos. Reunimos três modelos com placa de vídeo dedicada NVIDIA, telas de alta taxa de…",
-   "deal": true
-  },
-  {
-   "title": "Biblioteca Nacional licencia acervo para criar IA brasileira",
-   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/biblioteca-nacional-licencia-acervo-para-criar-ia-brasileira/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T16:20:07.000Z",
-   "desc": "Acordo entre Cultura, Casa Civil e Ciência e Tecnologia cria modelo de linguagem para segurança cibernética, comunicações e português local",
-   "deal": false
-  },
-  {
-   "title": "Hora de trocar de smartwatch: veja uma seleção com ótimas opções em promoção",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-trocar-de-smartwatch-veja-uma-selecao-com-otimas-opcoes-em-promocao-2/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T16:06:22.000Z",
-   "desc": "Se você está pensando em investir em um smartwatch, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que cobrem desde modelos mais robustos com grau militar até relógios esportivos com tela HD e múltiplas modalidades de treino. Confira: Smartwatch com GPS, Grau Militar e Lanterna…",
-   "deal": true
   },
   {
    "title": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo",
@@ -180,14 +266,6 @@
    "deal": false
   },
   {
-   "title": "NiKo, campeão de Major de Counter-Strike, torna-se embaixador das cadeiras Razer",
-   "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/niko-embaixador-cadeiras-razer-counter-strike/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T16:00:00.000Z",
-   "desc": "Jogador profissional amplia parceria com a fabricante de periféricos e passa a representar a linha de cadeiras gamer da marca, incluindo a Iskur V2 NewGen",
-   "deal": false
-  },
-  {
    "title": "Oferta relâmpago: Galaxy A57 tem queda agressiva de 53% no Mercado Livre",
    "url": "https://tecnoblog.net/achados/oferta-relampago-galaxy-a57-tem-queda-agressiva-de-53-no-mercado-livre/",
    "source": "Tecnoblog",
@@ -202,14 +280,6 @@
    "date": "2026-12-16T15:44:40.000Z",
    "desc": "Moradores de São Paulo receberam, por volta das 12h30 desta quarta-feira (16), um alerta extremo da Defesa Civil sobre as fortes chuvas que atingem a capital paulista. O aviso foi acompanhado de um sinal sonoro mais alto e prolongado do que o habitual, semelhante a uma sirene. “Chuva forte persistente nas zonas norte…",
    "deal": false
-  },
-  {
-   "title": "Hora de investir num iPhone Apple: veja as melhores opções em promoção",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-investir-num-iphone-apple-veja-as-melhores-opcoes-em-promocao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T15:41:22.000Z",
-   "desc": "Se você está pensando em trocar de celular ou presentear alguém com um iPhone, este é um bom momento para agir. Reunimos três ofertas de iPhones Apple disponíveis agora na Amazon, cobrindo desde o mais recente iPhone 16e até o consagrado iPhone 15 — em cores e configurações diferentes para todos os gostos. Confira…",
-   "deal": true
   },
   {
    "title": "Marcas de TV rastreiam testes e mudam imagem para melhorar resultados",
@@ -241,22 +311,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-16T15:23:51.000Z",
    "desc": "Galaxy Book 4 traz 16 GB de RAM tem tela Full HD de 15,6\" e chip Intel Core i5; laptop intermediário da Samsung recebe desconto de 39% no Pix",
-   "deal": true
-  },
-  {
-   "title": "Sony ULT Field 7: uma caixa Bluetooth para quem gosta de graves fortes e som de festa",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/sony-ult-field-7/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T15:20:00.000Z",
-   "desc": "O equipamento entrega uma experiência de som que destaca os graves, com bateria de longa duração e entrada para microfone e instrumentos",
-   "deal": false
-  },
-  {
-   "title": "Samsung Galaxy A07 e A17 em promoção: veja por onde começar",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/samsung-galaxy-a07-e-a17-em-promocao-veja-por-onde-comecar/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T15:16:22.000Z",
-   "desc": "A Samsung mantém uma das linhas de smartphones mais populares do Brasil, e agora é um bom momento para investir em um novo aparelho. Separamos três opções da série Galaxy A que combinam tela grande, câmera decente e armazenamento generoso — todas disponíveis na Amazon. Confira: Samsung Galaxy A17 128GB, 4GB RAM,…",
    "deal": true
   },
   {
@@ -340,14 +394,6 @@
    "deal": true
   },
   {
-   "title": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T13:18:55.000Z",
-   "desc": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A medida pode afetar os preços de produtos e serviços oferecidos por plataformas digitais. A lei foi sancionada na terça-feira (15) pelo…",
-   "deal": false
-  },
-  {
    "title": "Shopee e YouTube se unem em novo plano",
    "url": "https://tecnoblog.net/noticias/shopee-e-youtube-se-unem-em-novo-plano-de-assinatura-do-e-commerce/",
    "source": "Tecnoblog",
@@ -377,14 +423,6 @@
    "source": "Canaltech",
    "date": "2026-12-16T12:30:00.000Z",
    "desc": "Em um texto de previsão publicado nesta terça-feira (15), o chefe de análise de mercado da Alinea Analytics, Rhys Elliot, aposta que a Microsoft irá se separar do XBOX antes de 2027. Para ele, o processo de separação deve se iniciar no próximo ano, mas sua conclusão não deve acontecer antes de 2028. O analista…",
-   "deal": false
-  },
-  {
-   "title": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
-   "url": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T12:15:45.000Z",
-   "desc": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas regras para a cobrança de Imposto de Renda sobre aplicações financeiras. O texto…",
    "deal": false
   },
   {
@@ -444,30 +482,6 @@
    "deal": false
   },
   {
-   "title": "CEO da Nvidia admite outros casos com estrangeiras, diz agência",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/ceo-da-nvidia-admite-outros-casos-com-estrangeiras-diz-agencia.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T09:53:57.000Z",
-   "desc": "CEO da Nvidia Jensen Huang depõe no Senado dos EUA Kevin Lamarque / Reuters O CEO da Nvidia, Jensen Huang, admitiu ter mantido relacionamentos extraconjugais com várias mulheres estrangeiras durante uma audiência secreta no Congresso dos Estados Unidos na semana passada, segundo duas fontes ouvidas pela Reuters que…",
-   "deal": false
-  },
-  {
-   "title": "Celular intermediário novo ou topo de linha da geração passada? Veja o que vale mais a pena e conheça opções",
-   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-intermediario-novo-ou-topo-de-linha-da-geracao-passada-saiba-o-que-vale-mais-a-pena-e-conheca-opcoes.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T05:00:00.000Z",
-   "desc": "Homem utiliza ChatGPT no celular Matheus Bertelli/Pexels Comprar um celular com sistema Android para presentear no Natal de 2026 vai exigir muita pesquisa. De um lado, há intermediários com preços altos, causados pela alta nos valores das memórias por causa da inteligência artificial. De outro, aparelhos topo de linha…",
-   "deal": false
-  },
-  {
-   "title": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
-   "url": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T03:00:01.000Z",
-   "desc": "Congresso Nacional, em Brasília Leonardo Sá/Agência Senado Ao negociar uma dívida pelo WhatsApp, tentar remarcar uma passagem aérea ou entrar em contato com uma operadora de telefonia, você já ficou em dúvida se estava conversando com uma pessoa ou com um robô? O projeto de lei que pretende regulamentar o uso da…",
-   "deal": false
-  },
-  {
    "title": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
    "url": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
    "source": "Tecnoblog",
@@ -508,14 +522,6 @@
    "deal": false
   },
   {
-   "title": "OpenAI afirma que resolveu novo problema matemático que vale US$ 1 milhão",
-   "url": "https://g1.globo.com/inovacao/noticia/2026/12/15/openai-afirma-que-resolveu-novo-problema-matematico-de-us-1-milhao.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-15T22:05:46.000Z",
-   "desc": "O logotipo OpenAI é exibido em um telefone celular com uma imagem em um monitor de computador gerada pelo modelo de texto para imagem Dall-E do ChatGPT, 8 de dezembro de 2023, em Boston. AP/Michael Dwyer A empresa OpenAI anunciou nesta terça-feira (15) que demonstrou a Conjectura de Beal, um problema matemático cuja…",
-   "deal": false
-  },
-  {
    "title": "Melhor ar-condicionado 12.000 BTUs: 8 modelos para comprar em 2026",
    "url": "https://tecnoblog.net/guias/melhor-ar-condicionado-12000-btus/",
    "source": "Tecnoblog",
@@ -553,14 +559,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-15T21:13:10.000Z",
    "desc": "Companhia aérea diz que o acesso, identificado em 10 de dezembro, atingiu também dados de reserva e de contato, mas não senhas nem cartões de crédito.",
-   "deal": false
-  },
-  {
-   "title": "Gol informa vazamento de dados pessoais e de viagens de clientes após falha de segurança",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/15/gol-confirma-acesso-indevido-a-dados-de-passageiros-e-alerta-para-risco-de-golpes.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-15T21:03:55.000Z",
-   "desc": "Gol vai indenizar passageira de Formiga (MG) em R$ 10 mil por negar desconto Christyam de Lima/Divulgação A Gol Linhas Aéreas informou nesta terça-feira (15) que um de seus sistemas foi acessado sem autorização em 10 de dezembro e terceiros tiveram acesso a dados pessoais e de viagens de clientes. Foram vazados nome,…",
    "deal": false
   },
   {
@@ -700,14 +698,6 @@
    "deal": false
   },
   {
-   "title": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-15T18:20:02.000Z",
-   "desc": "Rússia teria milhares de militares na zona de guerra com a Ucrânia. Alexander Zemlianichenko/AFP Uma empresa russa de software utilizou indevidamente ferramentas de inteligência artificial e outros serviços tecnológicos da Anthropic, da OpenAI e da Meta para atrair homens da África, Ásia e América do Sul para lutar ao…",
-   "deal": false
-  },
-  {
    "title": "Rival do GWM Ora 5? Versão 100% elétrica do Jaecoo 5 prepara estreia no Brasil",
    "url": "https://canaltech.com.br/carros/rival-do-gwm-ora-5-versao-100-eletrica-do-jaecoo-5-prepara-estreia-no-brasil/",
    "source": "Canaltech",
@@ -729,14 +719,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-15T18:12:58.000Z",
    "desc": "Assistentes gratuitos ajudam a reservar passagens, emitir certidões e consultar benefícios públicos.",
-   "deal": false
-  },
-  {
-   "title": "União Europeia quer proibir demissões decididas por inteligência artificial",
-   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-15T18:04:59.000Z",
-   "desc": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos funcionários, que também prevê o direito de não responder a mensagens de…",
    "deal": false
   },
   {
@@ -812,35 +794,11 @@
    "deal": false
   },
   {
-   "title": "Teaser da ASUS fala em novas placas de vídeo na CES 2027 e deixa PC gamers em alerta",
-   "url": "https://canaltech.com.br/hardware/teaser-da-asus-fala-em-novas-placas-de-video-na-ces-2027-e-deixa-pc-gamers-em-alerta/",
-   "source": "Canaltech",
-   "date": "2026-12-15T15:34:00.000Z",
-   "desc": "A CES 2027, que começa em três semanas, será o palco para a próxima geração de hardware para PC. Sabemos que a AMD e a Intel têm novidades para apresentar em termos de CPUs, mas a indústria de rumores ainda não bateu o martelo sobre GPUs para games. No entanto, a ASUS, uma das maiores players nesse segmento, disse que…",
-   "deal": false
-  },
-  {
-   "title": "Deu para perceber? Google tem novo logo com mudança sutil",
-   "url": "https://canaltech.com.br/apps/deu-para-perceber-google-tem-novo-logo-com-mudanca-sutil/",
-   "source": "Canaltech",
-   "date": "2026-12-15T15:30:00.000Z",
-   "desc": "O Google apresentou uma atualização em sua identidade visual para acompanhar a expansão da inteligência artificial em seus produtos. Uma das mudanças está no logo da empresa, que recebeu ajustes nas letras e nas cores pela primeira vez em mais de dez anos. O wordmark foi redesenhado manualmente com a tipografia Google…",
-   "deal": false
-  },
-  {
    "title": "Latam tem app e site fora do ar; empresa atribui voos cancelados ao mau tempo",
    "url": "https://tecnoblog.net/noticias/latam-fica-fora-do-ar-nesta-terca-feira-15-voos-sao-cancelados-em-sp/",
    "source": "Tecnoblog",
    "date": "2026-12-15T15:20:28.000Z",
    "desc": "Instabilidade afeta serviços digitais da companhia aérea no Brasil. Segundo a Latam, voos cancelados em Congonhas (SP) não têm relação com o problema.",
-   "deal": false
-  },
-  {
-   "title": "Vai viajar de carro elétrico? Veja as cidades com mais carregadores",
-   "url": "https://canaltech.com.br/carros/vai-viajar-de-carro-eletrico-veja-as-cidades-com-mais-carregadores/",
-   "source": "Canaltech",
-   "date": "2026-12-15T15:05:00.000Z",
-   "desc": "A rede pública de recarga para carros elétricos no Brasil cresceu 103% ao longo de 2026 na comparação com agosto do ano anterior, e agora soma 34.260 plugues em funcionamento até novembro. Os dados vêm de um levantamento recente da Associação Brasileira do Veículo Elétrico (ABVE) divulgado pelo portal AutoPapo. O…",
    "deal": false
   },
   {
@@ -932,30 +890,6 @@
    "deal": true
   },
   {
-   "title": "Site e app da Latam ficam fora do ar nesta terça; companhia atribui cancelamento de voos em SP ao mau tempo",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/15/site-e-app-da-latam-ficam-fora-do-ar.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-15T11:53:41.000Z",
-   "desc": "Site e app da Latam ficam fora do ar O site e o aplicativo da companhia aérea Latam estão fora do ar na manhã desta terça-feira (15). Ao mesmo tempo, mais de 10 voos da empresa foram cancelados hoje no Aeroporto de Congonhas, na Zona Sul de São Paulo. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Em uma…",
-   "deal": false
-  },
-  {
-   "title": "Empresa de IA falida põe à venda chats privados de milhões de usuários",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-de-ia-falida-poe-a-venda-chats-privados-de-milhoes-de-usuarios.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-15T10:47:36.000Z",
-   "desc": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A empresa americana Character.AI, que declarou falência em outubro, agora tenta fazer caixa com um leilão de dados de uma parte das suas 163 milhões de contas registradas. A plataforma da…",
-   "deal": false
-  },
-  {
-   "title": "Ministra Luciana Santos anuncia criação do Instituto Nacional de Inteligência Artificial no Recife",
-   "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-inteligencia-artificial-no-recife.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-14T22:57:35.000Z",
-   "desc": "Ministra Luciana Santos anuncia Instituto Nacional de Inteligência Artificial no Recife A ministra da Ciência, Tecnologia e Inovação, Luciana Santos, esteve no Recife nesta segunda-feira (14) para anunciar a implantação do Instituto Nacional de Inteligência Artificial (Inia). Com investimento inicial de R$ 120…",
-   "deal": false
-  },
-  {
    "title": "Melhor mouse Redragon: 10 modelos com ou sem fio para comprar em 2026",
    "url": "https://tecnoblog.net/guias/melhor-mouse-redragon/",
    "source": "Tecnoblog",
@@ -996,36 +930,12 @@
    "deal": true
   },
   {
-   "title": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-14T20:23:24.000Z",
-   "desc": ". Divulgação/OpenAI OpenAI lançou o Skydive, uma ferramenta que permite controlar o computador usando comandos de voz ou texto. Integrado ao aplicativo do ChatGPT para Mac, o recurso consegue abrir e navegar por programas, clicar em botões, digitar e executar tarefas na tela em tempo real. Segundo a empresa, a…",
-   "deal": true
-  },
-  {
    "title": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
    "url": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
    "source": "Tecnoblog",
    "date": "2026-12-14T19:58:40.000Z",
    "desc": "Novo agente de IA do Google reúne conversas e tarefas no mesmo chat. Integração permite que IA aja de forma autônoma em segundo plano.",
    "deal": false
-  },
-  {
-   "title": "Circle, dona da criptomoeda USDC, pede licença ao Banco Central para atuar no Brasil",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-14T19:05:32.000Z",
-   "desc": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB A fintech norte-americana Circle Internet Group solicitou ao Banco Central uma licença para atuar como prestadora de serviços de ativos virtuais no Brasil. A empresa também planeja abrir um escritório no Brasil no início de 2027, que…",
-   "deal": false
-  },
-  {
-   "title": "Google lança assistente de IA que avisa sobre e-mails urgentes, organiza a agenda e executa tarefas em segundo plano",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-14T18:54:06.000Z",
-   "desc": "DeepSeek, ChatGPT e Gemini: qual é a melhor inteligência artificial? O Google lançou nesta segunda-feira (14) um assistente de inteligência artificial do Gemini que pode destacar e-mails urgentes, organizar a agenda e executar tarefas em segundo plano. Ou seja, o usuário pode pedir, por exemplo, que a ferramenta…",
-   "deal": true
   },
   {
    "title": "Motorola Razr 27 está a caminho do Brasil",
@@ -1041,230 +951,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-14T18:41:32.000Z",
    "desc": "Software traz APM com OpenTelemetry, processamento complexo de eventos e servidor MCP para agentes de IA para reforçar o controle das empresas sobre seus dados, custos e decisões.",
-   "deal": false
-  },
-  {
-   "title": "Meta planejou destruir milhões de livros para treinar IA",
-   "url": "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
-   "source": "Tecnoblog",
-   "date": "2026-12-14T18:20:14.000Z",
-   "desc": "Documentos revelam projeto que previa cortar lombadas e digitalizar até 20 milhões de obras.",
-   "deal": false
-  },
-  {
-   "title": "JBL fala do sucesso dos “paredões” e anuncia linha Cove no Brasil",
-   "url": "https://tecnoblog.net/noticias/jbl-se-surpreende-com-sucesso-dos-paredoes-no-brasil/",
-   "source": "Tecnoblog",
-   "date": "2026-12-14T18:15:28.000Z",
-   "desc": "Executivo da JBL conta ao Tecnoblog que o Brasil representa cerca de dois terços das vendas de Boombox no mundo.",
-   "deal": false
-  },
-  {
-   "title": "Galaxy S26 FE filma em 8K e sai 46% mais barato para o Natal",
-   "url": "https://tecnoblog.net/achados/galaxy-s26-fe-filma-em-8k-e-sai-46-mais-barato-para-o-natal/",
-   "source": "Tecnoblog",
-   "date": "2026-12-14T17:59:57.000Z",
-   "desc": "Galaxy S26 FE de 128 GB com tela de 120 Hz e suporte ao Galaxy AI fica próximo da metade do preço com cupom e pagamento via Pix no Magalu",
-   "deal": true
-  },
-  {
-   "title": "O testamento de Warren Buffett: da secretária à parceira de cartas, veja quem dividirá a fortuna",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/o-testamento-de-warren-buffett.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-14T17:56:39.000Z",
-   "desc": "Warren Buffett deixa 0,5% da fortuna para herdeiros, mas quantia é bilionária O testamento de Warren Buffett prevê que sua esposa receberá US$ 100 milhões e cada um de seus três filhos herdará US$ 20 milhões. O bilionário também deixou dinheiro para todos os funcionários mais antigos da sede da Berkshire Hathaway. 🗒️…",
-   "deal": false
-  },
-  {
-   "title": "Onda de ataques com IA atinge Nasa e outros órgãos dos EUA",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/onda-de-ataques-com-ia-atinge-nasa-e-outros-orgaos-dos-eua.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-14T17:51:10.000Z",
-   "desc": "Ataque hacker Markus Spiske Uma nova onda de ataques digitais com uso de inteligência artificial atingiu a Nasa, o Departamento de Energia e o Escritório de Patentes dos Estados Unidos, além de quase 80 outros órgãos governamentais federais, estaduais e locais. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Os…",
-   "deal": false
-  },
-  {
-   "title": "Instagram, WhatsApp e outras plataformas da Meta têm instabilidade ao redor do mundo",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/instagram-whatsapp-e-outras-plataformas-da-meta-tem-instabilidade.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-14T06:39:45.000Z",
-   "desc": "Facebook, Instagram e WhatsApp, plataformas da Meta Richard Drew/AP Os aplicativos WhatsApp, Instagram e Facebook, todos da Meta, apresentaram instabilidade na madrugada desta segunda-feira (14), segundo o Downdetector, site que monitora falhas em serviços digitais e redes sociais. Em sua página oficial de…",
-   "deal": false
-  },
-  {
-   "title": "O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-13T06:00:00.000Z",
-   "desc": "Para especialistas, cibersegurança está passando por um renascimento BBC/Serenity Strull/Getty Images Talvez você já tenha ouvido previsões sobre um iminente \"apocalipse hacker\" — um colapso na cibersegurança, impulsionado pela inteligência artificial, tão grave que a vida moderna chegaria a uma paralisação duradoura…",
-   "deal": false
-  },
-  {
-   "title": "Foto com o celular de ponta-cabeça: a imagem fica melhor ou é só um mito?",
-   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/foto-com-o-celular-de-ponta-cabeca-a-imagem-fica-melhor-ou-e-so-um-mito.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-13T05:00:00.000Z",
-   "desc": "Foto no celular: como fica melhor a imagem – com a câmera na posição correta ou de ponta cabeça? Henrique Martin/g1 Existe uma crença popular de que deixar o celular de ponta-cabeça faz a câmera tirar fotos melhores. Mas será que as imagens ficam boas mesmo ou é só impressão? 📸Fato é que a resolução da câmera do…",
-   "deal": false
-  },
-  {
-   "title": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-12T14:29:54.000Z",
-   "desc": "Aviões da Ryanair no aeroporto de Weeze, na Alemanha Wolfgang Rattay/Reuters Três companhias aéreas europeias de baixo custo informaram que os dados de mais de 575 mil passageiros foram comprometidos em ataques cibernéticos, em meio a uma lista cada vez maior de incidentes de segurança cibernética em todo o mundo. A…",
-   "deal": false
-  },
-  {
-   "title": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-12T13:15:48.000Z",
-   "desc": "Bandeira britânica, em Londres, em foto de arquivo Neil Hall/ Reuters A Autoridade de Energia Atômica do Reino Unido sofreu um incidente de segurança cibernética na quarta-feira (9) e, por precaução, suspendeu o acesso a alguns de seus serviços da Microsoft, informou o jornal britânico Financial Times neste sábado…",
-   "deal": false
-  },
-  {
-   "title": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-12T08:00:00.000Z",
-   "desc": "Dario Amodei é a Pessoa do Ano da revista Time Dario Amodei, CEO da Anthropic, empresa que desenvolveu o chatbot Claude, costuma conversar com seu cavalo, Calypso, quando precisa tomar decisões importantes. O executivo contou o hábito em uma entrevista à revista americana \"Time\", publicada em um perfil sobre sua…",
-   "deal": false
-  },
-  {
-   "title": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-12T00:33:30.000Z",
-   "desc": "Segundo governador, ataques que exploram brechas de sistemas do governo são impulsionados por inteligência artificial Kevin Horvart/Unplash O governador de Maryland, Wes Moore, declarou o estado americano em situação de emergência após ataques cibernéticos que obrigaram autoridades a suspender temporariamente o…",
-   "deal": false
-  },
-  {
-   "title": "Mark Zuckerberg, CEO da Meta, anuncia que será pai pela quarta vez",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/11/mark-zuckerberg-ceo-da-meta-anuncia-que-sera-pai-pela-quarta-vez.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-11T12:26:52.000Z",
-   "desc": "Reprodução/Instagram Mark Zuckerberg, CEO da Meta, anunciou na quinta-feira (10) que será pai pela quarta vez. Ele deu a notícia em uma publicação conjunta no Instagram com a esposa, a médica Priscilla Chan. \"A Priscilla grávida é uma fofura\", escreveu Zuckerberg. O casal já tem três filhas: Maxima Chan Zuckerberg,…",
-   "deal": false
-  },
-  {
-   "title": "'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-11T09:30:40.000Z",
-   "desc": "'Hacker do bem' diz ter vazado passaportes de Harry, Meghan e de autoridades mundiais Um pesquisador, apelidado de \"hacker do bem\" pela imprensa britânica, afirmou nesta sexta-feira (11) que vazou os passaportes do príncipe Harry, de sua esposa, Meghan Markle, e de outras autoridades internacionais e personalidades. O…",
-   "deal": false
-  },
-  {
-   "title": "Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-11T08:00:00.000Z",
-   "desc": "Entenda como vai funcionar o imposto sobre as big techs Duas propostas que mudam as regras de atuação das grandes empresas de tecnologia, conhecidas como big techs, avançaram no Congresso Nacional e podem afetar como os brasileiros utilizam aplicativos e plataformas. Embora tratem do mesmo setor, os projetos têm…",
-   "deal": false
-  },
-  {
-   "title": "Em meio a ataques hackers, Nova Zelândia recomenda ter conta em mais de um banco",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/em-meio-a-ataques-hackers-nova-zelandia-recomenda-ter-conta-em-mais-de-um-banco.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-11T06:00:00.000Z",
-   "desc": "Homem segura cartão de crédito na mão enquanto digita em um notebook Rupixen.com/Unsplash/Reprodução O banco central da Nova Zelândia (RBNZ) recomendou que clientes de bancos no país abram contas em uma segunda instituição financeira. A medida busca reduzir transtornos causados por eventuais ataques cibernéticos ou…",
-   "deal": false
-  },
-  {
-   "title": "Qual foi o papel do ChatGPT na chacina em uma escola do Canadá?",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T19:44:17.000Z",
-   "desc": "Escola Secundária Tumbler Ridge em Tumbler Ridge, na província de Colúmbia Britânica, no Canadá, foi alvo de ataque a tiros no dia 10 de fevereiro de 2026 Trent Ernst/AFP Quando uma jovem canadense perguntou ao ChatGPT o que aconteceria se ela realizasse um ataque a uma escola, o popular modelo de linguagem respondeu…",
-   "deal": false
-  },
-  {
-   "title": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T19:09:36.000Z",
-   "desc": "Serviços de streaming como a Netflix pagarão 3% de imposto sobre sua renda bruta apenas para fortalecer a produção do audiovisual brasileiro Michael Yanow/NurPhoto via Getty Images/BBC Após quase uma década de negociações em Brasília, a regulamentação das plataformas de streaming no Brasil foi aprovada na noite da…",
-   "deal": false
-  },
-  {
-   "title": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T18:26:19.000Z",
-   "desc": "DeepSeek Reuters/Dado Ruvic A startup chinesa de inteligência artificial (IA) DeepSeek busca uma avaliação de cerca de US$ 250 bilhões (R$ 1,35 trilhão) em sua planejada oferta inicial de ações (IPO, na sigla em inglês), segundo duas pessoas familiarizadas com o assunto ouvidas pela Reuters. A empresa pretende…",
-   "deal": false
-  },
-  {
-   "title": "Ataques hackers atingem Nestlé, sistemas de seguro-desemprego dos EUA e aeroporto de Singapura",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/hacker-onda-nestle-singapura.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T16:23:06.000Z",
-   "desc": "Empresas e órgãos públicos de SC investem em cibersegurança Uma onda de ataques hackers e incidentes cibernéticos atingiu sistemas de seguro-desemprego nos Estados Unidos, dados de 1,7 milhão de passageiros em Singapura e arquivos internos da Nestlé nos últimos dias. ➡️ Nos EUA, pelo menos 17 estados tiveram sistemas…",
-   "deal": false
-  },
-  {
-   "title": "SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-164-bilhoes-em-investimentos.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T15:52:27.000Z",
-   "desc": "Starship, da SpaceX, retorna da órbita e é capturada pelos braços mecânicos da plataforma de lançamento Reprodução/ Spacex A SpaceX anunciou que está desenvolvendo uma tecnologia de inteligência artificial (IA) avançada, chamada de superinteligência, com o objetivo de criar um futuro mais próspero e com novas…",
-   "deal": false
-  },
-  {
-   "title": "Nestlé confirma ataque hacker que comprometeu dados de funcionários, consumidores e parceiros",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/nestle-confirma-ataque-hacker-contra-a-empresa-criminosos-pediram-resgate-de-80-milhoes-de-dolares.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T12:56:42.000Z",
-   "desc": "Logotipo da Nestlé em uma de suas fábricas em Konolfingen, na Suíça. Arnd Wiegmann/Reuters A Nestlé confirmou, nesta quinta-feira (10), que foi vítima de um ataque hacker que permitiu o acesso não autorizado a dados da empresa, incluindo informações de funcionários, consumidores e parceiros comerciais. A multinacional…",
-   "deal": false
-  },
-  {
-   "title": "App da Caixa fora do ar? Usuários relatam instabilidade em dia de pagamento unificado do Bolsa Família",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/10/caixa-bolsa-instabilidade.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T12:53:53.000Z",
-   "desc": "Novo app da Caixa Lucas Marreiros/g1 O aplicativo da Caixa Econômica Federal apresenta instabilidade nesta quinta-feira (10), dia de pagamento unificado do Bolsa Família. Segundo o Downdetector, plataforma que monitora o funcionamento de serviços digitais, foram registradas cerca de 1.195 reclamações de usuários por…",
-   "deal": false
-  },
-  {
-   "title": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time'",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T12:50:50.000Z",
-   "desc": "Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\". O resultado foi divulgado nesta quinta-feira (10). Amodei fundou a empresa que criou a inteligência artificial (IA) Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI, dona do…",
-   "deal": false
-  },
-  {
-   "title": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil em 2026; veja a lista completa",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/chatgpt-foi-o-app-gratuito-mais-baixado-no-iphone-no-brasil-veja-a-lista-completa.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T11:47:27.000Z",
-   "desc": "Os assuntos que bombaram no Brasil em 2026, segundo o Google O ChatGPT foi o aplicativo gratuito mais baixado no iPhone em 2026 no Brasil, segundo ranking divulgado pela Apple. O app também ficou em primeiro lugar nos Estados Unidos. No Brasil, WhatsApp, TikTok, Instagram e Gov.br completam os cinco primeiros lugares,…",
-   "deal": false
-  },
-  {
-   "title": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T05:00:00.000Z",
-   "desc": "Jovem usa o celular em Sidney, na Austrália; país aprovou lei que proíbe acesso de menores de 16 anos às redes sociais Hollie Adams/Reuters Já faz quase um ano que a Austrália introduziu as primeiras restrições do mundo às redes sociais para menores de 16 anos. Desde então, com o crescimento da preocupação com o…",
-   "deal": false
-  },
-  {
-   "title": "Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-10T01:38:01.000Z",
-   "desc": "Europa e Estados Unidos buscam regulação comum para ChatGPT Reuters/Florence Lo A OpenAI publicou nesta quarta-feira (9) um relatório com dados sobre o consumo de água e energia do ChatGPT e do Codex, seu assistente de programação. O tema tem sido debatido por especialistas por conta da preocupação com os impactos…",
-   "deal": false
-  },
-  {
-   "title": "Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-09T22:02:46.000Z",
-   "desc": "CEO da Nvidia Jensen Huang depõe no Senado dos EUA Kevin Lamarque / Reuters O presidente e CEO da Nvidia, Jensen Huang, terá seu salário-base anual reduzido para US$ 1 (cerca de R$ 5,80) até o fim do ano fiscal de 2028, segundo documento enviado pela fabricante de chips à Comissão de Valores Mobiliários dos Estados…",
    "deal": false
   }
  ]
