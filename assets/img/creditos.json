@@ -7,20 +7,6 @@
   "origem": "https://www.rawpixel.com/image/5922237/photo-image-public-domain-house-kitchen"
  },
  {
-  "arquivo": "assets/img/processador.jpg",
-  "titulo": "Bowl fresh fruit modern kitchen",
-  "autor": null,
-  "licenca": "cc0",
-  "origem": "https://www.rawpixel.com/image/6042789/photo-image-public-domain-kitchen-fruit"
- },
- {
-  "arquivo": "assets/img/airfryer.jpg",
-  "titulo": "Modern Kitchen",
-  "autor": "Foto Miki Digital",
-  "licenca": "pdm",
-  "origem": "https://www.flickr.com/photos/96511847@N04/9200419155"
- },
- {
   "arquivo": "assets/img/geladeira.jpg",
   "titulo": "20200605-FSIS-LSC-0096",
   "autor": "USDAgov",
@@ -42,53 +28,11 @@
   "origem": "https://www.flickr.com/photos/132795455@N08/22526174288"
  },
  {
-  "arquivo": "assets/img/powerbank.jpg",
-  "titulo": "My anniversary present: a wireless charger for my phone, watch, and earbuds. Now, I just need to get wireless earbuds.",
-  "autor": "Kim Siever",
-  "licenca": "pdm",
-  "origem": "https://www.flickr.com/photos/57873306@N00/49865018457"
- },
- {
-  "arquivo": "assets/img/suporte.jpg",
-  "titulo": "apple-iphone-smartphone-desk-2",
-  "autor": "pixellaphoto",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/137643065@N06/23698728224"
- },
- {
-  "arquivo": "assets/img/ringlight.jpg",
-  "titulo": "apple-iphone-smartphone-desk-3",
-  "autor": "pixellaphoto",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/137643065@N06/24031206970"
- },
- {
   "arquivo": "assets/img/organizacao-capa.jpg",
   "titulo": "Clothing Hanger",
   "autor": "Tim Wright",
   "licenca": "cc0",
   "origem": "https://stocksnap.io/photo/clothing-hanger-WDKYJMDRG7"
- },
- {
-  "arquivo": "assets/img/cabides.jpg",
-  "titulo": "Free wood clothes hanger photo",
-  "autor": null,
-  "licenca": "cc0",
-  "origem": "https://www.rawpixel.com/image/5920552/photo-image-public-domain-wood-free"
- },
- {
-  "arquivo": "assets/img/gaveta.jpg",
-  "titulo": "Clothes Hanger",
-  "autor": "EVG Photos",
-  "licenca": "cc0",
-  "origem": "https://stocksnap.io/photo/clothes-hanger-BZG7PQ6SUP"
- },
- {
-  "arquivo": "assets/img/led.jpg",
-  "titulo": "apple-iphone-smartphone-desk",
-  "autor": "pixellaphoto",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/137643065@N06/24243796611"
  },
  {
   "arquivo": "assets/img/fones-capa.jpg",
@@ -103,13 +47,6 @@
   "autor": "binitagothe",
   "licenca": "cc0",
   "origem": "https://wordpress.org/photos/photo/57765c34a2/"
- },
- {
-  "arquivo": "assets/img/fone-esporte.jpg",
-  "titulo": "Headphones in Black and White",
-  "autor": "Image Catalog",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/132795455@N08/22921682035"
  },
  {
   "arquivo": "assets/img/top.jpg",
@@ -133,46 +70,11 @@
   "origem": "https://stocksnap.io/photo/running-shoes-645GI8G1W4"
  },
  {
-  "arquivo": "assets/img/shorts.jpg",
-  "titulo": "Running Shoes, Hand Weights & Resistance Band",
-  "autor": "Alabama Extension",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/184594136@N08/50166959743"
- },
- {
   "arquivo": "assets/img/suplementos-capa.jpg",
   "titulo": "Scattered pills",
   "autor": null,
   "licenca": "cc0",
   "origem": "https://www.rawpixel.com/image/5903663/scattered-pills-free-public-domain-cc0-photo"
- },
- {
-  "arquivo": "assets/img/whey.jpg",
-  "titulo": "Project 365 #265: 220914 Pill",
-  "autor": "comedy_nose",
-  "licenca": "pdm",
-  "origem": "https://www.flickr.com/photos/23408922@N07/15321549051"
- },
- {
-  "arquivo": "assets/img/creatina.jpg",
-  "titulo": null,
-  "autor": null,
-  "licenca": "cc0",
-  "origem": "https://www.rawpixel.com/image/5959695/free-public-domain-cc0-photo"
- },
- {
-  "arquivo": "assets/img/coqueteleira.jpg",
-  "titulo": "Thx for the yoga mat holder J!",
-  "autor": "theexploradora",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/130460019@N02/21152718709"
- },
- {
-  "arquivo": "assets/img/massageador.jpg",
-  "titulo": "SR5_1767",
-  "autor": "MinhTNT",
-  "licenca": "pdm",
-  "origem": "https://www.flickr.com/photos/124202605@N02/52431308773"
  },
  {
   "arquivo": "assets/img/smartwatch.jpg",
@@ -182,13 +84,6 @@
   "origem": "https://www.flickr.com/photos/151415985@N06/36588366875"
  },
  {
-  "arquivo": "assets/img/smarthome-capa.jpg",
-  "titulo": "Free smartwatch & lens image",
-  "autor": null,
-  "licenca": "cc0",
-  "origem": "https://www.rawpixel.com/image/5916394/photo-image-public-domain-black-technology"
- },
- {
   "arquivo": "assets/img/lampada.jpg",
   "titulo": "Light Bulb",
   "autor": "joaodealmeida88",
@@ -196,24 +91,59 @@
   "origem": "https://www.flickr.com/photos/135481151@N08/20720684674"
  },
  {
-  "arquivo": "assets/img/projetor.jpg",
-  "titulo": "apple-iphone-smartphone-desk",
-  "autor": "pixellaphoto",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/137643065@N06/24243796611"
- },
- {
-  "arquivo": "assets/img/smartspeaker.jpg",
-  "titulo": "Messaging on smartphone",
-  "autor": "StockyPics",
-  "licenca": "cc0",
-  "origem": "https://www.flickr.com/photos/135371437@N04/22389367255"
- },
- {
   "arquivo": "assets/img/legging.jpg",
   "titulo": "Running shoes, footwear & apparel",
   "autor": null,
   "licenca": "cc0",
   "origem": "https://www.rawpixel.com/image/6042118/photo-image-public-domain-black-person"
+ },
+ {
+  "arquivo": "assets/img/echo.jpg",
+  "titulo": "Amazon Echo Dot",
+  "autor": "goatandtable",
+  "licenca": "pdm 1.0",
+  "origem": "https://www.flickr.com/photos/131292477@N08/25219116374"
+ },
+ {
+  "arquivo": "assets/img/barbeador.jpg",
+  "titulo": "Electric shaver",
+  "autor": "Emilio_13",
+  "licenca": "by-sa 2.0",
+  "origem": "https://www.flickr.com/photos/58748148@N08/6857867427"
+ },
+ {
+  "arquivo": "assets/img/aparador.jpg",
+  "titulo": "Best Nose and Ear Trimmer",
+  "autor": "samuelemunemu321",
+  "licenca": "pdm 1.0",
+  "origem": "https://www.flickr.com/photos/144303299@N04/51899124624"
+ },
+ {
+  "arquivo": "assets/img/arvore-capa.jpg",
+  "titulo": "Fredrik's christmas tree",
+  "autor": "arripay",
+  "licenca": "by-sa 2.0",
+  "origem": "https://www.flickr.com/photos/27466406@N00/325957084"
+ },
+ {
+  "arquivo": "assets/img/cordao-led.jpg",
+  "titulo": "LED String Lights (10M)",
+  "autor": "SparkFunElectronics",
+  "licenca": "by 2.0",
+  "origem": "https://www.flickr.com/photos/41898857@N04/8699349236"
+ },
+ {
+  "arquivo": "assets/img/tv-capa.jpg",
+  "titulo": "Remote Controller 2",
+  "autor": "MattHurst",
+  "licenca": "by-sa 2.0",
+  "origem": "https://www.flickr.com/photos/22937701@N00/7140012561"
+ },
+ {
+  "arquivo": "assets/img/natal-capa.jpg",
+  "titulo": "Christmas Tree",
+  "autor": "Bryn Pinzgauer",
+  "licenca": "by 2.0",
+  "origem": "https://www.flickr.com/photos/12394349@N06/8334140284"
  }
 ]

@@ -1,7 +1,7 @@
 // Gera o site estático em ./dist a partir de ./content.
 // Uso: node build.mjs            (versão final para o domínio)
 //      PREVIEW=1 node build.mjs  (links terminam em index.html, para prévia sem servidor)
-import { mkdirSync, writeFileSync, rmSync, cpSync, existsSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync, rmSync, cpSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { site, categories } from "./content/site.mjs";
@@ -9,6 +9,11 @@ import { posts } from "./content/posts.mjs";
 import { loadTrends } from "./trends.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url));
+const hasImg = (src) => !!src && (/^https?:/.test(src) || existsSync(join(dirname(fileURLToPath(import.meta.url)), src)));
+for (const post of posts) {
+  if (!hasImg(post.image)) delete post.image;
+  for (const p of post.products) if (!hasImg(p.image)) delete p.image;
+}
 const out = join(root, "dist");
 const PREVIEW = !!process.env.PREVIEW;
 
@@ -49,6 +54,7 @@ const fmtDate = (d) =>
 
 // Link relativo a partir de uma página em "from" (ex.: "", "casa", "post-x")
 function href(from, to) {
+  if (/^https?:/.test(to)) return to;
   const depth = from ? from.split("/").length : 0;
   const up = depth ? "../".repeat(depth) : "./";
   if (to.startsWith("assets/")) return up + to;
@@ -75,12 +81,12 @@ function productAnchor(from, post, p) {
 function cover(from, post, size = "") {
   const cat = catBySlug[post.category];
   if (post.image) return `<div class="cover ${size}"><img src="${href(from, post.image)}" alt="${esc(post.imageAlt || post.title)}" loading="lazy"></div>`;
-  return `<div class="cover ${size} ph ph-${post.category}" aria-hidden="true"></div>`;
+  return `<div class="cover ${size} ctile ptile-${post.category}" aria-hidden="true"><small>${esc(cat?.name || "")}</small><b class="ctile-logo">achados<span>virais</span></b></div>`;
 }
 
 function productImage(from, p, post) {
   if (p.image) return `<img class="product-img" src="${href(from, p.image)}" alt="${esc(p.name)}" loading="lazy" width="600" height="600">`;
-  return `<div class="product-img ph ph-${post.category}" aria-hidden="true"></div>`;
+  return `<div class="product-img ptile ptile-${post.category}" aria-hidden="true"><b>${esc(p.name.split(/\s+/).slice(0, 3).join(" "))}</b><small>${esc(catBySlug[post.category]?.name || "")}</small></div>`;
 }
 
 function card(from, post) {
@@ -327,6 +333,8 @@ function shortName(n) {
   const [hero, ...rest] = sorted;
   const heroCat = catBySlug[hero.category];
   const allProducts = sorted.flatMap((post) => post.products.map((p) => ({ ...p, post })));
+  const prodImg = allProducts.filter((p) => p.image);
+  const achImg = achadinhos.filter((p) => p.image);
   const thumb = (from, img) => href(from, img);
   const ticker = allProducts.map((p) => `<a href="${productAnchor("", p.post, p)}">${p.image ? `<img src="${thumb("", p.image)}" alt="" loading="lazy">` : ""}${esc(p.name)}</a>`).join("");
   const body = `
@@ -338,17 +346,17 @@ function shortName(n) {
       <h1>O que viralizou essa semana.</h1>
       <p class="hero-sub">Os achados de casa, tecnologia e fitness que estão em todo feed.</p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
-      <div class="hero-thumbs">${achadinhos.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
+      <div class="hero-thumbs">${achImg.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
     </div>
     <div class="phone-wrap">
-      ${phoneFeed("", achadinhos.slice(0, 6))}
-      <a class="float-card fc-1" href="${productAnchor("", achadinhos[1].post, achadinhos[1])}"><img src="${thumb("", achadinhos[1].image)}" alt=""><div><small>Em alta</small><b>${esc(achadinhos[1].name)}</b></div></a>
-      <a class="float-card fc-2" href="${productAnchor("", achadinhos[4].post, achadinhos[4])}"><img src="${thumb("", achadinhos[4].image)}" alt=""><div><small>Novo achado</small><b>${esc(achadinhos[4].name)}</b></div></a>
+      ${phoneFeed("", achImg.slice(0, 6))}
+      <a class="float-card fc-1" href="${productAnchor("", achImg[1].post, achImg[1])}"><img src="${thumb("", achImg[1].image)}" alt=""><div><small>Em alta</small><b>${esc(achImg[1].name)}</b></div></a>
+      <a class="float-card fc-2" href="${productAnchor("", achImg[4].post, achImg[4])}"><img src="${thumb("", achImg[4].image)}" alt=""><div><small>Novo achado</small><b>${esc(achImg[4].name)}</b></div></a>
     </div>
   </div>
 </section>
 <section class="wrap stories" aria-label="Achados em destaque">
-  ${allProducts.slice(0, 10).map((p) => `<a class="story" href="${href("", p.post.slug)}#p${p.post.products.indexOf(p.post.products.find((x) => x.name === p.name)) + 1}"><span class="ring"><img src="${thumb("", p.image)}" alt="" loading="lazy"></span><small>${esc(shortName(p.name))}</small></a>`).join("")}
+  ${prodImg.slice(0, 10).map((p) => `<a class="story" href="${href("", p.post.slug)}#p${p.post.products.indexOf(p.post.products.find((x) => x.name === p.name)) + 1}"><span class="ring"><img src="${thumb("", p.image)}" alt="" loading="lazy"></span><small>${esc(shortName(p.name))}</small></a>`).join("")}
 </section>
 <section class="wrap lead-story">
   <a class="lead-img" href="${href("", hero.slug)}">${cover("", hero, "cover-lg")}<span class="badge">Viral</span></a>
@@ -356,7 +364,7 @@ function shortName(n) {
     <p class="kicker">${esc(heroCat.name)}</p>
     <h1><a href="${href("", hero.slug)}">${esc(hero.title)}</a></h1>
     <ol class="rank">
-      ${rest.slice(0, 3).map((p, k) => `<li><a href="${href("", p.slug)}"><em>${k + 1}</em><span><small>${esc(catBySlug[p.category].name)}</small>${esc(p.title)}</span><img src="${thumb("", p.image)}" alt="" loading="lazy"></a></li>`).join("")}
+      ${rest.slice(0, 3).map((p, k) => `<li><a href="${href("", p.slug)}"><em>${k + 1}</em><span><small>${esc(catBySlug[p.category].name)}</small>${esc(p.title)}</span>${p.image ? `<img src="${thumb("", p.image)}" alt="" loading="lazy">` : ""}</a></li>`).join("")}
     </ol>
   </div>
 </section>
@@ -453,6 +461,7 @@ for (const post of sorted) {
   <header class="post-head wrap-narrow">
     <a class="kicker" href="${href(from, cat.slug)}">${esc(cat.name)}</a>
     <h1>${esc(post.title)}</h1>
+    <p class="post-meta">${post.date.split("-").reverse().join("/")} · ${Math.max(2, Math.round(([post.intro, ...(post.body || []).map((x) => (typeof x === "string" ? x : x.h)), ...post.products.map((p) => p.why + " " + (p.specs || []).join(" "))].join(" ").split(/\s+/).length) / 200))} min de leitura</p>
   </header>
   <div class="wrap-wide">${cover(from, post, "cover-lg")}</div>
   <div class="wrap-narrow">
@@ -465,6 +474,8 @@ for (const post of sorted) {
         <p class="product-num">${i + 1}.</p>
         <h2>${esc(p.name)}</h2>
         <p>${esc(p.why)}</p>
+        ${p.specs ? `<ul class="specs">${p.specs.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
+        ${p.tip ? `<p class="tip"><b>Dica:</b> ${esc(p.tip)}</p>` : ""}
         ${productButton(p)}
       </div>
     </section>`
@@ -531,6 +542,7 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
 }
 
 // ---------- Páginas institucionais ----------
+const credits = JSON.parse(readFileSync(join(root, "assets/img/creditos.json"), "utf8"));
 const pages = [
   {
     slug: "sobre",
@@ -541,7 +553,10 @@ const pages = [
 <h2>Como o blog se mantém</h2>
 <p>Quando você compra por um dos nossos links, o Mercado Livre nos paga uma pequena comissão. Isso não muda o preço para você e não influencia o que recomendamos. Veja o <a href="${href("sobre", "aviso-de-afiliados")}">aviso de afiliados</a>.</p>
 <h2>Fale com a gente</h2>
-<p>Sugestões de produtos, parcerias ou correções: <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>.</p>`,
+<p>Sugestões de produtos, parcerias ou correções: <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>.</p>
+<h2>Créditos das fotos</h2>
+<p>Usamos fotos com licença livre. Obrigado aos autores:</p>
+<ul class="credits">${credits.map((c) => `<li>${esc(c.titulo || c.arquivo.split("/").pop())}${c.autor ? `, de ${esc(c.autor)}` : ""} (${esc(String(c.licenca).toUpperCase())})${c.origem ? `: <a href="${esc(c.origem)}" target="_blank" rel="noopener">fonte</a>` : ""}</li>`).join("")}</ul>`,
   },
   {
     slug: "aviso-de-afiliados",
