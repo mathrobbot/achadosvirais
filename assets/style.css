@@ -683,3 +683,19 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .footer-note{border-top:1px solid rgba(0,0,0,.14)}
 .footer-note p{color:#4a4a3a}
 .site-footer .logo-av{filter:drop-shadow(0 4px 6px rgba(0,0,0,.15))}
+/* Topo amarelo Mercado Livre (Math, 16/12 19h38) */
+.site-header{background:#ffe600;box-shadow:0 1px 0 rgba(0,0,0,.08),0 6px 18px -14px rgba(0,0,0,.35)}
+.site-header .logo,.site-header .logo-word{color:var(--ink)}
+.site-header .logo-word span{color:var(--accent)}
+.site-header .logo-av{filter:drop-shadow(0 6px 10px rgba(0,0,0,.18))}
+.site-header .icon-btn,.site-header .menu-btn{background:rgba(255,255,255,.45);border-color:rgba(0,0,0,.18);color:var(--ink)}
+.site-header .icon-btn:hover,.site-header .menu-btn:hover{background:#fff;border-color:var(--ink)}
+.site-header .icon-btn svg,.site-header .menu-btn svg{fill:currentColor}
+@media (min-width:861px){
+  .site-header .nav a{color:var(--ink)}
+  .site-header .nav a:hover{background:rgba(0,0,0,.07);color:var(--ink)}
+  .site-header .nav a[aria-current]{background:var(--ink);color:#fff}
+}
+.site-header .nav-drop-btn{color:var(--ink)}
+.site-header .nav-drop-btn:hover,.site-header .nav-drop:focus-within .nav-drop-btn{background:rgba(0,0,0,.07)}
+.site-header .nav-drop-btn.on{background:var(--ink);color:#fff}
