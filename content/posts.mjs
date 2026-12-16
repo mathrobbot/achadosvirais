@@ -44,6 +44,7 @@ export const posts = [
       {
         name: "GTA VI (Grand Theft Auto VI) para PlayStation 5",
         image: "assets/img/gta6.jpg",
+        pack: true,
         why: "O jogo do ano. Mundo aberto em Leonida com Jason e Lucia, e um mês depois ainda rende vídeo viral toda semana.",
         specs: ["Lançado em 19 de novembro de 2026", "Classificação: 18 anos", "Mídia para PS5"],
         link: "https://meli.la/32TCgKQ",

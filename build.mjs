@@ -85,7 +85,7 @@ function cover(from, post, size = "") {
 }
 
 function productImage(from, p, post) {
-  if (p.image) return `<img class="product-img" src="${href(from, p.image)}" alt="${esc(p.name)}" loading="lazy" width="600" height="600">`;
+  if (p.image) return `<img class="product-img${p.pack ? " pack" : ""}" src="${href(from, p.image)}" alt="${esc(p.name)}" loading="lazy" width="600" height="600">`;
   return `<div class="product-img ptile ptile-${post.category}" aria-hidden="true"><b>${esc(p.name.replace(/\s*\(.*?\)/g, "").split(/\s+/).slice(0, 4).join(" "))}</b><small>${esc(catBySlug[post.category]?.name || "")}</small></div>`;
 }
 
@@ -344,7 +344,7 @@ function shortName(n) {
     <div class="feed-copy">
       <p class="hero-eyebrow"><i></i> Atualizado toda semana</p>
       <h1>O que viralizou essa semana.</h1>
-      <p class="hero-sub">Os achados de casa, tecnologia e fitness que estão em todo feed.</p>
+      <p class="hero-sub">Os achados de casa, tecnologia, games e fitness que estão em todo feed.</p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
       <div class="hero-thumbs">${achImg.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
     </div>
