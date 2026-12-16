@@ -787,3 +787,35 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .vivi-note img{width:46px;height:46px;object-fit:cover;object-position:50% 50%;border:2px solid var(--ml-blue);box-shadow:0 2px 8px rgba(45,50,119,.25)}
 .hero-thumbs img{border:2.5px solid var(--ml-blue);box-shadow:0 2px 8px rgba(45,50,119,.2);background:#fff}
 .hero-thumbs span{color:var(--ml-blue);font-weight:600}
+/* Vídeos virais: cartões verticais com o produto logo abaixo */
+.vid-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.vid-card{display:flex;flex-direction:column;gap:10px;min-width:0}
+.vid-frame,.vid-iframe{position:relative;display:block;width:100%;aspect-ratio:9/16;border:0;padding:0;border-radius:16px;overflow:hidden;background:#111;cursor:pointer;box-shadow:0 14px 30px -18px rgba(0,0,0,.45)}
+.vid-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.vid-poster-prod{object-fit:contain;background:#fff;padding:18%}
+.vid-frame:hover .vid-poster{transform:scale(1.04)}
+.vid-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0,transparent 30%,transparent 55%,rgba(0,0,0,.8) 100%)}
+.vid-play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(255,230,0,.95);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.35);transition:transform .2s}
+.vid-play svg{width:28px;height:28px;fill:var(--ml-blue);margin-left:3px}
+.vid-frame:hover .vid-play{transform:translate(-50%,-50%) scale(1.08)}
+.vid-cap{position:absolute;left:14px;right:14px;bottom:14px;text-align:left;color:#fff}
+.vid-cap small{display:block;font-size:12px;opacity:.85;margin-bottom:4px}
+.vid-cap b{display:block;font-family:var(--head);font-size:16px;line-height:1.25}
+.vid-prod{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;background:#fff;border:1.5px solid var(--ml-blue);border-radius:12px;padding:8px 10px 8px 8px;text-decoration:none;transition:box-shadow .15s,transform .15s}
+.vid-prod:hover{box-shadow:0 10px 22px -14px rgba(45,50,119,.6);transform:translateY(-1px)}
+.vid-prod img{width:52px;height:52px;object-fit:contain;border-radius:8px}
+.vid-prod b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.3;color:var(--ink)}
+.vid-prod small{display:inline-flex;align-items:center;gap:5px;margin-top:5px;font-size:12px;font-weight:600;color:var(--ml-blue);background:#ffe600;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.vid-prod small .ml-ic{width:15px;height:11px}
+@media (max-width:1000px){.vid-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.vid-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.vid-cap b{font-size:14px}.vid-prod{grid-template-columns:40px minmax(0,1fr)}.vid-prod img{width:40px;height:40px}}
+/* na home, uma linha só, rolando de lado no celular */
+.vid-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.vid-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.vid-row .vid-card{flex:0 0 44%;scroll-snap-align:start}}
+@media (max-width:600px){.vid-row .vid-card{flex-basis:62%}}
+
+/* Vídeos: sem buracos na última linha */
+@media (min-width:1001px){.vid-grid:not(.vid-row)>:nth-child(4n+1):nth-child(n+5):nth-last-child(1),.vid-grid:not(.vid-row)>:nth-child(4n+1):nth-child(n+5):nth-last-child(1)~*,.vid-grid:not(.vid-row)>:nth-child(4n+1):nth-child(n+5):nth-last-child(2),.vid-grid:not(.vid-row)>:nth-child(4n+1):nth-child(n+5):nth-last-child(2)~*,.vid-grid:not(.vid-row)>:nth-child(4n+1):nth-child(n+5):nth-last-child(3),.vid-grid:not(.vid-row)>:nth-child(4n+1):nth-child(n+5):nth-last-child(3)~*{display:none}}
+@media (min-width:701px) and (max-width:1000px){.vid-grid:not(.vid-row)>:nth-child(3n+1):nth-child(n+4):nth-last-child(1),.vid-grid:not(.vid-row)>:nth-child(3n+1):nth-child(n+4):nth-last-child(1)~*,.vid-grid:not(.vid-row)>:nth-child(3n+1):nth-child(n+4):nth-last-child(2),.vid-grid:not(.vid-row)>:nth-child(3n+1):nth-child(n+4):nth-last-child(2)~*{display:none}}
+@media (max-width:700px){.vid-grid:not(.vid-row)>:nth-child(2n+1):nth-child(n+3):nth-last-child(1),.vid-grid:not(.vid-row)>:nth-child(2n+1):nth-child(n+3):nth-last-child(1)~*{display:none}}
+@media (max-width:700px){.vid-prod{grid-template-columns:minmax(0,1fr);padding:8px 10px}.vid-prod img{display:none}.vid-cap small{font-size:11px}}

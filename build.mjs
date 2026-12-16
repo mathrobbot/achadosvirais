@@ -92,6 +92,37 @@ const vitrine = (() => {
 // Categorias só aparecem no menu quando já têm pelo menos 4 produtos (nada de página vazia)
 const catCount = (slug) => vitrine.filter((v) => v.cat === slug).length + posts.filter((p) => p.category === slug).flatMap((p) => p.products).filter((x) => !x.link || !vitrine.some((v) => v.link === x.link)).length;
 const shownCats = categories.filter((c) => catCount(c.slug) >= 4);
+
+// ---------- Vídeos virais (das redes do próprio Achados Virais) ----------
+// content/videos.json: [{ "url": "link público do post (TikTok, Instagram Reels ou YouTube Shorts)", "produto": "nome do produto igual ao do site", "titulo": "frase curta (opcional)" }]
+// Com VIDEOS_EXEMPLO=1 o build usa content/videos-exemplo.json (só para a prévia).
+const videosFile = join(root, process.env.VIDEOS_EXEMPLO ? "content/videos-exemplo.json" : "content/videos.json");
+function videoEmbed(url) {
+  const u = String(url || "");
+  let m;
+  if ((m = u.match(/(?:youtube\.com\/(?:shorts\/|watch\?(?:.*&)?v=|embed\/)|youtu\.be\/)([\w-]{11})/))) return { kind: "youtube", id: m[1], src: `https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1&playsinline=1&rel=0`, poster: `https://i.ytimg.com/vi/${m[1]}/oar2.jpg`, poster2: `https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg` };
+  if ((m = u.match(/tiktok\.com\/@[^/]+\/video\/(\d+)/))) return { kind: "tiktok", id: m[1], src: `https://www.tiktok.com/embed/v2/${m[1]}` };
+  if ((m = u.match(/instagram\.com\/(?:reel|reels|p)\/([\w-]+)/))) return { kind: "instagram", id: m[1], src: `https://www.instagram.com/reel/${m[1]}/embed` };
+  return null;
+}
+const findProduct = (name) => {
+  const n = String(name || "").toLowerCase().trim();
+  if (!n) return null;
+  return vitrine.find((v) => v.name.toLowerCase() === n) || vitrine.find((v) => v.name.toLowerCase().includes(n) || n.includes(v.name.toLowerCase())) || null;
+};
+const videos = (existsSync(videosFile) ? JSON.parse(readFileSync(videosFile, "utf8")) : [])
+  .map((v) => ({ ...v, embed: videoEmbed(v.url), prod: v.link ? { name: v.produto || "", link: v.link, image: v.image || "" } : findProduct(v.produto) }))
+  .filter((v) => v.embed && v.prod && v.prod.link);
+const redeNome = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram" };
+function videoCard(from, v) {
+  const p = v.prod;
+  const poster = v.embed.poster ? `<img class="vid-poster" src="${v.embed.poster}" onerror="this.onerror=null;this.src='${v.embed.poster2}'" alt="" loading="lazy">` : (p.image ? `<img class="vid-poster vid-poster-prod" src="${href(from, p.image)}" alt="" loading="lazy">` : "");
+  return `<article class="vid-card">
+  <button class="vid-frame" type="button" data-src="${esc(v.embed.src)}" aria-label="Ver vídeo: ${esc(v.titulo || p.name)}">${poster}<span class="vid-shade"></span><span class="vid-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vid-cap"><small>${esc(v.perfil ?? "@achadosvirais")} · ${redeNome[v.embed.kind]}</small><b>${esc(v.titulo || p.name)}</b></span></button>
+  <a class="vid-prod" href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener">${p.image ? `<img src="${href(from, p.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(p.name)}</b><small><i class="ml-ic" aria-hidden="true"></i>Compre aqui</small></span></a>
+</article>`;
+}
+const videoScript = `<script>document.querySelectorAll('.vid-frame').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=b.dataset.src;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');f.className='vid-iframe';b.replaceWith(f)},{once:true}))</script>`;
 function vitrineCard(from, v) {
   const img = `<img class="product-img pack" src="${href(from, v.image)}" alt="${esc(v.name)}" loading="lazy" width="600" height="600">`;
   const pic = v.post ? `<a href="${productAnchor(from, v.post, v)}">${img}</a>` : `<a href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener">${img}</a>`;
@@ -212,7 +243,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
   const isCat = categories.some((c) => c.slug === from);
   const nav = link(["", "Início"])
     + `<div class="nav-drop"><button type="button" class="nav-drop-btn${isCat ? " on" : ""}" aria-haspopup="true">Categorias<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></button><div class="nav-menu">${shownCats.map((c) => link([c.slug, c.name])).join("")}</div></div>`
-    + [["mais-vendidos", "Mais vendidos"], ["achadinhos", "Achadinhos"], ["em-alta", "Em alta"]].map(link).join("");
+    + [["mais-vendidos", "Mais vendidos"], ...(videos.length ? [["videos", "Vídeos"]] : []), ["achadinhos", "Achadinhos"], ["em-alta", "Em alta"]].map(link).join("");
   return `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -266,6 +297,7 @@ ${body}
     <div>
       <h4>Explore</h4>
       <a href="${href(from, "mais-vendidos")}">Mais vendidos</a>
+      ${videos.length ? `<a href="${href(from, "videos")}">Vídeos</a>` : ""}
       <a href="${href(from, "achadinhos")}">Achadinhos</a>
       <a href="${href(from, "em-alta")}">Em alta</a>
       <a href="${href(from, "alertas")}">Alertas</a>
@@ -435,6 +467,10 @@ function shortName(n) {
     </ol>
   </div>
 </section>
+${videos.length ? `<section class="wrap section vid-home">
+  <div class="section-head"><h2>Vídeos virais</h2><a href="${href("", "videos")}">Ver todos</a></div>
+  <div class="vid-grid vid-row">${videos.slice(0, 4).map((v) => videoCard("", v)).join("")}</div>
+</section>${videoScript}` : ""}
 <section class="wrap section">
   <div class="section-head"><h2>Achadinhos da semana</h2><a href="${href("", "achadinhos")}">Ver todos</a></div>
   <div class="deals">${achadinhos.slice(0, 12).map((a) => achadinhoCard("", a)).join("")}</div>
@@ -536,6 +572,18 @@ ${techNews.length ? `<section class="band"><div class="wrap section"><div class=
 </section>
 <script>document.querySelectorAll('.v-filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.v-filter button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('.v-grid .strip-item').forEach(i=>i.hidden=!!f&&i.dataset.cat!==f)})</script>`;
   write(from, layout({ from, path: from, title: "Mais vendidos", description: "Os produtos mais vendidos e virais do Brasil, reunidos num lugar só.", body }));
+}
+
+if (videos.length) {
+  const from = "videos";
+  const body = `
+<section class="page-head">
+  <div class="wrap"><h1>Vídeos virais</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi-rosto.jpg")}" alt="" width="30" height="30"><span>Os achados que bombam nas nossas redes, testados em vídeo. Gostou? O link está logo embaixo, pelo nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</span></p></div>
+</section>
+<section class="wrap section">
+  <div class="vid-grid">${videos.map((v) => videoCard(from, v)).join("")}</div>
+</section>${videoScript}`;
+  write(from, layout({ from, path: from, title: "Vídeos virais", description: "Vídeos curtos dos produtos úteis que viralizaram, com o link para comprar logo embaixo.", body }));
 }
 
 // ---------- Posts ----------
@@ -718,7 +766,7 @@ writeFileSync(join(out, "404.html"), layout({
   body: `<section class="wrap section center"><h1>Ops, esse achado sumiu</h1><p>A página que você procura não existe mais.</p><a class="btn" href="/">Voltar para o início</a></section>`,
 }).replaceAll('href="./', 'href="/'));
 
-const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "mais-vendidos", "em-alta", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug), ...[...newsPages.values()].filter((n) => nossas[n.slug]).map((n) => "noticias/" + n.slug)];
+const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "mais-vendidos", ...(videos.length ? ["videos"] : []), "em-alta", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug), ...[...newsPages.values()].filter((n) => nossas[n.slug]).map((n) => "noticias/" + n.slug)];
 writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${site.domain}/${u ? u + "/" : ""}</loc>${u === "" || u === "em-alta" ? `<lastmod>${(trends.updated || new Date().toISOString()).slice(0, 10)}</lastmod><changefreq>hourly</changefreq>` : ""}</url>`).join("\n")}
