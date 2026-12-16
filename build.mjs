@@ -116,7 +116,13 @@ const videos = (existsSync(videosFile) ? JSON.parse(readFileSync(videosFile, "ut
 const redeNome = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram" };
 function videoCard(from, v) {
   const p = v.prod;
+  const local = `assets/img/videos/${v.embed.id}.jpg`;
+  if (existsSync(join(root, local))) return videoCardWith(from, v, `<img class="vid-poster" src="${href(from, local)}" alt="" loading="lazy">`);
   const poster = v.embed.poster ? `<img class="vid-poster" src="${v.embed.poster}" onerror="this.onerror=null;this.src='${v.embed.poster2}'" alt="" loading="lazy">` : (p.image ? `<img class="vid-poster vid-poster-prod" src="${href(from, p.image)}" alt="" loading="lazy">` : "");
+  return videoCardWith(from, v, poster);
+}
+function videoCardWith(from, v, poster) {
+  const p = v.prod;
   return `<article class="vid-card">
   <button class="vid-frame" type="button" data-src="${esc(v.embed.src)}" aria-label="Ver vídeo: ${esc(v.titulo || p.name)}">${poster}<span class="vid-shade"></span><span class="vid-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vid-cap"><small>${esc(v.perfil ?? "@achadosvirais")} · ${redeNome[v.embed.kind]}</small><b>${esc(v.titulo || p.name)}</b></span></button>
   <a class="vid-prod" href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener">${p.image ? `<img src="${href(from, p.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(p.name)}</b><small><i class="ml-ic" aria-hidden="true"></i>Compre aqui</small></span></a>
