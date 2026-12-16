@@ -6,6 +6,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { site, categories } from "./content/site.mjs";
 import { posts } from "./content/posts.mjs";
+import { loadTrends } from "./trends.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const out = join(root, "dist");
@@ -17,6 +18,28 @@ cpSync(join(root, "assets"), join(out, "assets"), { recursive: true });
 
 const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// Tendências e notícias (busca ao vivo; se falhar, usa a última cópia salva)
+const cacheFile = join(root, "content", "cache-tendencias.json");
+let trends = process.env.SEM_TENDENCIAS ? { searches: [], news: [] } : await loadTrends();
+if (!trends.searches.length && !trends.news.length && existsSync(cacheFile)) {
+  trends = JSON.parse((await import("node:fs")).readFileSync(cacheFile, "utf8"));
+  console.log("Usando cópia salva das tendências");
+} else if (trends.searches.length || trends.news.length) {
+  writeFileSync(cacheFile, JSON.stringify(trends, null, 1));
+}
+const brTime = (iso) => new Date(iso).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+const ago = (iso) => {
+  const m = Math.max(1, Math.round((Date.parse(trends.updated || iso) - Date.parse(iso)) / 60000));
+  return m < 60 ? `há ${m} min` : m < 1440 ? `há ${Math.round(m / 60)} h` : `há ${Math.round(m / 1440)} d`;
+};
+function newsItem(n) {
+  return `<li><a href="${esc(n.url)}" target="_blank" rel="noopener"><span class="n-src">${esc(n.source)} · ${ago(n.date)}</span>${esc(n.title)}</a></li>`;
+}
+function searchChip(s, i) {
+  const top = s.news[0];
+  return `<li class="s-chip"><em>${i + 1}</em><div><b>${esc(s.term)}</b>${s.traffic ? `<small>${esc(s.traffic)} buscas</small>` : ""}${top ? `<a href="${esc(top.url)}" target="_blank" rel="noopener">${esc(top.title)}</a>` : ""}</div></li>`;
+}
 
 const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
 const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
@@ -117,6 +140,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
     ["", "Início"],
     ...categories.map((c) => [c.slug, c.name]),
     ["achadinhos", "Achadinhos"],
+    ["em-alta", "Em alta"],
     ["alertas", "Alertas"],
   ]
     .map(([p, label]) => `<a href="${href(from, p)}"${p === from ? ' aria-current="page"' : ""}>${esc(label)}</a>`)
@@ -298,6 +322,14 @@ function shortName(n) {
   <div class="section-head"><h2>Achadinhos da semana</h2><a href="${href("", "achadinhos")}">Ver todos</a></div>
   <div class="deals">${achadinhos.slice(0, 8).map((a) => achadinhoCard("", a)).join("")}</div>
 </section>
+${trends.searches.length || trends.news.length ? `<section class="band"><div class="wrap section">
+  <div class="section-head"><h2>Em alta agora</h2><a href="${href("", "em-alta")}">Ver tudo</a></div>
+  <div class="trend-cols">
+    <div><h3 class="col-h">O Brasil está buscando</h3><ol class="s-list">${trends.searches.slice(0, 6).map(searchChip).join("")}</ol></div>
+    <div><h3 class="col-h">Ofertas e lançamentos</h3><ul class="n-list">${(trends.news.filter((n) => n.deal).length ? trends.news.filter((n) => n.deal) : trends.news).slice(0, 6).map(newsItem).join("")}</ul></div>
+  </div>
+  <p class="upd">Atualizado em ${brTime(trends.updated)}</p>
+</div></section>` : ""}
 <section class="wrap cat-banners">
   ${categories.map((c) => `<a class="cat-banner" href="${href("", c.slug)}"><img src="${thumb("", c.image)}" alt="" loading="lazy"><span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
 </section>
@@ -385,6 +417,29 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
   }));
 }
 
+// ---------- Em alta (tendências e notícias) ----------
+{
+  const from = "em-alta";
+  const deals = trends.news.filter((n) => n.deal).slice(0, 15);
+  const rest = trends.news.filter((n) => !n.deal).slice(0, 20);
+  const body = `
+<section class="page-head"><div class="wrap"><h1>Em alta agora</h1><p class="upd">Atualizado em ${brTime(trends.updated || new Date().toISOString())}</p></div></section>
+<section class="wrap section">
+  ${trends.searches.length ? `<div class="section-head"><h2>O Brasil está buscando</h2></div><ol class="s-list s-grid">${trends.searches.slice(0, 12).map(searchChip).join("")}</ol>` : ""}
+</section>
+<section class="wrap section trend-cols">
+  ${deals.length ? `<div><div class="section-head"><h2>Ofertas e lançamentos</h2></div><ul class="n-list">${deals.map(newsItem).join("")}</ul></div>` : ""}
+  ${rest.length ? `<div><div class="section-head"><h2>Tecnologia hoje</h2></div><ul class="n-list">${rest.map(newsItem).join("")}</ul></div>` : ""}
+</section>`;
+  write(from, layout({
+    from, path: from, title: "Em alta agora: buscas e notícias do momento",
+    description: "O que o Brasil está buscando agora e as notícias de tecnologia, ofertas e lançamentos do dia, atualizado várias vezes por dia.",
+    body,
+    jsonld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "Em alta agora", dateModified: trends.updated,
+      mainEntity: { "@type": "ItemList", itemListElement: trends.news.slice(0, 20).map((n, i) => ({ "@type": "ListItem", position: i + 1, url: n.url, name: n.title })) } },
+  }));
+}
+
 // ---------- Alertas ----------
 {
   const from = "alertas";
@@ -453,10 +508,10 @@ writeFileSync(join(out, "404.html"), layout({
   body: `<section class="wrap section center"><h1>Ops, esse achado sumiu</h1><p>A página que você procura não existe mais.</p><a class="btn" href="/">Voltar para o início</a></section>`,
 }).replaceAll('href="./', 'href="/'));
 
-const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug)];
+const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "em-alta", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug)];
 writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${site.domain}/${u ? u + "/" : ""}</loc></url>`).join("\n")}
+${urls.map((u) => `  <url><loc>${site.domain}/${u ? u + "/" : ""}</loc>${u === "" || u === "em-alta" ? `<lastmod>${(trends.updated || new Date().toISOString()).slice(0, 10)}</lastmod><changefreq>hourly</changefreq>` : ""}</url>`).join("\n")}
 </urlset>
 `);
 writeFileSync(join(out, "CNAME"), new URL(site.domain).hostname + "\n");

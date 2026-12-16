@@ -1,0 +1,72 @@
+// Busca tendências e notícias nas fontes de content/fontes.mjs.
+// Sem dependências: lê o RSS com expressões simples. Se uma fonte falhar, segue com as outras.
+import { sources, dealWords } from "./content/fontes.mjs";
+
+const UA = { "User-Agent": "Mozilla/5.0 (compatible; AchadosViraisBot/1.0; +https://achadosvirais.com.br)" };
+
+const decode = (s = "") =>
+  s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&")
+    .trim();
+
+const tag = (xml, name) => {
+  const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i"));
+  return m ? decode(m[1]) : "";
+};
+const items = (xml) => xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || [];
+
+async function get(url) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 20000);
+  try {
+    const r = await fetch(url, { headers: UA, signal: ctrl.signal, redirect: "follow" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return await r.text();
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+const safeUrl = (u) => (/^https:\/\//i.test(u) ? u : "");
+
+export async function loadTrends() {
+  const out = { updated: new Date().toISOString(), searches: [], news: [] };
+
+  try {
+    const xml = await get(sources.trends);
+    for (const it of items(xml).slice(0, 20)) {
+      const term = tag(it, "title");
+      const news = (it.match(/<ht:news_item>[\s\S]*?<\/ht:news_item>/gi) || []).map((n) => ({
+        title: tag(n, "ht:news_item_title"),
+        url: safeUrl(tag(n, "ht:news_item_url")),
+        source: tag(n, "ht:news_item_source"),
+      })).filter((n) => n.title && n.url);
+      if (term) out.searches.push({ term, traffic: tag(it, "ht:approx_traffic"), news: news.slice(0, 2) });
+    }
+  } catch (e) {
+    console.warn("Google Trends indisponível:", e.message);
+  }
+
+  const weekAgo = Date.now() - 7 * 864e5;
+  const results = await Promise.allSettled(sources.news.map(async (s) => {
+    const xml = await get(s.url);
+    return items(xml).map((it) => {
+      const date = new Date(tag(it, "pubDate") || tag(it, "dc:date"));
+      return { title: tag(it, "title"), url: safeUrl(tag(it, "link")), source: s.name, date: isNaN(date) ? null : date.toISOString() };
+    });
+  }));
+  results.forEach((r, i) => { if (r.status === "rejected") console.warn(`${sources.news[i].name} indisponível:`, r.reason?.message); });
+
+  const seen = new Set();
+  out.news = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []))
+    .filter((n) => n.title && n.url && n.date && Date.parse(n.date) > weekAgo)
+    .filter((n) => { const k = n.title.toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map((n) => ({ ...n, deal: dealWords.test(n.title) }));
+
+  console.log(`Tendências: ${out.searches.length} buscas, ${out.news.length} notícias`);
+  return out;
+}
