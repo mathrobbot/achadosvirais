@@ -350,3 +350,53 @@ a.float-card:hover b{text-decoration:underline}
 .tab-panel .read-more{display:inline-block;margin-top:20px}
 @media (max-width:860px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.n-cols{grid-template-columns:minmax(0,1fr)}.next-post{grid-template-columns:110px minmax(0,1fr)}.next-post b{font-size:17px}}
 .product-img{height:auto}.product .product-img{width:200px;height:200px}@media (max-width:860px){.product .product-img{width:100%;height:auto}}
+
+/* Cabeçalho e faixa "Em alta" v2 */
+.site-header{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
+.header-inner{height:68px;gap:24px}
+.logo{display:flex;align-items:center;gap:8px;font-size:25px}
+.logo-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--accent);transform:rotate(-6deg);transition:transform .2s}
+.logo:hover .logo-mark{transform:rotate(6deg) scale(1.05)}
+.logo-mark svg{width:19px;height:19px;fill:var(--buy)}
+.nav{gap:4px;margin-left:auto}
+.nav a{padding:8px 14px;border-radius:999px;border:0;font-weight:500;color:#333;transition:background .15s,color .15s}
+.nav a:hover{background:#f3f3f3;color:var(--ink)}
+.nav a[aria-current]{background:var(--ink);color:#fff;border:0}
+.head-actions{display:flex;align-items:center;gap:8px}
+.icon-btn,.menu-btn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);padding:0}
+.icon-btn:hover,.menu-btn:hover{border-color:#bbb}
+.icon-btn svg,.menu-btn svg{width:20px;height:20px;fill:currentColor}
+.menu-btn{display:none}
+.alert-pill{display:flex;align-items:center;gap:7px;height:44px;padding:0 18px 0 14px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:15px;transition:background .15s}
+.alert-pill:hover,.alert-pill.on{background:var(--accent-d)}
+.alert-pill svg{width:18px;height:18px;fill:var(--buy);animation:ring 3s ease-in-out infinite}
+.search-box{border-top:1px solid var(--line);background:#fff;padding:14px 0 18px}
+.search-box input{width:100%;font:inherit;font-size:18px;padding:14px 18px;border:2px solid var(--ink);border-radius:10px;outline:none}
+.search-res{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px}
+.search-res a{display:flex;gap:12px;align-items:center;padding:8px;border-radius:8px;text-decoration:none;font-weight:600}
+.search-res a:hover{background:var(--soft)}
+.search-res img{width:48px;height:48px;border-radius:6px;object-fit:cover}
+.search-res small{display:block;font-size:12px;color:var(--accent);font-weight:600}
+.search-res .none{color:var(--muted);padding:8px}
+.ticker{height:46px;background:var(--buy);position:relative}
+.ticker b{position:relative;z-index:2;gap:8px;display:flex;align-items:center;padding:0 26px 0 18px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);white-space:nowrap;font-size:14px;letter-spacing:.01em}
+.ticker b i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(230,51,41,.6);animation:pulse-r 1.6s infinite}
+@keyframes pulse-r{70%{box-shadow:0 0 0 8px rgba(230,51,41,0)}100%{box-shadow:0 0 0 0 rgba(230,51,41,0)}}
+.ticker-track{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 60px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 60px),transparent)}
+.ticker-move{animation-duration:70s}
+.ticker:hover .ticker-move{animation-play-state:paused}
+.ticker-move a{display:flex;align-items:center;gap:8px;padding:0 26px;font-weight:600}
+.ticker-move a img{width:28px;height:28px;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.ticker-move a::after{right:-2px}
+@media (max-width:1100px){.nav a{padding:8px 10px;font-size:14px}}
+@media (max-width:960px){
+  .menu-btn{display:grid}
+  .alert-pill span{display:none}.alert-pill{width:44px;padding:0;justify-content:center}
+  .nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;gap:2px;padding:8px 16px 16px;border-bottom:1px solid var(--line);margin:0}
+  .nav a{padding:12px 14px;border-radius:8px}
+  .menu-open .nav{display:flex}
+  .search-res{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){.ticker b{padding:0 20px 0 12px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.alert-pill svg,.ticker b i{animation:none}}
+.logo-word{font-style:normal}.logo-word span{color:var(--accent)}

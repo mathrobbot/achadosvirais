@@ -1,9 +1,73 @@
 {
- "updated": "2026-12-16T15:41:46.013Z",
+ "updated": "2026-12-16T15:46:10.416Z",
  "searches": [
   {
-   "term": "alerta extremo",
+   "term": "zendaya",
    "traffic": "500+",
+   "news": [
+    {
+     "title": "Zendaya sobre o hábito de beber de Tom Holland: \"Não acho que poderíamos ter o futuro que desejamos sem essa mudança\"",
+     "url": "https://www.adorocinema.com/noticias/filmes/noticia-1000236874/",
+     "source": "AdoroCinema"
+    },
+    {
+     "title": "Zendaya conta sobre disputa curiosa com Tom Holland: ‘Eu ganho'",
+     "url": "https://entretenimento.r7.com/bang-showbiz/zendaya-conta-sobre-disputa-curiosa-com-tom-holland-eu-ganho-16122026/",
+     "source": "R7 Entretenimento"
+    }
+   ]
+  },
+  {
+   "term": "climatempo",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Chuva extrema no PR, MS e em SP na primeira quizena de dezembro de 2026",
+     "url": "https://www.climatempo.com.br/noticia/primavera/chuva-extrema-no-pr-ms-e-em-sp-na-primeira-quizena-de-dezembro-de-2026",
+     "source": "Climatempo"
+    },
+    {
+     "title": "Chuva prolongada eleva em 40% o movimento de lavanderias de autosserviço",
+     "url": "https://www.jornaltribuna.com.br/2026/12/chuva-prolongada-eleva-em-40-o-movimento-de-lavanderias-de-autosservico",
+     "source": "jornaltribuna.com.br"
+    }
+   ]
+  },
+  {
+   "term": "ferran torres",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "\"Vino bastante gente a comprar\": Villamanín agota la Lotería de Navidad un año después de liarla gorda con el Gordo",
+     "url": "https://www.rtve.es/rtve/20261216/loteria-navidad-2026-villamanin-gordo/17336719.shtml",
+     "source": "RTVE.es"
+    },
+    {
+     "title": "Movistar estrena este jueves 'El gordo de Villamanín', serie documental sobre el premio que dividió al pueblo leonés",
+     "url": "https://www.europapress.es/tv/noticia-movistar-estrena-jueves-gordo-villamanin-serie-documental-premio-dividio-pueblo-leones-20261216153917.html",
+     "source": "Europa Press"
+    }
+   ]
+  },
+  {
+   "term": "alerta extremo",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Temporal transforma ruas em rios e deixa carros submersos na Zona Leste de SP; capital entra em estado de atenção para alagamentos",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-inmet-emite-alerta-de-tempestade-para-todo-o-estado.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Alagamentos atingem Marginal Tietê e outras vias de São Paulo; veja pontos afetados",
+     "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/alagamentos-atingem-marginal-tiete-e-outras-vias-de-sao-paulo-veja-pontos-afetados.htm",
+     "source": "UOL Notícias"
+    }
+   ]
+  },
+  {
+   "term": "alerta extremo defesa civil",
+   "traffic": "200+",
    "news": [
     {
      "title": "Chuva registrada por moradores em Cuiabá",
@@ -14,38 +78,6 @@
      "title": "Vídeos - Chuva forte alaga casas e deixa moradores de Várzea Grande em alerta",
      "url": "https://www.gazetadigital.com.br/editorias/cidades/videos-chuva-forte-alaga-casas-e-deixa-moradores-de-varzea-grande-em-alerta/868176",
      "source": "Gazeta Digital"
-    }
-   ]
-  },
-  {
-   "term": "alerta defesa civil",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Primaverão: SP, MG e Rio, com sensação de mais 40º, estão sob alerta de temporais nesta quarta; veja previsão",
-     "url": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/primaverao-sp-mg-e-rio-com-sensacao-de-quase-50o-estao-sob-alerta-de-temporais-nesta-quarta-veja-previsao.ghtml",
-     "source": "O GLOBO"
-    },
-    {
-     "title": "Previsão do tempo de hoje (16): chuva forte põe SP em estado de atenção e tem alerta de transbordamento na Zona Leste",
-     "url": "https://vejasp.abril.com.br/cidades/previsao-do-tempo-de-hoje-16-chuva-forte-poe-sp-em-estado-de-atencao-e-tem-alerta-de-transbordamento-na-zona-leste/",
-     "source": "VEJA SÃO PAULO"
-    }
-   ]
-  },
-  {
-   "term": "alerta",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Inmet emite alerta de perigo para chuvas intensas em 24 cidades do Sul do Rio e Costa Verde",
-     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/16/inmet-emite-alerta-de-perigo-para-chuvas-intensas-em-24-cidades-do-sul-do-rio-e-costa-verde.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "INMET prevê chuva volumosa na Região Serrana do Rio",
-     "url": "https://ofluminense.com.br/inmet-projeta-chuva-acima-de-150-mm-em-areas-da-serra-do-rio/",
-     "source": "O Fluminense"
     }
    ]
   },
@@ -66,22 +98,6 @@
    ]
   },
   {
-   "term": "rio doce",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Produto com arsênio e cromo atinge córrego e pode chegar ao Rio Doce após acidente em MG",
-     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/produto-com-arsenio-e-cromo-atinge-corrego-e-pode-chegar-ao-rio-doce-apos-acidente-em-mg.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Vazamento de produto com arsênio e cromo em MG pode atingir Rio Doce e chegar ao ES",
-     "url": "https://www.agazeta.com.br/es/cotidiano/vazamento-de-produto-com-arsenio-e-cromo-em-mg-pode-atingir-rio-doce-e-chegar-ao-es-1226",
-     "source": "A Gazeta"
-    }
-   ]
-  },
-  {
    "term": "paris",
    "traffic": "200+",
    "news": [
@@ -98,18 +114,18 @@
    ]
   },
   {
-   "term": "orlando pirates",
+   "term": "rio doce",
    "traffic": "100+",
    "news": [
     {
-     "title": "Ouaddou Forced To Re-Shuffle As Key Buccaneer Is Ruled Out",
-     "url": "https://www.soccerladuma.co.za/psl/orlando-pirates/zulu-to-miss-orlando-pirates-clash-with-richards-bay",
-     "source": "Soccer Laduma"
+     "title": "Produto com arsênio e cromo atinge córrego e pode chegar ao Rio Doce após acidente em MG",
+     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/produto-com-arsenio-e-cromo-atinge-corrego-e-pode-chegar-ao-rio-doce-apos-acidente-em-mg.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Betway Premiership Preview: Richards Bay",
-     "url": "https://www.orlandopiratesfc.com/news/betway-premiership-preview-richards-bay-5/",
-     "source": "Orlando Pirates FC | Official Website"
+     "title": "Vazamento de produto com arsênio e cromo em MG pode atingir Rio Doce e chegar ao ES",
+     "url": "https://www.agazeta.com.br/es/cotidiano/vazamento-de-produto-com-arsenio-e-cromo-em-mg-pode-atingir-rio-doce-e-chegar-ao-es-1226",
+     "source": "A Gazeta"
     }
    ]
   },
@@ -130,39 +146,30 @@
    ]
   },
   {
-   "term": "zé roberto",
+   "term": "orlando pirates",
    "traffic": "100+",
    "news": [
     {
-     "title": "Morre aos 68 anos Zé Roberto, ídolo histórico do Moto Club",
-     "url": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/15/morre-aos-68-anos-ze-roberto-idolo-historico-do-moto-club.ghtml",
-     "source": "ge"
+     "title": "Ouaddou Forced To Re-Shuffle As Key Buccaneer Is Ruled Out",
+     "url": "https://www.soccerladuma.co.za/psl/orlando-pirates/zulu-to-miss-orlando-pirates-clash-with-richards-bay",
+     "source": "Soccer Laduma"
     },
     {
-     "title": "Morre o ex-atacante Zé Roberto, ídolo do Moto Club, aos 68 anos",
-     "url": "https://imirante.com/esporte/maranhao/2026/12/15/morre-ex-atacante-ze-roberto-idolo-moto-club-68-anos",
-     "source": "Imirante.com"
-    }
-   ]
-  },
-  {
-   "term": "mattia binotto",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "F1: O que Binotto realmente disse sobre Hülkenberg, Bortoleto e o futuro da Audi",
-     "url": "https://www.f1mania.net/f1/f1-o-que-binotto-realmente-disse-sobre-hulkenberg-bortoleto-e-o-futuro-da-audi/",
-     "source": "F1Mania"
-    },
-    {
-     "title": "Bortoleto analisa foco da Audi no motor de 2028: \"A gente acredita que vai dar um salto\"",
-     "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/09/bortoleto-analisa-foco-da-audi-no-motor-de-2028-a-gente-acredita-que-vai-dar-um-salto.ghtml",
-     "source": "ge"
+     "title": "Betway Premiership Preview: Richards Bay",
+     "url": "https://www.orlandopiratesfc.com/news/betway-premiership-preview-richards-bay-5/",
+     "source": "Orlando Pirates FC | Official Website"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "O que é o alerta extremo da Defesa Civil que assustou moradores de SP nesta quarta (16)?",
+   "url": "https://canaltech.com.br/apps/o-que-e-o-alerta-extremo-da-defesa-civil-que-assustou-moradores-de-sp/",
+   "source": "Canaltech",
+   "date": "2026-12-16T15:44:40.000Z",
+   "deal": false
+  },
   {
    "title": "Marcas de TV rastreiam testes e mudam imagem para melhorar resultados",
    "url": "https://tecnoblog.net/noticias/marcas-de-tv-rastreiam-testes-e-mudam-imagem-para-melhorar-resultados/",
@@ -889,13 +896,6 @@
    "url": "https://canaltech.com.br/internet-e-redes-sociais/latam-fora-do-ar-site-e-app-apresentam-instabilidade-e-voos-sao-cancelados/",
    "source": "Canaltech",
    "date": "2026-12-15T12:25:55.000Z",
-   "deal": false
-  },
-  {
-   "title": "Novo app do Xbox para PC abre em 1,7s e usa 70% menos memória; veja como testar",
-   "url": "https://canaltech.com.br/games/novo-app-do-xbox-para-pc-abre-em-17s-e-usa-70-menos-memoria-veja-como-testar/",
-   "source": "Canaltech",
-   "date": "2026-12-15T12:11:00.000Z",
    "deal": false
   },
   {

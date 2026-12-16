@@ -142,6 +142,12 @@ catch(err){msg.textContent='Não deu certo agora. Tente de novo em instantes.';m
 btn.disabled=false}));
 }</script>`;
 
+function searchIndex(from) {
+  return [
+    ...sorted.map((p) => ({ t: p.title, c: catBySlug[p.category].name, u: href(from, p.slug), i: p.image ? href(from, p.image) : "" })),
+    ...sorted.flatMap((p) => p.products.map((x) => ({ t: x.name, c: catBySlug[p.category].name, u: productAnchor(from, p, x), i: x.image ? href(from, x.image) : "" }))),
+  ];
+}
 function layout({ from, path, title, description, body, type = "website", jsonld }) {
   const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
   const canonical = site.domain + "/" + (path ? path + "/" : "");
@@ -150,7 +156,6 @@ function layout({ from, path, title, description, body, type = "website", jsonld
     ...categories.map((c) => [c.slug, c.name]),
     ["achadinhos", "Achadinhos"],
     ["em-alta", "Em alta"],
-    ["alertas", "Alertas"],
   ]
     .map(([p, label]) => `<a href="${href(from, p)}"${p === from ? ' aria-current="page"' : ""}>${esc(label)}</a>`)
     .join("");
@@ -178,9 +183,16 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="${href(from, "")}">achados<span>virais</span></a>
-    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.body.classList.toggle('menu-open'))">☰</button>
+    <a class="logo" href="${href(from, "")}"><i class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></i><em class="logo-word">achados<span>virais</span></em></a>
     <nav class="nav">${nav}</nav>
+    <div class="head-actions">
+      <button class="icon-btn" type="button" aria-label="Buscar" data-search-open><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg></button>
+      <a class="alert-pill${from === "alertas" ? " on" : ""}" href="${href(from, "alertas")}">${bell}<span>Alertas</span></a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.body.classList.toggle('menu-open'))"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
+    </div>
+  </div>
+  <div class="search-box" hidden>
+    <div class="wrap"><input type="search" placeholder="Buscar achados: legging, air fryer, fone..." aria-label="Buscar achados" data-search-input><ul class="search-res" data-search-res></ul></div>
   </div>
 </header>
 <main>
@@ -209,6 +221,17 @@ ${body}
 </footer>
 ${popup(from)}
 ${signupScript}
+<script>{
+const IDX=${JSON.stringify(searchIndex(from)).replace(/</g, "\\u003c")};
+const box=document.querySelector('.search-box'),inp=document.querySelector('[data-search-input]'),res=document.querySelector('[data-search-res]');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.querySelector('[data-search-open]').addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden)inp.focus()});
+inp.addEventListener('input',()=>{const q=norm(inp.value.trim());if(q.length<2){res.innerHTML='';return}
+const hits=IDX.filter(x=>norm(x.t+' '+x.c).includes(q)).slice(0,8);
+res.innerHTML=hits.length?hits.map(x=>'<li><a href="'+x.u+'">'+(x.i?'<img src="'+x.i+'" alt="">':'')+'<span><small>'+esc(x.c)+'</small>'+esc(x.t)+'</span></a></li>').join(''):'<li class="none">Nada encontrado ainda.</li>'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')box.hidden=true});
+}</script>
 </body>
 </html>`;
 }
@@ -292,10 +315,10 @@ function shortName(n) {
   const [hero, ...rest] = sorted;
   const heroCat = catBySlug[hero.category];
   const allProducts = sorted.flatMap((post) => post.products.map((p) => ({ ...p, post })));
-  const ticker = allProducts.map((p) => `<a href="${productAnchor("", p.post, p)}">${esc(p.name)}</a>`).join("");
   const thumb = (from, img) => href(from, img);
+  const ticker = allProducts.map((p) => `<a href="${productAnchor("", p.post, p)}">${p.image ? `<img src="${thumb("", p.image)}" alt="" loading="lazy">` : ""}${esc(p.name)}</a>`).join("");
   const body = `
-<div class="ticker" aria-label="Em alta"><b>Em alta</b><div class="ticker-track"><div class="ticker-move">${ticker}${ticker}</div></div></div>
+<div class="ticker" aria-label="Em alta"><b><i></i>Em alta agora</b><div class="ticker-track"><div class="ticker-move">${ticker}${ticker}</div></div></div>
 <section class="feed-hero">
   <div class="wrap feed-hero-inner">
     <div class="feed-copy">
