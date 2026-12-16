@@ -402,7 +402,7 @@ function shortName(n) {
       <p class="hero-eyebrow"><i></i> Atualizado toda semana</p>
       <h1>O que viralizou essa semana.</h1>
       <p class="hero-sub">Os achados de casa, tecnologia, games e fitness que estão em todo feed.</p>
-      <p class="vivi-note"><img src="${href("", "assets/img/vivi-rosto-perto.jpg")}" alt="Vivi" width="44" height="44"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</b>.</span></p>
+      <p class="vivi-note"><img src="${href("", "assets/img/vivi-avatar.jpg")}" alt="Vivi" width="44" height="44"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</b>.</span></p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
       <div class="hero-thumbs">${achImg.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
     </div>
