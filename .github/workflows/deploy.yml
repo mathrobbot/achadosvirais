@@ -2,8 +2,9 @@ name: Publicar site
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "0 */3 * * *"   # a cada 3 horas: atualiza buscas e notícias do momento
+  workflow_run:            # depois que o robô escreve as notícias (a cada 3 horas)
+    workflows: ["Escrever notícias"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22

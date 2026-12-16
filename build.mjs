@@ -44,9 +44,14 @@ const nslug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerC
 const newsPages = new Map();
 for (const n of trends.news) { n.slug = nslug(n.title); newsPages.set(n.slug, n); }
 for (const s of trends.searches) for (const n of s.news) { n.slug = nslug(n.title); n.term = s.term; if (!newsPages.has(n.slug)) newsPages.set(n.slug, n); }
+// Texto nosso (feito por reescrever.mjs) em content/noticias.json
+const noticiasFile = join(root, "content/noticias.json");
+const nossas = existsSync(noticiasFile) ? JSON.parse(readFileSync(noticiasFile, "utf8")) : {};
+for (const [slug, o] of Object.entries(nossas)) if (!newsPages.has(slug)) newsPages.set(slug, { title: o.title, url: o.url, source: o.source, date: o.date, slug });
+const ntitle = (n) => nossas[n.slug]?.title || n.title;
 const newsHref = (from, n) => href(from, "noticias/" + n.slug);
 function newsItem(n, from = "") {
-  return `<li><a href="${newsHref(from, n)}"><span class="n-src">${esc(n.source)} · ${ago(n.date)}</span>${esc(n.title)}</a></li>`;
+  return `<li><a href="${newsHref(from, n)}"><span class="n-src">${esc(n.source)} · ${ago(n.date)}</span>${esc(ntitle(n))}</a></li>`;
 }
 function searchChip(s, i, from = "") {
   const top = s.news[0];
@@ -531,9 +536,6 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
 }
 
 // ---------- Notícias (abrem no nosso blog) ----------
-// Texto nosso em content/noticias.json: { "<slug>": { "intro": "...", "body": ["...", {"h": "..."}] } }
-const noticiasFile = join(root, "content/noticias.json");
-const nossas = existsSync(noticiasFile) ? JSON.parse(readFileSync(noticiasFile, "utf8")) : {};
 {
   const allProds = sorted.flatMap((post) => post.products.map((p) => ({ ...p, post })));
   const list = [...newsPages.values()];
@@ -552,7 +554,7 @@ const nossas = existsSync(noticiasFile) ? JSON.parse(readFileSync(noticiasFile, 
 <article class="post">
   <header class="post-head wrap-narrow">
     <p class="kicker"><a href="${href(from, "em-alta")}">Em alta</a></p>
-    <h1>${esc(n.title)}</h1>
+    <h1>${esc(ntitle(n))}</h1>
     ${n.date ? `<p class="post-meta">${brTime(n.date)}</p>` : ""}
   </header>
   <div class="wrap-narrow"><div class="prose post-body">${text}</div></div>
@@ -561,7 +563,7 @@ const nossas = existsSync(noticiasFile) ? JSON.parse(readFileSync(noticiasFile, 
 <section class="wrap section"><div class="section-head"><h2>Leia no blog</h2></div><div class="grid">${relPosts.map((p) => card(from, p)).join("")}</div></section>
 ${more.length ? `<section class="wrap section"><div class="section-head"><h2>Mais notícias</h2><a href="${href(from, "em-alta")}">Ver tudo</a></div><ul class="n-list n-cols">${more.map((x) => newsItem(x, from)).join("")}</ul></section>` : ""}
 <div class="wrap-narrow"><p class="fonte-mini">Fonte: ${esc(n.source)}. <a href="${esc(n.url)}" rel="nofollow noopener" target="_blank">original</a></p></div>`;
-    write(from, layout({ from, path: from, title: n.title, description: (ours?.intro || n.desc || n.title).slice(0, 155), body, type: "article", noindex: !ours }));
+    write(from, layout({ from, path: from, title: ntitle(n), description: (ours?.intro || n.desc || n.title).slice(0, 155), body, type: "article", noindex: !ours }));
   }
 }
 

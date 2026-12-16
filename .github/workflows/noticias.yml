@@ -1,0 +1,29 @@
+name: Escrever notícias
+# A cada 3 horas: busca as notícias do momento e reescreve algumas com o nosso jeito de falar,
+# usando a IA gratuita do GitHub (GitHub Models). Não publica nada: só guarda os textos.
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  models: read
+concurrency:
+  group: noticias
+jobs:
+  escrever:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node reescrever.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar textos
+        run: |
+          git config user.name "achados-bot"
+          git config user.email "achados-bot@users.noreply.github.com"
+          git add content/noticias.json content/cache-tendencias.json
+          git diff --cached --quiet || (git commit -m "Notícias reescritas $(date -u +%F' '%H:%M)" && git push)
