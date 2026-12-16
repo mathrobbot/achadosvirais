@@ -1,4 +1,38 @@
 {
+ "por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo": {
+  "title": "Comprar conversando: a IA pode fazer do WhatsApp a maior loja do Brasil",
+  "intro": "O brasileiro já faz compra pelo chat há anos. Manda mensagem para a loja, pede foto, pergunta o preço, pechincha. Agora a chegada dos agentes de inteligência artificial promete transformar esse costume em algo bem maior: um balcão de vendas que funciona sem parar e entende o que o cliente quer, mesmo quando ele não sabe explicar direito. É essa a aposta de um executivo do Grupo Magalu, que vê o país em posição privilegiada nessa virada.",
+  "body": [
+   {
+    "h": "O hábito já existe, e isso conta muito"
+   },
+   "Toda tecnologia nova esbarra no mesmo obstáculo: fazer as pessoas mudarem a rotina. No caso das vendas por mensagem, o Brasil pulou essa etapa. Um levantamento do Cetic.br, a pesquisa TIC Empresas 2025, mostrou que, entre as empresas do ramo de comércio e conserto de veículos com vendas pela internet, 85% usam aplicativos de mensagem para negociar com clientes.",
+   "Isso significa que o consumidor não precisa instalar nada novo, nem aprender outra plataforma, nem entender como funciona a IA por trás. Ele só precisa fazer o que já faz todo dia: abrir o chat e escrever.",
+   {
+    "h": "Agente de IA não é o velho robô de atendimento"
+   },
+   "Quem já brigou com um chatbot sabe como eles são limitados. Seguem roteiros prontos e travam quando a pergunta foge do script. Os chamados agentes de IA, ou IA agêntica, funcionam de outro jeito: recebem um objetivo, consultam sistemas diferentes e resolvem tarefas com certa autonomia.",
+   "Pense numa reforma. O cliente manda a foto do cômodo para uma loja de material de construção, diz as medidas e quanto pode gastar. O agente então sugere produtos que servem, checa o que tem em estoque, calcula quanto vai precisar e mostra opções. É o tipo de ajuda que um bom vendedor de bairro sempre deu e que a busca de um site raramente consegue oferecer.",
+   {
+    "h": "Atender mais gente sem inchar a equipe"
+   },
+   "Por muito tempo, vender mais pelo atendimento exigia contratar, treinar e abrir mais horas. Com agentes, parte desse crescimento pode vir sem aumentar a estrutura na mesma proporção. O pequeno lojista passa a responder de madrugada, a grande rede aguenta os picos de procura e o vendedor de carne e osso sobra para as negociações mais difíceis.",
+   "O alerta é que número de mensagens respondidas não mede sucesso. O que importa é se a conversa vira venda, quanto sobra de margem em cada pedido, quanto custa cada atendimento e se o problema do cliente foi resolvido. Um robô que fala com milhares de pessoas ao mesmo tempo, mas não recomenda bem nem fecha negócio, só multiplica a ineficiência.",
+   {
+    "h": "O diferencial vai estar nos bastidores"
+   },
+   "Com modelos de IA cada vez mais baratos e acessíveis, responder de forma elaborada deixa de ser vantagem. O que vai separar uma loja da outra é a qualidade dos dados e dos serviços conectados ao agente. Não adianta uma conversa simpática se o produto indicado está esgotado, se o preço está velho ou se o prazo de entrega prometido não será cumprido.",
+   "As empresas também terão de decidir até onde o agente age sozinho e em que momentos uma pessoa precisa entrar na conversa.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "Para o consumidor, a tendência é encontrar cada vez mais lojas atendendo pelo WhatsApp a qualquer hora, com respostas mais úteis do que os robôs de hoje e sugestões feitas a partir de uma foto ou de uma descrição simples. Vale ficar de olho em dois pontos: conferir preço, estoque e prazo antes de pagar, já que tudo depende de a loja manter seus sistemas em dia, e pedir para falar com um atendente humano quando a situação ficar complicada."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
+  "date": "2026-12-16T21:00:00.000Z",
+  "written": "2026-12-16T21:59:01.200Z"
+ },
  "camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-intelige": {
   "title": "Lei da inteligência artificial ganha pressa na Câmara: o que pode mudar para quem usa IA",
   "intro": "Os deputados aprovaram nesta quarta-feira (16) o regime de urgência para o projeto que define regras para a inteligência artificial no Brasil. Com isso, o texto pode ir direto ao plenário, sem passar pelas comissões.",
