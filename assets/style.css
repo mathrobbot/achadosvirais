@@ -699,3 +699,13 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .site-header .nav-drop-btn{color:var(--ink)}
 .site-header .nav-drop-btn:hover,.site-header .nav-drop:focus-within .nav-drop-btn{background:rgba(0,0,0,.07)}
 .site-header .nav-drop-btn.on{background:var(--ink);color:#fff}
+/* Vivi realista (imagem enviada pelo Math, 16/12) */
+.site-header .logo-av{height:82px;width:auto;margin:0 2px 0 -6px;border-radius:0;background:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.12))}
+.site-header .logo:hover .logo-av{transform:none}
+.site-footer .logo-av{height:62px;width:auto;margin:0 6px 0 -4px;border-radius:0;background:none;filter:none}
+.vivi-note img,.pop-av,.vivi-line img{object-fit:cover;object-position:50% 40%;background:#ffe600}
+.alert-card{align-items:flex-end;padding-left:8px}
+.alert-vivi{width:190px;height:auto;margin-bottom:0}
+.empty-cat img{width:90px;height:auto;align-self:flex-end}
+@media (max-width:860px){.site-header .logo-av{height:70px}}
+@media (max-width:760px){.alert-card{padding-left:24px}.alert-vivi{width:130px}}

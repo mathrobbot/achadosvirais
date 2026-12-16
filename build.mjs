@@ -172,7 +172,7 @@ function popup(from) {
   return `<div class="pop" id="pop" hidden>
   <div class="pop-card" role="dialog" aria-modal="true" aria-labelledby="pop-title">
     <button class="pop-x" type="button" aria-label="Fechar" data-close>×</button>
-    <div class="pop-head"><img class="pop-av" src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="48" height="48"><div><h2 id="pop-title">Os achadinhos da semana, direto pra você</h2><p>Toda semana, os produtos que mais viralizaram. Sem spam.</p></div></div>
+    <div class="pop-head"><img class="pop-av" src="${href(from, "assets/img/vivi-rosto.jpg")}" alt="" width="48" height="48"><div><h2 id="pop-title">Os achadinhos da semana, direto pra você</h2><p>Toda semana, os produtos que mais viralizaram. Sem spam.</p></div></div>
     ${signupForm("pop-form")}
   </div>
 </div>
@@ -228,7 +228,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="${href(from, "assets/favicon.svg")}" type="image/svg+xml">
+<link rel="icon" href="${href(from, "assets/favicon.png")}" type="image/png"><link rel="apple-touch-icon" href="${href(from, "assets/apple-touch-icon.png")}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="${href(from, "assets/style.css")}">
@@ -237,7 +237,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="56" height="64"><em class="logo-word">achados<span>virais</span></em></a>
+    <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="83" height="82"><em class="logo-word">achados<span>virais</span></em></a>
     <nav class="nav">${nav}</nav>
     <div class="head-actions">
       <button class="icon-btn" type="button" aria-label="Buscar" data-search-open><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg></button>
@@ -255,7 +255,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="56" height="64"><em class="logo-word">achados<span>virais</span></em></a>
+      <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="83" height="82"><em class="logo-word">achados<span>virais</span></em></a>
       <p>Toda semana a Vivi garimpa os produtos que viralizam nas redes sociais e mostra onde comprar, pelo nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</p>
       <a class="footer-cta" href="${href(from, "alertas")}">Receber os achados da semana</a>
     </div>
@@ -402,7 +402,7 @@ function shortName(n) {
       <p class="hero-eyebrow"><i></i> Atualizado toda semana</p>
       <h1>O que viralizou essa semana.</h1>
       <p class="hero-sub">Os achados de casa, tecnologia, games e fitness que estão em todo feed.</p>
-      <p class="vivi-note"><img src="${href("", "assets/img/vivi-corpo.svg")}" alt="Vivi" width="34" height="34"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</b>.</span></p>
+      <p class="vivi-note"><img src="${href("", "assets/img/vivi-rosto.jpg")}" alt="Vivi" width="34" height="34"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</b>.</span></p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
       <div class="hero-thumbs">${achImg.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
     </div>
@@ -456,7 +456,7 @@ ${trends.searches.length || trends.news.length ? `<section class="band"><div cla
   ${shownCats.filter((c) => c.image).map((c) => `<a class="cat-banner${c.image ? "" : " ctile ptile-" + c.slug}" href="${href("", c.slug)}">${c.image ? `<img src="${thumb("", c.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
 </section>
 <section class="wrap alert-card">
-  <img class="alert-vivi" src="${href("", "assets/img/vivi-corpo.svg")}" alt="" width="120" height="137" loading="lazy">
+  <img class="alert-vivi" src="${href("", "assets/img/vivi.webp")}" alt="Vivi" width="190" height="216" loading="lazy">
   <div class="alert-text">
     <p class="alert-kicker">Alerta semanal</p>
     <h2>Os virais da semana, antes de todo mundo.</h2>
@@ -503,7 +503,7 @@ ${vit.length ? `<section class="wrap section">
   <div class="section-head"><h2>Mais vendidos em ${esc(c.name.toLowerCase())}</h2><a href="${href(c.slug, "mais-vendidos")}">Ver todos</a></div>
   <div class="strip">${vit.map((v) => vitrineCard(c.slug, v)).join("")}</div>
 </section>` : ""}
-${!total ? `<section class="wrap section"><div class="empty-cat"><img src="${href(c.slug, "assets/img/vivi-corpo.svg")}" alt="" width="90" height="100"><div><h2>A Vivi está garimpando os primeiros achados de ${esc(c.name.toLowerCase())}</h2><p>Os produtos mais vendidos e virais dessa categoria entram aqui nos próximos dias. Quer ser avisado?</p><button class="btn" type="button" data-open>Criar alerta</button></div></div></section>` : ""}
+${!total ? `<section class="wrap section"><div class="empty-cat"><img src="${href(c.slug, "assets/img/vivi.webp")}" alt="Vivi" width="90" height="102"><div><h2>A Vivi está garimpando os primeiros achados de ${esc(c.name.toLowerCase())}</h2><p>Os produtos mais vendidos e virais dessa categoria entram aqui nos próximos dias. Quer ser avisado?</p><button class="btn" type="button" data-open>Criar alerta</button></div></div></section>` : ""}
 ${others.length ? `<section class="wrap section"><div class="section-head"><h2>Mais posts</h2></div><div class="grid">${others.map((p) => card(c.slug, p)).join("")}</div></section>` : ""}
 ${techNews.length ? `<section class="band"><div class="wrap section"><div class="section-head"><h2>Notícias de tecnologia</h2><a href="${href(c.slug, "em-alta")}">Ver tudo</a></div><ul class="n-list n-cols">${techNews.map((n) => newsItem(n, c.slug)).join("")}</ul></div></section>` : ""}`;
   write(c.slug, layout({ from: c.slug, path: c.slug, title: c.name, description: c.intro, body }));
@@ -527,7 +527,7 @@ ${techNews.length ? `<section class="band"><div class="wrap section"><div class=
   const cats = [...new Set(vitrine.map((v) => v.cat))];
   const body = `
 <section class="page-head">
-  <div class="wrap"><h1>Mais vendidos</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="30" height="30"><span>${vitrine.length} produtos que estão bombando no Brasil, escolhidos pela Vivi entre os mais vendidos do nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</span></p></div>
+  <div class="wrap"><h1>Mais vendidos</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi-rosto.jpg")}" alt="" width="30" height="30"><span>${vitrine.length} produtos que estão bombando no Brasil, escolhidos pela Vivi entre os mais vendidos do nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</span></p></div>
 </section>
 <section class="wrap section">
   <div class="v-filter" role="tablist"><button class="on" data-f="">Todos</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(catNames[c] || c)}</button>`).join("")}</div>
