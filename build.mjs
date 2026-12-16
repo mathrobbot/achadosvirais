@@ -19,6 +19,7 @@ for (const post of posts) for (const p of post.products) {
   if (m.image) { p.image = m.image; p.pack = true; }
   if (m.specs?.length) p.specs = m.specs;
   if (m.name) p.name = m.name;
+  for (const k of ["preco", "preco_antigo", "preco_data"]) if (m[k] != null) p[k] = m[k];
 }
 const hasImg = (src) => !!src && (/^https?:/.test(src) || existsSync(join(dirname(fileURLToPath(import.meta.url)), src)));
 for (const post of posts) {
@@ -27,10 +28,18 @@ for (const post of posts) {
 }
 const out = join(root, "dist");
 const PREVIEW = !!process.env.PREVIEW;
+// Visual 3D (item 7): só entra quando VISUAL3D=1, até ser aprovado
+const V3D = !!process.env.VISUAL3D;
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 cpSync(join(root, "assets"), join(out, "assets"), { recursive: true });
+// CSS mais leve no site publicado: tira comentários e espaços (o arquivo original continua legível em assets/)
+{
+  const css = (readFileSync(join(root, "assets/style.css"), "utf8") + (V3D ? readFileSync(join(root, "assets/v3d.css"), "utf8") : ""))
+    .replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/\s*([{};:,>])\s*/g, "$1").replace(/;}/g, "}").trim();
+  writeFileSync(join(out, "assets/style.css"), css);
+}
 
 const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -132,7 +141,7 @@ const videoScript = `<script>document.querySelectorAll('.vid-frame').forEach(b=>
 function vitrineCard(from, v) {
   const img = `<img class="product-img pack" src="${href(from, v.image)}" alt="${esc(v.name)}" loading="lazy" width="600" height="600">`;
   const pic = v.post ? `<a href="${productAnchor(from, v.post, v)}">${img}</a>` : `<a href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener">${img}</a>`;
-  return `<div class="strip-item" data-cat="${esc(v.cat)}">${pic}<small class="v-cat">${esc(catNames[v.cat] || v.cat)}</small><b>${esc(v.name)}</b>${v.specs.length ? `<ul class="v-specs">${v.specs.slice(0, 2).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${productButton(v, "btn-sm")}</div>`;
+  return `<div class="strip-item" data-cat="${esc(v.cat)}">${pic}<small class="v-cat">${esc(catNames[v.cat] || v.cat)}</small><b>${esc(v.name)}</b>${v.specs.length ? `<ul class="v-specs">${v.specs.slice(0, 2).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${priceTag(v)}${productButton(v, "btn-sm")}</div>`;
 }
 
 const fmtDate = (d) =>
@@ -155,8 +164,20 @@ function buyUrl(p) {
   return `https://lista.mercadolivre.com.br/${q}`;
 }
 function productButton(p, extraClass = "") {
-  return `<a class="btn ${extraClass}" href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui</a>`;
+  return `<a class="btn ${extraClass}" href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui<svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></a>`;
 }
+// Preço: só aparece quando o dado existe (campos preco, preco_antigo, preco_data no produto). Nunca inventar.
+const brl = (n) => "R$ " + Number(n).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+function priceTag(p) {
+  const now = Number(p.preco);
+  if (!now) return "";
+  const old = Number(p.preco_antigo);
+  const off = old > now ? Math.round((1 - now / old) * 100) : 0;
+  const d = p.preco_data ? `${String(p.preco_data).slice(8, 10)}/${String(p.preco_data).slice(5, 7)}` : "";
+  return `<div class="price"><b>${brl(now)}</b>${off ? `<s>${brl(old)}</s><em class="off"><span data-count="${off}">${off}</span>% OFF</em>` : ""}${d ? `<small>preço de ${d}</small>` : ""}</div>`;
+}
+// Aviso curto de afiliado, uma vez por seção com botões de compra
+const affNote = (from) => `<p class="aff-note">Links de afiliado: podemos ganhar comissão, sem custo extra pra você. <a href="${href(from, "aviso-de-afiliados")}">Saiba mais</a></p>`;
 // Endereço de um produto dentro do post dele
 function productAnchor(from, post, p) {
   return href(from, post.slug) + "#p" + (post.products.findIndex((x) => x.name === p.name) + 1);
@@ -164,11 +185,13 @@ function productAnchor(from, post, p) {
 
 // Foto de capa. "image" é um caminho dentro do site, ex.: "assets/img/cozinha.jpg".
 // Sem foto, mostra um bloco neutro com o nome da categoria.
-function cover(from, post, size = "") {
+function cover(from, post, size = "", avoid = null) {
   const cat = catBySlug[post.category];
-  if (post.image) return `<div class="cover ${size}"><img src="${href(from, post.image)}" alt="${esc(post.imageAlt || post.title)}" loading="lazy"></div>`;
-  const pics = post.products.filter((x) => x.image).slice(0, 3);
-  if (pics.length) return `<div class="cover ${size} cover-prods n${pics.length}">${pics.map((x) => `<img src="${href(from, x.image)}" alt="${esc(x.name)}" loading="lazy">`).join("")}</div>`;
+  if (post.image) return `<div class="cover ${size}"><img src="${href(from, post.image)}" alt="${esc(post.imageAlt || post.title)}" loading="lazy" width="1200" height="800"></div>`;
+  const withImg = post.products.filter((x) => x.image);
+  const fresh = avoid ? withImg.filter((x) => !avoid.has(x.link || "n:" + x.name.toLowerCase())) : withImg;
+  const pics = (fresh.length ? fresh : withImg).slice(0, 3);
+  if (pics.length) return `<div class="cover ${size} cover-prods n${pics.length}">${pics.map((x) => `<img src="${href(from, x.image)}" alt="${esc(x.name)}" loading="lazy" width="400" height="600">`).join("")}</div>`;
   return `<div class="cover ${size} ctile ptile-${post.category}" aria-hidden="true"><small>${esc(cat?.name || "")}</small><b class="ctile-logo">achados<span>virais</span></b></div>`;
 }
 
@@ -177,11 +200,11 @@ function productImage(from, p, post) {
   return `<div class="product-img ptile ptile-${post.category}" aria-hidden="true"><b>${esc(p.name.replace(/\s*\(.*?\)/g, "").split(/\s+/).slice(0, 4).join(" "))}</b><small>${esc(catBySlug[post.category]?.name || "")}</small></div>`;
 }
 
-function card(from, post) {
+function card(from, post, avoid = null) {
   const cat = catBySlug[post.category];
   return `<article class="card">
   <a href="${href(from, post.slug)}" class="card-link">
-    ${cover(from, post)}
+    ${cover(from, post, "", avoid)}
     <div class="card-body">
       <span class="tag">${esc(cat.name)}</span>
       <h3>${esc(post.title)}</h3>
@@ -192,15 +215,15 @@ function card(from, post) {
 
 // ---------- Alerta semanal (formulário + pop-up) ----------
 const bell = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.8V3a1.5 1.5 0 0 0-3 0v1.2A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2z"/></svg>';
-function signupForm(id) {
+function signupForm(id, from = "") {
   return `<form class="signup" data-signup id="${id}">
   <div class="field"><label for="${id}-nome">Nome</label><input id="${id}-nome" name="nome" autocomplete="given-name" required></div>
   <div class="field"><label for="${id}-email">E-mail</label><input id="${id}-email" name="email" type="email" autocomplete="email" required></div>
   <div class="field"><label for="${id}-whats">WhatsApp <small>(opcional)</small></label><input id="${id}-whats" name="whatsapp" type="tel" autocomplete="tel" placeholder="(11) 99999-9999"></div>
   <fieldset class="chips"><legend>Quero receber</legend>
-    ${categories.map((c) => `<label><input type="checkbox" name="interesses" value="${c.slug}" checked><span>${esc(c.name)}</span></label>`).join("")}
+    ${shownCats.map((c) => `<label><input type="checkbox" name="interesses" value="${c.slug}" checked><span>${esc(c.name)}</span></label>`).join("")}
   </fieldset>
-  <label class="consent"><input type="checkbox" name="consentimento" required> Aceito receber os achadinhos por e-mail ou WhatsApp. Posso cancelar quando quiser.</label>
+  <label class="consent"><input type="checkbox" name="consentimento" required> <span>Aceito receber os achadinhos por e-mail ou WhatsApp. Posso cancelar quando quiser. <a href="${href(from, "privacidade")}">Política de privacidade</a></span></label>
   <button class="btn btn-block" type="submit">Quero receber</button>
   <p class="signup-msg" role="status" hidden></p>
 </form>`;
@@ -210,7 +233,7 @@ function popup(from) {
   <div class="pop-card" role="dialog" aria-modal="true" aria-labelledby="pop-title">
     <button class="pop-x" type="button" aria-label="Fechar" data-close>×</button>
     <div class="pop-head"><img class="pop-av" src="${href(from, "assets/img/vivi-rosto.jpg")}" alt="" width="48" height="48"><div><h2 id="pop-title">Os achadinhos da semana, direto pra você</h2><p>Toda semana, os produtos que mais viralizaram. Sem spam.</p></div></div>
-    ${signupForm("pop-form")}
+    ${signupForm("pop-form", from)}
   </div>
 </div>
 <button class="bell-fab" type="button" data-open aria-label="Criar alerta de achadinhos">${bell}<span>Criar alerta</span></button>`;
@@ -242,7 +265,8 @@ function searchIndex(from) {
     ...sorted.flatMap((p) => p.products.map((x) => ({ t: x.name, c: catBySlug[p.category].name, u: productAnchor(from, p, x), i: x.image ? href(from, x.image) : "" }))),
   ];
 }
-function layout({ from, path, title, description, body, type = "website", jsonld, noindex = false }) {
+function layout({ from, path, title, description, body, type = "website", jsonld, noindex = false, image }) {
+  const ogImg = site.domain + "/" + (image && !/^https?:/.test(image) ? image : "assets/og.jpg");
   const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
   const canonical = site.domain + "/" + (path ? path + "/" : "");
   const link = ([p, label]) => `<a href="${href(from, p)}"${p === from ? ' aria-current="page"' : ""}>${esc(label)}</a>`;
@@ -264,14 +288,18 @@ function layout({ from, path, title, description, body, type = "website", jsonld
 <meta property="og:url" content="${canonical}">
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="${ogImg}">
+<meta property="og:image:alt" content="${esc(title || site.name)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="${href(from, "assets/favicon.png")}" type="image/png"><link rel="apple-touch-icon" href="${href(from, "assets/apple-touch-icon.png")}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="${href(from, "assets/style.css")}">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="${href(from, "assets/style.css")}">${V3D ? `
+<script>addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='${href(from, "assets/v3d.js")}';document.body.appendChild(s)},700)})</script>` : ""}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
-<body>
+<body${V3D ? ' class="v3d"' : ""}>
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="100" height="82"><em class="logo-word">achados<span>virais</span></em></a>
@@ -326,7 +354,7 @@ ${signupScript}
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
 const els=document.querySelectorAll('.section,.lead-story,.cat-banners,.stories,.alert-band,.product,.trend-cols');
 if(!still&&'IntersectionObserver' in window){els.forEach(e=>e.classList.add('rv'));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e))}
-if(!still&&fine){
+if(!still&&fine&&!document.body.classList.contains('v3d')){
 document.querySelectorAll('.card,.deal,.strip-item,.cat-banner,.lead-img,.next-post').forEach(c=>{c.classList.add('tilt');
 c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateX('+(-y*7)+'deg) rotateY('+(x*9)+'deg) translateY(-4px)';c.style.setProperty('--gx',(x+.5)*100+'%');c.style.setProperty('--gy',(y+.5)*100+'%')});
 c.addEventListener('pointerleave',()=>{c.style.transform=''})});
@@ -349,7 +377,17 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')box.hidden=true});
 </html>`;
 }
 
+// Usa a versão WebP de uma foto .jpg/.png quando ela existe em assets (mais leve)
+const webpCache = new Map();
+function preferWebp(html) {
+  return html.replace(/((?:src|href)=")((?:\.\.\/|\.\/)*)(assets\/img\/[^"]+?)\.(jpe?g|png)"/g, (m, a, up, path, ext) => {
+    const k = path;
+    if (!webpCache.has(k)) webpCache.set(k, existsSync(join(root, path + ".webp")));
+    return webpCache.get(k) ? `${a}${up}${path}.webp"` : m;
+  });
+}
 function write(path, html) {
+  html = preferWebp(html);
   const dir = join(out, path);
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), html);
@@ -361,10 +399,12 @@ const achadinhos = sorted.flatMap((post) =>
 );
 
 function achadinhoCard(from, a) {
+  const pic = a.post ? `<a class="deal-img" href="${href(from, a.post.slug)}">` : `<a class="deal-img" href="${esc(buyUrl(a))}" target="_blank" rel="sponsored nofollow noopener">`;
   return `<div class="deal">
-  <a class="deal-img" href="${href(from, a.post.slug)}">${productImage(from, a, a.post)}</a>
+  ${pic}${productImage(from, a, a.post || { category: a.cat })}</a>
   <div class="deal-body">
     <h3>${esc(a.name)}</h3>
+    ${priceTag(a)}
     ${productButton(a, "btn-sm")}
   </div>
 </div>`;
@@ -382,7 +422,7 @@ function feedSlide(from, a) {
   const cat = catBySlug[a.post.category];
   let media = `<div class="slide-bg ph-video-${a.post.category}"></div>`;
   if (a.video) media = `<video class="slide-bg" src="${href(from, a.video)}" muted loop playsinline preload="metadata"${a.image ? ` poster="${href(from, a.image)}"` : ""}></video>`;
-  else if (a.image) media = `<img class="slide-bg kb" src="${href(from, a.image)}" alt="" loading="lazy">`;
+  else if (a.image) media = `<img class="slide-bg kb" src="${href(from, a.image)}" alt="${esc(a.name)}"${a.first ? ' fetchpriority="high"' : ' loading="lazy"'} width="300" height="600">`;
   const tags = ["achadinhos", cat.slug, "viral"].map((t) => "#" + t).join(" ");
   const buy = `<a class="slide-buy" href="${esc(buyUrl(a))}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui</a>`;
   return `<div class="slide">
@@ -402,7 +442,7 @@ function phoneFeed(from, items) {
   <div class="phone-notch"></div>
   <div class="phone-top"><span>Seguindo</span><b>Para você</b></div>
   <div class="phone-bars">${items.map(() => "<i><u></u></i>").join("")}</div>
-  <div class="feed">${items.map((a) => feedSlide(from, a)).join("")}</div>
+  <div class="feed">${items.map((a, k) => feedSlide(from, { ...a, first: k === 0 })).join("")}</div>
 </div>`;
 }
 const feedScript = `<script>{
@@ -431,7 +471,34 @@ function shortName(n) {
   const prodImg = allProducts.filter((p) => p.image);
   const achImg = achadinhos.filter((p) => p.image);
   const thumb = (from, img) => href(from, img);
-  const ticker = allProducts.map((p) => `<a href="${productAnchor("", p.post, p)}">${p.image ? `<img src="${thumb("", p.image)}" alt="" loading="lazy">` : ""}${esc(p.name)}</a>`).join("");
+  // Cada produto aparece no máximo uma vez na home: a seção mais acima tem prioridade
+  // e, se faltar item, completa com o próximo produto ainda não usado.
+  const keyOf = (p) => p.link || "n:" + p.name.toLowerCase();
+  const catOf = (p) => p.post?.category || p.cat;
+  const pool = [...prodImg, ...vitrine.filter((v) => !v.post)];
+  const used = new Set();
+  const take = (list, n) => {
+    const got = [];
+    for (const p of [...list, ...pool]) {
+      if (got.length >= n) break;
+      const k = keyOf(p);
+      if (!p.image || used.has(k)) continue;
+      used.add(k); got.push(p);
+    }
+    return got;
+  };
+  const takeOnly = (list, n) => { const got = []; for (const p of list) { if (got.length >= n) break; const k = keyOf(p); if (!p.image || used.has(k)) continue; used.add(k); got.push(p); } return got; };
+  const prodLink = (from, p) => (p.post ? `href="${productAnchor(from, p.post, p)}"` : `href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener"`);
+  const tickerItems = take(vitrine.filter((v) => !v.post), 10);
+  const feedItems = take(achImg, 6);
+  const thumbItems = take(vitrine.filter((v) => !v.post), 4);
+  const spinItem = V3D ? take(vitrine.filter((v) => !v.post), 1)[0] : null;
+  const leadItems = take([...hero.products.filter((x) => x.image && x.link).map((x) => ({ ...x, post: hero })), ...pool.filter((x) => catOf(x) === hero.category)], 3);
+  const dealItems = take(achImg, 12);
+  const topItems = take(vitrine, 12);
+  const hotItems = take(vitrine, 6);
+  const tabCats = categories.map((c) => ({ c, items: takeOnly(pool.filter((p) => catOf(p) === c.slug), 12) })).filter((t) => t.items.length >= 4);
+  const ticker = tickerItems.map((p) => `<a ${prodLink("", p)}><img src="${thumb("", p.image)}" alt="" loading="lazy" width="28" height="28">${esc(p.name)}</a>`).join("");
   const body = `
 <div class="ticker" aria-label="Em alta"><b><i></i>Em alta agora</b><div class="ticker-track"><div class="ticker-move">${ticker}${ticker}</div></div></div>
 <section class="feed-hero">
@@ -442,13 +509,15 @@ function shortName(n) {
       <p class="hero-sub">Os achados de casa, tecnologia, games e fitness que estão em todo feed.</p>
       <p class="vivi-note"><img src="${href("", "assets/img/vivi-avatar.jpg")}" alt="Vivi" width="44" height="44"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</b>.</span></p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
-      <div class="hero-thumbs">${achImg.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
+      <div class="hero-thumbs">${thumbItems.map((a) => `<a ${prodLink("", a)}><img src="${thumb("", a.image)}" alt="${esc(a.name)}" width="52" height="52"></a>`).join("")}<span>+<b data-count="${pool.length}">${pool.length}</b> achados</span></div>
     </div>
     <div class="phone-wrap">
-      ${phoneFeed("", achImg.slice(0, 6))}
-      <a class="float-card fc-1" href="${productAnchor("", achImg[1].post, achImg[1])}"><img src="${thumb("", achImg[1].image)}" alt=""><div><small>Em alta</small><b>${esc(achImg[1].name)}</b></div></a>
-      <a class="float-card fc-2" href="${productAnchor("", achImg[4].post, achImg[4])}"><img src="${thumb("", achImg[4].image)}" alt=""><div><small>Novo achado</small><b>${esc(achImg[4].name)}</b></div></a>
+      ${phoneFeed("", feedItems)}
     </div>
+    ${spinItem ? `<div class="spin-card">
+        <div class="spin-stage" aria-hidden="true"><div class="spin-obj"><img class="spin-front" src="${href("", spinItem.image)}" alt="" width="160" height="160" loading="lazy" decoding="async"><img class="spin-back" src="${href("", spinItem.image)}" alt="" width="160" height="160" loading="lazy" decoding="async"></div><i class="spin-floor"></i></div>
+        <div class="spin-info"><small>Achado da semana</small><b>${esc(spinItem.name)}</b>${priceTag(spinItem)}${productButton(spinItem, "btn-sm")}</div>
+      </div>` : ""}
   </div>
 </section>
 <section class="wrap alert-card">
@@ -463,34 +532,39 @@ function shortName(n) {
 <section class="wrap lead-story">
   <div class="lead-card">
     <a class="lead-img" href="${href("", hero.slug)}">${cover("", hero, "cover-lg")}<span class="badge">Viral</span><span class="lead-over"><span class="lead-ex">${esc(hero.excerpt || "")}</span><span class="lead-read">Ler o post</span></span></a>
-    <div class="lead-prods">${[...hero.products.filter((x) => x.image && x.link), ...vitrine.filter((v) => v.cat === hero.category)].filter((x, i, a) => a.findIndex((y) => y.name === x.name) === i).slice(0, 3).map((x) => `<a class="lead-prod" href="${esc(buyUrl(x))}" target="_blank" rel="sponsored nofollow noopener"><img src="${href("", x.image)}" alt="" loading="lazy"><span><b>${esc(x.name)}</b><small><i class="ml-ic" aria-hidden="true"></i>Compre aqui</small></span></a>`).join("")}</div>
+    <div class="lead-prods">${leadItems.map((x) => `<a class="lead-prod" href="${esc(buyUrl(x))}" target="_blank" rel="sponsored nofollow noopener"><img src="${href("", x.image)}" alt="${esc(x.name)}" loading="lazy" width="120" height="84"><span><b>${esc(x.name)}</b>${priceTag(x)}<small><i class="ml-ic" aria-hidden="true"></i>Compre aqui</small></span></a>`).join("")}</div>
+    ${affNote("")}
   </div>
   <div class="lead-text">
     <p class="kicker">${esc(heroCat.name)}</p>
     <h1><a href="${href("", hero.slug)}">${esc(hero.title)}</a></h1>
     <ol class="rank">
-      ${rest.slice(0, 3).map((p, k) => `<li><a href="${href("", p.slug)}"><em>${k + 1}</em><span><small>${esc(catBySlug[p.category].name)}</small>${esc(p.title)}</span>${(p.image || p.products.find((x) => x.image)?.image) ? `<img src="${thumb("", p.image || p.products.find((x) => x.image).image)}" alt="" loading="lazy">` : ""}</a></li>`).join("")}
+      ${rest.slice(0, 3).map((p, k) => `<li><a href="${href("", p.slug)}"><em>${k + 1}</em><span><small>${esc(catBySlug[p.category].name)}</small>${esc(p.title)}</span>${(() => { const im = p.image || (p.products.find((x) => x.image && !used.has(keyOf(x))) || p.products.find((x) => x.image))?.image; return im ? `<img src="${thumb("", im)}" alt="" loading="lazy" width="72" height="54">` : ""; })()}</a></li>`).join("")}
     </ol>
   </div>
 </section>
 ${videos.length ? `<section class="wrap section vid-home">
   <div class="section-head"><h2>Vídeos virais</h2><a href="${href("", "videos")}">Ver todos</a></div>
   <div class="vid-grid vid-row">${videos.slice(0, 4).map((v) => videoCard("", v)).join("")}</div>
+  ${affNote("")}
 </section>${videoScript}` : ""}
 <section class="wrap section">
   <div class="section-head"><h2>Achadinhos da semana</h2><a href="${href("", "achadinhos")}">Ver todos</a></div>
-  <div class="deals">${achadinhos.slice(0, 12).map((a) => achadinhoCard("", a)).join("")}</div>
+  <div class="deals">${dealItems.map((a) => achadinhoCard("", a)).join("")}</div>
+  ${affNote("")}
 </section>
 <section class="wrap section">
   <div class="section-head"><h2>Mais vendidos do Brasil</h2><a href="${href("", "mais-vendidos")}">Ver os ${vitrine.length}</a></div>
-  <div class="strip">${vitrine.filter((v) => !v.post || !achadinhos.slice(0, 8).some((a) => a.name === v.name)).slice(0, 12).map((v) => vitrineCard("", v)).join("")}</div>
+  <div class="strip">${topItems.map((v) => vitrineCard("", { ...v, cat: catOf(v), specs: v.specs || [] })).join("")}</div>
+  ${affNote("")}
 </section>
 ${trends.searches.length || trends.news.length ? `<section class="band"><div class="wrap section">
   <div class="section-head"><h2>Em alta agora</h2><a href="${href("", "em-alta")}">Ver tudo</a></div>
   <div class="trend-cols">
     <div>${trends.searches.length ? `<h3 class="col-h">O Brasil está buscando</h3><ol class="s-tags">${trends.searches.slice(0, 8).map((s, i) => `<li><em>${i + 1}</em>${esc(s.term)}${s.traffic ? `<small>${esc(s.traffic)}</small>` : ""}</li>`).join("")}</ol>` : ""}
       <h3 class="col-h">Mais procurados na loja</h3>
-      <ol class="hot-list">${vitrine.slice(0, 6).map((v, i) => `<li><em>${i + 1}</em><a class="hot-img" href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener"><img src="${href("", v.image)}" alt="" loading="lazy"></a><div><a href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener"><b>${esc(v.name)}</b></a><small>${esc(catNames[v.cat] || v.cat)}</small></div><a class="hot-buy" href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui</a></li>`).join("")}</ol>
+      <ol class="hot-list">${hotItems.map((v, i) => `<li><em>${i + 1}</em><a class="hot-img" href="${esc(buyUrl(v))}" target="_blank" rel="sponsored nofollow noopener"><img src="${href("", v.image)}" alt="${esc(v.name)}" loading="lazy" width="52" height="52"></a><div><a href="${esc(buyUrl(v))}" target="_blank" rel="sponsored nofollow noopener"><b>${esc(v.name)}</b></a><small>${esc(catNames[catOf(v)] || catOf(v))}</small></div><a class="hot-buy" href="${esc(buyUrl(v))}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui</a></li>`).join("")}</ol>
+      ${affNote("")}
       <a class="read-more" href="${href("", "mais-vendidos")}">Ver os ${vitrine.length} mais vendidos</a>
     </div>
     <div><h3 class="col-h">Notícias de hoje</h3><ul class="n-list">${trends.news.slice(0, 6).map((n) => newsItem(n, "")).join("")}</ul></div>
@@ -499,17 +573,17 @@ ${trends.searches.length || trends.news.length ? `<section class="band"><div cla
 </div></section>` : ""}
 <section class="wrap section tabs-sec">
   <div class="section-head"><h2>Explore por categoria</h2></div>
-  <div class="tabs" role="tablist">${categories.filter((c) => allProducts.some((p) => p.post.category === c.slug)).map((c, k) => `<button role="tab" type="button" aria-selected="${k === 0}" data-tab="${c.slug}">${esc(c.name)}</button>`).join("")}</div>
-  ${categories.filter((c) => allProducts.some((p) => p.post.category === c.slug)).map((c, k) => `<div class="tab-panel" data-panel="${c.slug}"${k ? " hidden" : ""}>${productStrip("", allProducts.filter((p) => p.post.category === c.slug).slice(0, 12))}<a class="read-more" href="${href("", c.slug)}">Ver tudo de ${esc(c.name.toLowerCase())}</a></div>`).join("")}
+  <div class="tabs" role="tablist">${tabCats.map(({ c }, k) => `<button role="tab" type="button" aria-selected="${k === 0}" data-tab="${c.slug}">${esc(c.name)}</button>`).join("")}</div>
+  ${tabCats.map(({ c, items }, k) => `<div class="tab-panel" data-panel="${c.slug}"${k ? " hidden" : ""}>${productStrip("", items)}<a class="read-more" href="${href("", c.slug)}">Ver tudo de ${esc(c.name.toLowerCase())}</a></div>`).join("")}
 </section>
 <script>{document.querySelectorAll('[data-tab]').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===t));document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==t.dataset.tab)}))}</script>
 <section class="wrap cat-banners">
-  ${shownCats.filter((c) => c.image).map((c) => `<a class="cat-banner${c.image ? "" : " ctile ptile-" + c.slug}" href="${href("", c.slug)}">${c.image ? `<img src="${thumb("", c.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
+  ${shownCats.filter((c) => c.image).map((c) => `<a class="cat-banner${c.image ? "" : " ctile ptile-" + c.slug}" href="${href("", c.slug)}">${c.image ? `<img src="${thumb("", c.image)}" alt="" loading="lazy" width="600" height="400">` : ""}<span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
 </section>
 
 <section class="wrap section">
   <div class="section-head"><h2>Últimos posts</h2></div>
-  <div class="grid">${rest.slice(0, Math.max(3, rest.length - (rest.length % 3))).map((p) => card("", p)).join("")}</div>
+  <div class="grid">${rest.slice(0, Math.max(3, rest.length - (rest.length % 3))).map((p) => card("", p, used)).join("")}</div>
 </section>
 ${feedScript}`;
   write("", layout({
@@ -520,7 +594,10 @@ ${feedScript}`;
 
 // ---------- Categorias ----------
 function productStrip(from, list) {
-  return `<div class="strip">${list.map((p) => `<div class="strip-item"><a href="${productAnchor(from, p.post, p)}">${productImage(from, p, p.post)}<b>${esc(p.name)}</b></a>${productButton(p, "btn-sm")}</div>`).join("")}</div>`;
+  return `<div class="strip">${list.map((p) => {
+    const open = p.post ? `<a href="${productAnchor(from, p.post, p)}">` : `<a href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener">`;
+    return `<div class="strip-item">${open}${productImage(from, p, p.post || { category: p.cat })}<b>${esc(p.name)}</b></a>${priceTag(p)}${productButton(p, "btn-sm")}</div>`;
+  }).join("")}</div>${affNote(from)}`;
 }
 for (const c of categories) {
   const list = sorted.filter((p) => p.category === c.slug);
@@ -531,7 +608,7 @@ for (const c of categories) {
   const total = prods.length + vit.length;
   const body = `
 <section class="cat-hero">
-  ${c.image ? `<img src="${href(c.slug, c.image)}" alt="">` : ""}
+  ${c.image ? `<img src="${href(c.slug, c.image)}" alt="" width="1600" height="900" fetchpriority="high">` : ""}
   <div class="wrap"><h1>${esc(c.name)}</h1><p>${esc(c.intro)}</p><span class="cat-count">${list.length ? `${list.length} ${list.length === 1 ? "post" : "posts"} · ` : ""}${total} ${total === 1 ? "achado" : "achados"}</span></div>
 </section>
 ${top ? `<section class="wrap lead-story">
@@ -545,6 +622,7 @@ ${prods.length ? `<section class="wrap section">
 ${vit.length ? `<section class="wrap section">
   <div class="section-head"><h2>Mais vendidos em ${esc(c.name.toLowerCase())}</h2><a href="${href(c.slug, "mais-vendidos")}">Ver todos</a></div>
   <div class="strip">${vit.map((v) => vitrineCard(c.slug, v)).join("")}</div>
+  ${affNote(c.slug)}
 </section>` : ""}
 ${!total ? `<section class="wrap section"><div class="empty-cat"><img src="${href(c.slug, "assets/img/vivi.webp")}" alt="Vivi" width="90" height="102"><div><h2>A Vivi está garimpando os primeiros achados de ${esc(c.name.toLowerCase())}</h2><p>Os produtos mais vendidos e virais dessa categoria entram aqui nos próximos dias. Quer ser avisado?</p><button class="btn" type="button" data-open>Criar alerta</button></div></div></section>` : ""}
 ${others.length ? `<section class="wrap section"><div class="section-head"><h2>Mais posts</h2></div><div class="grid">${others.map((p) => card(c.slug, p)).join("")}</div></section>` : ""}
@@ -561,6 +639,7 @@ ${techNews.length ? `<section class="band"><div class="wrap section"><div class=
 </section>
 <section class="wrap section">
   <div class="deals">${achadinhos.map((a) => achadinhoCard(from, a)).join("")}</div>
+  ${affNote(from)}
 </section>`;
   write(from, layout({ from, path: from, title: "Achadinhos", description: "Lista rápida dos produtos virais mais legais de casa e tecnologia.", body }));
 }
@@ -575,6 +654,7 @@ ${techNews.length ? `<section class="band"><div class="wrap section"><div class=
 <section class="wrap section">
   <div class="v-filter" role="tablist"><button class="on" data-f="">Todos</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(catNames[c] || c)}</button>`).join("")}</div>
   <div class="strip v-grid">${vitrine.map((v) => vitrineCard(from, v)).join("")}</div>
+  ${affNote(from)}
 </section>
 <script>document.querySelectorAll('.v-filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.v-filter button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('.v-grid .strip-item').forEach(i=>i.hidden=!!f&&i.dataset.cat!==f)})</script>`;
   write(from, layout({ from, path: from, title: "Mais vendidos", description: "Os produtos mais vendidos e virais do Brasil, reunidos num lugar só.", body }));
@@ -588,6 +668,7 @@ if (videos.length) {
 </section>
 <section class="wrap section">
   <div class="vid-grid">${videos.map((v) => videoCard(from, v)).join("")}</div>
+  ${affNote(from)}
 </section>${videoScript}`;
   write(from, layout({ from, path: from, title: "Vídeos virais", description: "Vídeos curtos dos produtos úteis que viralizaram, com o link para comprar logo embaixo.", body }));
 }
@@ -621,11 +702,13 @@ for (const post of sorted) {
         <p>${esc(p.why)}</p>
         ${p.specs ? `<ul class="specs">${p.specs.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
         ${p.tip ? `<p class="tip"><b>Dica:</b> ${esc(p.tip)}</p>` : ""}
+        ${priceTag(p)}
         ${productButton(p)}
       </div>
     </section>`
       )
       .join("")}
+    ${affNote(from)}
     ${post.fonte ? `<p class="fonte">Fonte: ${post.fonte.map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a>`).join(", ")}</p>` : ""}
   </div>
 </article>
@@ -635,7 +718,7 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
 <div class="read-bar" aria-hidden="true"><i></i></div>
 <script>{const i=document.querySelector('.read-bar i');addEventListener('scroll',()=>{const h=document.documentElement;i.style.width=Math.min(100,100*h.scrollTop/(h.scrollHeight-h.clientHeight))+'%'},{passive:true})}</script>`;
   write(from, layout({
-    from, path: from, title: post.title, description: post.excerpt, body, type: "article",
+    from, path: from, title: post.title, description: post.excerpt, body, type: "article", image: post.image || post.products.find((x) => x.image)?.image,
     jsonld: {
       "@context": "https://schema.org", "@type": "Article", headline: post.title,
       datePublished: post.date, dateModified: post.date,
@@ -712,7 +795,7 @@ ${more.length ? `<section class="wrap section"><div class="section-head"><h2>Mai
       <p class="lead">Uma vez por semana, os produtos que mais bombaram no TikTok e no Reels, separados por categoria.</p>
       <ul class="alert-points"><li>Um e-mail por semana</li><li>Só as categorias que você escolher</li><li>Cancele com um clique</li></ul>
     </div>
-    <div class="alert-form">${signupForm("page-form")}</div>
+    <div class="alert-form">${signupForm("page-form", from)}</div>
   </div>
 </section>`;
   write(from, layout({ from, path: from, title: "Alertas", description: "Receba toda semana os produtos que estão viralizando.", body }));
@@ -750,13 +833,27 @@ const pages = [
   {
     slug: "privacidade",
     title: "Política de privacidade",
-    html: `<p>Esta política explica como o ${esc(site.name)} trata dados de visitantes, de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
-<h2>Que dados coletamos</h2>
-<p>O site não pede cadastro. Podemos usar ferramentas de estatística para entender quantas pessoas visitam cada página (dados anônimos como páginas vistas, tipo de aparelho e cidade aproximada).</p>
+    html: `<p>Esta política explica como o ${esc(site.name)} trata dados pessoais, de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018). Última atualização: ${fmtDate(new Date().toISOString().slice(0, 10))}.</p>
+<h2>Navegar pelo site</h2>
+<p>Para ler o blog você não precisa se cadastrar. ${site.estatistica ? `Usamos o <b>${esc(site.estatistica)}</b> para contar visitas de forma agregada (páginas vistas, tipo de aparelho e cidade aproximada), sem identificar você.` : "No momento não usamos nenhuma ferramenta de estatística, pixel de anúncio nem cookies de rastreamento no nosso site."} Guardamos no seu próprio navegador (armazenamento local) apenas um aviso de que você já fechou ou respondeu o convite do alerta semanal, para não mostrar de novo.</p>
+<h2>Alerta semanal (newsletter)</h2>
+<p>Se você se cadastrar no alerta "Os achadinhos da semana", coletamos:</p>
+<ul>
+<li><b>Nome</b>, para personalizar a mensagem;</li>
+<li><b>E-mail</b>, para enviar o alerta;</li>
+<li><b>WhatsApp</b> (opcional), só se você quiser receber por lá;</li>
+<li>As <b>categorias</b> que você escolheu, a página onde se cadastrou e a data do cadastro.</li>
+</ul>
+<p><b>Para quê:</b> enviar uma vez por semana os produtos e ofertas que estão viralizando, nas categorias escolhidas. Não vendemos nem repassamos seus dados para anunciantes. A base legal é o seu consentimento, dado ao marcar a caixa do formulário, que nunca vem marcada.</p>
+<p><b>Onde ficam:</b> ${site.newsletterServico ? `os dados ficam guardados no <b>${esc(site.newsletterServico)}</b>, serviço que usamos para enviar os alertas.` : "o envio do alerta ainda está sendo ligado a um serviço de e-mail. Até isso acontecer, o formulário não guarda nenhum dado. Quando o serviço for ativado, o nome dele vai aparecer aqui."}</p>
+<p><b>Por quanto tempo:</b> enquanto você estiver inscrito. Se você se descadastrar, apagamos seus dados em até 30 dias.</p>
+<p><b>Como sair ou apagar seus dados:</b> todo alerta tem um link para cancelar. Você também pode pedir o descadastro, a correção ou a exclusão dos seus dados pelo e-mail <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>.</p>
 <h2>Links para o Mercado Livre</h2>
-<p>Ao clicar em um link de produto, você vai para o site do Mercado Livre, que pode usar cookies para identificar que a visita veio do ${esc(site.name)}. O tratamento de dados no Mercado Livre segue a política de privacidade deles.</p>
+<p>Ao clicar em "Compre aqui", você vai para o site do Mercado Livre, que pode usar cookies para registrar que a visita veio do ${esc(site.name)} (é assim que funciona o programa de afiliados). O tratamento de dados no Mercado Livre segue a política de privacidade deles. Veja também o <a href="${href("privacidade", "aviso-de-afiliados")}">aviso de afiliados</a>.</p>
+<h2>Vídeos</h2>
+<p>Os vídeos só carregam o player do YouTube, TikTok ou Instagram quando você clica para assistir. Antes do clique, mostramos só a imagem de capa do vídeo, que pode vir dos servidores da própria plataforma. A partir do clique, vale a política de privacidade da plataforma do vídeo.</p>
 <h2>Seus direitos</h2>
-<p>Você pode pedir informações, correção ou exclusão de dados pelo e-mail <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>.</p>`,
+<p>Pela LGPD você pode pedir a confirmação de que tratamos seus dados, acesso, correção, exclusão e a revogação do consentimento a qualquer momento, pelo e-mail <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>.</p>`,
   },
 ];
 for (const p of pages) {

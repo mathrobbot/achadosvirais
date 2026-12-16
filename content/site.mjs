@@ -11,6 +11,10 @@ export const site = {
   // Endereço que recebe os cadastros do alerta semanal (Formspree, Brevo, Google Apps Script...).
   // Vazio = o formulário funciona só como demonstração e não guarda nada.
   signupEndpoint: "",
+  // Nome do serviço de e-mail/WhatsApp que guarda os cadastros (ex.: "Brevo"). Aparece na política de privacidade.
+  newsletterServico: "",
+  // Ferramenta de estatística de visitas. Vazio = o site não usa nenhuma (e não precisa de banner de cookies).
+  estatistica: "",
 };
 
 // Categorias do blog. "slug" vira o endereço: achadosvirais.com.br/<slug>/
