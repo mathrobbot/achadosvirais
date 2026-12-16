@@ -732,3 +732,10 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .lead-prod small .ml-ic{width:15px;height:11px}
 @media (max-width:860px){.lead-img{min-height:0}.lead-img .cover{aspect-ratio:4/3}}
 @media (max-width:600px){.lead-prods{grid-template-columns:minmax(0,1fr)}.lead-over{padding:60px 18px 18px}.lead-ex{font-size:15px}}
+/* Cartões de produto do destaque: em pé, sem nada vazando */
+.lead-prod{grid-template-columns:minmax(0,1fr);justify-items:start;padding:10px 12px 12px;gap:8px;overflow:hidden}
+.lead-prod img{width:100%;height:84px;object-fit:contain}
+.lead-prod>span{min-width:0;width:100%}
+.lead-prod b{font-size:13px;min-height:2.6em}
+.lead-prod small{white-space:nowrap;margin-top:8px}
+@media (max-width:600px){.lead-prod{grid-template-columns:64px minmax(0,1fr);align-items:center}.lead-prod img{width:64px;height:64px}.lead-prod b{min-height:0}}
