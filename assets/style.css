@@ -490,3 +490,8 @@ a.float-card:hover b{text-decoration:underline}
 .nav a{white-space:nowrap}
 @media (min-width:861px) and (max-width:1340px){.nav{gap:0}.nav a{padding:8px 10px;font-size:14px}.logo{font-size:22px}}
 @media (min-width:861px) and (max-width:1120px){.alert-pill span{display:none}.nav a{padding:8px 7px;font-size:13.5px}}
+/* Vivi de meio corpo ao lado do logo (estilo personagem de marca) */
+.logo-av{width:auto;height:64px;border-radius:0;box-shadow:none;margin:0 -2px 0 -10px;align-self:flex-end;filter:drop-shadow(0 4px 6px rgba(0,0,0,.12))}
+.logo:hover .logo-av{transform:rotate(-3deg) translateY(-2px)}
+.site-header .logo{align-self:stretch;align-items:center}
+.vivi-note img,.pop-av,.vivi-line img{background:linear-gradient(160deg,#ffe600,#ffb800);object-fit:cover;object-position:50% 8%;border-radius:50%}
