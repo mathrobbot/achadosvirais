@@ -709,3 +709,5 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .empty-cat img{width:90px;height:auto;align-self:flex-end}
 @media (max-width:860px){.site-header .logo-av{height:70px}}
 @media (max-width:760px){.alert-card{padding-left:24px}.alert-vivi{width:130px}}
+/* Textos do celular sempre brancos */
+.feed-hero .phone,.feed-hero .phone a,.feed-hero .phone p,.feed-hero .phone b,.feed-hero .phone small,.feed-hero .phone span{color:#fff}
