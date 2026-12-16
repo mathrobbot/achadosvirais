@@ -779,3 +779,6 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .site-footer .footer-note p{color:#ffe600;max-width:1140px}
 .site-footer .footer-note{justify-content:space-between}
 @media (min-width:1181px){.site-footer .footer-note{padding-left:calc((100% - 1140px)/2);padding-right:calc((100% - 1140px)/2)}}
+/* Nome da marca: branco e vermelho (Math, 16/12 20h02), com contorno azul suave para ler no amarelo */
+.site-header .logo-word,.site-footer .logo-word{color:#fff;text-shadow:0 1px 0 var(--ml-blue),0 -1px 0 var(--ml-blue),1px 0 0 var(--ml-blue),-1px 0 0 var(--ml-blue),0 3px 6px rgba(45,50,119,.35)}
+.site-header .logo-word span,.site-footer .logo-word span{color:var(--accent);text-shadow:0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff,0 3px 6px rgba(45,50,119,.3)}
