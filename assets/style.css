@@ -472,3 +472,21 @@ a.float-card:hover b{text-decoration:underline}
 .strip-item .btn,.deal .deal-actions{margin-top:auto;align-self:flex-start;margin-left:4px}
 .strip-item:hover,.deal:hover{border-color:#e2e2e2;box-shadow:0 22px 40px -22px rgba(0,0,0,.4)}
 .band .strip-item,.band .deal{border-color:transparent}
+/* Vivi, a assistente de IA da marca */
+.logo-av{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 4px 12px -4px rgba(230,51,41,.6);transition:transform .2s}
+.logo:hover .logo-av{transform:rotate(-8deg) scale(1.06)}
+.vivi-note{display:flex;align-items:center;gap:10px;margin:14px 0 18px;max-width:470px;font-size:13.5px;line-height:1.45;color:#a9a9a9}
+.vivi-note img{flex:none;width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.15)}
+.vivi-note b{color:#e8e8e8;font-weight:600}
+.pop-av{flex:none;width:48px;height:48px;border-radius:50%}
+.v-filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.v-filter button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer}
+.v-filter button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.v-cat{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:10px 4px -4px}
+.v-specs{list-style:none;margin:0 0 12px;padding:0 4px;font-size:13px;color:var(--muted);line-height:1.4}
+.v-specs li{margin:2px 0}
+.vivi-line{display:flex;align-items:center;gap:10px;color:var(--muted);margin:8px 0 0;font-size:15px}
+.vivi-line img{border-radius:50%;flex:none}
+.nav a{white-space:nowrap}
+@media (min-width:861px) and (max-width:1340px){.nav{gap:0}.nav a{padding:8px 10px;font-size:14px}.logo{font-size:22px}}
+@media (min-width:861px) and (max-width:1120px){.alert-pill span{display:none}.nav a{padding:8px 7px;font-size:13.5px}}

@@ -75,6 +75,24 @@ function searchChip(s, i, from = "") {
 
 const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
 const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
+// ---------- Mais vendidos (vitrine com todos os produtos) ----------
+const catNames = { casa: "Casa", tecnologia: "Tecnologia", games: "Games", fitness: "Fitness", beleza: "Beleza", ferramentas: "Ferramentas", cozinha: "Cozinha" };
+const vitrineFile = join(root, "content/vitrine.json");
+const vitrine = (() => {
+  const seen = new Set(); const out = [];
+  for (const post of sorted) for (const p of post.products) {
+    if (!p.link || !p.image || seen.has(p.link)) continue; seen.add(p.link);
+    out.push({ name: p.name, cat: post.category, link: p.link, image: p.image, pack: p.pack, specs: p.specs || [], post });
+  }
+  const extra = existsSync(vitrineFile) ? JSON.parse(readFileSync(vitrineFile, "utf8")) : [];
+  for (const v of extra) { if (!v.link || !v.image || seen.has(v.link)) continue; seen.add(v.link); out.push({ ...v, pack: true, specs: v.specs || [] }); }
+  return out;
+})();
+function vitrineCard(from, v) {
+  const img = `<img class="product-img pack" src="${href(from, v.image)}" alt="${esc(v.name)}" loading="lazy" width="600" height="600">`;
+  const pic = v.post ? `<a href="${productAnchor(from, v.post, v)}">${img}</a>` : `<a href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener">${img}</a>`;
+  return `<div class="strip-item" data-cat="${esc(v.cat)}">${pic}<small class="v-cat">${esc(catNames[v.cat] || v.cat)}</small><b>${esc(v.name)}</b>${v.specs.length ? `<ul class="v-specs">${v.specs.slice(0, 2).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${productButton(v, "btn-sm")}</div>`;
+}
 
 const fmtDate = (d) =>
   new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
@@ -148,7 +166,7 @@ function popup(from) {
   return `<div class="pop" id="pop" hidden>
   <div class="pop-card" role="dialog" aria-modal="true" aria-labelledby="pop-title">
     <button class="pop-x" type="button" aria-label="Fechar" data-close>×</button>
-    <div class="pop-head"><span class="pop-bell">${bell}</span><div><h2 id="pop-title">Os achadinhos da semana, direto pra você</h2><p>Toda semana, os produtos que mais viralizaram. Sem spam.</p></div></div>
+    <div class="pop-head"><img class="pop-av" src="${href(from, "assets/img/vivi.svg")}" alt="" width="48" height="48"><div><h2 id="pop-title">Os achadinhos da semana, direto pra você</h2><p>Toda semana, os produtos que mais viralizaram. Sem spam.</p></div></div>
     ${signupForm("pop-form")}
   </div>
 </div>
@@ -187,6 +205,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
   const nav = [
     ["", "Início"],
     ...categories.map((c) => [c.slug, c.name]),
+    ["mais-vendidos", "Mais vendidos"],
     ["achadinhos", "Achadinhos"],
     ["em-alta", "Em alta"],
   ]
@@ -216,7 +235,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="${href(from, "")}"><i class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></i><em class="logo-word">achados<span>virais</span></em></a>
+    <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi.svg")}" alt="" width="36" height="36"><em class="logo-word">achados<span>virais</span></em></a>
     <nav class="nav">${nav}</nav>
     <div class="head-actions">
       <button class="icon-btn" type="button" aria-label="Buscar" data-search-open><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg></button>
@@ -372,6 +391,7 @@ function shortName(n) {
       <p class="hero-eyebrow"><i></i> Atualizado toda semana</p>
       <h1>O que viralizou essa semana.</h1>
       <p class="hero-sub">Os achados de casa, tecnologia, games e fitness que estão em todo feed.</p>
+      <p class="vivi-note"><img src="${href("", "assets/img/vivi.svg")}" alt="Vivi" width="34" height="34"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b>Mercado Livre</b>.</span></p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
       <div class="hero-thumbs">${achImg.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
     </div>
@@ -398,6 +418,10 @@ function shortName(n) {
 <section class="wrap section">
   <div class="section-head"><h2>Achadinhos da semana</h2><a href="${href("", "achadinhos")}">Ver todos</a></div>
   <div class="deals">${achadinhos.slice(0, 8).map((a) => achadinhoCard("", a)).join("")}</div>
+</section>
+<section class="wrap section">
+  <div class="section-head"><h2>Mais vendidos do Brasil</h2><a href="${href("", "mais-vendidos")}">Ver os ${vitrine.length}</a></div>
+  <div class="strip">${vitrine.filter((v) => !v.post || !achadinhos.slice(0, 8).some((a) => a.name === v.name)).slice(0, 8).map((v) => vitrineCard("", v)).join("")}</div>
 </section>
 ${trends.searches.length || trends.news.length ? `<section class="band"><div class="wrap section">
   <div class="section-head"><h2>Em alta agora</h2><a href="${href("", "em-alta")}">Ver tudo</a></div>
@@ -472,6 +496,21 @@ ${techNews.length ? `<section class="band"><div class="wrap section"><div class=
   <div class="deals">${achadinhos.map((a) => achadinhoCard(from, a)).join("")}</div>
 </section>`;
   write(from, layout({ from, path: from, title: "Achadinhos", description: "Lista rápida dos produtos virais mais legais de casa e tecnologia.", body }));
+}
+
+{
+  const from = "mais-vendidos";
+  const cats = [...new Set(vitrine.map((v) => v.cat))];
+  const body = `
+<section class="page-head">
+  <div class="wrap"><h1>Mais vendidos</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi.svg")}" alt="" width="30" height="30">${vitrine.length} produtos que estão bombando no Brasil, escolhidos pela Vivi entre os mais vendidos do nosso parceiro Mercado Livre.</p></div>
+</section>
+<section class="wrap section">
+  <div class="v-filter" role="tablist"><button class="on" data-f="">Todos</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(catNames[c] || c)}</button>`).join("")}</div>
+  <div class="strip v-grid">${vitrine.map((v) => vitrineCard(from, v)).join("")}</div>
+</section>
+<script>document.querySelectorAll('.v-filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.v-filter button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('.v-grid .strip-item').forEach(i=>i.hidden=!!f&&i.dataset.cat!==f)})</script>`;
+  write(from, layout({ from, path: from, title: "Mais vendidos", description: "Os produtos mais vendidos e virais do Brasil, reunidos num lugar só.", body }));
 }
 
 // ---------- Posts ----------
@@ -654,7 +693,7 @@ writeFileSync(join(out, "404.html"), layout({
   body: `<section class="wrap section center"><h1>Ops, esse achado sumiu</h1><p>A página que você procura não existe mais.</p><a class="btn" href="/">Voltar para o início</a></section>`,
 }).replaceAll('href="./', 'href="/'));
 
-const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "em-alta", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug), ...[...newsPages.values()].filter((n) => nossas[n.slug]).map((n) => "noticias/" + n.slug)];
+const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "mais-vendidos", "em-alta", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug), ...[...newsPages.values()].filter((n) => nossas[n.slug]).map((n) => "noticias/" + n.slug)];
 writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${site.domain}/${u ? u + "/" : ""}</loc>${u === "" || u === "em-alta" ? `<lastmod>${(trends.updated || new Date().toISOString()).slice(0, 10)}</lastmod><changefreq>hourly</changefreq>` : ""}</url>`).join("\n")}
