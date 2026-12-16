@@ -222,6 +222,18 @@ ${body}
 ${popup(from)}
 ${signupScript}
 <script>{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+const els=document.querySelectorAll('.section,.lead-story,.cat-banners,.stories,.alert-band,.product,.trend-cols');
+if(!still&&'IntersectionObserver' in window){els.forEach(e=>e.classList.add('rv'));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e))}
+if(!still&&fine){
+document.querySelectorAll('.card,.deal,.strip-item,.cat-banner,.lead-img,.next-post').forEach(c=>{c.classList.add('tilt');
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateX('+(-y*7)+'deg) rotateY('+(x*9)+'deg) translateY(-4px)';c.style.setProperty('--gx',(x+.5)*100+'%');c.style.setProperty('--gy',(y+.5)*100+'%')});
+c.addEventListener('pointerleave',()=>{c.style.transform=''})});
+const hero=document.querySelector('.feed-hero'),wrap=document.querySelector('.phone-wrap');
+if(hero&&wrap)hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;wrap.style.setProperty('--rx',(-y*8)+'deg');wrap.style.setProperty('--ry',(-16+x*14)+'deg')});
+}
+}</script>
+<script>{
 const IDX=${JSON.stringify(searchIndex(from)).replace(/</g, "\\u003c")};
 const box=document.querySelector('.search-box'),inp=document.querySelector('[data-search-input]'),res=document.querySelector('[data-search-res]');
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -324,7 +336,7 @@ function shortName(n) {
     <div class="feed-copy">
       <p class="hero-eyebrow"><i></i> Atualizado toda semana</p>
       <h1>O que viralizou essa semana.</h1>
-      <p class="hero-sub">Os achados de casa e tecnologia que estão em todo feed.</p>
+      <p class="hero-sub">Os achados de casa, tecnologia e fitness que estão em todo feed.</p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
       <div class="hero-thumbs">${achadinhos.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
     </div>

@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-16T15:53:21.025Z",
+ "updated": "2026-12-16T15:57:18.030Z",
  "searches": [
+  {
+   "term": "alerta severo",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Chuva registrada por moradores em Cuiabá",
+     "url": "https://g1.globo.com/mt/mato-grosso/video/chuva-registrada-por-moradores-em-cuiaba-15338873.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Vídeos - Chuva forte alaga casas e deixa moradores de Várzea Grande em alerta",
+     "url": "https://www.gazetadigital.com.br/editorias/cidades/vdeos-chuva-forte-alaga-casas-e-deixa-moradores-de-vrzea-grande-em-alerta/868176",
+     "source": "Gazeta Digital"
+    }
+   ]
+  },
+  {
+   "term": "caso viviane ferreira",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "'Tinha uma obsessão por ela', diz parente de jovem morta pelo irmão com tiro dentro de padaria em Olinda",
+     "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/16/tinha-uma-obsessao-por-ela-diz-parente-de-homem-que-matou-irma-com-tiro-dentro-de-padaria-em-olinda.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Homem suspeito de matar a própria irmã é preso em Pernambuco",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/15/prisao-suspeito-morte-irma-pernambuco.ghtm",
+     "source": "UOL Notícias"
+    }
+   ]
+  },
+  {
+   "term": "zendaya",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Zendaya conta sobre disputa curiosa com Tom Holland: ‘Eu ganho'",
+     "url": "https://entretenimento.r7.com/bang-showbiz/zendaya-conta-sobre-disputa-curiosa-com-tom-holland-eu-ganho-16122026/",
+     "source": "R7 Entretenimento"
+    },
+    {
+     "title": "Zendaya confessa travar “disputa” com Tom Holland e revela motivo inusitado; assista",
+     "url": "https://hugogloss.uol.com.br/famosos/zendaya-disputa-tom-holland/",
+     "source": "Hugo Gloss"
+    }
+   ]
+  },
   {
    "term": "estados unidos",
    "traffic": "5000+",
@@ -14,22 +62,6 @@
      "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
      "source": "Agência Brasil"
-    }
-   ]
-  },
-  {
-   "term": "zendaya",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Zendaya sobre o hábito de beber de Tom Holland: \"Não acho que poderíamos ter o futuro que desejamos sem essa mudança\"",
-     "url": "https://www.adorocinema.com/noticias/filmes/noticia-1000236874/",
-     "source": "AdoroCinema"
-    },
-    {
-     "title": "Zendaya conta sobre disputa curiosa com Tom Holland: ‘Eu ganho'",
-     "url": "https://entretenimento.r7.com/bang-showbiz/zendaya-conta-sobre-disputa-curiosa-com-tom-holland-eu-ganho-16122026/",
-     "source": "R7 Entretenimento"
     }
    ]
   },
@@ -50,22 +82,6 @@
    ]
   },
   {
-   "term": "ferran torres",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "\"Vino bastante gente a comprar\": Villamanín agota la Lotería de Navidad un año después de liarla gorda con el Gordo",
-     "url": "https://www.rtve.es/rtve/20261216/loteria-navidad-2026-villamanin-gordo/17336719.shtml",
-     "source": "RTVE.es"
-    },
-    {
-     "title": "\"Lo peor que me pasó en la vida fue que me tocase El Gordo\": así es la docuserie sobre el escándalo de las 50 papeletas de Villamanín",
-     "url": "https://www.elindependiente.com/series-y-television/2026/12/16/gordo-villamanin-fecha-estreno-donde-ver/",
-     "source": "El Independiente"
-    }
-   ]
-  },
-  {
    "term": "al shabab",
    "traffic": "100+",
    "news": [
@@ -73,91 +89,22 @@
      "title": "Tempo Real | Al Shabab Riyadh x NEOM",
      "url": "https://www.lance.com.br/temporeal/partida/liga-20262027-16-12-2026-al-shabab-riyadhxneom",
      "source": "LANCE!"
-    },
-    {
-     "title": "Galtier alerta elenco antes de duelo com o Al-Shabab: \"Eu os vi contra o Al-Nassr\"",
-     "url": "https://www.goal.com/br/not%C3%ADcias/galtier-alerta-elenco-antes-de-duelo-com-o-al-shabab-eu-os-vi-contra-o-al-nassr/blta73ef0732700422b",
-     "source": "Goal.com"
     }
    ]
   },
   {
-   "term": "alerta extremo",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Temporal transforma ruas em rios e deixa carros submersos na Zona Leste de SP; capital entra em estado de atenção para alagamentos",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-inmet-emite-alerta-de-tempestade-para-todo-o-estado.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Alagamentos atingem Marginal Tietê e outras vias de São Paulo; veja pontos afetados",
-     "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/alagamentos-atingem-marginal-tiete-e-outras-vias-de-sao-paulo-veja-pontos-afetados.htm",
-     "source": "UOL Notícias"
-    }
-   ]
-  },
-  {
-   "term": "alerta extremo defesa civil",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Chuva registrada por moradores em Cuiabá",
-     "url": "https://g1.globo.com/mt/mato-grosso/video/chuva-registrada-por-moradores-em-cuiaba-15338873.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Vídeos - Chuva forte alaga casas e deixa moradores de Várzea Grande em alerta",
-     "url": "https://www.gazetadigital.com.br/editorias/cidades/videos-chuva-forte-alaga-casas-e-deixa-moradores-de-varzea-grande-em-alerta/868176",
-     "source": "Gazeta Digital"
-    }
-   ]
-  },
-  {
-   "term": "jogo das estrelas",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Como falta de respeito com Zico levou Jogo das Estrelas para São Paulo",
-     "url": "https://veja.abril.com.br/esporte/como-falta-de-respeito-com-zico-levou-jogo-das-estrelas-para-sao-paulo/",
-     "source": "VEJA"
-    },
-    {
-     "title": "Jogo das Estrelas será realizado no Pacaembu",
-     "url": "https://ge.globo.com/futebol/noticia/2026/12/11/jogo-das-estrelas-de-zico-sera-realizado-no-pacaembu.ghtml",
-     "source": "ge"
-    }
-   ]
-  },
-  {
-   "term": "paris",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "100 euros pour quatre heures d’affilée dans le centre : la Ville de Paris revoit ses tarifs de stationnement",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/15/100-euros-les-quatre-heures-la-ville-de-paris-revoit-ses-tarifs-de-stationnement-pour-gagner-100-millions-d-euros_6821809_823448.html",
-     "source": "Le Monde.fr"
-    },
-    {
-     "title": "Parking à Paris, cette loi qui pourrait faire exploser les prix",
-     "url": "https://www.auto-moto.com/en-bref/parking-paris-loi-prix-88767",
-     "source": "Auto Moto"
-    }
-   ]
-  },
-  {
-   "term": "rio doce",
+   "term": "os crentes",
    "traffic": "100+",
    "news": [
     {
-     "title": "Produto com arsênio e cromo atinge córrego e pode chegar ao Rio Doce após acidente em MG",
-     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/produto-com-arsenio-e-cromo-atinge-corrego-e-pode-chegar-ao-rio-doce-apos-acidente-em-mg.ghtml",
-     "source": "G1"
+     "title": "'Os Crentes', comédia cristã da Netflix, emula 'Friends' gospel e tem Supla e Jottapê no elenco",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/os-crentes-comedia-crista-da-netflix-emula-friends-gospel-e-tem-supla-no-elenco.shtml",
+     "source": "Folha de S.Paulo"
     },
     {
-     "title": "Vazamento de produto com arsênio e cromo em MG pode atingir Rio Doce e chegar ao ES",
-     "url": "https://www.agazeta.com.br/es/cotidiano/vazamento-de-produto-com-arsenio-e-cromo-em-mg-pode-atingir-rio-doce-e-chegar-ao-es-1226",
-     "source": "A Gazeta"
+     "title": "Elenco de ‘Os Crentes’ fala a VEJA sobre fé e bastidores de especial da Netflix: ‘Para a família’",
+     "url": "https://veja.abril.com.br/cultura/elenco-de-os-crentes-fala-a-veja-sobre-fe-e-bastidores-de-especial-da-netflix-para-a-familia/",
+     "source": "VEJA"
     }
    ]
   }
@@ -203,6 +150,20 @@
    "url": "https://tecnoblog.net/achados/galaxy-book-4-com-16-gb-de-ram-fica-39-mais-barato-no-magalu/",
    "source": "Tecnoblog",
    "date": "2026-12-16T15:23:51.000Z",
+   "deal": true
+  },
+  {
+   "title": "Sony ULT Field 7: uma caixa Bluetooth para quem gosta de graves fortes e som de festa",
+   "url": "https://olhardigital.com.br/2026/12/16/reviews/sony-ult-field-7/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T15:20:00.000Z",
+   "deal": false
+  },
+  {
+   "title": "Samsung Galaxy A07 e A17 em promoção: veja por onde começar",
+   "url": "https://olhardigital.com.br/2026/12/16/reviews/samsung-galaxy-a07-e-a17-em-promocao-veja-por-onde-comecar/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T15:16:22.000Z",
    "deal": true
   },
   {
@@ -311,24 +272,10 @@
    "deal": false
   },
   {
-   "title": "Governo sanciona lei que cria imposto para big techs no Brasil; veja o que muda",
-   "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/governo-sanciona-lei-que-cria-imposto-para-big-techs-no-brasil-veja-o-que-muda/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T13:57:13.000Z",
-   "deal": false
-  },
-  {
    "title": "Gemini Notebook vai ganhar resumos em áudio imersivos com trilha sonora de fundo",
    "url": "https://canaltech.com.br/apps/gemini-notebook-vai-ganhar-resumos-em-audio-imersivos-com-trilha-sonora-de-fundo/",
    "source": "Canaltech",
    "date": "2026-12-16T13:55:00.000Z",
-   "deal": false
-  },
-  {
-   "title": "Funcionários chineses da BYD denunciam ameaças e pressão na fábrica",
-   "url": "https://olhardigital.com.br/2026/12/16/pro/funcionarios-chineses-da-byd-denunciam-ameacas-e-pressao-na-fabrica/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T13:42:03.000Z",
    "deal": false
   },
   {

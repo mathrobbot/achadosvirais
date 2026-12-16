@@ -44,7 +44,9 @@ export async function loadTrends() {
         url: safeUrl(tag(n, "ht:news_item_url")),
         source: tag(n, "ht:news_item_source"),
       })).filter((n) => n.title && n.url);
-      if (term) out.searches.push({ term, traffic: tag(it, "ht:approx_traffic"), news: news.slice(0, 2) });
+      // Só buscas com notícia de site brasileiro (o feed às vezes traz assuntos de fora)
+      const br = news.filter((n) => /\.br\/|\/\/(www\.)?(g1\.)?globo\.com|uol\.com|terra\.com|cnnbrasil|metropoles|estadao|folha|band\.com|r7\.com|sbt\.com|ge\.globo/i.test(n.url));
+      if (term && br.length) out.searches.push({ term, traffic: tag(it, "ht:approx_traffic"), news: br.slice(0, 2) });
     }
   } catch (e) {
     console.warn("Google Trends indisponível:", e.message);

@@ -19,7 +19,7 @@ export const posts = [
   {
     slug: "arvore-de-natal-inteligente-alexa",
     category: "casa",
-    image: "assets/img/led.jpg",
+    image: "assets/img/lampada.jpg",
     date: "2026-12-16",
     title: "Árvore de Natal inteligente com Alexa gastando uns R$ 100",
     excerpt: "Com um pisca-pisca de LED e uma tomada inteligente, sua árvore acende sozinha no fim da tarde e obedece à sua voz.",
@@ -97,7 +97,8 @@ export const posts = [
     date: "2026-12-16",
     title: "Roupas de academia que viralizaram (e valem cada treino)",
     excerpt: "Legging que não fica transparente, top que segura de verdade e o tênis que todo mundo está usando.",
-    intro: "Os looks de treino que mais aparecem nos vídeos de academia.",
+    intro: "Os looks de treino que mais aparecem nos vídeos de academia, e o que faz cada um valer a pena.",
+    body: [{"h": "O teste do agachamento"}, "Legging boa não fica transparente quando você agacha. As de cintura alta sem costura são as mais elogiadas porque não marcam e seguram sem apertar.", {"h": "Sustentação de verdade"}, "Para treino de impacto, como corrida e funcional, o top precisa de alta sustentação. Alça larga e confortável faz diferença depois de uma hora de treino.", {"h": "Do treino para a rua"}, "Tênis leve com amortecimento serve para correr e para o dia inteiro. E shorts com bolso lateral resolvem o celular balançando na esteira."],
     products: [
       { name: "Legging de cintura alta sem costura", image: "assets/img/legging.jpg", why: "Não marca, não fica transparente no agachamento e modela sem apertar.", link: "", achadinho: true },
       { name: "Top esportivo de alta sustentação", image: "assets/img/top.jpg", why: "Segura bem em treino de impacto e tem alça confortável.", link: "" },
@@ -113,7 +114,8 @@ export const posts = [
     date: "2026-12-16",
     title: "Suplementos mais vendidos: o que a galera da academia está comprando",
     excerpt: "Whey, creatina e os acessórios que não saem da mochila de treino.",
-    intro: "Os suplementos e acessórios mais procurados do momento. Antes de começar, converse com um nutricionista.",
+    intro: "Os suplementos e acessórios que não saem da mochila de quem treina. Antes de começar qualquer suplemento, converse com um nutricionista.",
+    body: [{"h": "Whey protein"}, "É o suplemento mais vendido do Brasil e ajuda a bater a proteína do dia de um jeito prático. O concentrado costuma ter o melhor custo por dose.", {"h": "Creatina"}, "Uma das mais estudadas e procuradas por quem treina força. Prefira a monohidratada pura e de marca com laudo.", {"h": "Acessórios"}, "Coqueteleira com compartimento leva o pó separado e mistura sem grumos. E o massageador tipo pistola virou febre no pós-treino."],
     products: [
       { name: "Whey protein concentrado 900 g", image: "assets/img/whey.jpg", why: "O suplemento mais vendido do Brasil, prático para bater a proteína do dia.", link: "", achadinho: true },
       { name: "Creatina monohidratada 300 g", image: "assets/img/creatina.jpg", why: "Uma das mais estudadas e procuradas por quem treina força.", link: "", achadinho: true },
@@ -129,7 +131,8 @@ export const posts = [
     date: "2026-12-16",
     title: "Casa inteligente barata: os gadgets que viralizaram",
     excerpt: "Lâmpada que muda de cor pelo celular, smartwatch, projetor portátil e mais.",
-    intro: "Tecnologia que cabe no bolso e muda a rotina.",
+    intro: "Casa inteligente não precisa de reforma nem de muito dinheiro. Esses gadgets cabem no bolso e mudam a rotina.",
+    body: [{"h": "O primeiro passo"}, "Lâmpada Wi-Fi colorida é o jeito mais simples de começar: troca no bocal, configura no app e já liga pelo celular ou por voz.", {"h": "No pulso"}, "Smartwatch com monitor de sono mostra notificações, conta passos e conta como foi sua noite. Os modelos de entrada já fazem bem o básico.", {"h": "Cinema e música"}, "Mini projetor transforma qualquer parede em tela. E uma caixa de som com assistente controla a casa por voz e toca música em qualquer cômodo."],
     products: [
       { name: "Lâmpada inteligente Wi-Fi colorida", image: "assets/img/lampada.jpg", why: "Muda de cor e liga pelo celular ou por voz, sem instalar nada.", link: "", achadinho: true },
       { name: "Smartwatch com monitor de sono", image: "assets/img/smartwatch.jpg", why: "Mostra notificações, passos e como foi sua noite.", link: "", achadinho: true },
@@ -146,8 +149,8 @@ export const posts = [
     title: "4 achadinhos de cozinha que viralizaram (e valem a pena)",
     excerpt:
       "Da mini processadora ao organizador de geladeira: os utensílios que dominaram os vídeos e realmente ajudam no dia a dia.",
-    intro:
-      "Se você passou mais de cinco minutos no TikTok, já viu algum desses. Separamos os utensílios de cozinha que mais aparecem nos vídeos e explicamos para quem cada um faz sentido, para você não comprar por impulso.",
+    intro: "Se você passou mais de cinco minutos no TikTok, já viu pelo menos um desses. A gente separou os utensílios de cozinha que mais aparecem nos vídeos e diz para quem cada um faz sentido.",
+    body: [{"h": "Por que esses viralizaram"}, "Todos resolvem uma chatice real da cozinha em poucos segundos, e isso rende vídeo bom: picar cebola sem chorar, achar tudo na geladeira de primeira, ganhar espaço na pia.", {"h": "Como escolher sem errar"}, "Antes de comprar, meça. Organizador de geladeira e escorredor retrátil precisam caber no espaço que você tem. Na air fryer, pense em quantas pessoas comem em casa: 4 litros servem um casal, família pede 5 litros ou mais.", "No mini processador, prefira lâmina de inox e copo que pode ir na lava-louças. Facilita muito a limpeza, que é o que faz a gente usar todo dia."],
     products: [
       {
         name: "Mini processador elétrico recarregável",
@@ -192,8 +195,8 @@ export const posts = [
     title: "Gadgets baratos para celular que todo mundo está comprando",
     excerpt:
       "Suportes, carregadores e acessórios que custam pouco e mudam o jeito de usar o celular.",
-    intro:
-      "Nem todo achado de tecnologia precisa custar caro. Reunimos os acessórios de celular mais vistos nas redes e que resolvem problemas reais do dia a dia.",
+    intro: "Nem todo achado de tecnologia precisa custar caro. Esses acessórios de celular aparecem toda hora nas redes e resolvem problemas do dia a dia.",
+    body: [{"h": "Bateria que não acaba"}, "O power bank magnético gruda atrás do celular e carrega sem fio. É a salvação de quem passa o dia na rua. Só confira se ele é compatível com o seu modelo.", {"h": "Mãos livres"}, "Suporte de mesa serve para chamada de vídeo, receita na cozinha e série no trabalho. Os de alumínio são mais firmes que os de plástico.", {"h": "Para quem grava conteúdo"}, "O ring light ajudou a criar metade dos vídeos virais que você já viu. Se for gravar em pé, escolha um tripé de pelo menos 1,6 metro."],
     products: [
       {
         name: "Carregador portátil (power bank) magnético",
@@ -230,8 +233,8 @@ export const posts = [
     title: "Organização de casa: os produtos virais que realmente funcionam",
     excerpt:
       "Cestos, divisórias e cabides que prometem transformar armários. Separamos os que entregam.",
-    intro:
-      "Vídeos de organização são viciantes, mas nem todo produto funciona fora da câmera. Aqui estão os que fazem diferença de verdade em casa e apartamento pequeno.",
+    intro: "Vídeo de organização é viciante, mas nem todo produto funciona fora da câmera. Esses fazem diferença de verdade, principalmente em apartamento pequeno.",
+    body: [{"h": "Comece pelo armário"}, "Trocar cabides comuns pelos de veludo ultrafinos libera quase metade do espaço do cabideiro, e a roupa para de escorregar.", {"h": "Depois, as gavetas"}, "Divisórias ajustáveis acabam com a bagunça de meias, talheres e maquiagem. As de encaixe se adaptam a gavetas de vários tamanhos.", {"h": "O toque final"}, "Fita de LED com sensor de presença ilumina o armário sozinha quando você abre a porta, e instala sem furar a parede."],
     products: [
       {
         name: "Cabides de veludo ultrafinos",
@@ -268,8 +271,8 @@ export const posts = [
     title: "Fones Bluetooth com melhor custo-benefício do momento",
     excerpt:
       "Como escolher um fone sem fio bom e barato, e quais tipos estão em alta.",
-    intro:
-      "Fone Bluetooth é um dos itens mais buscados no Mercado Livre. Explicamos o que observar para não se arrepender e quais tipos estão em alta agora.",
+    intro: "Fone Bluetooth é um dos itens mais procurados do Mercado Livre. Antes de escolher, vale saber o que olhar para não se arrepender.",
+    body: [{"h": "Cancelamento de ruído ficou barato"}, "Há pouco tempo, ANC era coisa de fone caro. Hoje dá para achar intra-auriculares com cancelamento por bem menos, ótimos para ônibus, metrô e home office.", {"h": "O que conferir"}, "Olhe a bateria somando o estojo: 20 horas ou mais é um bom número. Para treino, procure resistência a suor e água, IP55 ou maior.", {"h": "Para quem corre"}, "Os fones de condução óssea deixam o ouvido livre para ouvir o trânsito. Viraram os queridinhos de quem corre e pedala na rua."],
     products: [
       {
         name: "Fone intra-auricular com cancelamento de ruído",
