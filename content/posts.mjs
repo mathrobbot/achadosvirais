@@ -318,7 +318,7 @@ export const posts = [
   },
   {
     slug: "barbeador-xiaomi-bateria-60-dias",
-    category: "tecnologia",
+    category: "dia-a-dia",
     image: "assets/img/barbeador.jpg",
     date: "2026-12-15",
     title: "O barbeador da Xiaomi que dura 60 dias com uma carga",

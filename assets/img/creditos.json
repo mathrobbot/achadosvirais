@@ -152,5 +152,33 @@
   "autor": "nodstrum",
   "licenca": "by 2.0",
   "origem": "https://www.flickr.com/photos/156259214@N05/43268973532"
+ },
+ {
+  "arquivo": "assets/img/dia-a-dia-capa.jpg",
+  "titulo": "Morning Coffee",
+  "autor": "basheertome",
+  "licenca": "by",
+  "origem": "https://www.flickr.com/photos/10019047@N05/8747148779"
+ },
+ {
+  "arquivo": "assets/img/moda-capa.jpg",
+  "titulo": "Clothes",
+  "autor": "mikefats",
+  "licenca": "by",
+  "origem": "https://www.flickr.com/photos/51035747113@N01/2266575528"
+ },
+ {
+  "arquivo": "assets/img/pets-capa.jpg",
+  "titulo": "Dog and cat",
+  "autor": "normanack",
+  "licenca": "by",
+  "origem": "https://www.flickr.com/photos/29278394@N00/1342680003"
+ },
+ {
+  "arquivo": "assets/img/ferramentas-capa.jpg",
+  "titulo": "Drill",
+  "autor": "toolstop",
+  "licenca": "by",
+  "origem": "https://www.flickr.com/photos/42408834@N06/3926228844"
  }
 ]

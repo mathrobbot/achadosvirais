@@ -17,10 +17,17 @@ export const site = {
 export const categories = [
   {
     slug: "casa",
-    name: "Casa e dia a dia",
+    name: "Casa",
     image: "assets/img/cozinha-capa.jpg",
     intro:
-      "Organização, cozinha, limpeza e pequenos truques que deixam a rotina mais fácil. Só coisa que viralizou por um bom motivo.",
+      "Cozinha, organização, limpeza e decoração. Os achados para a casa que viralizaram por um bom motivo.",
+  },
+  {
+    slug: "dia-a-dia",
+    name: "Dia a dia",
+    image: "assets/img/dia-a-dia-capa.jpg",
+    intro:
+      "Cuidados pessoais, bolsas, garrafas e pequenos itens que facilitam a rotina de quem vive correndo.",
   },
   {
     slug: "tecnologia",
@@ -42,5 +49,33 @@ export const categories = [
     image: "assets/img/fitness-capa.jpg",
     intro:
       "Roupas de treino, suplementos e acessórios que bombam nos vídeos de academia.",
+  },
+  {
+    slug: "moda",
+    name: "Moda",
+    image: "assets/img/moda-capa.jpg",
+    intro:
+      "Roupas, tênis, bolsas e acessórios que estão em alta nas redes e entre os mais vendidos do Brasil.",
+  },
+  {
+    slug: "beleza",
+    name: "Beleza",
+    image: "",
+    intro:
+      "Maquiagem, skincare, cabelo e perfumes que viralizaram nos vídeos de rotina e resenha.",
+  },
+  {
+    slug: "pets",
+    name: "Pets",
+    image: "assets/img/pets-capa.jpg",
+    intro:
+      "Brinquedos, camas, comedouros e acessórios que os donos de cães e gatos estão comprando.",
+  },
+  {
+    slug: "ferramentas",
+    name: "Ferramentas",
+    image: "assets/img/ferramentas-capa.jpg",
+    intro:
+      "Parafusadeiras, kits de ferramentas e utilidades para quem gosta de resolver as coisas em casa.",
   },
 ];

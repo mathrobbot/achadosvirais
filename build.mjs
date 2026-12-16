@@ -76,7 +76,8 @@ function searchChip(s, i, from = "") {
 const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
 const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
 // ---------- Mais vendidos (vitrine com todos os produtos) ----------
-const catNames = { casa: "Casa", tecnologia: "Tecnologia", games: "Games", fitness: "Fitness", beleza: "Beleza", ferramentas: "Ferramentas", cozinha: "Cozinha" };
+const catNames = Object.fromEntries(categories.map((c) => [c.slug, c.name]));
+const catAlias = { cozinha: "casa", "casa-e-dia-a-dia": "casa", diaadia: "dia-a-dia", "dia a dia": "dia-a-dia", eletronicos: "tecnologia", celulares: "tecnologia", esportes: "fitness", suplementos: "fitness", saude: "beleza", "cuidados-pessoais": "dia-a-dia", ferramenta: "ferramentas", pet: "pets", animais: "pets", roupas: "moda", calcados: "moda" };
 const vitrineFile = join(root, "content/vitrine.json");
 const vitrine = (() => {
   const seen = new Set(); const out = [];
@@ -85,7 +86,7 @@ const vitrine = (() => {
     out.push({ name: p.name, cat: post.category, link: p.link, image: p.image, pack: p.pack, specs: p.specs || [], post });
   }
   const extra = existsSync(vitrineFile) ? JSON.parse(readFileSync(vitrineFile, "utf8")) : [];
-  for (const v of extra) { if (!v.link || !v.image || seen.has(v.link)) continue; seen.add(v.link); out.push({ ...v, pack: true, specs: v.specs || [] }); }
+  for (const v of extra) { if (!v.link || !v.image || seen.has(v.link)) continue; seen.add(v.link); const cat = String(v.cat || "").toLowerCase(); out.push({ ...v, cat: catAlias[cat] || cat, pack: true, specs: v.specs || [] }); }
   return out;
 })();
 function vitrineCard(from, v) {
@@ -114,7 +115,7 @@ function buyUrl(p) {
   return `https://lista.mercadolivre.com.br/${q}`;
 }
 function productButton(p, extraClass = "") {
-  return `<a class="btn ${extraClass}" href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener">Compre aqui</a>`;
+  return `<a class="btn ${extraClass}" href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui</a>`;
 }
 // Endereço de um produto dentro do post dele
 function productAnchor(from, post, p) {
@@ -126,6 +127,8 @@ function productAnchor(from, post, p) {
 function cover(from, post, size = "") {
   const cat = catBySlug[post.category];
   if (post.image) return `<div class="cover ${size}"><img src="${href(from, post.image)}" alt="${esc(post.imageAlt || post.title)}" loading="lazy"></div>`;
+  const pics = post.products.filter((x) => x.image).slice(0, 3);
+  if (pics.length) return `<div class="cover ${size} cover-prods n${pics.length}">${pics.map((x) => `<img src="${href(from, x.image)}" alt="${esc(x.name)}" loading="lazy">`).join("")}</div>`;
   return `<div class="cover ${size} ctile ptile-${post.category}" aria-hidden="true"><small>${esc(cat?.name || "")}</small><b class="ctile-logo">achados<span>virais</span></b></div>`;
 }
 
@@ -202,15 +205,11 @@ function searchIndex(from) {
 function layout({ from, path, title, description, body, type = "website", jsonld, noindex = false }) {
   const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
   const canonical = site.domain + "/" + (path ? path + "/" : "");
-  const nav = [
-    ["", "Início"],
-    ...categories.map((c) => [c.slug, c.name]),
-    ["mais-vendidos", "Mais vendidos"],
-    ["achadinhos", "Achadinhos"],
-    ["em-alta", "Em alta"],
-  ]
-    .map(([p, label]) => `<a href="${href(from, p)}"${p === from ? ' aria-current="page"' : ""}>${esc(label)}</a>`)
-    .join("");
+  const link = ([p, label]) => `<a href="${href(from, p)}"${p === from ? ' aria-current="page"' : ""}>${esc(label)}</a>`;
+  const isCat = categories.some((c) => c.slug === from);
+  const nav = link(["", "Início"])
+    + `<div class="nav-drop"><button type="button" class="nav-drop-btn${isCat ? " on" : ""}" aria-haspopup="true">Categorias<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></button><div class="nav-menu">${categories.map((c) => link([c.slug, c.name])).join("")}</div></div>`
+    + [["mais-vendidos", "Mais vendidos"], ["achadinhos", "Achadinhos"], ["em-alta", "Em alta"]].map(link).join("");
   return `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -252,13 +251,21 @@ ${body}
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div>
-      <a class="logo" href="${href(from, "")}">achados<span>virais</span></a>
+    <div class="footer-brand">
+      <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="56" height="64"><em class="logo-word">achados<span>virais</span></em></a>
+      <p>Toda semana a Vivi garimpa os produtos que viralizam nas redes sociais e mostra onde comprar, pelo nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</p>
+      <a class="footer-cta" href="${href(from, "alertas")}">Receber os achados da semana</a>
     </div>
     <div>
       <h4>Categorias</h4>
-      ${categories.map((c) => `<a href="${href(from, c.slug)}">${esc(c.name)}</a>`).join("")}
+      <div class="footer-cats">${categories.map((c) => `<a href="${href(from, c.slug)}">${esc(c.name)}</a>`).join("")}</div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="${href(from, "mais-vendidos")}">Mais vendidos</a>
       <a href="${href(from, "achadinhos")}">Achadinhos</a>
+      <a href="${href(from, "em-alta")}">Em alta</a>
+      <a href="${href(from, "alertas")}">Alertas</a>
     </div>
     <div>
       <h4>O blog</h4>
@@ -269,6 +276,7 @@ ${body}
   </div>
   <div class="wrap footer-note">
     <p>© ${new Date().getFullYear()} ${esc(site.name)}</p>
+    <p>achadosvirais.com.br</p>
   </div>
 </footer>
 ${popup(from)}
@@ -335,7 +343,7 @@ function feedSlide(from, a) {
   if (a.video) media = `<video class="slide-bg" src="${href(from, a.video)}" muted loop playsinline preload="metadata"${a.image ? ` poster="${href(from, a.image)}"` : ""}></video>`;
   else if (a.image) media = `<img class="slide-bg kb" src="${href(from, a.image)}" alt="" loading="lazy">`;
   const tags = ["achadinhos", cat.slug, "viral"].map((t) => "#" + t).join(" ");
-  const buy = `<a class="slide-buy" href="${esc(buyUrl(a))}" target="_blank" rel="sponsored nofollow noopener">${icon.bag} Compre aqui</a>`;
+  const buy = `<a class="slide-buy" href="${esc(buyUrl(a))}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui</a>`;
   return `<div class="slide">
   ${media}
   <div class="slide-shade"></div>
@@ -391,7 +399,7 @@ function shortName(n) {
       <p class="hero-eyebrow"><i></i> Atualizado toda semana</p>
       <h1>O que viralizou essa semana.</h1>
       <p class="hero-sub">Os achados de casa, tecnologia, games e fitness que estão em todo feed.</p>
-      <p class="vivi-note"><img src="${href("", "assets/img/vivi-corpo.svg")}" alt="Vivi" width="34" height="34"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b>Mercado Livre</b>.</span></p>
+      <p class="vivi-note"><img src="${href("", "assets/img/vivi-corpo.svg")}" alt="Vivi" width="34" height="34"><span>Toda semana a <b>Vivi</b>, nossa IA, garimpa os produtos que viralizam nas redes sociais. A compra é pelo nosso parceiro <b class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</b>.</span></p>
       <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
       <div class="hero-thumbs">${achImg.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
     </div>
@@ -417,35 +425,41 @@ function shortName(n) {
 </section>
 <section class="wrap section">
   <div class="section-head"><h2>Achadinhos da semana</h2><a href="${href("", "achadinhos")}">Ver todos</a></div>
-  <div class="deals">${achadinhos.slice(0, 8).map((a) => achadinhoCard("", a)).join("")}</div>
+  <div class="deals">${achadinhos.slice(0, 12).map((a) => achadinhoCard("", a)).join("")}</div>
 </section>
 <section class="wrap section">
   <div class="section-head"><h2>Mais vendidos do Brasil</h2><a href="${href("", "mais-vendidos")}">Ver os ${vitrine.length}</a></div>
-  <div class="strip">${vitrine.filter((v) => !v.post || !achadinhos.slice(0, 8).some((a) => a.name === v.name)).slice(0, 8).map((v) => vitrineCard("", v)).join("")}</div>
+  <div class="strip">${vitrine.filter((v) => !v.post || !achadinhos.slice(0, 8).some((a) => a.name === v.name)).slice(0, 12).map((v) => vitrineCard("", v)).join("")}</div>
 </section>
 ${trends.searches.length || trends.news.length ? `<section class="band"><div class="wrap section">
   <div class="section-head"><h2>Em alta agora</h2><a href="${href("", "em-alta")}">Ver tudo</a></div>
   <div class="trend-cols">
-    <div><h3 class="col-h">O Brasil está buscando</h3><ol class="s-list">${trends.searches.slice(0, 6).map((s, i) => searchChip(s, i, "")).join("")}</ol></div>
+    <div>${trends.searches.length ? `<h3 class="col-h">O Brasil está buscando</h3><ol class="s-tags">${trends.searches.slice(0, 8).map((s, i) => `<li><em>${i + 1}</em>${esc(s.term)}${s.traffic ? `<small>${esc(s.traffic)}</small>` : ""}</li>`).join("")}</ol>` : ""}
+      <h3 class="col-h">Mais procurados na loja</h3>
+      <ol class="hot-list">${vitrine.slice(0, 6).map((v, i) => `<li><em>${i + 1}</em><a class="hot-img" href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener"><img src="${href("", v.image)}" alt="" loading="lazy"></a><div><a href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener"><b>${esc(v.name)}</b></a><small>${esc(catNames[v.cat] || v.cat)}</small></div><a class="hot-buy" href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener"><i class="ml-ic" aria-hidden="true"></i>Compre aqui</a></li>`).join("")}</ol>
+      <a class="read-more" href="${href("", "mais-vendidos")}">Ver os ${vitrine.length} mais vendidos</a>
+    </div>
     <div><h3 class="col-h">Notícias de hoje</h3><ul class="n-list">${trends.news.slice(0, 6).map((n) => newsItem(n, "")).join("")}</ul></div>
   </div>
   <p class="upd">Atualizado em ${brTime(trends.updated)}</p>
 </div></section>` : ""}
 <section class="wrap section tabs-sec">
   <div class="section-head"><h2>Explore por categoria</h2></div>
-  <div class="tabs" role="tablist">${categories.map((c, k) => `<button role="tab" type="button" aria-selected="${k === 0}" data-tab="${c.slug}">${esc(c.name)}</button>`).join("")}</div>
-  ${categories.map((c, k) => `<div class="tab-panel" data-panel="${c.slug}"${k ? " hidden" : ""}>${productStrip("", allProducts.filter((p) => p.post.category === c.slug).slice(0, 8))}<a class="read-more" href="${href("", c.slug)}">Ver tudo de ${esc(c.name.toLowerCase())}</a></div>`).join("")}
+  <div class="tabs" role="tablist">${categories.filter((c) => allProducts.some((p) => p.post.category === c.slug)).map((c, k) => `<button role="tab" type="button" aria-selected="${k === 0}" data-tab="${c.slug}">${esc(c.name)}</button>`).join("")}</div>
+  ${categories.filter((c) => allProducts.some((p) => p.post.category === c.slug)).map((c, k) => `<div class="tab-panel" data-panel="${c.slug}"${k ? " hidden" : ""}>${productStrip("", allProducts.filter((p) => p.post.category === c.slug).slice(0, 12))}<a class="read-more" href="${href("", c.slug)}">Ver tudo de ${esc(c.name.toLowerCase())}</a></div>`).join("")}
 </section>
 <script>{document.querySelectorAll('[data-tab]').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===t));document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==t.dataset.tab)}))}</script>
 <section class="wrap cat-banners">
-  ${categories.map((c) => `<a class="cat-banner" href="${href("", c.slug)}"><img src="${thumb("", c.image)}" alt="" loading="lazy"><span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
+  ${categories.filter((c) => c.image).map((c) => `<a class="cat-banner${c.image ? "" : " ctile ptile-" + c.slug}" href="${href("", c.slug)}">${c.image ? `<img src="${thumb("", c.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
 </section>
-<section class="alert-band">
-  <div class="wrap alert-band-inner">
-    <span class="pop-bell big">${bell}</span>
-    <div><h2>Não perca o próximo viral.</h2><p>Receba os achadinhos da semana no seu e-mail ou WhatsApp.</p></div>
-    <button class="btn" type="button" data-open>Criar meu alerta</button>
+<section class="wrap alert-card">
+  <img class="alert-vivi" src="${href("", "assets/img/vivi-corpo.svg")}" alt="" width="120" height="137" loading="lazy">
+  <div class="alert-text">
+    <p class="alert-kicker">Alerta semanal</p>
+    <h2>Os virais da semana, antes de todo mundo.</h2>
+    <p>Toda sexta a Vivi manda uma seleção curta, só com o que vale a pena. No e-mail ou no WhatsApp.</p>
   </div>
+  <button class="alert-btn" type="button" data-open>Quero receber</button>
 </section>
 <section class="wrap section">
   <div class="section-head"><h2>Últimos posts</h2></div>
@@ -467,19 +481,26 @@ for (const c of categories) {
   const prods = list.flatMap((post) => post.products.map((p) => ({ ...p, post })));
   const [top, ...others] = list;
   const techNews = c.slug === "tecnologia" ? trends.news.slice(0, 8) : [];
+  const vit = vitrine.filter((v) => v.cat === c.slug && !v.post);
+  const total = prods.length + vit.length;
   const body = `
 <section class="cat-hero">
   ${c.image ? `<img src="${href(c.slug, c.image)}" alt="">` : ""}
-  <div class="wrap"><h1>${esc(c.name)}</h1><p>${esc(c.intro)}</p><span class="cat-count">${list.length} ${list.length === 1 ? "post" : "posts"} · ${prods.length} ${prods.length === 1 ? "achado" : "achados"}</span></div>
+  <div class="wrap"><h1>${esc(c.name)}</h1><p>${esc(c.intro)}</p><span class="cat-count">${list.length ? `${list.length} ${list.length === 1 ? "post" : "posts"} · ` : ""}${total} ${total === 1 ? "achado" : "achados"}</span></div>
 </section>
 ${top ? `<section class="wrap lead-story">
   <a class="lead-img" href="${href(c.slug, top.slug)}">${cover(c.slug, top, "cover-lg")}<span class="badge">Novo</span></a>
   <div class="lead-text"><p class="kicker">${esc(c.name)}</p><h1><a href="${href(c.slug, top.slug)}">${esc(top.title)}</a></h1><p class="lead">${esc(top.excerpt)}</p><a class="btn" href="${href(c.slug, top.slug)}">Ler agora</a></div>
 </section>` : ""}
-<section class="wrap section">
-  <div class="section-head"><h2>Todos os achados de ${esc(c.name.toLowerCase())}</h2></div>
+${prods.length ? `<section class="wrap section">
+  <div class="section-head"><h2>Achados de ${esc(c.name.toLowerCase())} nos nossos posts</h2></div>
   ${productStrip(c.slug, prods)}
-</section>
+</section>` : ""}
+${vit.length ? `<section class="wrap section">
+  <div class="section-head"><h2>Mais vendidos em ${esc(c.name.toLowerCase())}</h2><a href="${href(c.slug, "mais-vendidos")}">Ver todos</a></div>
+  <div class="strip">${vit.map((v) => vitrineCard(c.slug, v)).join("")}</div>
+</section>` : ""}
+${!total ? `<section class="wrap section"><div class="empty-cat"><img src="${href(c.slug, "assets/img/vivi-corpo.svg")}" alt="" width="90" height="100"><div><h2>A Vivi está garimpando os primeiros achados de ${esc(c.name.toLowerCase())}</h2><p>Os produtos mais vendidos e virais dessa categoria entram aqui nos próximos dias. Quer ser avisado?</p><button class="btn" type="button" data-open>Criar alerta</button></div></div></section>` : ""}
 ${others.length ? `<section class="wrap section"><div class="section-head"><h2>Mais posts</h2></div><div class="grid">${others.map((p) => card(c.slug, p)).join("")}</div></section>` : ""}
 ${techNews.length ? `<section class="band"><div class="wrap section"><div class="section-head"><h2>Notícias de tecnologia</h2><a href="${href(c.slug, "em-alta")}">Ver tudo</a></div><ul class="n-list n-cols">${techNews.map((n) => newsItem(n, c.slug)).join("")}</ul></div></section>` : ""}`;
   write(c.slug, layout({ from: c.slug, path: c.slug, title: c.name, description: c.intro, body }));
@@ -503,7 +524,7 @@ ${techNews.length ? `<section class="band"><div class="wrap section"><div class=
   const cats = [...new Set(vitrine.map((v) => v.cat))];
   const body = `
 <section class="page-head">
-  <div class="wrap"><h1>Mais vendidos</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="30" height="30">${vitrine.length} produtos que estão bombando no Brasil, escolhidos pela Vivi entre os mais vendidos do nosso parceiro Mercado Livre.</p></div>
+  <div class="wrap"><h1>Mais vendidos</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="30" height="30">${vitrine.length} produtos que estão bombando no Brasil, escolhidos pela Vivi entre os mais vendidos do nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</p></div>
 </section>
 <section class="wrap section">
   <div class="v-filter" role="tablist"><button class="on" data-f="">Todos</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(catNames[c] || c)}</button>`).join("")}</div>
@@ -647,7 +668,7 @@ const pages = [
     title: "Sobre o Achados Virais",
     html: `<p>O ${esc(site.name)} nasceu para responder uma pergunta simples: <b>aquele produto que está bombando nas redes vale mesmo a pena?</b></p>
 <p>Todos os dias aparecem dezenas de "achadinhos" no TikTok, no Instagram e no Kwai. A gente garimpa os que mais chamam atenção, pesquisa o que os compradores estão dizendo e explica, em linguagem simples, para quem cada produto faz sentido.</p>
-<p>Nosso foco são produtos de <b>casa e dia a dia</b> e de <b>tecnologia</b>, sempre com link direto para comprar no Mercado Livre.</p>
+<p>Nosso foco são produtos de <b>casa e dia a dia</b> e de <b>tecnologia</b>, sempre com link direto para comprar no <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</p>
 <h2>Como o blog se mantém</h2>
 <p>Quando você compra por um dos nossos links, o Mercado Livre nos paga uma pequena comissão. Isso não muda o preço para você e não influencia o que recomendamos. Veja o <a href="${href("sobre", "aviso-de-afiliados")}">aviso de afiliados</a>.</p>
 <h2>Fale com a gente</h2>
@@ -659,7 +680,7 @@ const pages = [
   {
     slug: "aviso-de-afiliados",
     title: "Aviso de afiliados",
-    html: `<p>O ${esc(site.name)} participa do <b>Programa de Afiliados do Mercado Livre</b>. Isso significa que alguns links do site são links de afiliado: se você clicar e fizer uma compra, podemos receber uma comissão.</p>
+    html: `<p>O ${esc(site.name)} participa do <b>Programa de Afiliados do <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span></b>. Isso significa que alguns links do site são links de afiliado: se você clicar e fizer uma compra, podemos receber uma comissão.</p>
 <ul>
 <li><b>Você não paga nada a mais.</b> O preço é exatamente o mesmo de quem entra direto no Mercado Livre.</li>
 <li><b>A compra é feita no Mercado Livre.</b> Pagamento, entrega, garantia e trocas são responsabilidade do Mercado Livre e do vendedor.</li>
