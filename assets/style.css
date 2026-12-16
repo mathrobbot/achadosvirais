@@ -495,3 +495,9 @@ a.float-card:hover b{text-decoration:underline}
 .logo:hover .logo-av{transform:rotate(-3deg) translateY(-2px)}
 .site-header .logo{align-self:stretch;align-items:center}
 .vivi-note img,.pop-av,.vivi-line img{background:linear-gradient(160deg,#ffe600,#ffb800);object-fit:cover;object-position:50% 8%;border-radius:50%}
+/* Página inicial sem nada sobreposto */
+.float-card{display:none!important}
+.bell-fab{display:none!important}
+.feed-hero-inner{gap:64px}
+.vivi-note{max-width:520px}
+@media (min-width:600px) and (max-width:1000px){.deals,.strip{grid-template-columns:repeat(3,minmax(0,1fr))!important}}

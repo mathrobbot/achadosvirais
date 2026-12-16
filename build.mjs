@@ -427,7 +427,7 @@ ${trends.searches.length || trends.news.length ? `<section class="band"><div cla
   <div class="section-head"><h2>Em alta agora</h2><a href="${href("", "em-alta")}">Ver tudo</a></div>
   <div class="trend-cols">
     <div><h3 class="col-h">O Brasil está buscando</h3><ol class="s-list">${trends.searches.slice(0, 6).map((s, i) => searchChip(s, i, "")).join("")}</ol></div>
-    <div><h3 class="col-h">Ofertas e lançamentos</h3><ul class="n-list">${(trends.news.filter((n) => n.deal).length ? trends.news.filter((n) => n.deal) : trends.news).slice(0, 6).map((n) => newsItem(n, "")).join("")}</ul></div>
+    <div><h3 class="col-h">Notícias de hoje</h3><ul class="n-list">${trends.news.slice(0, 6).map((n) => newsItem(n, "")).join("")}</ul></div>
   </div>
   <p class="upd">Atualizado em ${brTime(trends.updated)}</p>
 </div></section>` : ""}
@@ -449,7 +449,7 @@ ${trends.searches.length || trends.news.length ? `<section class="band"><div cla
 </section>
 <section class="wrap section">
   <div class="section-head"><h2>Últimos posts</h2></div>
-  <div class="grid">${rest.map((p) => card("", p)).join("")}</div>
+  <div class="grid">${rest.slice(0, Math.max(3, rest.length - (rest.length % 3))).map((p) => card("", p)).join("")}</div>
 </section>
 ${feedScript}`;
   write("", layout({
