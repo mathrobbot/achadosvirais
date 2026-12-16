@@ -124,9 +124,9 @@ export const posts = [
       "Mantém a tela de 6,7 polegadas e a câmera de 50 MP, mas ganha certificação IP54, que protege contra respingos e poeira. Faz diferença para quem trabalha na rua, anda de moto ou vive com o celular na cozinha.",
       "Ele vem em duas versões: 4 GB com 128 GB, e 8 GB com 256 GB. A de 8 GB é a que aguenta mais anos sem ficar lenta e sem aquele aviso de memória cheia.",
       { h: "Galaxy A27 5G: o salto de categoria" },
-      "Aqui já é intermediário. Tela Super AMOLED de 6,7 polegadas (cores mais vivas e preto de verdade), câmera tripla com principal de 50 MP, selfie de 12 MP, bateria de 5.000 mAh, NFC para pagar por aproximação, 5G e proteção IP67, que aguenta até mergulho rápido.",
+      "Aqui já é intermediário. Tela Super AMOLED de 6,7 polegadas (cores mais vivas e preto de verdade), câmera tripla com principal de 50 MP, selfie de 12 MP, bateria de 5.000 mAh, NFC para pagar por aproximação, 5G e proteção contra água e poeira.",
       { h: "Qual escolher" },
-      "Orçamento apertado e uso básico: A07. Quer durar mais e aguentar respingo: A17 de 8 GB e 256 GB, que é o melhor equilíbrio da lista. Quer tela bonita, 5G, NFC e resistência à água: A27 5G, que vale a diferença se ele estiver em promoção.",
+      "Orçamento apertado e uso básico: A07. Quer durar mais e aguentar respingo: A17 de 8 GB e 256 GB, que é o melhor equilíbrio da lista. Quer tela bonita, 5G, NFC e mais proteção: A27 5G, que vale a diferença se ele estiver em promoção.",
       "Uma dica que vale para os três: promoção de celular costuma ter estoque curto. Se o modelo que você quer apareceu com preço bom, não deixe para o dia seguinte.",
     ],
     fonte: [
@@ -153,7 +153,7 @@ export const posts = [
         name: "Samsung Galaxy A27 5G 128 GB",
         image: "assets/img/celular.jpg",
         why: "Intermediário com tela AMOLED, 5G, NFC e resistência à água.",
-        specs: ["Tela Super AMOLED de 6,7 polegadas", "Câmera tripla de 50 MP e selfie de 12 MP", "Bateria de 5.000 mAh", "IP67 e NFC"],
+        
         link: "",
       },
     ],

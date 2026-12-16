@@ -1,0 +1,506 @@
+{
+ "Tomada inteligente TP-Link Tapo P110": {
+  "name": null,
+  "link": "https://meli.la/28NzZC7",
+  "image": "assets/img/ml/tomada-inteligente-tp-link-tapo-p110.jpg",
+  "specs": [
+   "Wi-Fi, controle pelo app Tapo",
+   "10 A, bivolt (127/220 V)",
+   "Padrão de tomada brasileiro (3 pinos)",
+   "Monitoramento de consumo de energia"
+  ],
+  "titulo": "Tp-link Tomada Inteligente Wi-fi Tapo P110 10a Bivolt"
+ },
+ "Cordão de luz LED 100 lâmpadas bivolt 10 m": {
+  "name": null,
+  "link": "https://meli.la/19Whduq",
+  "image": "assets/img/ml/cordao-de-led-100-lampadas-bivolt-10-m.jpg",
+  "specs": [
+   "100 lâmpadas de LED, 10 m de comprimento",
+   "Bivolt (127/220 V), ligado na tomada",
+   "Função pisca-pisca",
+   "Uso interno, proteção IP42"
+  ],
+  "titulo": "Cordão LED 100 Lâmpadas Pisca Pisca 10m Arame Amarelo Bivolt Global"
+ },
+ "Echo Dot com Alexa": {
+  "name": "Echo Dot 5ª geração com Alexa",
+  "link": "https://meli.la/2yZngZ7",
+  "image": "assets/img/ml/echo-dot-5a-geracao.jpg",
+  "specs": [
+   "Alto-falante frontal de 1,73\"",
+   "Wi-Fi dual band (2,4/5 GHz) e Bluetooth",
+   "Controle por voz com Alexa (chamadas, lembretes, casa inteligente)",
+   "Dimensões 10 x 10 x 8,9 cm"
+  ],
+  "titulo": "Alexa Echo Dot 5ª Geração Som Speaker Controle Voz"
+ },
+ "Fire TV Stick HD": {
+  "name": null,
+  "link": "https://meli.la/1k1sRPm",
+  "image": "assets/img/ml/fire-tv-stick-hd.jpg",
+  "specs": [
+   "Resolução Full HD 1080p",
+   "8 GB de armazenamento e 1 GB de RAM",
+   "Controle remoto por voz com Alexa",
+   "Compatível com Netflix, Disney+ e outros apps"
+  ],
+  "titulo": "Amazon Fire TV Stick HD Com Comandos Por Voz"
+ },
+ "Fire TV Stick 4K": {
+  "name": null,
+  "link": "https://meli.la/2Tc5avC",
+  "image": "assets/img/ml/fire-tv-stick-4k.jpg",
+  "specs": [
+   "Resolução 4K Ultra HD com Dolby Vision e Dolby Atmos",
+   "Wi-Fi 6",
+   "8 GB de armazenamento e 2 GB de RAM",
+   "Controle remoto por voz com Alexa"
+  ],
+  "titulo": "Amazon Fire Tv Stick 4k Wi-fi 6 Alexa 8gb Controle Por Voz FIRE-OS"
+ },
+ "Roku Streaming Stick HD": {
+  "name": null,
+  "link": "https://meli.la/1zGeW1e",
+  "image": "assets/img/ml/roku-streaming-stick-hd.jpg",
+  "specs": [
+   "Resolução HD/Full HD",
+   "Controle remoto por voz que também liga e ajusta o volume da TV",
+   "Wi-Fi de longo alcance",
+   "Alimentação pela USB da TV e AirPlay para iPhone"
+  ],
+  "titulo": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz"
+ },
+ "Samsung Galaxy A07 128 GB": {
+  "name": null,
+  "link": "https://meli.la/1Yx5pUc",
+  "image": "assets/img/ml/samsung-galaxy-a07-128-gb.jpg",
+  "specs": [
+   "Tela de 6,7\"",
+   "128 GB de armazenamento e 4 GB de RAM",
+   "Câmera traseira de 50 MP; frontal de 8 MP",
+   "4G, dual chip"
+  ],
+  "titulo": "Celular Smartphone Samsung A07 4G Dual Chip 128GB 4GB Ram Verde"
+ },
+ "Samsung Galaxy A17 256 GB, 8 GB de RAM": {
+  "name": null,
+  "link": "https://meli.la/2GRLf4y",
+  "image": "assets/img/ml/samsung-galaxy-a17-256-gb-8-gb-ram.jpg",
+  "specs": [
+   "Tela Super AMOLED de 6,7\"",
+   "256 GB de armazenamento e 8 GB de RAM",
+   "Câmera tripla 50 MP + 5 MP + 2 MP; selfie 13 MP",
+   "Processador octa-core Helio G99"
+  ],
+  "titulo": "Smartphone Samsung Galaxy A17 8GB 256GB 50MP 6.7\""
+ },
+ "Samsung Galaxy A27 5G 128 GB": {
+  "name": null,
+  "link": "https://meli.la/2d8SwMi",
+  "image": "assets/img/ml/samsung-galaxy-a27-5g-128-gb.jpg",
+  "specs": [
+   "5G, 128 GB e 6 GB de RAM",
+   "Tela Super AMOLED de 6,7\"",
+   "Câmera tripla 50 MP; selfie 12 MP",
+   "Bateria de 5000 mAh, IP64 e NFC"
+  ],
+  "titulo": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC"
+ },
+ "Samsung Galaxy Watch8 40 mm": {
+  "name": null,
+  "link": "https://meli.la/2JtPD6C",
+  "image": "assets/img/ml/samsung-galaxy-watch8-40-mm.jpg",
+  "specs": [
+   "Caixa de 40 mm em alumínio",
+   "Bluetooth e Wi-Fi, recursos Galaxy AI",
+   "32 GB de memória interna",
+   "Pulseira de silicone"
+  ],
+  "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite"
+ },
+ "Samsung Galaxy Fit3": {
+  "name": null,
+  "link": "https://meli.la/1koh6SU",
+  "image": "assets/img/ml/samsung-galaxy-fit3.jpg",
+  "specs": [
+   "Tela AMOLED de 1,6\"",
+   "Monitor cardíaco",
+   "Bateria de longa duração",
+   "Resistente à água, pulseira de silicone"
+  ],
+  "titulo": "Smartwatch Samsung Galaxy Fit3 Grafite Tela Amoled 1.6"
+ },
+ "Sony ULT Field 7": {
+  "name": "Sony ULT Field 7 (SRS-ULT7)",
+  "link": "https://meli.la/1fW23AW",
+  "image": "assets/img/ml/sony-ult-field-7.jpg",
+  "specs": [
+   "Bluetooth, bateria de até 30 horas",
+   "À prova d'água",
+   "Função karaokê embutida",
+   "Luzes LED"
+  ],
+  "titulo": "Caixa de Som Portátil Sony SRS-ULT7 Bluetooth USB Karaokê 30 Horas Preto"
+ },
+ "Microfone com fio P10 para karaokê": {
+  "name": null,
+  "link": "https://meli.la/2rVThij",
+  "image": "assets/img/ml/microfone-com-fio-p10-para-karaoke.jpg",
+  "specs": [
+   "Microfone de mão com fio",
+   "Cabo de 3 m",
+   "Conector P10 (6,3 mm), com entrada P2",
+   "Indicado para caixas de som e karaokê"
+  ],
+  "titulo": "Microfone Profissional Com Cabo 3 Metros Karaokê Entrada P2 e P10"
+ },
+ "Robô aspirador Electrolux ERB20": {
+  "name": null,
+  "link": "https://meli.la/2AaMpZv",
+  "image": "assets/img/ml/robo-aspirador-electrolux-erb20.jpg",
+  "specs": [
+   "3 em 1, bivolt",
+   "Bateria com até 140 min de autonomia",
+   "Filtro HEPA e sensor anti-quedas",
+   "Reservatório de 220 mL e controle remoto"
+  ],
+  "titulo": "Robô Aspirador Electrolux Erb20 3 Em 1 Bivolt Cinza 2h20"
+ },
+ "Controle DualSense PS5 Midnight Black": {
+  "name": null,
+  "link": "https://meli.la/2m4SGYW",
+  "image": "assets/img/ml/controle-dualsense-ps5-midnight-black.jpg",
+  "specs": [
+   "Cor Midnight Black (preto meia-noite)",
+   "Sem fio, Bluetooth",
+   "Touchpad integrado",
+   "Compatível com PlayStation 5"
+  ],
+  "titulo": "Joystick sem fio PlayStation DualSense preto meia-noite"
+ },
+ "Headset gamer Corsair HS35 v2": {
+  "name": null,
+  "link": "https://meli.la/1uzDJNZ",
+  "image": "assets/img/ml/headset-corsair-hs35-v2.jpg",
+  "specs": [
+   "Drivers de 50 mm",
+   "Multiplataforma (PC, consoles, celular)",
+   "Microfone embutido",
+   "Design leve e confortável"
+  ],
+  "titulo": "Headset Gamer Corsair HS35 V2, Multiplataforma, Drivers 50mm, Preto"
+ },
+ "Barbeador elétrico portátil à prova d'água USB-C": {
+  "name": "Barbeador elétrico Basike USB-C à prova d'água",
+  "link": "https://meli.la/1aB71MP",
+  "image": "assets/img/ml/barbeador-eletrico-portatil-a-prova-d-agua-usb-c.jpg",
+  "specs": [
+   "Recarregável por USB-C, até 100 min de uso",
+   "Resistência à água IPX6, lavável",
+   "4 lâminas oscilantes com cabeças inclináveis",
+   "Display digital e 2 velocidades"
+  ],
+  "titulo": "Barbeador Elétrico Portátil Basike, USB-C, IPX6"
+ },
+ "Aparador de pelos de nariz e orelha": {
+  "name": "Aparador de pelos Kemei KM-6511",
+  "link": "https://meli.la/2qRGywR",
+  "image": "assets/img/ml/aparador-de-pelos-de-nariz-e-orelha.jpg",
+  "specs": [
+   "Sem fio",
+   "Para nariz, orelhas e bigode",
+   "Cabeças removíveis para limpeza",
+   "Bivolt (127/220 V)"
+  ],
+  "titulo": "Aparador de Pelos Kemei KM-6511 Nariz Orelhas Sem Fio Preto"
+ },
+ "Legging de cintura alta sem costura": {
+  "name": "Legging Lupo Max cintura alta sem costura",
+  "link": "https://meli.la/12hQqpu",
+  "image": "assets/img/ml/legging-de-cintura-alta-sem-costura.jpg",
+  "specs": [
+   "Marca Lupo, tecnologia sem costura",
+   "Cintura alta com silicone interno no cós",
+   "Sem transparência",
+   "Poliamida com elastano, comprimento longo"
+  ],
+  "titulo": "Legging Feminina Esportiva Lupo Max Cintura Alta Sem Costura"
+ },
+ "Top esportivo de alta sustentação": {
+  "name": "Top Puma alta sustentação",
+  "link": "https://meli.la/14cjix6",
+  "image": "assets/img/ml/top-esportivo-alta-sustentacao.jpg",
+  "specs": [
+   "Marca Puma, modelo nadador",
+   "Bojo espumado removível, sem aro",
+   "Microfibra sem costura (90% poliamida, 10% elastano)",
+   "Alças largas e pontos de ventilação"
+  ],
+  "titulo": "Top Puma C/ Bojo Removível Alta Sustentação Academia Fitness"
+ },
+ "Tênis de corrida leve com amortecimento": {
+  "name": "Tênis Olympikus Nuvem Eleva+",
+  "link": "https://meli.la/1Ycj5ee",
+  "image": "assets/img/ml/tenis-de-corrida-leve-com-amortecimento.jpg",
+  "specs": [
+   "Linha Olympikus Nuvem, foco em amortecimento",
+   "Leve, para corrida e caminhada",
+   "Sola antiderrapante",
+   "Ajuste com cadarço"
+  ],
+  "titulo": "Tênis Olympikus Nuvem Corrida Eleva+ Amortecimento"
+ },
+ "Shorts de treino com bolso para celular": {
+  "name": "Shorts 2 em 1 com bolso para celular",
+  "link": "https://meli.la/2JEDgrt",
+  "image": "assets/img/ml/shorts-de-treino-com-bolso-para-celular.jpg",
+  "specs": [
+   "Modelo 2 em 1: short externo + bermuda de compressão",
+   "Bolso oculto para celular ou chave",
+   "Poliéster com elastano",
+   "Para academia, corrida e treino funcional"
+  ],
+  "titulo": "Shorts Duplo Feminino 2 Em 1 Com Bolso Oculto Para Celular"
+ },
+ "Whey protein concentrado 900 g": {
+  "name": "Whey Protein Concentrado Dux 900 g",
+  "link": "https://meli.la/2v1rD49",
+  "image": "assets/img/ml/whey-protein-concentrado-900-g.jpg",
+  "specs": [
+   "Whey concentrado, pote de 900 g",
+   "Sabor chocolate",
+   "Porção de 28 g",
+   "Marca Dux Nutrition"
+  ],
+  "titulo": "Whey Protein Concentrado Chocolate - Dux Nutrition - 900g"
+ },
+ "Creatina monohidratada 300 g": {
+  "name": "Creatina Max Titanium 300 g",
+  "link": "https://meli.la/2GoRMX2",
+  "image": "assets/img/ml/creatina-monohidratada-300-g.jpg",
+  "specs": [
+   "100% creatina monohidratada",
+   "Pote de 300 g, sem sabor",
+   "Porção de 3 g",
+   "Marca Max Titanium"
+  ],
+  "titulo": "Creatina Max Titanium 300g - 100% Pura Monohidratada sem sabor"
+ },
+ "Coqueteleira com compartimento": {
+  "name": "Coqueteleira 600 ml com compartimento",
+  "link": "https://meli.la/1dfUh49",
+  "image": "assets/img/ml/coqueteleira-com-compartimento.jpg",
+  "specs": [
+   "Capacidade de 600 mL",
+   "Compartimentos para pó e cápsulas",
+   "Inclui bola misturadora",
+   "Livre de BPA, fechamento hermético"
+  ],
+  "titulo": "Coqueteleira Shaker 600ml com Compartimento"
+ },
+ "Massageador elétrico tipo pistola": {
+  "name": null,
+  "link": "https://meli.la/1aBkM4E",
+  "image": "assets/img/ml/massageador-tipo-pistola.jpg",
+  "specs": [
+   "Sem fio, com bateria recarregável",
+   "6 velocidades",
+   "4 cabeças de massagem",
+   "Desligamento automático"
+  ],
+  "titulo": "Massageador Pistola Elétrica Muscular Portátil 6 Velocidades 4 Cabeças"
+ },
+ "Lâmpada inteligente Wi-Fi colorida": {
+  "name": "Lâmpada inteligente Elgin Smart Color 10 W",
+  "link": "https://meli.la/1rLJHXg",
+  "image": "assets/img/ml/lampada-inteligente-wi-fi-colorida.jpg",
+  "specs": [
+   "10 W, 803 lúmens",
+   "RGB multicolor, controle por Wi-Fi",
+   "Compatível com assistentes de voz",
+   "Bivolt (127/220 V)"
+  ],
+  "titulo": "Lâmpada Led 10w Rgb Inteligente Wifi Smart Color - Elgin"
+ },
+ "Caixa de som inteligente com assistente": {
+  "name": "Echo Pop com Alexa",
+  "link": "https://meli.la/1NbGg4M",
+  "image": "assets/img/ml/caixa-de-som-inteligente-com-assistente.jpg",
+  "specs": [
+   "Assistente Alexa com reconhecimento de voz",
+   "Wi-Fi e Bluetooth",
+   "Áudio multi-room",
+   "Formato compacto"
+  ],
+  "titulo": "Amazon Echo Pop Alexa Branca Bluetooth Compacto"
+ },
+ "Mini projetor portátil Full HD": {
+  "name": "Projetor Magcubic HY320 Pro Full HD",
+  "link": "https://meli.la/1Qj2n6J",
+  "image": "assets/img/ml/mini-projetor-portatil-full-hd.jpg",
+  "specs": [
+   "Resolução nativa Full HD 1080p",
+   "Android 14 com Wi-Fi dual band e Bluetooth",
+   "Foco automático e correção de keystone",
+   "Controle remoto por voz, bivolt"
+  ],
+  "titulo": "Projetor portátil Magcubic HY320pro Full HD nativo Android 14 Wi-Fi 6"
+ },
+ "Smartwatch com monitor de sono": {
+  "name": "Redmi Watch 6 Active",
+  "link": "https://meli.la/16188wy",
+  "image": "assets/img/ml/smartwatch-com-monitor-de-sono.jpg",
+  "specs": [
+   "Tela AMOLED",
+   "Monitoramento de sono e frequência cardíaca",
+   "Modos esportivos",
+   "Caixa metálica, pulseira de silicone"
+  ],
+  "titulo": "SmartWatch Redmi Watch 6 Active Amoled"
+ },
+ "Mini processador elétrico recarregável": {
+  "name": null,
+  "link": "https://meli.la/1UrrcFU",
+  "image": "assets/img/ml/mini-processador-eletrico-recarregavel.jpg",
+  "specs": [
+   "Sem fio, recarregável",
+   "Potência de 37 W",
+   "Trava de segurança e base antiderrapante",
+   "Livre de BPA"
+  ],
+  "titulo": "Mini Processador Alimentos Elétrico Recarregável Sem Fio"
+ },
+ "Organizadores transparentes para geladeira": {
+  "name": "Kit 4 organizadores de geladeira em acrílico",
+  "link": "https://meli.la/1gLs3C3",
+  "image": "assets/img/ml/organizadores-transparentes-para-geladeira.jpg",
+  "specs": [
+   "Kit com 4 organizadores",
+   "Acrílico transparente, 2 L cada",
+   "20 x 15 x 7,5 cm",
+   "Para frutas, verduras e frios"
+  ],
+  "titulo": "Kit 4 Organizador De Geladeira 2l Acrílico"
+ },
+ "Fritadeira elétrica sem óleo (air fryer)": {
+  "name": "Air fryer WAP Grand Family 5 L",
+  "link": "https://meli.la/2tU2sdT",
+  "image": "assets/img/ml/air-fryer-5-litros.jpg",
+  "specs": [
+   "Cuba de 5 litros",
+   "1500 W",
+   "Cesto antiaderente Gray Stone",
+   "Timer de 60 minutos"
+  ],
+  "titulo": "Air Fryer Wap Grand Family 5L 1500W GreyStone 127V"
+ },
+ "Escorredor de louça retrátil para pia": {
+  "name": null,
+  "link": "https://meli.la/1m6sxGt",
+  "image": "assets/img/ml/escorredor-de-louca-retratil.jpg",
+  "specs": [
+   "Aço cromado, retrátil",
+   "Capacidade para 9 pratos",
+   "Porta-talheres e porta-copos",
+   "Para bancada"
+  ],
+  "titulo": "Escorredor de Louça Retrátil de Aço Cromado para 9 Pratos"
+ },
+ "Carregador portátil (power bank) magnético": {
+  "name": "Power bank magnético Anker MagGo 10.000 mAh",
+  "link": "https://meli.la/2oWLEcq",
+  "image": "assets/img/ml/power-bank-magnetico.jpg",
+  "specs": [
+   "10.000 mAh",
+   "Magnético, certificado Qi2 (MagSafe)",
+   "Carga sem fio de 15 W",
+   "Design ultrafino, marca Anker"
+  ],
+  "titulo": "Power Bank Anker MagGo Qi2 10000mAh Magnético"
+ },
+ "Suporte de celular para mesa ajustável": {
+  "name": "Suporte de celular de mesa em alumínio",
+  "link": "https://meli.la/2FskTwz",
+  "image": "assets/img/ml/suporte-de-celular-de-mesa-em-aluminio.jpg",
+  "specs": [
+   "Alumínio",
+   "Base giratória 360°",
+   "Altura e ângulo ajustáveis",
+   "Para mesa, cor prata"
+  ],
+  "titulo": "Suporte De Mesa Para Celular Alumínio Giratório 360°"
+ },
+ "Ring light com tripé": {
+  "name": "Ring light 8\" com tripé de mesa",
+  "link": "https://meli.la/2cyHF1F",
+  "image": "assets/img/ml/ring-light-com-tripe.jpg",
+  "specs": [
+   "Anel de LED de 8\" (20 cm) com tripé de mesa",
+   "Luz quente, fria e neutra (3200–5600 K)",
+   "10 W, alimentação USB",
+   "Suporte para celular"
+  ],
+  "titulo": "Ring Light 8 Polegadas Com Tripé de Mesa"
+ },
+ "Cabides de veludo ultrafinos": {
+  "name": "Kit 50 cabides de veludo ultrafinos",
+  "link": "https://meli.la/1YUYK2p",
+  "image": "assets/img/ml/cabides-de-veludo-ultrafinos.jpg",
+  "specs": [
+   "Kit com 50 cabides",
+   "Ultrafinos, apenas 5 mm",
+   "Veludo antideslizante",
+   "Gancho cromado giratório 360°"
+  ],
+  "titulo": "Kit Cabides Veludo Antideslizante Slim 50 Un"
+ },
+ "Divisórias de gaveta ajustáveis": {
+  "name": null,
+  "link": "https://meli.la/12UojWF",
+  "image": "assets/img/ml/divisorias-de-gaveta-ajustaveis.jpg",
+  "specs": [
+   "Kit com 4 divisórias",
+   "Ajustáveis de 27 a 45 cm",
+   "Altura de 9 cm",
+   "Plástico ABS"
+  ],
+  "titulo": "4 Divisórias De Gaveta Ajustáveis"
+ },
+ "Fita de LED com sensor de presença": {
+  "name": null,
+  "link": "https://meli.la/1LK9VQ3",
+  "image": "assets/img/ml/fita-de-led-com-sensor-de-presenca.jpg",
+  "specs": [
+   "3 m, adesiva",
+   "Sensor de presença (no claro ou no escuro)",
+   "60 LEDs por metro, 5 V",
+   "Proteção IP65"
+  ],
+  "titulo": "Fita Led Adesiva 3m Com Sensor de Presença"
+ },
+ "Fone intra-auricular com cancelamento de ruído": {
+  "name": "JBL Tune Flex 2 com cancelamento de ruído",
+  "link": "https://meli.la/26Gq13q",
+  "image": "assets/img/ml/fone-intra-auricular-com-cancelamento-de-ruido.jpg",
+  "specs": [
+   "Cancelamento de ruído adaptativo",
+   "Drivers de 12 mm, JBL Pure Bass",
+   "6 microfones para chamadas",
+   "Até 48 h de bateria com estojo"
+  ],
+  "titulo": "Fone JBL Tune Flex 2 com Cancelamento Adaptativo de Ruído"
+ },
+ "Fone de condução óssea para esporte": {
+  "name": "Shokz OpenRun Pro 2",
+  "link": "https://meli.la/1Gi8K78",
+  "image": "assets/img/ml/fone-de-conducao-ossea.jpg",
+  "specs": [
+   "Condução óssea, ouvidos livres",
+   "Bluetooth com microfone",
+   "Modelo OpenRun Pro 2 (S820)",
+   "Indicado para corrida e esportes"
+  ],
+  "titulo": "Shokz OpenRun Pro 2 Fone de Condução Óssea"
+ }
+}

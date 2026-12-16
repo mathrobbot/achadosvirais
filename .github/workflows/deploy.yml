@@ -2,9 +2,6 @@ name: Publicar site
 on:
   push:
     branches: [main]
-  workflow_run:            # depois que o robô escreve as notícias (a cada 3 horas)
-    workflows: ["Escrever notícias"]
-    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read

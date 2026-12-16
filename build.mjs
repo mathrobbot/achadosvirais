@@ -9,6 +9,17 @@ import { posts } from "./content/posts.mjs";
 import { loadTrends } from "./trends.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url));
+// Dados reais dos anúncios do Mercado Livre (link de afiliado, foto, ficha), por nome do produto
+const mlFile = join(dirname(fileURLToPath(import.meta.url)), "content/ml-produtos.json");
+const ml = existsSync(mlFile) ? JSON.parse(readFileSync(mlFile, "utf8")) : {};
+for (const post of posts) for (const p of post.products) {
+  const m = ml[p.name];
+  if (!m) continue;
+  if (m.link) p.link = m.link;
+  if (m.image) { p.image = m.image; p.pack = true; }
+  if (m.specs?.length) p.specs = m.specs;
+  if (m.name) p.name = m.name;
+}
 const hasImg = (src) => !!src && (/^https?:/.test(src) || existsSync(join(dirname(fileURLToPath(import.meta.url)), src)));
 for (const post of posts) {
   if (!hasImg(post.image)) delete post.image;
