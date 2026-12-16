@@ -711,3 +711,7 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 @media (max-width:760px){.alert-card{padding-left:24px}.alert-vivi{width:130px}}
 /* Textos do celular sempre brancos */
 .feed-hero .phone,.feed-hero .phone a,.feed-hero .phone p,.feed-hero .phone b,.feed-hero .phone small,.feed-hero .phone span{color:#fff}
+.site-header .logo-av{height:84px;margin:0 4px 0 -10px}
+.site-footer .logo-av{height:72px}
+@media (max-width:860px){.site-header .logo-av{height:70px;margin-left:-8px}}
+@media (max-width:420px){.site-header .logo-word{font-size:20px}.site-header .logo-av{height:64px}}

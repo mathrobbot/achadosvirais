@@ -237,7 +237,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="83" height="82"><em class="logo-word">achados<span>virais</span></em></a>
+    <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="100" height="82"><em class="logo-word">achados<span>virais</span></em></a>
     <nav class="nav">${nav}</nav>
     <div class="head-actions">
       <button class="icon-btn" type="button" aria-label="Buscar" data-search-open><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg></button>
@@ -255,7 +255,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="83" height="82"><em class="logo-word">achados<span>virais</span></em></a>
+      <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="100" height="82"><em class="logo-word">achados<span>virais</span></em></a>
       <p>Toda semana a Vivi garimpa os produtos que viralizam nas redes sociais e mostra onde comprar, pelo nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</p>
       <a class="footer-cta" href="${href(from, "alertas")}">Receber os achados da semana</a>
     </div>
