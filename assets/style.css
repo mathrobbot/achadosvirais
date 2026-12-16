@@ -782,3 +782,8 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 /* Nome da marca: branco e vermelho (Math, 16/12 20h02), com contorno azul suave para ler no amarelo */
 .site-header .logo-word,.site-footer .logo-word{color:#fff;text-shadow:0 1px 0 var(--ml-blue),0 -1px 0 var(--ml-blue),1px 0 0 var(--ml-blue),-1px 0 0 var(--ml-blue),0 3px 6px rgba(45,50,119,.35)}
 .site-header .logo-word span,.site-footer .logo-word span{color:var(--accent);text-shadow:0 1px 0 #fff,0 -1px 0 #fff,1px 0 0 #fff,-1px 0 0 #fff,0 3px 6px rgba(45,50,119,.3)}
+/* Foto redonda da Vivi e bolinhas de achados harmonizadas em azul */
+.vivi-note{align-items:center;gap:12px}
+.vivi-note img{width:46px;height:46px;object-fit:cover;object-position:50% 50%;border:2px solid var(--ml-blue);box-shadow:0 2px 8px rgba(45,50,119,.25)}
+.hero-thumbs img{border:2.5px solid var(--ml-blue);box-shadow:0 2px 8px rgba(45,50,119,.2);background:#fff}
+.hero-thumbs span{color:var(--ml-blue);font-weight:600}
