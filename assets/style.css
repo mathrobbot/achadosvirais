@@ -612,3 +612,37 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 @media (max-width:520px){.cat-banners{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:861px){.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(1),.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(1)~*,.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(2),.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(2)~*{display:none}}
 @media (min-width:521px) and (max-width:860px){.cat-banners>:nth-child(2n+1):nth-child(n+3):nth-last-child(1),.cat-banners>:nth-child(2n+1):nth-child(n+3):nth-last-child(1)~*{display:none}}
+
+/* Cabeçalho no padrão "personagem de marca": barra colorida com a Vivi em destaque */
+.site-header{background:linear-gradient(90deg,#e63329 0%,#d72a20 60%,#c4231a 100%);border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 6px 18px -12px rgba(0,0,0,.45)}
+.header-inner{height:84px}
+.site-header .logo{color:#fff;gap:6px}
+.site-header .logo-word{color:#fff;font-size:27px;letter-spacing:-.035em}
+.site-header .logo-word span{color:var(--buy)}
+.site-header .logo-av{height:82px;width:auto;margin:0 0 0 -14px;align-self:flex-end;filter:drop-shadow(0 6px 10px rgba(0,0,0,.28))}
+.site-header .logo:hover .logo-av{transform:rotate(-2deg) translateY(-2px)}
+.site-header .icon-btn,.site-header .menu-btn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.site-header .icon-btn:hover,.site-header .menu-btn:hover{background:rgba(255,255,255,.24);border-color:#fff}
+.site-header .alert-pill{background:var(--buy);color:var(--buy-ink)}
+.site-header .alert-pill:hover,.site-header .alert-pill.on{background:#fff}
+.site-header .alert-pill svg{fill:var(--buy-ink)}
+@media (min-width:861px){
+  .site-header .nav a{color:#fff}
+  .site-header .nav a:hover{background:rgba(255,255,255,.16);color:#fff}
+  .site-header .nav a[aria-current]{background:#fff;color:var(--accent)}
+}
+@media (max-width:860px){
+  .header-inner{height:72px}
+  .site-header .logo-av{height:70px;margin-left:-10px}
+  .site-header .logo-word{font-size:23px}
+  .site-header .nav{top:100%}
+}
+.search-box{border-top:0}
+@media (min-width:961px){
+  .site-header .nav-drop-btn{color:#fff}
+  .site-header .nav-drop-btn:hover,.site-header .nav-drop:focus-within .nav-drop-btn{background:rgba(255,255,255,.16)}
+  .site-header .nav-drop-btn.on{background:#fff;color:var(--accent)}
+  .site-header .nav-menu a{color:var(--ink)!important}
+  .site-header .nav-menu a:hover{background:#f3f3f3!important}
+  .site-header .nav-menu a[aria-current]{background:var(--ink)!important;color:#fff!important}
+}

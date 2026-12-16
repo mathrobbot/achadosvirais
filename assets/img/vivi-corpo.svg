@@ -1,49 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160" role="img" aria-label="Vivi, assistente de IA dos Achados Virais">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 200" role="img" aria-label="Vivi, assistente de IA dos Achados Virais">
   <defs>
-    <linearGradient id="sk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2c4a0"/><stop offset=".6" stop-color="#e0a57c"/><stop offset="1" stop-color="#c9875e"/></linearGradient>
-    <linearGradient id="skS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c68159"/><stop offset="1" stop-color="#dca079"/></linearGradient>
-    <linearGradient id="hr" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#5a3624"/><stop offset=".5" stop-color="#3a2116"/><stop offset="1" stop-color="#1e110b"/></linearGradient>
-    <linearGradient id="hrH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a3c" stop-opacity="0"/><stop offset=".5" stop-color="#9c6a48" stop-opacity=".9"/><stop offset="1" stop-color="#8a5a3c" stop-opacity="0"/></linearGradient>
-    <linearGradient id="bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#0d0d0d"/></linearGradient>
-    <linearGradient id="tp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f04a35"/><stop offset="1" stop-color="#c0221a"/></linearGradient>
-    <radialGradient id="ir" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#7a4a26"/><stop offset="1" stop-color="#2a160a"/></radialGradient>
+    <radialGradient id="vSkin" cx=".42" cy=".38" r=".75"><stop offset="0" stop-color="#f7d2b4"/><stop offset=".55" stop-color="#e9b18b"/><stop offset="1" stop-color="#c98a62"/></radialGradient>
+    <linearGradient id="vSkinD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b87650"/><stop offset="1" stop-color="#dfa47c"/></linearGradient>
+    <linearGradient id="vHand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6cfae"/><stop offset="1" stop-color="#d79b73"/></linearGradient>
+    <linearGradient id="vHair" x1=".2" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#4a2a1b"/><stop offset=".55" stop-color="#2b1810"/><stop offset="1" stop-color="#160c07"/></linearGradient>
+    <linearGradient id="vHairHi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a36a45" stop-opacity="0"/><stop offset=".5" stop-color="#b37a52" stop-opacity=".85"/><stop offset="1" stop-color="#a36a45" stop-opacity="0"/></linearGradient>
+    <linearGradient id="vJacket" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3b44"/><stop offset=".5" stop-color="#22222a"/><stop offset="1" stop-color="#0e0e12"/></linearGradient>
+    <linearGradient id="vJacketD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e63329"/><stop offset="1" stop-color="#b3221a"/></linearGradient>
+    <linearGradient id="vTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff27a"/><stop offset="1" stop-color="#f5c400"/></linearGradient>
+    <radialGradient id="vIris" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#8a5630"/><stop offset="1" stop-color="#2a150a"/></radialGradient>
+    <radialGradient id="vCheek" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f0786a" stop-opacity=".45"/><stop offset="1" stop-color="#f0786a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vShine" cx=".35" cy=".3" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
   </defs>
-  <!-- cabelo atrás -->
-  <path d="M38 64c-4-26 10-46 32-46s37 18 33 46c3 14 6 26 2 40-4 10-12 14-20 14H55c-9 0-17-5-20-14-4-14 0-26 3-40z" fill="url(#hr)"/>
-  <!-- tronco -->
-  <path d="M24 160c1-24 15-40 46-41 31 1 45 17 46 41z" fill="url(#bl)"/>
-  <path d="M58 119.5c3 13 7 25 12 40.5 5-15.5 9-27.5 12-40.5-4-1-8-1.5-12-1.5s-8 .5-12 1.5z" fill="url(#tp)"/>
-  <path d="M58 119.5l-9 9 12 5zM82 119.5l9 9-12 5z" fill="#202020"/>
-  <circle cx="98" cy="139" r="5" fill="#ffe600"/><path d="M96 139.2l1.4 1.4 2.6-2.8" fill="none" stroke="#141414" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- braço acenando (uma peça só: manga, antebraço e mão) -->
-  <path d="M27 160c-6-15-6-30-1-42 2-4 6-6 10-5l7 2c-5 12-6 26-2 45z" fill="url(#bl)"/>
-  <path d="M30 116c-3-9-3-19 0-27l10 1c-2 8-2 17 0 26z" fill="url(#skS)"/>
-  <path d="M27.5 92c-1.5-4-2-9-1.2-13.5l-1.2-12.6c-.2-1.8 2.6-2.3 3-.4l2 11-.4-15.4c0-1.9 3-2 3.1 0l1 15.2 1.4-15.6c.2-1.9 3.1-1.7 3 .2l-.6 15.8 2.6-12.4c.4-1.8 3.2-1.2 2.9.6l-1.6 14.2 3.6-5.2c1.1-1.6 3.7-.1 2.7 1.6l-5 9.4c-1.2 6-4.6 9.4-9.3 9.6-2.3.1-4.6-1-6-2.5z" fill="url(#sk)"/>
-  <!-- pescoço -->
-  <path d="M62 97h16v16c0 4.5-3.6 7-8 7s-8-2.5-8-7z" fill="url(#skS)"/>
+
+  <!-- cabelo de trás, ondulado e volumoso -->
+  <path d="M52 70c-6-34 14-56 40-56s45 20 40 54c6 18 12 34 8 52-3 14-13 22-26 24l-12-4-24 2-12-2c-14-2-24-10-26-24-2-16 6-30 12-46z" fill="url(#vHair)"/>
+
+  <!-- tronco: blazer vermelho e blusa amarela -->
+  <path d="M30 200c0-30 18-50 46-55h32c28 5 46 25 46 55z" fill="url(#vJacket)"/>
+  <path d="M76 145l16 55 16-55c-5-2-10-3-16-3s-11 1-16 3z" fill="url(#vTop)"/>
+  <path d="M76 145l-10 8 12 28 14 19zM108 145l10 8-12 28-14 19z" fill="url(#vJacketD)"/>
+  <path d="M30 200c0-30 18-50 46-55" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="3"/>
+  <!-- broche de IA -->
+  <circle cx="127" cy="172" r="7" fill="#ffe600" stroke="#fff" stroke-width="1.5"/>
+  <path d="M127 166.5l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="#e63329"/>
+
+  <!-- braço acenando (manga, antebraço e mão) -->
+  <path d="M33 200c-9-18-11-38-6-56 2-7 8-10 14-8l9 3c-7 18-8 38-3 61z" fill="url(#vJacket)"/>
+  <path d="M30 140c-5-12-6-27-2-40l13 1c-3 12-3 26 1 38z" fill="url(#vSkinD)"/>
+  <path d="M27 138h15l1 6H26z" fill="#fff" opacity=".9"/>
+  <path d="M26.5 102c-2.5-5-3.2-11-2.2-17l-2.6-16c-.4-2.5 3.3-3.2 3.9-.7l3 13.4-.9-19.8c-.1-2.6 3.8-2.8 4-.2l1.6 19.4 1.6-20c.2-2.6 4.1-2.3 4 .3l-.8 20.3 3.3-15.6c.5-2.4 4.2-1.7 3.9.8l-2 18 4.6-6.6c1.5-2.1 4.8-.1 3.6 2.2l-6.4 12c-1.4 7.6-5.8 12-11.8 12.3-3 .1-5.9-1.3-7.8-3.3z" fill="url(#vHand)"/>
+  <path d="M30 82.5l.8 6M36.5 80l.2 7M43 81l-.8 6.5" fill="none" stroke="#c98a62" stroke-width=".9" stroke-linecap="round" opacity=".7"/>
+
+  <!-- pescoço com sombra -->
+  <path d="M82 118h20v18c0 5-4.5 8.5-10 8.5s-10-3.5-10-8.5z" fill="url(#vSkinD)"/>
+  <path d="M82 124c6 4 14 4 20 0v-4H82z" fill="#a8663f" opacity=".35"/>
+
   <!-- rosto -->
-  <path d="M70 37c15.5 0 25 12 25 29 0 19-11 33-25 33S45 85 45 66c0-17 9.5-29 25-29z" fill="url(#sk)"/>
-  <!-- orelhas e brincos -->
-  <path d="M45.5 64c-3.5-.5-5 3-4 7 .8 3 3 4.6 5 4.2zM94.5 64c3.5-.5 5 3 4 7-.8 3-3 4.6-5 4.2z" fill="#d89a70"/>
-  <circle cx="43" cy="78" r="2.2" fill="#ffe600"/><circle cx="97" cy="78" r="2.2" fill="#ffe600"/>
-  <!-- franja lateral -->
-  <path d="M44 66c-1-20 9-32 27-32 15 0 26 9 27 26-9-1-17-6-22-13-6 8-16 13-27 14-2 1-4 3-5 5z" fill="url(#hr)"/>
-  <path d="M52 45c6-6 14-9 22-8" fill="none" stroke="url(#hrH)" stroke-width="3" stroke-linecap="round"/>
-  <path d="M44 66c-2 10-1 22 3 32M96 60c3 12 2 26-2 38" fill="none" stroke="#2a170f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M92 40c19 0 30 15 30 35 0 23-13 41-30 41S62 98 62 75c0-20 11-35 30-35z" fill="url(#vSkin)"/>
+  <ellipse cx="84" cy="62" rx="14" ry="10" fill="url(#vShine)"/>
+  <!-- orelhas e brincos dourados -->
+  <path d="M62.5 74c-4.5-.7-6.3 3.6-5 8.4 1 3.6 3.6 5.5 6 5zM121.5 74c4.5-.7 6.3 3.6 5 8.4-1 3.6-3.6 5.5-6 5z" fill="#dc9d73"/>
+  <circle cx="60" cy="92" r="3.4" fill="none" stroke="#ffd400" stroke-width="2"/><circle cx="124" cy="92" r="3.4" fill="none" stroke="#ffd400" stroke-width="2"/>
+
+  <!-- franja e mechas da frente -->
+  <path d="M60 78c-3-25 9-42 33-42 20 0 33 12 33 36-10-2-21-8-27-18-7 11-20 18-33 19-3 1-5 3-6 5z" fill="url(#vHair)"/>
+  <path d="M70 52c8-9 19-12 30-10" fill="none" stroke="url(#vHairHi)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 76c-4 14-3 30 3 44M125 70c4 16 2 34-4 48" fill="none" stroke="#24140c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M61 86c-1 10 0 20 4 28" fill="none" stroke="#6b4129" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+
   <!-- sobrancelhas -->
-  <path d="M54 58.5q5.5-3.2 11-.8M75 57.7q5.5-2.4 11 .8" fill="none" stroke="#3a2116" stroke-width="2" stroke-linecap="round"/>
+  <path d="M73 67q6.5-4 13-1M98 66q6.5-3 13 1" fill="none" stroke="#3a2116" stroke-width="2.4" stroke-linecap="round"/>
   <!-- olhos -->
-  <path d="M54 66.5q5.5-5 11 0q-5.5 3.6-11 0z" fill="#fff"/><path d="M75 66.5q5.5-5 11 0q-5.5 3.6-11 0z" fill="#fff"/>
-  <circle cx="59.6" cy="66.2" r="2.9" fill="url(#ir)"/><circle cx="80.4" cy="66.2" r="2.9" fill="url(#ir)"/>
-  <circle cx="60.5" cy="65.2" r=".9" fill="#fff"/><circle cx="81.3" cy="65.2" r=".9" fill="#fff"/>
-  <path d="M53.5 66q6-6 12 0M74.5 66q6-6 12 0" fill="none" stroke="#1d0f07" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M73 76q6.5-6 13 0q-6.5 4.4-13 0z" fill="#fff"/><path d="M98 76q6.5-6 13 0q-6.5 4.4-13 0z" fill="#fff"/>
+  <circle cx="79.7" cy="75.6" r="3.5" fill="url(#vIris)"/><circle cx="104.3" cy="75.6" r="3.5" fill="url(#vIris)"/>
+  <circle cx="79.7" cy="75.6" r="1.5" fill="#120802"/><circle cx="104.3" cy="75.6" r="1.5" fill="#120802"/>
+  <circle cx="80.9" cy="74.3" r="1.1" fill="#fff"/><circle cx="105.5" cy="74.3" r="1.1" fill="#fff"/>
+  <path d="M72.3 75.6q7.2-7 14.4 0M97.3 75.6q7.2-7 14.4 0" fill="none" stroke="#1a0c05" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M72.3 75.6l-2 -1.6M111.7 75.6l2-1.6" stroke="#1a0c05" stroke-width="1.4" stroke-linecap="round"/>
   <!-- nariz -->
-  <path d="M70.5 69c-.6 4-2.2 6.6-.8 7.8 1.2.9 2.8.6 3.6-.1" fill="none" stroke="#b97650" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M92.5 80c-.6 5-2.6 8-1 9.4 1.4 1 3.4.7 4.3-.1" fill="none" stroke="#b5714b" stroke-width="1.5" stroke-linecap="round"/>
   <!-- bochechas -->
-  <ellipse cx="55" cy="76" rx="4.5" ry="2.6" fill="#ef7b6a" opacity=".28"/><ellipse cx="85" cy="76" rx="4.5" ry="2.6" fill="#ef7b6a" opacity=".28"/>
-  <!-- boca -->
-  <path d="M62 82.5q8 7.5 16 0q-8 2.4-16 0z" fill="#fff" stroke="#b5372c" stroke-width="1.6" stroke-linejoin="round"/>
-  <path d="M64 83.4q6 1.4 12 0" fill="none" stroke="#e6e6e6" stroke-width=".8"/>
-  <!-- brilho de IA -->
-  <path d="M120 24l2.4 6 6 2.4-6 2.4-2.4 6-2.4-6-6-2.4 6-2.4z" fill="#ffe600"/>
+  <ellipse cx="74" cy="89" rx="7" ry="4.5" fill="url(#vCheek)"/><ellipse cx="110" cy="89" rx="7" ry="4.5" fill="url(#vCheek)"/>
+  <!-- sorriso -->
+  <path d="M81 96q11 10 22 0q-11 3-22 0z" fill="#fff" stroke="#c23a33" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M83 97.2q9 1.6 18 0" fill="none" stroke="#e8e2df" stroke-width=".9"/>
+  <path d="M84 102.5q8 3.2 16 0" fill="none" stroke="#d9876f" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+
+  <!-- brilhos de IA -->
+  <path d="M146 30l3 7.5 7.5 3-7.5 3-3 7.5-3-7.5-7.5-3 7.5-3z" fill="#ffe600"/>
+  <path d="M156 58l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z" fill="#ffe600" opacity=".85"/>
 </svg>
