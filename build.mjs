@@ -60,13 +60,17 @@ const noticiasFile = join(root, "content/noticias.json");
 const nossas = existsSync(noticiasFile) ? JSON.parse(readFileSync(noticiasFile, "utf8")) : {};
 for (const [slug, o] of Object.entries(nossas)) if (!newsPages.has(slug)) newsPages.set(slug, { title: o.title, url: o.url, source: o.source, date: o.date, slug });
 const ntitle = (n) => nossas[n.slug]?.title || n.title;
+// Só aparecem no site as notícias completas escritas por nós (nada de texto cortado do RSS).
+trends.news = Object.entries(nossas).map(([slug, o]) => ({ ...(newsPages.get(slug) || {}), title: o.title, url: o.url, source: o.source, date: o.date || newsPages.get(slug)?.date, slug, deal: /oferta|promo|desconto|cupom|pre[cç]o|black friday/i.test(o.title) }))
+  .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+newsPages.clear(); for (const n of trends.news) newsPages.set(n.slug, n);
 const newsHref = (from, n) => href(from, "noticias/" + n.slug);
 function newsItem(n, from = "") {
   return `<li><a href="${newsHref(from, n)}"><span class="n-src">${esc(n.source)} · ${ago(n.date)}</span>${esc(ntitle(n))}</a></li>`;
 }
 function searchChip(s, i, from = "") {
   const top = s.news[0];
-  return `<li class="s-chip"><em>${i + 1}</em><div><b>${esc(s.term)}</b>${s.traffic ? `<small>${esc(s.traffic)} buscas</small>` : ""}${top ? `<a href="${newsHref(from, top)}">${esc(top.title)}</a>` : ""}</div></li>`;
+  return `<li class="s-chip"><em>${i + 1}</em><div><b>${esc(s.term)}</b>${s.traffic ? `<small>${esc(s.traffic)} buscas</small>` : ""}${top && nossas[top.slug] ? `<a href="${newsHref(from, top)}">${esc(ntitle(top))}</a>` : ""}</div></li>`;
 }
 
 const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
@@ -560,7 +564,7 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
     const more = list.filter((x) => x !== n && x.date).slice(0, 6);
     const text = ours
       ? `<p class="post-intro">${esc(ours.intro)}</p>${(ours.body || []).map((x) => (typeof x === "string" ? `<p>${esc(x)}</p>` : `<h2>${esc(x.h)}</h2>`)).join("")}`
-      : `${n.desc ? `<p class="post-intro">${esc(n.desc)}</p>` : ""}${n.term ? `<p>Esse assunto está entre os mais buscados do Google no Brasil agora: <b>${esc(n.term)}</b>.</p>` : ""}`;
+      : "";
     const body = `
 <article class="post">
   <header class="post-head wrap-narrow">

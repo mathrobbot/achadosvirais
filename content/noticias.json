@@ -1,51 +1,150 @@
 {
- "relogio-com-hora-atomica-e-carga-solar-chega-as-lojas-veja-preco": {
-  "title": "Citizen lança relógios de titânio que se acertam sozinhos e carregam com luz",
-  "intro": "Sabe aquele relógio que você nunca mais precisa ajustar nem trocar a bateria? A Citizen colocou à venda nos Estados Unidos duas versões novas da linha Attesa que prometem exatamente isso.",
+ "camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-intelige": {
+  "title": "Lei da inteligência artificial ganha pressa na Câmara: o que pode mudar para quem usa IA",
+  "intro": "Os deputados aprovaram nesta quarta-feira (16) o regime de urgência para o projeto que define regras para a inteligência artificial no Brasil. Com isso, o texto pode ir direto ao plenário, sem passar pelas comissões.",
   "body": [
+   "A proposta nasceu em 2023, pelas mãos de Rodrigo Pacheco (PSD-MG), que na época presidia o Senado e fez da regulação da IA uma das bandeiras do seu mandato. Os senadores aprovaram a versão deles em 2024. Agora o relator na Câmara, Aguinaldo Ribeiro (PP-PB), já avisou que pretende mexer no conteúdo, mas ainda não apresentou o parecer com as alterações.",
    {
-    "h": "O que eles têm de especial"
+    "h": "Selo para avisar que é robô"
    },
-   "As duas versões são a Hazy Black (AT8404-52E) e a Hazy White (AT8400-53L). Os dois usam corpo de titânio, que é leve e resistente, e funcionam com energia solar: a luz do dia e até a de casa mantêm o relógio rodando, sem pilha para trocar de tempos em tempos.",
-   "O outro truque é o acerto automático pelos relógios atômicos. Ele recebe o sinal de horário oficial e corrige a hora sozinho, então nada de atrasar alguns minutos por mês.",
+   "Pela versão que saiu do Senado, qualquer sistema de IA precisaria trazer uma identificação visual, para que a pessoa saiba quando está conversando com uma máquina e não com um ser humano. Existe a possibilidade de criar um símbolo padrão para todo o país. Já as ferramentas generativas, aquelas que produzem imagens, vídeos e vozes a partir de pessoas reais, teriam de dar acesso ao material de origem usado na criação.",
    {
-    "h": "Dá para comprar no Brasil?"
+    "h": "Direitos de quem cria conteúdo"
    },
-   "Por enquanto, a venda começou só por lá, e são edições limitadas. A apresentação aconteceu em novembro e eles já chegaram às lojas americanas.",
+   "Um dos capítulos mais discutidos trata de direito autoral. As empresas teriam de revelar, ainda na fase de treinamento, quais obras protegidas alimentaram o modelo, e pagar aos autores. Quem preferir pode simplesmente vetar o uso do próprio trabalho. A negociação dos valores poderia ser individual ou por meio de associações de titulares, e o órgão regulador criaria um espaço de testes para empresas e criadores acertarem esses pagamentos.",
+   "Na conta da remuneração entrariam o tamanho econômico da empresa de tecnologia, quanto e com que frequência a obra foi usada e se o material gerado pela IA passa a competir com o original. Pesquisa científica, jornalismo, museus, bibliotecas, arquivos e escolas ficariam liberados para usar conteúdo protegido, desde que sem objetivo comercial e sem atrapalhar a venda da obra.",
    {
-    "h": "O que isso muda para você"
+    "h": "Alto risco e um novo sistema de fiscalização"
    },
-   "Se a ideia é um relógio para a vida toda, sem manutenção, carga solar com acerto automático é o combo dos sonhos. Vale ficar de olho em modelos parecidos que já são vendidos aqui com preço mais acessível."
+   "O texto também separa as aplicações consideradas de alto risco, que ficariam sob regras mais duras. Entram nessa lista, por exemplo, sistemas que ajudam a decidir quem entra numa faculdade ou é contratado para uma vaga, e os que operam serviços críticos, como o controle do trânsito. Quem define essa classificação é o SIA (sigla do sistema nacional que vai regular e governar a IA), criado pelo próprio projeto, que também acompanharia os efeitos da tecnologia no dia a dia das pessoas.",
+   {
+    "h": "E agora?"
+   },
+   "A urgência só acelera a tramitação. O conteúdo final depende do parecer do relator e da votação em plenário, e, se a Câmara alterar o texto, ele volta para o Senado. Para quem usa assistentes de IA no celular ou no computador, a mudança mais visível, caso a lei passe como está, deve ser justamente o aviso de que há uma máquina do outro lado."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
+  "date": "2026-12-16T17:20:00.000Z",
+  "written": "2026-12-16T18:02:22.252Z"
+ },
+ "google-pagara-acordo-de-us-1-bilhao-e-escolas-dos-eua-poderao-fazer-bu": {
+  "title": "Google paga US$ 1 bilhão em acordo nos EUA e libera busca sem IA para escolas",
+  "intro": "O Google aceitou pagar US$ 1 bilhão para encerrar acusações da FTC, a agência de defesa do consumidor dos Estados Unidos, ligadas ao uso do Gemini por crianças. De quebra, pais e escolas vão poder usar a busca sem os recursos de inteligência artificial.",
+  "body": [
+   "Segundo a FTC, o acordo deveria ser apresentado à Justiça americana nesta quarta-feira (16). Ele encerra a acusação de que a empresa liberou o chatbot Gemini para menores de 13 anos sem pedir autorização dos responsáveis, desrespeitando a lei que limita a coleta de dados de crianças na internet, conhecida pela sigla COPPA.",
+   {
+    "h": "O maior acordo da história dessa lei"
+   },
+   "O valor supera com folga o recorde anterior sob a COPPA: em agosto, o TikTok tinha fechado um acerto de US$ 400 milhões com o Departamento de Justiça dos EUA. O próprio Google já havia desembolsado US$ 170 milhões em outro caso, no qual era acusado de recolher dados de crianças no YouTube de forma ilegal.",
+   {
+    "h": "Busca sem resumo de IA"
+   },
+   "Na prática, a mudança mais concreta é na busca. O Google terá de permitir que famílias e instituições de ensino troquem para o modo Web, uma versão do buscador que não exibe os resumos gerados por IA nem o modo de IA. Os pais também terão a opção de desligar o Gemini nas contas dos filhos, de acordo com a FTC.",
+   "A questão vinha incomodando há meses. No mês passado, a empresa tinha anunciado que as ferramentas do Gemini viriam desligadas por padrão nas contas de estudantes, cabendo aos administradores das escolas ligar ou não. Só que quem quisesse manter o buscador disponível para os alunos era obrigado a aceitar junto a IA embutida nele. Isso gerou críticas de parlamentares e até um processo aberto por pais.",
+   {
+    "h": "O que o Google diz"
+   },
+   "Procurada, a companhia não comentou de imediato. Em posicionamentos anteriores, afirmou que trabalha junto com educadores para dar a eles controle sobre o uso de IA pelos estudantes e que prepara ferramentas pensadas para o aprendizado.",
+   {
+    "h": "Desconfiança com IA na escola"
+   },
+   "O tema mexe com a opinião pública americana. Uma pesquisa do Pew Research mostrou que mais da metade da população dos EUA acha que a inteligência artificial vai prejudicar o ensino básico nos próximos anos, e entre os jovens de 18 a 29 anos essa fatia chega a 64%. Ao mesmo tempo, a FTC abriu uma investigação ampla envolvendo OpenAI e Anthropic, motivada por testes com IA autônoma das duas empresas terminaram em incidentes de segurança digital.",
+   "Por enquanto, as novas opções valem para os Estados Unidos. Não há informação sobre mudanças parecidas para escolas e famílias no Brasil."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
+  "date": "2026-12-16T17:06:13.000Z",
+  "written": "2026-12-16T18:02:22.254Z"
+ },
+ "inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-c": {
+  "title": "Vale a pena comprar um notebook com IA? Entenda o que é NPU antes de pagar mais",
+  "intro": "O selo AI PC virou argumento de venda em lojas e anúncios. Mas ter inteligência artificial no computador não quer dizer que ele vai ser mais rápido em tudo. Veja o que muda de verdade e quando o investimento faz sentido.",
+  "body": [
+   "O brasileiro já adotou a IA no dia a dia. Um levantamento da EY, a AI Sentiment Survey 2026, entrevistou pouco mais de 18 mil pessoas, espalhadas por 23 países, e mostrou que 94% dos entrevistados no Brasil usaram alguma ferramenta de inteligência artificial nos seis meses anteriores. A média mundial ficou em 84%.",
+   "Isso não significa, porém, que todo mundo precise de uma máquina que rode IA localmente. Num estudo da Omdia (PC Horizons Consumer Survey 2026), 69% de quem usa o computador para trabalhar disse que pagaria mais por um modelo capaz de processar IA no próprio aparelho. Só que apenas 9% citaram esse recurso como o principal motivo da última compra. Desempenho, confiabilidade e adequação ao uso continuam pesando mais.",
+   {
+    "h": "O que é a tal NPU"
+   },
+   "O que diferencia um AI PC é a NPU, sigla em inglês para unidade de processamento neural. Ela se soma à CPU, que cuida do trabalho geral, e à GPU, focada em gráficos e cálculos em paralelo. A NPU foi feita para executar certas tarefas de IA gastando menos energia, segundo a documentação da Intel sobre o tema.",
+   "Um exemplo prático é o Windows Studio Effects, da Microsoft: enquadramento automático na câmera, destaque da voz em chamadas e desfoque de fundo rodam na NPU. A ideia não é fazer algo inédito, e sim tirar esse peso do processador e da placa de vídeo, que ficam livres para outras tarefas. Isso também pode ajudar a bateria a durar mais.",
+   {
+    "h": "Nem todo programa aproveita"
+   },
+   "Alguns aplicativos já usam a NPU, outros seguem dependendo da CPU, da GPU ou da nuvem. Muitos assistentes populares rodam em servidores na internet e funcionam bem em qualquer computador comum. Por outro lado, quando o processamento acontece no aparelho, os dados daquela tarefa não precisam sair dele, o que é um ponto a favor da privacidade.",
+   {
+    "h": "Copilot+ PC e os 40 TOPS"
+   },
+   "Existe ainda a categoria Copilot+ PC, criada pela Microsoft, que pede uma NPU de pelo menos 40 TOPS (40 trilhões de operações por segundo) para liberar alguns recursos exclusivos do Windows. Essa exigência vale para esse selo, não para todo computador chamado de AI PC.",
+   {
+    "h": "Preço em alta"
+   },
+   "Em fevereiro de 2026, a Gartner previu que os PCs poderiam ficar até 17% mais caros do que em 2025, puxados por memória e armazenamento, o que pode deixar a chegada dos AI PCs mais lenta nos próximos dois anos.",
+   {
+    "h": "Como decidir"
+   },
+   "Antes de pagar pelo selo, confira quantos TOPS a NPU entrega, quanta RAM e espaço em disco o modelo tem, qual é o processador e se os programas que você usa tiram proveito disso. Para quem faz muitas videochamadas, cria conteúdo ou edita fotos e vídeos, a diferença pode aparecer. Para quem usa o computador para estudar, navegar e ver séries, outros itens da ficha técnica costumam importar mais."
   ],
   "source": "Canaltech",
-  "url": "https://canaltech.com.br/produtos/relogio-com-hora-atomica-e-carga-solar-chega-as-lojas-veja-preco/",
-  "date": "2026-12-16T17:35:06.000Z",
-  "written": "2026-12-16T17:56:24.011Z"
+  "url": "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
+  "date": "2026-12-16T17:00:00.000Z",
+  "written": "2026-12-16T18:02:22.256Z"
  },
- "hora-de-turbinar-seu-setup-monitores-gamer-em-promocao-na-amazon": {
-  "title": "Monitor gamer em promoção: o que olhar antes de trocar o seu",
-  "intro": "Quem joga sabe: de nada adianta uma placa de vídeo boa se a tela não acompanha. Apareceram ofertas de monitores gamer nesta semana, e a gente explica o que realmente importa na hora de escolher.",
+ "playstation-anuncia-ofertas-de-natal-com-jogos-a-partir-de-r-59-90-e-d": {
+  "title": "Ofertas de Natal do PlayStation: PS VR2 com R$ 700 de desconto e jogos desde R$ 59,90",
+  "intro": "A Sony lançou no Brasil uma campanha de Natal com preços menores em jogos, controles e acessórios do PS5 e do PS4. As ofertas valem até 24 de dezembro nas grandes redes de varejo autorizadas.",
   "body": [
+   "Os cortes chegam a 74% em alguns jogos. O destaque da lista é o PlayStation VR2, que teve a maior redução: o óculos de realidade virtual do PS5 custava R$ 3.499,90 e agora tem preço sugerido de R$ 2.799,90. Ele tem telas OLED 4K com HDR e rastreamento dos olhos.",
    {
-    "h": "Taxa de atualização"
+    "h": "Jogos por R$ 169,90"
    },
-   "É quantas vezes por segundo a imagem muda na tela. Monitores comuns ficam em 60 Hz, enquanto os gamer passam de 144 Hz. Na prática, o movimento fica muito mais suave, e você percebe isso logo na primeira partida.",
+   "Vários sucessos do PS5 entram na faixa de R$ 169,90, como Gran Turismo 7, God of War Ragnarök e Marvel's Spider-Man 2. Esses títulos costumam ser vendidos por R$ 399,90, o que dá uma economia de R$ 230 em cada um. A opção mais barata da campanha é LEGO Horizon Adventures, com preço sugerido de R$ 59,90.",
+   "Quem ainda joga no PS4 também foi lembrado: há títulos da linha PlayStation Hits e outros jogos do console antigo com desconto.",
    {
-    "h": "Painel IPS"
+    "h": "Controles e acessórios"
    },
-   "Esse tipo de tela entrega cores mais fiéis e ângulo de visão melhor do que os painéis mais baratos. Bom para jogar e também para ver filme e editar foto.",
+   "O DualSense padrão custa desde R$ 399,90 e aparece em seis cores. A linha Chroma, com as versões Teal, Indigo e Pearl, também participa. A seleção inclui ainda o controle profissional, acessórios de acessibilidade e produtos de áudio.",
    {
-    "h": "Sincronização"
+    "h": "Atenção antes de comprar"
    },
-   "Tecnologias como FreeSync e G-Sync fazem o monitor conversar com a placa de vídeo. Elas acabam com aquele corte horizontal na imagem e com as travadinhas quando o jogo perde desempenho.",
+   "Os descontos nos jogos valem para a mídia física, ou seja, disco. Quem tem o PS5 Digital, que não possui leitor, precisa conferir se o console tem o drive acoplado antes de levar um jogo em disco para casa.",
+   "Os valores anunciados são preços sugeridos pela Sony. Cada loja pode cobrar diferente, de acordo com a forma de pagamento e outras promoções, e tudo depende do estoque disponível. Por isso, vale comparar antes de fechar a compra.",
    {
-    "h": "Vale a pena agora?"
+    "h": "Vale a pena?"
    },
-   "Se o seu monitor ainda é de 60 Hz, a troca é uma das melhorias que mais se sente no dia a dia. Confira se o seu computador ou console consegue entregar mais quadros por segundo antes de fechar a compra."
+   "Para quem estava esperando para entrar na realidade virtual, a queda de R$ 700 no PS VR2 é a oferta mais chamativa. Já para quem só quer completar a coleção, pegar dois ou três exclusivos por R$ 169,90 cada um sai bem mais em conta do que no lançamento. Os preços valem até a véspera de Natal."
   ],
   "source": "Olhar Digital",
-  "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-turbinar-seu-setup-monitores-gamer-em-promocao-na-amazon-4/",
-  "date": "2026-12-16T17:21:22.000Z",
-  "written": "2026-12-16T17:56:24.011Z"
+  "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/playstation-ofertas-natal-2026-jogos-ps5-ps4-acessorios/",
+  "date": "2026-12-16T17:00:00.000Z",
+  "written": "2026-12-16T18:02:22.257Z"
+ },
+ "biblioteca-nacional-licencia-acervo-para-criar-ia-brasileira": {
+  "title": "Acervo da Biblioteca Nacional vai treinar uma inteligência artificial feita no Brasil",
+  "intro": "A Fundação Biblioteca Nacional assinou um acordo para ceder seu acervo à criação de um modelo de inteligência artificial brasileiro. Quem vai desenvolver a tecnologia é a Abin, que terá ajuda do LNCC (Laboratório Nacional de Computação Científica).",
+  "body": [
+   "A IA não será aberta ao público. Ela foi pensada para uso interno do governo federal, em áreas como segurança cibernética, comunicações e tratamento de informações sensíveis. A Agência Brasileira de Inteligência fica responsável pelo software e pelo hardware do modelo de linguagem, e o LNCC entra com a parte de computação científica.",
+   {
+    "h": "Três ministérios envolvidos"
+   },
+   "O projeto junta órgãos de pastas diferentes. A Biblioteca Nacional responde ao Ministério da Cultura. A Abin hoje está ligada à Casa Civil, mas tem mudança prevista para 2027, quando vai para o Ministério da Segurança Pública. O LNCC fica sob o Ministério da Ciência e Tecnologia.",
+   {
+    "h": "Milhões de páginas de memória"
+   },
+   "O tamanho do material ajuda a entender a ambição. Só no acesso livre, a Biblioteca Nacional reúne acima de 3 milhões de documentos, além de mais de 8 mil títulos de jornais e revistas digitalizados. No total, segundo a fundação, são mais de 10 milhões de itens guardados, somando milhões de páginas.",
+   {
+    "h": "Por que treinar com conteúdo brasileiro"
+   },
+   "A aposta é que uma IA alimentada com textos produzidos aqui responda melhor sobre a realidade do país. Luiz Fernando Corrêa, que comanda a Abin, disse que a parceria pode deixar as respostas dos modelos mais precisas e mais representativas. A ministra da Cultura, Margareth Menezes, ligou a iniciativa à soberania digital, defendendo uma tecnologia mais próxima da língua e da cultura brasileiras. Ela também afirmou que o acordo amplia as formas de consulta e acesso ao patrimônio da memória nacional.",
+   "O presidente da fundação, Marco Lucchesi, lembrou o papel histórico da instituição na difusão do conhecimento.",
+   {
+    "h": "Uma tendência mundial"
+   },
+   "Vários países têm investido em modelos de linguagem próprios para não depender só de ferramentas estrangeiras, treinadas majoritariamente em inglês. A diferença deste caso é que o primeiro uso anunciado é dentro do próprio governo, e não um assistente para o cidadão comum.",
+   "Ainda não foram divulgados prazo para o modelo ficar pronto, custo do projeto ou detalhes técnicos, como o tamanho da IA. Também não há informação sobre se, no futuro, alguma versão poderá chegar ao público."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/biblioteca-nacional-licencia-acervo-para-criar-ia-brasileira/",
+  "date": "2026-12-16T16:20:07.000Z",
+  "written": "2026-12-16T18:02:22.258Z"
  }
 }
