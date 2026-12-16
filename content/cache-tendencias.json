@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:48:25.088Z",
+ "updated": "2026-12-16T15:53:21.025Z",
  "searches": [
   {
    "term": "estados unidos",
@@ -139,9 +139,9 @@
      "source": "Le Monde.fr"
     },
     {
-     "title": "Paris sâ€™apprête � durcir sa politique de stationnement",
-     "url": "https://www.riskassur-hebdo.com/actu01/actu_auto.php?adr=1612260857",
-     "source": "RiskAssur"
+     "title": "Parking à Paris, cette loi qui pourrait faire exploser les prix",
+     "url": "https://www.auto-moto.com/en-bref/parking-paris-loi-prix-88767",
+     "source": "Auto Moto"
     }
    ]
   },
@@ -163,6 +163,13 @@
   }
  ],
  "news": [
+  {
+   "title": "Oferta relâmpago: Galaxy A57 tem queda agressiva de 53% no Mercado Livre",
+   "url": "https://tecnoblog.net/achados/oferta-relampago-galaxy-a57-tem-queda-agressiva-de-53-no-mercado-livre/",
+   "source": "Tecnoblog",
+   "date": "2026-12-16T15:51:50.000Z",
+   "deal": true
+  },
   {
    "title": "O que é o alerta extremo da Defesa Civil que assustou moradores de SP nesta quarta (16)?",
    "url": "https://canaltech.com.br/apps/o-que-e-o-alerta-extremo-da-defesa-civil-que-assustou-moradores-de-sp/",
@@ -1043,13 +1050,6 @@
    "url": "https://tecnoblog.net/responde/como-saber-o-meu-cep/",
    "source": "Tecnoblog",
    "date": "2026-12-14T17:09:03.000Z",
-   "deal": false
-  },
-  {
-   "title": "Hackers invadem servidores da NASA após correção da Microsoft",
-   "url": "https://tecnoblog.net/noticias/hackers-invadem-servidores-da-nasa-apos-correcao-da-microsoft/",
-   "source": "Tecnoblog",
-   "date": "2026-12-14T16:41:05.000Z",
    "deal": false
   },
   {
