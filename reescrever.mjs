@@ -64,8 +64,13 @@ Resumo: ${n.desc}`;
     body: JSON.stringify({ model: MODEL, temperature: 0.7, response_format: { type: "json_object" }, messages: [{ role: "user", content: prompt }] }),
   });
   if (!r.ok) throw new Error(`HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
-  const j = await r.json();
-  const out = JSON.parse(j.choices[0].message.content);
+  const raw = await r.text();
+  let j;
+  try { j = JSON.parse(raw); } catch { throw new Error(`resposta não é JSON (${r.status}): ${raw.slice(0, 160)}`); }
+  const content = j.choices?.[0]?.message?.content || "";
+  const m = content.match(/\{[\s\S]*\}/);
+  if (!m) throw new Error("sem JSON no texto: " + content.slice(0, 120));
+  const out = JSON.parse(m[0]);
   if (!out.title || !out.intro || !Array.isArray(out.body)) throw new Error("resposta incompleta");
   // Conferência anticópia: nenhuma sequência de 7 palavras igual ao resumo da fonte.
   const fonte = grams(norm(n.desc));
