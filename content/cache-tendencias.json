@@ -1,168 +1,189 @@
 {
- "updated": "2026-12-16T15:31:36.357Z",
+ "updated": "2026-12-16T15:41:46.013Z",
  "searches": [
   {
-   "term": "al feiha x al-nassr",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Como comprar ingressos para Al Fateh FC x Al Nassr FC: preços, data do jogo, vendas de última hora e mais",
-     "url": "https://www.goal.com/br/ingressos-viagens/partida/como-comprar-ingressos-para-al-fateh-fc-x-al-nassr-fc-precos-data-do-jogo-vendas-de-ultima-hora-e-mais/A~bltf36da536fca08cb7",
-     "source": "Goal.com"
-    },
-    {
-     "title": "Cristiano Ronaldo joga hoje? Veja horário e onde assistir",
-     "url": "https://revistaoeste.com/esporte/cristiano-ronaldo-joga-hoje-16-12-2026/",
-     "source": "Revista Oeste"
-    }
-   ]
-  },
-  {
-   "term": "imposto",
+   "term": "alerta extremo",
    "traffic": "500+",
    "news": [
     {
-     "title": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
-     "url": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
+     "title": "Chuva registrada por moradores em Cuiabá",
+     "url": "https://g1.globo.com/mt/mato-grosso/video/chuva-registrada-por-moradores-em-cuiaba-15338873.ghtml",
      "source": "G1"
     },
     {
-     "title": "Alckmin sanciona lei que institui imposto para big techs",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
-     "source": "Agência Brasil"
+     "title": "Vídeos - Chuva forte alaga casas e deixa moradores de Várzea Grande em alerta",
+     "url": "https://www.gazetadigital.com.br/editorias/cidades/videos-chuva-forte-alaga-casas-e-deixa-moradores-de-varzea-grande-em-alerta/868176",
+     "source": "Gazeta Digital"
     }
    ]
   },
   {
-   "term": "rodovia",
+   "term": "alerta defesa civil",
    "traffic": "200+",
    "news": [
     {
-     "title": "Carreta tomba, espalha carga na rodovia e deixa três feridos em Santos, SP",
-     "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/carreta-tomba-espalha-carga-na-rodovia-e-deixa-tres-feridos-em-santos-sp.ghtml",
+     "title": "Primaverão: SP, MG e Rio, com sensação de mais 40º, estão sob alerta de temporais nesta quarta; veja previsão",
+     "url": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/primaverao-sp-mg-e-rio-com-sensacao-de-quase-50o-estao-sob-alerta-de-temporais-nesta-quarta-veja-previsao.ghtml",
+     "source": "O GLOBO"
+    },
+    {
+     "title": "Previsão do tempo de hoje (16): chuva forte põe SP em estado de atenção e tem alerta de transbordamento na Zona Leste",
+     "url": "https://vejasp.abril.com.br/cidades/previsao-do-tempo-de-hoje-16-chuva-forte-poe-sp-em-estado-de-atencao-e-tem-alerta-de-transbordamento-na-zona-leste/",
+     "source": "VEJA SÃO PAULO"
+    }
+   ]
+  },
+  {
+   "term": "alerta",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Inmet emite alerta de perigo para chuvas intensas em 24 cidades do Sul do Rio e Costa Verde",
+     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/16/inmet-emite-alerta-de-perigo-para-chuvas-intensas-em-24-cidades-do-sul-do-rio-e-costa-verde.ghtml",
      "source": "G1"
     },
     {
-     "title": "Carreta bate em muretas e provoca quase 6km de congestionamento na SP-55",
-     "url": "https://costanorte.com.br/estradas/rodoviapadremanoeldanobrega/carreta-bate-em-muretas-e-provoca-quase-6-km-de-congestionamento-na-sp-055-em-santos.html",
-     "source": "Costa Norte"
+     "title": "INMET prevê chuva volumosa na Região Serrana do Rio",
+     "url": "https://ofluminense.com.br/inmet-projeta-chuva-acima-de-150-mm-em-areas-da-serra-do-rio/",
+     "source": "O Fluminense"
     }
    ]
   },
   {
-   "term": "aeroporto de laguardia",
+   "term": "jogo das estrelas",
    "traffic": "200+",
    "news": [
     {
-     "title": "Controladores são demitidos por deixarem turno antes de colisão fatal em NY",
-     "url": "https://www.cnnbrasil.com.br/internacional/controladores-sao-demitidos-por-deixarem-turno-antes-de-acidente-nos-eua/",
-     "source": "CNN Brasil"
+     "title": "Como falta de respeito com Zico levou Jogo das Estrelas para São Paulo",
+     "url": "https://veja.abril.com.br/esporte/como-falta-de-respeito-com-zico-levou-jogo-das-estrelas-para-sao-paulo/",
+     "source": "VEJA"
     },
     {
-     "title": "Dois controladores de tráfego aéreo são demitidos após acidente fatal em aeroporto de Nova York",
-     "url": "https://www.estadao.com.br/internacional/dois-controladores-de-trafego-aereo-sao-demitidos-apos-acidente-fatal-em-aeroporto-de-nova-york-npr/",
-     "source": "Estadão"
+     "title": "Jogo das Estrelas será realizado no Pacaembu",
+     "url": "https://ge.globo.com/futebol/noticia/2026/12/11/jogo-das-estrelas-de-zico-sera-realizado-no-pacaembu.ghtml",
+     "source": "ge"
     }
    ]
   },
   {
-   "term": "previsão do tempo juiz de fora",
+   "term": "rio doce",
    "traffic": "100+",
    "news": [
     {
-     "title": "Calor ganha força em Juiz de Fora e região, mas tempo deve mudar no meio da semana",
-     "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/calor-ganha-forca-em-juiz-de-fora-e-regiao-mas-tempo-deve-mudar-no-meio-da-semana.ghtml",
+     "title": "Produto com arsênio e cromo atinge córrego e pode chegar ao Rio Doce após acidente em MG",
+     "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/produto-com-arsenio-e-cromo-atinge-corrego-e-pode-chegar-ao-rio-doce-apos-acidente-em-mg.ghtml",
      "source": "G1"
     },
     {
-     "title": "Juiz de Fora tem alerta para tempestade e chuva intensa; veja a previsão para a semana",
-     "url": "https://www.acessa.com/cidade/2026/12/346081-juiz-de-fora-tem-alerta-para-tempestade-e-chuva-intensa-veja-a-previsao-para-a-semana.html",
-     "source": "Acessa.com"
+     "title": "Vazamento de produto com arsênio e cromo em MG pode atingir Rio Doce e chegar ao ES",
+     "url": "https://www.agazeta.com.br/es/cotidiano/vazamento-de-produto-com-arsenio-e-cromo-em-mg-pode-atingir-rio-doce-e-chegar-ao-es-1226",
+     "source": "A Gazeta"
     }
    ]
   },
   {
-   "term": "salário",
-   "traffic": "10000+",
-   "news": [
-    {
-     "title": "STF tem maioria para manter início da escala 5×2 nesta quarta-feira (16)",
-     "url": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-manter-inicio-da-jornada-5x2-nesta-quarta-feira-16/",
-     "source": "stf noticias"
-    },
-    {
-     "title": "46,4% de acordos de trabalho ainda não atendem ao fim da escala 6x1",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/mais-da-metade-dos-acordos-de-trabalho-ja-atende-ao-fim-da-escala-6x1.htm",
-     "source": "UOL Economia"
-    }
-   ]
-  },
-  {
-   "term": "corrida tardezinha",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Inscrições para 6 etapas da Corrida Tardezinha 2027 abrem-se nesta semana",
-     "url": "https://esportividade.com.br/inscricoes-para-6-etapas-da-corrida-tardezinha-2027-abrem-se-nesta-semana/",
-     "source": "Esportividade"
-    },
-    {
-     "title": "Bradesco Prime patrocina circuito de corridas da Tardezinha",
-     "url": "https://www.meioemensagem.com.br/marketing/bradesco-prime-patrocina-circuito-de-corridas-da-tardezinha",
-     "source": "Meio e Mensagem"
-    }
-   ]
-  },
-  {
-   "term": "psg e mamelodi",
+   "term": "paris",
    "traffic": "200+",
    "news": [
     {
-     "title": "5 matches inoubliables de clubs africains sur la scène mondiale",
-     "url": "https://www.fifa.com/fr/tournaments/mens/intercontinentalcup/2026/articles/cinq-matches-memorables-clubs-africains-scene-mondiale",
-     "source": "FIFA"
+     "title": "100 euros pour quatre heures d’affilée dans le centre : la Ville de Paris revoit ses tarifs de stationnement",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/15/100-euros-les-quatre-heures-la-ville-de-paris-revoit-ses-tarifs-de-stationnement-pour-gagner-100-millions-d-euros_6821809_823448.html",
+     "source": "Le Monde.fr"
     },
     {
-     "title": "Combien va toucher le PSG en cas de victoire à la Coupe intercontinentale ?",
-     "url": "https://www.lequipe.fr/Football/Actualites/Combien-va-toucher-le-psg-en-cas-de-victoire-a-la-coupe-intercontinentale/1751275",
-     "source": "L'Équipe"
+     "title": "Paris sâ€™apprête � durcir sa politique de stationnement",
+     "url": "https://www.riskassur-hebdo.com/actu01/actu_auto.php?adr=1612260857",
+     "source": "RiskAssur"
     }
    ]
   },
   {
-   "term": "caminhão",
-   "traffic": "1000+",
+   "term": "orlando pirates",
+   "traffic": "100+",
    "news": [
     {
-     "title": "BR-282 em Águas Mornas bloqueada",
-     "url": "https://g1.globo.com/sc/santa-catarina/videos-bom-dia-santa-catarina/video/br-282-em-aguas-mornas-bloqueada-15338603.ghtml",
-     "source": "G1"
+     "title": "Ouaddou Forced To Re-Shuffle As Key Buccaneer Is Ruled Out",
+     "url": "https://www.soccerladuma.co.za/psl/orlando-pirates/zulu-to-miss-orlando-pirates-clash-with-richards-bay",
+     "source": "Soccer Laduma"
     },
     {
-     "title": "Acidente com batida e capotamento interdita totalmente BR-282 na Grande Florianópolis",
-     "url": "https://www.nsctotal.com.br/transito/acidente-com-batida-e-capotamento-interdita-totalmente-br-282-na-grande-florianopolis",
-     "source": "NSC Total"
+     "title": "Betway Premiership Preview: Richards Bay",
+     "url": "https://www.orlandopiratesfc.com/news/betway-premiership-preview-richards-bay-5/",
+     "source": "Orlando Pirates FC | Official Website"
     }
    ]
   },
   {
-   "term": "richarlison",
-   "traffic": "500+",
+   "term": "psg vs",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Richarlison teria manifestado a seus empresários o desejo de jogar no Vasco",
-     "url": "https://www.netvasco.com.br/n/398483/richarlison-teria-manifestado-a-seus-empresarios-o-desejo-de-jogar-no-vasco",
-     "source": "NETVASCO"
+     "title": "'It's a very important title!' - PSG captain Marquinhos eyes second straight FIFA Intercontinental Cup crown in Qatar",
+     "url": "https://www.goal.com/en-om/news/psg-captain-marquinhos-eyes-second-fifa-intercontinental-cup/blt3a1dd68cc90b0d6c",
+     "source": "Goal.com"
     },
     {
-     "title": "Richarlison pede, e Vasco deve abrir nova negociação com Tottenham",
-     "url": "https://odia.ig.com.br/esporte/vasco/2026/12/7332180-richarlison-pede-e-vasco-deve-abrir-nova-negociacao-com-tottenham.html",
-     "source": "O Dia"
+     "title": "Luis Enrique ahead of Mamelodi Sundowns: 'We need to be careful'",
+     "url": "https://onefootball.com/pt-br/video/luis-enrique-ahead-of-mamelodi-sundowns-we-need-to-be-careful-3NWHGTILipjKmfAhJavvLqE0ixz",
+     "source": "OneFootball"
+    }
+   ]
+  },
+  {
+   "term": "zé roberto",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Morre aos 68 anos Zé Roberto, ídolo histórico do Moto Club",
+     "url": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/15/morre-aos-68-anos-ze-roberto-idolo-historico-do-moto-club.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Morre o ex-atacante Zé Roberto, ídolo do Moto Club, aos 68 anos",
+     "url": "https://imirante.com/esporte/maranhao/2026/12/15/morre-ex-atacante-ze-roberto-idolo-moto-club-68-anos",
+     "source": "Imirante.com"
+    }
+   ]
+  },
+  {
+   "term": "mattia binotto",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "F1: O que Binotto realmente disse sobre Hülkenberg, Bortoleto e o futuro da Audi",
+     "url": "https://www.f1mania.net/f1/f1-o-que-binotto-realmente-disse-sobre-hulkenberg-bortoleto-e-o-futuro-da-audi/",
+     "source": "F1Mania"
+    },
+    {
+     "title": "Bortoleto analisa foco da Audi no motor de 2028: \"A gente acredita que vai dar um salto\"",
+     "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/09/bortoleto-analisa-foco-da-audi-no-motor-de-2028-a-gente-acredita-que-vai-dar-um-salto.ghtml",
+     "source": "ge"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Marcas de TV rastreiam testes e mudam imagem para melhorar resultados",
+   "url": "https://tecnoblog.net/noticias/marcas-de-tv-rastreiam-testes-e-mudam-imagem-para-melhorar-resultados/",
+   "source": "Tecnoblog",
+   "date": "2026-12-16T15:36:50.000Z",
+   "deal": false
+  },
+  {
+   "title": "Quais são os poderes do Doutor Destino no novo Vingadores?",
+   "url": "https://canaltech.com.br/entretenimento/quais-sao-os-poderes-do-doutor-destino-no-novo-vingadores/",
+   "source": "Canaltech",
+   "date": "2026-12-16T15:33:00.000Z",
+   "deal": false
+  },
+  {
+   "title": "Agente do Google Flow agora cria, narra e edita vídeos inteiros de até 60 segundos",
+   "url": "https://canaltech.com.br/inteligencia-artificial/agente-do-google-flow-agora-cria-narra-e-edita-videos-inteiros-de-ate-60-segundos/",
+   "source": "Canaltech",
+   "date": "2026-12-16T15:32:00.000Z",
+   "deal": false
+  },
   {
    "title": "Galaxy Book 4 com 16 GB de RAM fica 39% mais barato no Magalu",
    "url": "https://tecnoblog.net/achados/galaxy-book-4-com-16-gb-de-ram-fica-39-mais-barato-no-magalu/",
@@ -171,11 +192,32 @@
    "deal": true
   },
   {
+   "title": "EUA e China acertam cooperação no setor de chips usados em IA",
+   "url": "https://olhardigital.com.br/2026/12/16/pro/eua-e-china-acertam-cooperacao-no-setor-de-chips-usados-em-ia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T15:14:41.000Z",
+   "deal": false
+  },
+  {
    "title": "Brasileiros terão desconto de R$ 37 na conta de internet; veja quem tem direito",
    "url": "https://canaltech.com.br/telecom/brasileiros-terao-desconto-de-r-37-na-conta-de-internet-veja-quem-tem-direito/",
    "source": "Canaltech",
    "date": "2026-12-16T15:02:27.000Z",
    "deal": true
+  },
+  {
+   "title": "Jogos de James Bond: ranking segundo a crítica",
+   "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/jogos-james-bond-ranking-metacritic/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T15:00:00.000Z",
+   "deal": false
+  },
+  {
+   "title": "Microsoft pode iniciar processo de separação do Xbox em 2027, prevê analista",
+   "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/microsoft-xbox-separacao-spin-off-2027/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T15:00:00.000Z",
+   "deal": false
   },
   {
    "title": "Fire TV ou Roku? Veja as melhores opções de streaming em promoção agora",
@@ -311,20 +353,6 @@
    "deal": false
   },
   {
-   "title": "Novo tecido combina resfriamento da pele e ação antibacteriana; material ficou 12,3 °C mais frio que o algodão",
-   "url": "https://olhardigital.com.br/2026/12/16/ciencia-e-espaco/novo-tecido-combina-resfriamento-da-pele-e-acao-antibacteriana-material-ficou-123-c-mais-frio-que-o-algodao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T13:07:39.000Z",
-   "deal": false
-  },
-  {
-   "title": "Speedrun: o que é, como nasceu e como o cenário funciona no Brasil.",
-   "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/speedrun-o-que-e-historia-recordes-maratonas/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T13:00:00.000Z",
-   "deal": false
-  },
-  {
    "title": "Samsung pode ter desistido do plano pago do Galaxy AI Premium",
    "url": "https://canaltech.com.br/software/samsung-pode-ter-desistido-do-plano-pago-do-galaxy-ai-premium/",
    "source": "Canaltech",
@@ -336,13 +364,6 @@
    "url": "https://canaltech.com.br/games/fim-de-uma-era-xbox-pode-se-separar-da-microsoft-em-2027/",
    "source": "Canaltech",
    "date": "2026-12-16T12:30:00.000Z",
-   "deal": false
-  },
-  {
-   "title": "Governo abre consulta pública para regulamentar táxis voadores no país",
-   "url": "https://olhardigital.com.br/2026/12/16/carros-e-tecnologia/governo-abre-consulta-publica-para-regulamentar-taxis-voadores-no-pais/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T12:26:15.000Z",
    "deal": false
   },
   {
@@ -885,20 +906,6 @@
    "deal": false
   },
   {
-   "title": "KaBuM! derruba preço de Marvel's Wolverine para PS5 com 58% OFF no PIX",
-   "url": "https://canaltech.com.br/games/kabum-derruba-preco-de-marvels-wolverine-para-ps5-com-58-off-no-pix/",
-   "source": "Canaltech",
-   "date": "2026-12-15T11:45:39.000Z",
-   "deal": true
-  },
-  {
-   "title": "Galaxy Z Flip 9 não foi cancelado e já dá sinais de lançamento em 2027",
-   "url": "https://canaltech.com.br/smartphone/galaxy-z-flip-9-nao-foi-cancelado-e-ja-da-sinais-de-lancamento-em-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-15T10:59:28.000Z",
-   "deal": true
-  },
-  {
    "title": "Empresa de IA falida põe à venda chats privados de milhões de usuários",
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-de-ia-falida-poe-a-venda-chats-privados-de-milhoes-de-usuarios.ghtml",
    "source": "g1 Tecnologia",
@@ -1044,13 +1051,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-14T16:41:05.000Z",
    "deal": false
-  },
-  {
-   "title": "Chega pro Natal: Echo Spot com Alexa+ fica 47% mais barato no Mercado Livre",
-   "url": "https://tecnoblog.net/achados/chega-pro-natal-echo-spot-com-alexa-fica-47-mais-barato-no-mercado-livre/",
-   "source": "Tecnoblog",
-   "date": "2026-12-14T15:54:59.000Z",
-   "deal": true
   },
   {
    "title": "Instagram, WhatsApp e outras plataformas da Meta têm instabilidade ao redor do mundo",

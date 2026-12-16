@@ -29,4 +29,11 @@ export const categories = [
     intro:
       "Gadgets, acessórios de celular, fones e casa inteligente. Os eletrônicos que todo mundo está comprando, explicados de forma simples.",
   },
+  {
+    slug: "fitness",
+    name: "Fitness",
+    image: "assets/img/fitness-capa.jpg",
+    intro:
+      "Roupas de treino, suplementos e acessórios que bombam nos vídeos de academia.",
+  },
 ];

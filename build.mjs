@@ -56,9 +56,18 @@ function href(from, to) {
   return up + target + (PREVIEW ? "index.html" : "");
 }
 
+// Link de compra: o link de afiliado do produto ou, enquanto ele não existe, a busca do produto no Mercado Livre.
+function buyUrl(p) {
+  if (p.link) return p.link;
+  const q = p.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return `https://lista.mercadolivre.com.br/${q}`;
+}
 function productButton(p, extraClass = "") {
-  if (!p.link) return `<span class="btn ${extraClass}">Compre aqui</span>`;
-  return `<a class="btn ${extraClass}" href="${esc(p.link)}" target="_blank" rel="sponsored nofollow noopener">Compre aqui</a>`;
+  return `<a class="btn ${extraClass}" href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener">Compre aqui</a>`;
+}
+// Endereço de um produto dentro do post dele
+function productAnchor(from, post, p) {
+  return href(from, post.slug) + "#p" + (post.products.findIndex((x) => x.name === p.name) + 1);
 }
 
 // Foto de capa. "image" é um caminho dentro do site, ex.: "assets/img/cozinha.jpg".
@@ -70,7 +79,7 @@ function cover(from, post, size = "") {
 }
 
 function productImage(from, p, post) {
-  if (p.image) return `<img class="product-img" src="${href(from, p.image)}" alt="${esc(p.name)}" loading="lazy">`;
+  if (p.image) return `<img class="product-img" src="${href(from, p.image)}" alt="${esc(p.name)}" loading="lazy" width="600" height="600">`;
   return `<div class="product-img ph ph-${post.category}" aria-hidden="true"></div>`;
 }
 
@@ -239,9 +248,7 @@ function feedSlide(from, a) {
   if (a.video) media = `<video class="slide-bg" src="${href(from, a.video)}" muted loop playsinline preload="metadata"${a.image ? ` poster="${href(from, a.image)}"` : ""}></video>`;
   else if (a.image) media = `<img class="slide-bg kb" src="${href(from, a.image)}" alt="" loading="lazy">`;
   const tags = ["achadinhos", cat.slug, "viral"].map((t) => "#" + t).join(" ");
-  const buy = a.link
-    ? `<a class="slide-buy" href="${esc(a.link)}" target="_blank" rel="sponsored nofollow noopener">${icon.bag} Compre aqui</a>`
-    : `<span class="slide-buy">${icon.bag} Compre aqui</span>`;
+  const buy = `<a class="slide-buy" href="${esc(buyUrl(a))}" target="_blank" rel="sponsored nofollow noopener">${icon.bag} Compre aqui</a>`;
   return `<div class="slide">
   ${media}
   <div class="slide-shade"></div>
@@ -285,7 +292,7 @@ function shortName(n) {
   const [hero, ...rest] = sorted;
   const heroCat = catBySlug[hero.category];
   const allProducts = sorted.flatMap((post) => post.products.map((p) => ({ ...p, post })));
-  const ticker = allProducts.map((p) => `<span>${esc(p.name)}</span>`).join("");
+  const ticker = allProducts.map((p) => `<a href="${productAnchor("", p.post, p)}">${esc(p.name)}</a>`).join("");
   const thumb = (from, img) => href(from, img);
   const body = `
 <div class="ticker" aria-label="Em alta"><b>Em alta</b><div class="ticker-track"><div class="ticker-move">${ticker}${ticker}</div></div></div>
@@ -300,8 +307,8 @@ function shortName(n) {
     </div>
     <div class="phone-wrap">
       ${phoneFeed("", achadinhos.slice(0, 6))}
-      <div class="float-card fc-1"><img src="${thumb("", achadinhos[1].image)}" alt=""><div><small>Em alta</small><b>${esc(achadinhos[1].name)}</b></div></div>
-      <div class="float-card fc-2"><img src="${thumb("", achadinhos[4 % achadinhos.length].image)}" alt=""><div><small>Novo achado</small><b>${esc(achadinhos[4 % achadinhos.length].name)}</b></div></div>
+      <a class="float-card fc-1" href="${productAnchor("", achadinhos[1].post, achadinhos[1])}"><img src="${thumb("", achadinhos[1].image)}" alt=""><div><small>Em alta</small><b>${esc(achadinhos[1].name)}</b></div></a>
+      <a class="float-card fc-2" href="${productAnchor("", achadinhos[4].post, achadinhos[4])}"><img src="${thumb("", achadinhos[4].image)}" alt=""><div><small>Novo achado</small><b>${esc(achadinhos[4].name)}</b></div></a>
     </div>
   </div>
 </section>
@@ -330,6 +337,12 @@ ${trends.searches.length || trends.news.length ? `<section class="band"><div cla
   </div>
   <p class="upd">Atualizado em ${brTime(trends.updated)}</p>
 </div></section>` : ""}
+<section class="wrap section tabs-sec">
+  <div class="section-head"><h2>Explore por categoria</h2></div>
+  <div class="tabs" role="tablist">${categories.map((c, k) => `<button role="tab" type="button" aria-selected="${k === 0}" data-tab="${c.slug}">${esc(c.name)}</button>`).join("")}</div>
+  ${categories.map((c, k) => `<div class="tab-panel" data-panel="${c.slug}"${k ? " hidden" : ""}>${productStrip("", allProducts.filter((p) => p.post.category === c.slug).slice(0, 8))}<a class="read-more" href="${href("", c.slug)}">Ver tudo de ${esc(c.name.toLowerCase())}</a></div>`).join("")}
+</section>
+<script>{document.querySelectorAll('[data-tab]').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===t));document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==t.dataset.tab)}))}</script>
 <section class="wrap cat-banners">
   ${categories.map((c) => `<a class="cat-banner" href="${href("", c.slug)}"><img src="${thumb("", c.image)}" alt="" loading="lazy"><span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
 </section>
@@ -352,15 +365,29 @@ ${feedScript}`;
 }
 
 // ---------- Categorias ----------
+function productStrip(from, list) {
+  return `<div class="strip">${list.map((p) => `<div class="strip-item"><a href="${productAnchor(from, p.post, p)}">${productImage(from, p, p.post)}<b>${esc(p.name)}</b></a>${productButton(p, "btn-sm")}</div>`).join("")}</div>`;
+}
 for (const c of categories) {
   const list = sorted.filter((p) => p.category === c.slug);
+  const prods = list.flatMap((post) => post.products.map((p) => ({ ...p, post })));
+  const [top, ...others] = list;
+  const techNews = c.slug === "tecnologia" ? trends.news.slice(0, 8) : [];
   const body = `
-<section class="page-head">
-  <div class="wrap"><h1>${esc(c.name)}</h1></div>
+<section class="cat-hero">
+  ${c.image ? `<img src="${href(c.slug, c.image)}" alt="">` : ""}
+  <div class="wrap"><h1>${esc(c.name)}</h1><p>${esc(c.intro)}</p><span class="cat-count">${list.length} posts · ${prods.length} achados</span></div>
 </section>
+${top ? `<section class="wrap lead-story">
+  <a class="lead-img" href="${href(c.slug, top.slug)}">${cover(c.slug, top, "cover-lg")}<span class="badge">Novo</span></a>
+  <div class="lead-text"><p class="kicker">${esc(c.name)}</p><h1><a href="${href(c.slug, top.slug)}">${esc(top.title)}</a></h1><p class="lead">${esc(top.excerpt)}</p><a class="btn" href="${href(c.slug, top.slug)}">Ler agora</a></div>
+</section>` : ""}
 <section class="wrap section">
-  <div class="grid">${list.map((p) => card(c.slug, p)).join("") || "<p>Posts chegando em breve.</p>"}</div>
-</section>`;
+  <div class="section-head"><h2>Todos os achados de ${esc(c.name.toLowerCase())}</h2></div>
+  ${productStrip(c.slug, prods)}
+</section>
+${others.length ? `<section class="wrap section"><div class="section-head"><h2>Mais posts</h2></div><div class="grid">${others.map((p) => card(c.slug, p)).join("")}</div></section>` : ""}
+${techNews.length ? `<section class="band"><div class="wrap section"><div class="section-head"><h2>Notícias de tecnologia</h2><a href="${href(c.slug, "em-alta")}">Ver tudo</a></div><ul class="n-list n-cols">${techNews.map(newsItem).join("")}</ul></div></section>` : ""}`;
   write(c.slug, layout({ from: c.slug, path: c.slug, title: c.name, description: c.intro, body }));
 }
 
@@ -381,7 +408,11 @@ for (const c of categories) {
 for (const post of sorted) {
   const from = post.slug;
   const cat = catBySlug[post.category];
-  const related = sorted.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const idx = sorted.indexOf(post);
+  const next = sorted[(idx + 1) % sorted.length];
+  const related = sorted.filter((p) => p.slug !== post.slug && p.slug !== next.slug).slice(0, 3);
+  const moreProds = sorted.filter((p) => p.slug !== post.slug).flatMap((p) => p.products.map((x) => ({ ...x, post: p })))
+    .sort((a, b) => (a.post.category === post.category ? 0 : 1) - (b.post.category === post.category ? 0 : 1)).slice(0, 8);
   const body = `
 <article class="post">
   <header class="post-head wrap-narrow">
@@ -393,7 +424,7 @@ for (const post of sorted) {
     ${post.products
       .map(
         (p, i) => `<section class="product" id="p${i + 1}">
-      ${productImage(from, p, post)}
+      <a href="${esc(buyUrl(p))}" target="_blank" rel="sponsored nofollow noopener" class="product-img-link">${productImage(from, p, post)}</a>
       <div class="product-body">
         <p class="product-num">${i + 1}.</p>
         <h2>${esc(p.name)}</h2>
@@ -405,7 +436,11 @@ for (const post of sorted) {
       .join("")}
   </div>
 </article>
-${related.length ? `<section class="wrap section"><div class="section-head"><h2>Leia também</h2></div><div class="grid">${related.map((p) => card(from, p)).join("")}</div></section>` : ""}`;
+${next ? `<section class="wrap-narrow"><a class="next-post" href="${href(from, next.slug)}">${cover(from, next)}<span><small>Continue lendo</small><b>${esc(next.title)}</b></span></a></section>` : ""}
+<section class="wrap section"><div class="section-head"><h2>Você também vai gostar</h2></div>${productStrip(from, moreProds)}</section>
+${related.length ? `<section class="wrap section"><div class="section-head"><h2>Leia também</h2></div><div class="grid">${related.map((p) => card(from, p)).join("")}</div></section>` : ""}
+<div class="read-bar" aria-hidden="true"><i></i></div>
+<script>{const i=document.querySelector('.read-bar i');addEventListener('scroll',()=>{const h=document.documentElement;i.style.width=Math.min(100,100*h.scrollTop/(h.scrollHeight-h.clientHeight))+'%'},{passive:true})}</script>`;
   write(from, layout({
     from, path: from, title: post.title, description: post.excerpt, body, type: "article",
     jsonld: {
