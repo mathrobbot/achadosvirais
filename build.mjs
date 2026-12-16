@@ -89,6 +89,9 @@ const vitrine = (() => {
   for (const v of extra) { if (!v.link || !v.image || seen.has(v.link)) continue; seen.add(v.link); const cat = String(v.cat || "").toLowerCase(); out.push({ ...v, cat: catAlias[cat] || cat, pack: true, specs: v.specs || [] }); }
   return out;
 })();
+// Categorias só aparecem no menu quando já têm pelo menos 4 produtos (nada de página vazia)
+const catCount = (slug) => vitrine.filter((v) => v.cat === slug).length + posts.filter((p) => p.category === slug).flatMap((p) => p.products).filter((x) => !x.link || !vitrine.some((v) => v.link === x.link)).length;
+const shownCats = categories.filter((c) => catCount(c.slug) >= 4);
 function vitrineCard(from, v) {
   const img = `<img class="product-img pack" src="${href(from, v.image)}" alt="${esc(v.name)}" loading="lazy" width="600" height="600">`;
   const pic = v.post ? `<a href="${productAnchor(from, v.post, v)}">${img}</a>` : `<a href="${esc(v.link)}" target="_blank" rel="sponsored nofollow noopener">${img}</a>`;
@@ -208,7 +211,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
   const link = ([p, label]) => `<a href="${href(from, p)}"${p === from ? ' aria-current="page"' : ""}>${esc(label)}</a>`;
   const isCat = categories.some((c) => c.slug === from);
   const nav = link(["", "Início"])
-    + `<div class="nav-drop"><button type="button" class="nav-drop-btn${isCat ? " on" : ""}" aria-haspopup="true">Categorias<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></button><div class="nav-menu">${categories.map((c) => link([c.slug, c.name])).join("")}</div></div>`
+    + `<div class="nav-drop"><button type="button" class="nav-drop-btn${isCat ? " on" : ""}" aria-haspopup="true">Categorias<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z"/></svg></button><div class="nav-menu">${shownCats.map((c) => link([c.slug, c.name])).join("")}</div></div>`
     + [["mais-vendidos", "Mais vendidos"], ["achadinhos", "Achadinhos"], ["em-alta", "Em alta"]].map(link).join("");
   return `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -258,7 +261,7 @@ ${body}
     </div>
     <div>
       <h4>Categorias</h4>
-      <div class="footer-cats">${categories.map((c) => `<a href="${href(from, c.slug)}">${esc(c.name)}</a>`).join("")}</div>
+      <div class="footer-cats">${shownCats.map((c) => `<a href="${href(from, c.slug)}">${esc(c.name)}</a>`).join("")}</div>
     </div>
     <div>
       <h4>Explore</h4>
@@ -450,7 +453,7 @@ ${trends.searches.length || trends.news.length ? `<section class="band"><div cla
 </section>
 <script>{document.querySelectorAll('[data-tab]').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===t));document.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==t.dataset.tab)}))}</script>
 <section class="wrap cat-banners">
-  ${categories.filter((c) => c.image).map((c) => `<a class="cat-banner${c.image ? "" : " ctile ptile-" + c.slug}" href="${href("", c.slug)}">${c.image ? `<img src="${thumb("", c.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
+  ${shownCats.filter((c) => c.image).map((c) => `<a class="cat-banner${c.image ? "" : " ctile ptile-" + c.slug}" href="${href("", c.slug)}">${c.image ? `<img src="${thumb("", c.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
 </section>
 <section class="wrap alert-card">
   <img class="alert-vivi" src="${href("", "assets/img/vivi-corpo.svg")}" alt="" width="120" height="137" loading="lazy">
@@ -524,7 +527,7 @@ ${techNews.length ? `<section class="band"><div class="wrap section"><div class=
   const cats = [...new Set(vitrine.map((v) => v.cat))];
   const body = `
 <section class="page-head">
-  <div class="wrap"><h1>Mais vendidos</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="30" height="30">${vitrine.length} produtos que estão bombando no Brasil, escolhidos pela Vivi entre os mais vendidos do nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</p></div>
+  <div class="wrap"><h1>Mais vendidos</h1><p class="vivi-line"><img src="${href(from, "assets/img/vivi-corpo.svg")}" alt="" width="30" height="30"><span>${vitrine.length} produtos que estão bombando no Brasil, escolhidos pela Vivi entre os mais vendidos do nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</span></p></div>
 </section>
 <section class="wrap section">
   <div class="v-filter" role="tablist"><button class="on" data-f="">Todos</button>${cats.map((c) => `<button data-f="${esc(c)}">${esc(catNames[c] || c)}</button>`).join("")}</div>

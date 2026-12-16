@@ -606,3 +606,9 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .cover-prods img{max-height:100%;aspect-ratio:auto}
 .cover-prods.n1 img,.cover-prods.n2 img{height:100%}
 .cover-prods.n3{grid-template-rows:repeat(2,minmax(0,1fr))}
+
+.cat-banners{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:860px){.cat-banners{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.cat-banners{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:861px){.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(1),.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(1)~*,.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(2),.cat-banners>:nth-child(3n+1):nth-child(n+4):nth-last-child(2)~*{display:none}}
+@media (min-width:521px) and (max-width:860px){.cat-banners>:nth-child(2n+1):nth-child(n+3):nth-last-child(1),.cat-banners>:nth-child(2n+1):nth-child(n+3):nth-last-child(1)~*{display:none}}
