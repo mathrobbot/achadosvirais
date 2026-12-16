@@ -1,0 +1,466 @@
+// Gera o site estático em ./dist a partir de ./content.
+// Uso: node build.mjs            (versão final para o domínio)
+//      PREVIEW=1 node build.mjs  (links terminam em index.html, para prévia sem servidor)
+import { mkdirSync, writeFileSync, rmSync, cpSync, existsSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { site, categories } from "./content/site.mjs";
+import { posts } from "./content/posts.mjs";
+
+const root = dirname(fileURLToPath(import.meta.url));
+const out = join(root, "dist");
+const PREVIEW = !!process.env.PREVIEW;
+
+rmSync(out, { recursive: true, force: true });
+mkdirSync(out, { recursive: true });
+cpSync(join(root, "assets"), join(out, "assets"), { recursive: true });
+
+const esc = (s = "") =>
+  String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
+const catBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
+
+const fmtDate = (d) =>
+  new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+
+// Link relativo a partir de uma página em "from" (ex.: "", "casa", "post-x")
+function href(from, to) {
+  const depth = from ? from.split("/").length : 0;
+  const up = depth ? "../".repeat(depth) : "./";
+  if (to.startsWith("assets/")) return up + to;
+  const target = to ? to + "/" : "";
+  return up + target + (PREVIEW ? "index.html" : "");
+}
+
+function productButton(p, extraClass = "") {
+  if (!p.link) return `<span class="btn ${extraClass}">Compre aqui</span>`;
+  return `<a class="btn ${extraClass}" href="${esc(p.link)}" target="_blank" rel="sponsored nofollow noopener">Compre aqui</a>`;
+}
+
+// Foto de capa. "image" é um caminho dentro do site, ex.: "assets/img/cozinha.jpg".
+// Sem foto, mostra um bloco neutro com o nome da categoria.
+function cover(from, post, size = "") {
+  const cat = catBySlug[post.category];
+  if (post.image) return `<div class="cover ${size}"><img src="${href(from, post.image)}" alt="${esc(post.imageAlt || post.title)}" loading="lazy"></div>`;
+  return `<div class="cover ${size} ph ph-${post.category}" aria-hidden="true"></div>`;
+}
+
+function productImage(from, p, post) {
+  if (p.image) return `<img class="product-img" src="${href(from, p.image)}" alt="${esc(p.name)}" loading="lazy">`;
+  return `<div class="product-img ph ph-${post.category}" aria-hidden="true"></div>`;
+}
+
+function card(from, post) {
+  const cat = catBySlug[post.category];
+  return `<article class="card">
+  <a href="${href(from, post.slug)}" class="card-link">
+    ${cover(from, post)}
+    <div class="card-body">
+      <span class="tag">${esc(cat.name)}</span>
+      <h3>${esc(post.title)}</h3>
+    </div>
+  </a>
+</article>`;
+}
+
+// ---------- Alerta semanal (formulário + pop-up) ----------
+const bell = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.8V3a1.5 1.5 0 0 0-3 0v1.2A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2z"/></svg>';
+function signupForm(id) {
+  return `<form class="signup" data-signup id="${id}">
+  <div class="field"><label for="${id}-nome">Nome</label><input id="${id}-nome" name="nome" autocomplete="given-name" required></div>
+  <div class="field"><label for="${id}-email">E-mail</label><input id="${id}-email" name="email" type="email" autocomplete="email" required></div>
+  <div class="field"><label for="${id}-whats">WhatsApp <small>(opcional)</small></label><input id="${id}-whats" name="whatsapp" type="tel" autocomplete="tel" placeholder="(11) 99999-9999"></div>
+  <fieldset class="chips"><legend>Quero receber</legend>
+    ${categories.map((c) => `<label><input type="checkbox" name="interesses" value="${c.slug}" checked><span>${esc(c.name)}</span></label>`).join("")}
+  </fieldset>
+  <label class="consent"><input type="checkbox" name="consentimento" required> Aceito receber os achadinhos por e-mail ou WhatsApp. Posso cancelar quando quiser.</label>
+  <button class="btn btn-block" type="submit">Quero receber</button>
+  <p class="signup-msg" role="status" hidden></p>
+</form>`;
+}
+function popup(from) {
+  return `<div class="pop" id="pop" hidden>
+  <div class="pop-card" role="dialog" aria-modal="true" aria-labelledby="pop-title">
+    <button class="pop-x" type="button" aria-label="Fechar" data-close>×</button>
+    <div class="pop-head"><span class="pop-bell">${bell}</span><div><h2 id="pop-title">Os achadinhos da semana, direto pra você</h2><p>Toda semana, os produtos que mais viralizaram. Sem spam.</p></div></div>
+    ${signupForm("pop-form")}
+  </div>
+</div>
+<button class="bell-fab" type="button" data-open aria-label="Criar alerta de achadinhos">${bell}<span>Criar alerta</span></button>`;
+}
+const signupScript = `<script>{
+const ENDPOINT=${JSON.stringify(site.signupEndpoint || "")};
+const pop=document.getElementById('pop');
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function open(){if(!pop)return;pop.hidden=false;requestAnimationFrame(()=>pop.classList.add('on'));const f=pop.querySelector('input');f&&f.focus()}
+function close(){if(!pop)return;pop.classList.remove('on');setTimeout(()=>pop.hidden=true,250);store.set('av-pop','fechado')}
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',open));
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',close));
+if(pop){pop.addEventListener('click',e=>{if(e.target===pop)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!pop.hidden)close()});
+if(!store.get('av-pop')){let shown=false;const show=()=>{if(!shown){shown=true;open()}};setTimeout(show,12000);addEventListener('scroll',()=>{if(scrollY>document.body.scrollHeight*.45)show()},{passive:true})}}
+document.querySelectorAll('[data-signup]').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();
+const msg=f.querySelector('.signup-msg'),btn=f.querySelector('button[type=submit]');const data=new FormData(f);
+data.set('interesses',data.getAll('interesses').join(','));data.set('origem',location.pathname);
+btn.disabled=true;msg.hidden=false;msg.className='signup-msg';
+if(!ENDPOINT){msg.textContent='Prévia: o cadastro ainda não está ligado a um serviço de e-mail, então nada foi enviado.';btn.disabled=false;return}
+try{const r=await fetch(ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!r.ok)throw 0;
+f.reset();msg.textContent='Pronto! Você vai receber os próximos achadinhos.';msg.classList.add('ok');store.set('av-pop','cadastrado');setTimeout(close,2500)}
+catch(err){msg.textContent='Não deu certo agora. Tente de novo em instantes.';msg.classList.add('err')}
+btn.disabled=false}));
+}</script>`;
+
+function layout({ from, path, title, description, body, type = "website", jsonld }) {
+  const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
+  const canonical = site.domain + "/" + (path ? path + "/" : "");
+  const nav = [
+    ["", "Início"],
+    ...categories.map((c) => [c.slug, c.name]),
+    ["achadinhos", "Achadinhos"],
+    ["alertas", "Alertas"],
+  ]
+    .map(([p, label]) => `<a href="${href(from, p)}"${p === from ? ' aria-current="page"' : ""}>${esc(label)}</a>`)
+    .join("");
+  return `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(fullTitle)}</title>
+<meta name="description" content="${esc(description || site.description)}">
+<link rel="canonical" href="${canonical}">
+<meta property="og:type" content="${type}">
+<meta property="og:title" content="${esc(title || site.name)}">
+<meta property="og:description" content="${esc(description || site.description)}">
+<meta property="og:url" content="${canonical}">
+<meta property="og:site_name" content="${esc(site.name)}">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="${href(from, "assets/favicon.svg")}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="${href(from, "assets/style.css")}">
+${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="${href(from, "")}">achados<span>virais</span></a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.body.classList.toggle('menu-open'))">☰</button>
+    <nav class="nav">${nav}</nav>
+  </div>
+</header>
+<main>
+${body}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="${href(from, "")}">achados<span>virais</span></a>
+    </div>
+    <div>
+      <h4>Categorias</h4>
+      ${categories.map((c) => `<a href="${href(from, c.slug)}">${esc(c.name)}</a>`).join("")}
+      <a href="${href(from, "achadinhos")}">Achadinhos</a>
+    </div>
+    <div>
+      <h4>O blog</h4>
+      <a href="${href(from, "sobre")}">Sobre</a>
+      <a href="${href(from, "aviso-de-afiliados")}">Aviso de afiliados</a>
+      <a href="${href(from, "privacidade")}">Privacidade</a>
+    </div>
+  </div>
+  <div class="wrap footer-note">
+    <p>© ${new Date().getFullYear()} ${esc(site.name)}</p>
+  </div>
+</footer>
+${popup(from)}
+${signupScript}
+</body>
+</html>`;
+}
+
+function write(path, html) {
+  const dir = join(out, path);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), html);
+}
+
+// Coleta os achadinhos de todos os posts
+const achadinhos = sorted.flatMap((post) =>
+  post.products.filter((p) => p.achadinho).map((p) => ({ ...p, post }))
+);
+
+function achadinhoCard(from, a) {
+  return `<div class="deal">
+  <a class="deal-img" href="${href(from, a.post.slug)}">${productImage(from, a, a.post)}</a>
+  <div class="deal-body">
+    <h3>${esc(a.name)}</h3>
+    ${productButton(a, "btn-sm")}
+  </div>
+</div>`;
+}
+
+// Celular com feed vertical (estilo Reels/Shorts) mostrando os achadinhos.
+// Cada produto pode ter "video" (mp4 curto, vertical, ex.: "assets/video/x.mp4") ou "image".
+const icon = {
+  heart: '<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 5.3 3 1.7-1.9 3.2-3 5.3-3 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>',
+  chat: '<svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.6c0 2.4 1.2 4.6 3.1 6.1L4.3 21l4-1.9c1.2.4 2.4.6 3.7.6 5.5 0 10-3.9 10-8.6S17.5 3 12 3z"/></svg>',
+  share: '<svg viewBox="0 0 24 24"><path d="M14 4l8 7.5-8 7.5v-4.6c-5.5 0-9 1.6-12 5.6 1-5.7 4.5-10.6 12-11.5V4z"/></svg>',
+  bag: '<svg viewBox="0 0 24 24"><path d="M6 7V6a6 6 0 0 1 12 0v1h3l-1.5 14h-15L3 7h3zm2 0h8V6a4 4 0 0 0-8 0v1z"/></svg>',
+};
+function feedSlide(from, a) {
+  const cat = catBySlug[a.post.category];
+  let media = `<div class="slide-bg ph-video-${a.post.category}"></div>`;
+  if (a.video) media = `<video class="slide-bg" src="${href(from, a.video)}" muted loop playsinline preload="metadata"${a.image ? ` poster="${href(from, a.image)}"` : ""}></video>`;
+  else if (a.image) media = `<img class="slide-bg kb" src="${href(from, a.image)}" alt="" loading="lazy">`;
+  const tags = ["achadinhos", cat.slug, "viral"].map((t) => "#" + t).join(" ");
+  const buy = a.link
+    ? `<a class="slide-buy" href="${esc(a.link)}" target="_blank" rel="sponsored nofollow noopener">${icon.bag} Compre aqui</a>`
+    : `<span class="slide-buy">${icon.bag} Compre aqui</span>`;
+  return `<div class="slide">
+  ${media}
+  <div class="slide-shade"></div>
+  <div class="slide-rail"><span>${icon.heart}</span><span>${icon.chat}</span><span>${icon.share}</span></div>
+  <div class="slide-info">
+    <b>@achadosvirais</b>
+    <p>${esc(a.name)}</p>
+    <small>${tags}</small>
+    ${buy}
+  </div>
+</div>`;
+}
+function phoneFeed(from, items) {
+  return `<div class="phone" aria-label="Achadinhos em vídeo">
+  <div class="phone-notch"></div>
+  <div class="phone-top"><span>Seguindo</span><b>Para você</b></div>
+  <div class="phone-bars">${items.map(() => "<i><u></u></i>").join("")}</div>
+  <div class="feed">${items.map((a) => feedSlide(from, a)).join("")}</div>
+</div>`;
+}
+const feedScript = `<script>{
+const feed=document.querySelector('.feed');if(feed){
+const slides=[...feed.children],bars=[...document.querySelectorAll('.phone-bars i')];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=0,t;
+function show(n){i=(n+slides.length)%slides.length;feed.scrollTo({top:slides[i].offsetTop,behavior:still?'auto':'smooth'});
+bars.forEach((b,k)=>b.className=k<i?'done':k===i?'on':'');
+slides.forEach((s,k)=>{const v=s.querySelector('video');if(v){k===i?v.play().catch(()=>{}):v.pause()}});
+clearTimeout(t);if(!still)t=setTimeout(()=>show(i+1),4000)}
+let st;feed.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const n=Math.round(feed.scrollTop/feed.clientHeight);if(n!==i)show(n)},150)});
+show(0)}}</script>`;
+
+function shortName(n) {
+  const w = n.replace(/\(.*?\)/g, "").trim().split(/\s+/);
+  const out = w.slice(0, 2);
+  while (out.length > 1 && /^(de|da|do|para|com|e)$/i.test(out[out.length - 1])) out.pop();
+  return out.join(" ");
+}
+
+// ---------- Início ----------
+{
+  const [hero, ...rest] = sorted;
+  const heroCat = catBySlug[hero.category];
+  const allProducts = sorted.flatMap((post) => post.products.map((p) => ({ ...p, post })));
+  const ticker = allProducts.map((p) => `<span>${esc(p.name)}</span>`).join("");
+  const thumb = (from, img) => href(from, img);
+  const body = `
+<div class="ticker" aria-label="Em alta"><b>Em alta</b><div class="ticker-track"><div class="ticker-move">${ticker}${ticker}</div></div></div>
+<section class="feed-hero">
+  <div class="wrap feed-hero-inner">
+    <div class="feed-copy">
+      <p class="hero-eyebrow"><i></i> Atualizado toda semana</p>
+      <h1>O que viralizou essa semana.</h1>
+      <p class="hero-sub">Os achados de casa e tecnologia que estão em todo feed.</p>
+      <div class="hero-cta"><a class="btn" href="${href("", "achadinhos")}">Ver achadinhos</a><button class="btn-ghost-dark" type="button" data-open>Criar alerta</button></div>
+      <div class="hero-thumbs">${achadinhos.slice(0, 4).map((a) => `<a href="${href("", a.post.slug)}"><img src="${thumb("", a.image)}" alt="${esc(a.name)}" loading="lazy"></a>`).join("")}<span>+${allProducts.length} achados</span></div>
+    </div>
+    <div class="phone-wrap">
+      ${phoneFeed("", achadinhos.slice(0, 6))}
+      <div class="float-card fc-1"><img src="${thumb("", achadinhos[1].image)}" alt=""><div><small>Em alta</small><b>${esc(achadinhos[1].name)}</b></div></div>
+      <div class="float-card fc-2"><img src="${thumb("", achadinhos[4 % achadinhos.length].image)}" alt=""><div><small>Novo achado</small><b>${esc(achadinhos[4 % achadinhos.length].name)}</b></div></div>
+    </div>
+  </div>
+</section>
+<section class="wrap stories" aria-label="Achados em destaque">
+  ${allProducts.slice(0, 10).map((p) => `<a class="story" href="${href("", p.post.slug)}#p${p.post.products.indexOf(p.post.products.find((x) => x.name === p.name)) + 1}"><span class="ring"><img src="${thumb("", p.image)}" alt="" loading="lazy"></span><small>${esc(shortName(p.name))}</small></a>`).join("")}
+</section>
+<section class="wrap lead-story">
+  <a class="lead-img" href="${href("", hero.slug)}">${cover("", hero, "cover-lg")}<span class="badge">Viral</span></a>
+  <div class="lead-text">
+    <p class="kicker">${esc(heroCat.name)}</p>
+    <h1><a href="${href("", hero.slug)}">${esc(hero.title)}</a></h1>
+    <ol class="rank">
+      ${rest.slice(0, 3).map((p, k) => `<li><a href="${href("", p.slug)}"><em>${k + 1}</em><span><small>${esc(catBySlug[p.category].name)}</small>${esc(p.title)}</span><img src="${thumb("", p.image)}" alt="" loading="lazy"></a></li>`).join("")}
+    </ol>
+  </div>
+</section>
+<section class="wrap section">
+  <div class="section-head"><h2>Achadinhos da semana</h2><a href="${href("", "achadinhos")}">Ver todos</a></div>
+  <div class="deals">${achadinhos.slice(0, 8).map((a) => achadinhoCard("", a)).join("")}</div>
+</section>
+<section class="wrap cat-banners">
+  ${categories.map((c) => `<a class="cat-banner" href="${href("", c.slug)}"><img src="${thumb("", c.image)}" alt="" loading="lazy"><span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
+</section>
+<section class="alert-band">
+  <div class="wrap alert-band-inner">
+    <span class="pop-bell big">${bell}</span>
+    <div><h2>Não perca o próximo viral.</h2><p>Receba os achadinhos da semana no seu e-mail ou WhatsApp.</p></div>
+    <button class="btn" type="button" data-open>Criar meu alerta</button>
+  </div>
+</section>
+<section class="wrap section">
+  <div class="section-head"><h2>Últimos posts</h2></div>
+  <div class="grid">${rest.map((p) => card("", p)).join("")}</div>
+</section>
+${feedScript}`;
+  write("", layout({
+    from: "", path: "", body,
+    jsonld: { "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: site.domain },
+  }));
+}
+
+// ---------- Categorias ----------
+for (const c of categories) {
+  const list = sorted.filter((p) => p.category === c.slug);
+  const body = `
+<section class="page-head">
+  <div class="wrap"><h1>${esc(c.name)}</h1></div>
+</section>
+<section class="wrap section">
+  <div class="grid">${list.map((p) => card(c.slug, p)).join("") || "<p>Posts chegando em breve.</p>"}</div>
+</section>`;
+  write(c.slug, layout({ from: c.slug, path: c.slug, title: c.name, description: c.intro, body }));
+}
+
+// ---------- Achadinhos ----------
+{
+  const from = "achadinhos";
+  const body = `
+<section class="page-head">
+  <div class="wrap"><h1>Achadinhos</h1></div>
+</section>
+<section class="wrap section">
+  <div class="deals">${achadinhos.map((a) => achadinhoCard(from, a)).join("")}</div>
+</section>`;
+  write(from, layout({ from, path: from, title: "Achadinhos", description: "Lista rápida dos produtos virais mais legais de casa e tecnologia.", body }));
+}
+
+// ---------- Posts ----------
+for (const post of sorted) {
+  const from = post.slug;
+  const cat = catBySlug[post.category];
+  const related = sorted.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const body = `
+<article class="post">
+  <header class="post-head wrap-narrow">
+    <a class="kicker" href="${href(from, cat.slug)}">${esc(cat.name)}</a>
+    <h1>${esc(post.title)}</h1>
+  </header>
+  <div class="wrap-wide">${cover(from, post, "cover-lg")}</div>
+  <div class="wrap-narrow">
+    ${post.products
+      .map(
+        (p, i) => `<section class="product" id="p${i + 1}">
+      ${productImage(from, p, post)}
+      <div class="product-body">
+        <p class="product-num">${i + 1}.</p>
+        <h2>${esc(p.name)}</h2>
+        <p>${esc(p.why)}</p>
+        ${productButton(p)}
+      </div>
+    </section>`
+      )
+      .join("")}
+  </div>
+</article>
+${related.length ? `<section class="wrap section"><div class="section-head"><h2>Leia também</h2></div><div class="grid">${related.map((p) => card(from, p)).join("")}</div></section>` : ""}`;
+  write(from, layout({
+    from, path: from, title: post.title, description: post.excerpt, body, type: "article",
+    jsonld: {
+      "@context": "https://schema.org", "@type": "Article", headline: post.title,
+      datePublished: post.date, dateModified: post.date,
+      publisher: { "@type": "Organization", name: site.name },
+      mainEntityOfPage: `${site.domain}/${post.slug}/`,
+    },
+  }));
+}
+
+// ---------- Alertas ----------
+{
+  const from = "alertas";
+  const body = `
+<section class="alert-page">
+  <div class="wrap alert-inner">
+    <div class="alert-copy">
+      <span class="pop-bell big">${bell}</span>
+      <h1>Crie seu alerta de achadinhos</h1>
+      <p class="lead">Uma vez por semana, os produtos que mais bombaram no TikTok e no Reels, separados por categoria.</p>
+      <ul class="alert-points"><li>Um e-mail por semana</li><li>Só as categorias que você escolher</li><li>Cancele com um clique</li></ul>
+    </div>
+    <div class="alert-form">${signupForm("page-form")}</div>
+  </div>
+</section>`;
+  write(from, layout({ from, path: from, title: "Alertas", description: "Receba toda semana os produtos que estão viralizando.", body }));
+}
+
+// ---------- Páginas institucionais ----------
+const pages = [
+  {
+    slug: "sobre",
+    title: "Sobre o Achados Virais",
+    html: `<p>O ${esc(site.name)} nasceu para responder uma pergunta simples: <b>aquele produto que está bombando nas redes vale mesmo a pena?</b></p>
+<p>Todos os dias aparecem dezenas de "achadinhos" no TikTok, no Instagram e no Kwai. A gente garimpa os que mais chamam atenção, pesquisa o que os compradores estão dizendo e explica, em linguagem simples, para quem cada produto faz sentido.</p>
+<p>Nosso foco são produtos de <b>casa e dia a dia</b> e de <b>tecnologia</b>, sempre com link direto para comprar no Mercado Livre.</p>
+<h2>Como o blog se mantém</h2>
+<p>Quando você compra por um dos nossos links, o Mercado Livre nos paga uma pequena comissão. Isso não muda o preço para você e não influencia o que recomendamos. Veja o <a href="${href("sobre", "aviso-de-afiliados")}">aviso de afiliados</a>.</p>
+<h2>Fale com a gente</h2>
+<p>Sugestões de produtos, parcerias ou correções: <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>.</p>`,
+  },
+  {
+    slug: "aviso-de-afiliados",
+    title: "Aviso de afiliados",
+    html: `<p>O ${esc(site.name)} participa do <b>Programa de Afiliados do Mercado Livre</b>. Isso significa que alguns links do site são links de afiliado: se você clicar e fizer uma compra, podemos receber uma comissão.</p>
+<ul>
+<li><b>Você não paga nada a mais.</b> O preço é exatamente o mesmo de quem entra direto no Mercado Livre.</li>
+<li><b>A compra é feita no Mercado Livre.</b> Pagamento, entrega, garantia e trocas são responsabilidade do Mercado Livre e do vendedor.</li>
+<li><b>Preços mudam.</b> Valores, estoque e promoções podem mudar a qualquer momento. Sempre confira as informações na página do produto antes de comprar.</li>
+<li><b>Nossas opiniões são nossas.</b> A comissão não define quais produtos recomendamos.</li>
+</ul>
+<p>Links de afiliado do site são marcados com o atributo <code>rel="sponsored"</code>, como recomendam os mecanismos de busca.</p>`,
+  },
+  {
+    slug: "privacidade",
+    title: "Política de privacidade",
+    html: `<p>Esta política explica como o ${esc(site.name)} trata dados de visitantes, de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+<h2>Que dados coletamos</h2>
+<p>O site não pede cadastro. Podemos usar ferramentas de estatística para entender quantas pessoas visitam cada página (dados anônimos como páginas vistas, tipo de aparelho e cidade aproximada).</p>
+<h2>Links para o Mercado Livre</h2>
+<p>Ao clicar em um link de produto, você vai para o site do Mercado Livre, que pode usar cookies para identificar que a visita veio do ${esc(site.name)}. O tratamento de dados no Mercado Livre segue a política de privacidade deles.</p>
+<h2>Seus direitos</h2>
+<p>Você pode pedir informações, correção ou exclusão de dados pelo e-mail <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>.</p>`,
+  },
+];
+for (const p of pages) {
+  write(p.slug, layout({
+    from: p.slug, path: p.slug, title: p.title, description: `${p.title} do ${site.name}.`,
+    body: `<article class="post"><header class="post-head wrap-narrow"><h1>${esc(p.title)}</h1></header><div class="wrap-narrow prose">${p.html}</div></article>`,
+  }));
+}
+
+// ---------- 404, sitemap, robots ----------
+writeFileSync(join(out, "404.html"), layout({
+  from: "", path: "404", title: "Página não encontrada",
+  body: `<section class="wrap section center"><h1>Ops, esse achado sumiu</h1><p>A página que você procura não existe mais.</p><a class="btn" href="/">Voltar para o início</a></section>`,
+}).replaceAll('href="./', 'href="/'));
+
+const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug)];
+writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((u) => `  <url><loc>${site.domain}/${u ? u + "/" : ""}</loc></url>`).join("\n")}
+</urlset>
+`);
+writeFileSync(join(out, "CNAME"), new URL(site.domain).hostname + "\n");
+writeFileSync(join(out, ".nojekyll"), "");
+writeFileSync(join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${site.domain}/sitemap.xml\n`);
+
+console.log(`OK: ${urls.length} páginas geradas em dist/${PREVIEW ? " (modo prévia)" : ""}`);
