@@ -444,6 +444,7 @@ for (const post of sorted) {
   </header>
   <div class="wrap-wide">${cover(from, post, "cover-lg")}</div>
   <div class="wrap-narrow">
+    ${post.body ? `<div class="prose post-body"><p class="post-intro">${esc(post.intro)}</p>${post.body.map((x) => (typeof x === "string" ? `<p>${esc(x)}</p>` : `<h2>${esc(x.h)}</h2>`)).join("")}</div><h2 class="picks-h">Nossas escolhas</h2>` : ""}
     ${post.products
       .map(
         (p, i) => `<section class="product" id="p${i + 1}">
@@ -457,6 +458,7 @@ for (const post of sorted) {
     </section>`
       )
       .join("")}
+    ${post.fonte ? `<p class="fonte">Fonte: ${post.fonte.map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a>`).join(", ")}</p>` : ""}
   </div>
 </article>
 ${next ? `<section class="wrap-narrow"><a class="next-post" href="${href(from, next.slug)}">${cover(from, next)}<span><small>Continue lendo</small><b>${esc(next.title)}</b></span></a></section>` : ""}

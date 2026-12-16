@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16T15:46:10.416Z",
+ "updated": "2026-12-16T15:48:25.088Z",
  "searches": [
+  {
+   "term": "estados unidos",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano",
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/lula-paga-para-ver-ao-assumir-confronto-com-trump-empresarios-temem-reacao-do-americano.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+     "source": "Agência Brasil"
+    }
+   ]
+  },
   {
    "term": "zendaya",
    "traffic": "500+",
@@ -43,9 +59,25 @@
      "source": "RTVE.es"
     },
     {
-     "title": "Movistar estrena este jueves 'El gordo de Villamanín', serie documental sobre el premio que dividió al pueblo leonés",
-     "url": "https://www.europapress.es/tv/noticia-movistar-estrena-jueves-gordo-villamanin-serie-documental-premio-dividio-pueblo-leones-20261216153917.html",
-     "source": "Europa Press"
+     "title": "\"Lo peor que me pasó en la vida fue que me tocase El Gordo\": así es la docuserie sobre el escándalo de las 50 papeletas de Villamanín",
+     "url": "https://www.elindependiente.com/series-y-television/2026/12/16/gordo-villamanin-fecha-estreno-donde-ver/",
+     "source": "El Independiente"
+    }
+   ]
+  },
+  {
+   "term": "al shabab",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Tempo Real | Al Shabab Riyadh x NEOM",
+     "url": "https://www.lance.com.br/temporeal/partida/liga-20262027-16-12-2026-al-shabab-riyadhxneom",
+     "source": "LANCE!"
+    },
+    {
+     "title": "Galtier alerta elenco antes de duelo com o Al-Shabab: \"Eu os vi contra o Al-Nassr\"",
+     "url": "https://www.goal.com/br/not%C3%ADcias/galtier-alerta-elenco-antes-de-duelo-com-o-al-shabab-eu-os-vi-contra-o-al-nassr/blta73ef0732700422b",
+     "source": "Goal.com"
     }
    ]
   },
@@ -126,38 +158,6 @@
      "title": "Vazamento de produto com arsênio e cromo em MG pode atingir Rio Doce e chegar ao ES",
      "url": "https://www.agazeta.com.br/es/cotidiano/vazamento-de-produto-com-arsenio-e-cromo-em-mg-pode-atingir-rio-doce-e-chegar-ao-es-1226",
      "source": "A Gazeta"
-    }
-   ]
-  },
-  {
-   "term": "psg vs",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "'It's a very important title!' - PSG captain Marquinhos eyes second straight FIFA Intercontinental Cup crown in Qatar",
-     "url": "https://www.goal.com/en-om/news/psg-captain-marquinhos-eyes-second-fifa-intercontinental-cup/blt3a1dd68cc90b0d6c",
-     "source": "Goal.com"
-    },
-    {
-     "title": "Luis Enrique ahead of Mamelodi Sundowns: 'We need to be careful'",
-     "url": "https://onefootball.com/pt-br/video/luis-enrique-ahead-of-mamelodi-sundowns-we-need-to-be-careful-3NWHGTILipjKmfAhJavvLqE0ixz",
-     "source": "OneFootball"
-    }
-   ]
-  },
-  {
-   "term": "orlando pirates",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Ouaddou Forced To Re-Shuffle As Key Buccaneer Is Ruled Out",
-     "url": "https://www.soccerladuma.co.za/psl/orlando-pirates/zulu-to-miss-orlando-pirates-clash-with-richards-bay",
-     "source": "Soccer Laduma"
-    },
-    {
-     "title": "Betway Premiership Preview: Richards Bay",
-     "url": "https://www.orlandopiratesfc.com/news/betway-premiership-preview-richards-bay-5/",
-     "source": "Orlando Pirates FC | Official Website"
     }
    ]
   }

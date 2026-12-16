@@ -400,3 +400,10 @@ a.float-card:hover b{text-decoration:underline}
 @media (max-width:600px){.ticker b{padding:0 20px 0 12px;font-size:13px}}
 @media (prefers-reduced-motion:reduce){.alert-pill svg,.ticker b i{animation:none}}
 .logo-word{font-style:normal}.logo-word span{color:var(--accent)}
+.post-body{margin-bottom:8px}
+.post-body p{font-size:18px;line-height:1.7}
+.post-body .post-intro{font-size:20px;font-weight:500}
+.post-body h2{font-size:26px;margin:1.4em 0 .4em}
+.picks-h{font-size:28px;margin:40px 0 0;padding-top:24px;border-top:2px solid var(--ink)}
+.fonte{font-size:14px;color:var(--muted);margin-top:28px}
+.fonte a{color:var(--accent)}
