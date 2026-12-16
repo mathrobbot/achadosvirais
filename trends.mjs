@@ -12,6 +12,8 @@ const decode = (s = "") =>
     .replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&")
     .trim();
 
+const ENT = { aacute: "á", acirc: "â", atilde: "ã", agrave: "à", eacute: "é", ecirc: "ê", iacute: "í", oacute: "ó", ocirc: "ô", otilde: "õ", uacute: "ú", uuml: "ü", ccedil: "ç", Aacute: "Á", Acirc: "Â", Atilde: "Ã", Eacute: "É", Ecirc: "Ê", Iacute: "Í", Oacute: "Ó", Ocirc: "Ô", Otilde: "Õ", Uacute: "Ú", Ccedil: "Ç", nbsp: " ", hellip: "…", ndash: "–", mdash: "—", ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’", quot: '"', amp: "&", laquo: "«", raquo: "»", ordm: "º", ordf: "ª", deg: "°" };
+const named = (s = "") => s.replace(/&([a-zA-Z]+);/g, (m, n) => ENT[n] ?? m).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/<[^>]+>/g, "");
 const tag = (xml, name) => {
   const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i"));
   return m ? decode(m[1]) : "";
@@ -57,7 +59,10 @@ export async function loadTrends() {
     const xml = await get(s.url);
     return items(xml).map((it) => {
       const date = new Date(tag(it, "pubDate") || tag(it, "dc:date"));
-      return { title: tag(it, "title"), url: safeUrl(tag(it, "link")), source: s.name, date: isNaN(date) ? null : date.toISOString() };
+      const title0 = tag(it, "title");
+      let desc = named(named(tag(it, "description"))).replace(title0, "").replace(/\s+/g, " ").replace(/(O post|The post|Leia mais|Continue lendo)[\s\S]*$/i, "").trim();
+      if (desc.length > 320) desc = desc.slice(0, 320).replace(/\s+\S*$/, "") + "…";
+      return { title: tag(it, "title"), url: safeUrl(tag(it, "link")), source: s.name, date: isNaN(date) ? null : date.toISOString(), desc };
     });
   }));
   results.forEach((r, i) => { if (r.status === "rejected") console.warn(`${sources.news[i].name} indisponível:`, r.reason?.message); });

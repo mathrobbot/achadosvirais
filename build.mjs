@@ -38,12 +38,18 @@ const ago = (iso) => {
   const m = Math.max(1, Math.round((Date.parse(trends.updated || iso) - Date.parse(iso)) / 60000));
   return m < 60 ? `há ${m} min` : m < 1440 ? `há ${Math.round(m / 60)} h` : `há ${Math.round(m / 1440)} d`;
 };
-function newsItem(n) {
-  return `<li><a href="${esc(n.url)}" target="_blank" rel="noopener"><span class="n-src">${esc(n.source)} · ${ago(n.date)}</span>${esc(n.title)}</a></li>`;
+// Cada notícia abre numa página nossa: /noticias/<slug>/
+const nslug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70).replace(/-$/, "");
+const newsPages = new Map();
+for (const n of trends.news) { n.slug = nslug(n.title); newsPages.set(n.slug, n); }
+for (const s of trends.searches) for (const n of s.news) { n.slug = nslug(n.title); n.term = s.term; if (!newsPages.has(n.slug)) newsPages.set(n.slug, n); }
+const newsHref = (from, n) => href(from, "noticias/" + n.slug);
+function newsItem(n, from = "") {
+  return `<li><a href="${newsHref(from, n)}"><span class="n-src">${esc(n.source)} · ${ago(n.date)}</span>${esc(n.title)}</a></li>`;
 }
-function searchChip(s, i) {
+function searchChip(s, i, from = "") {
   const top = s.news[0];
-  return `<li class="s-chip"><em>${i + 1}</em><div><b>${esc(s.term)}</b>${s.traffic ? `<small>${esc(s.traffic)} buscas</small>` : ""}${top ? `<a href="${esc(top.url)}" target="_blank" rel="noopener">${esc(top.title)}</a>` : ""}</div></li>`;
+  return `<li class="s-chip"><em>${i + 1}</em><div><b>${esc(s.term)}</b>${s.traffic ? `<small>${esc(s.traffic)} buscas</small>` : ""}${top ? `<a href="${newsHref(from, top)}">${esc(top.title)}</a>` : ""}</div></li>`;
 }
 
 const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
@@ -154,7 +160,7 @@ function searchIndex(from) {
     ...sorted.flatMap((p) => p.products.map((x) => ({ t: x.name, c: catBySlug[p.category].name, u: productAnchor(from, p, x), i: x.image ? href(from, x.image) : "" }))),
   ];
 }
-function layout({ from, path, title, description, body, type = "website", jsonld }) {
+function layout({ from, path, title, description, body, type = "website", jsonld, noindex = false }) {
   const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
   const canonical = site.domain + "/" + (path ? path + "/" : "");
   const nav = [
@@ -172,7 +178,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description || site.description)}">
-<link rel="canonical" href="${canonical}">
+<link rel="canonical" href="${canonical}">${noindex ? '\n<meta name="robots" content="noindex,follow">' : ""}
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title || site.name)}">
 <meta property="og:description" content="${esc(description || site.description)}">
@@ -375,8 +381,8 @@ function shortName(n) {
 ${trends.searches.length || trends.news.length ? `<section class="band"><div class="wrap section">
   <div class="section-head"><h2>Em alta agora</h2><a href="${href("", "em-alta")}">Ver tudo</a></div>
   <div class="trend-cols">
-    <div><h3 class="col-h">O Brasil está buscando</h3><ol class="s-list">${trends.searches.slice(0, 6).map(searchChip).join("")}</ol></div>
-    <div><h3 class="col-h">Ofertas e lançamentos</h3><ul class="n-list">${(trends.news.filter((n) => n.deal).length ? trends.news.filter((n) => n.deal) : trends.news).slice(0, 6).map(newsItem).join("")}</ul></div>
+    <div><h3 class="col-h">O Brasil está buscando</h3><ol class="s-list">${trends.searches.slice(0, 6).map((s, i) => searchChip(s, i, "")).join("")}</ol></div>
+    <div><h3 class="col-h">Ofertas e lançamentos</h3><ul class="n-list">${(trends.news.filter((n) => n.deal).length ? trends.news.filter((n) => n.deal) : trends.news).slice(0, 6).map((n) => newsItem(n, "")).join("")}</ul></div>
   </div>
   <p class="upd">Atualizado em ${brTime(trends.updated)}</p>
 </div></section>` : ""}
@@ -430,7 +436,7 @@ ${top ? `<section class="wrap lead-story">
   ${productStrip(c.slug, prods)}
 </section>
 ${others.length ? `<section class="wrap section"><div class="section-head"><h2>Mais posts</h2></div><div class="grid">${others.map((p) => card(c.slug, p)).join("")}</div></section>` : ""}
-${techNews.length ? `<section class="band"><div class="wrap section"><div class="section-head"><h2>Notícias de tecnologia</h2><a href="${href(c.slug, "em-alta")}">Ver tudo</a></div><ul class="n-list n-cols">${techNews.map(newsItem).join("")}</ul></div></section>` : ""}`;
+${techNews.length ? `<section class="band"><div class="wrap section"><div class="section-head"><h2>Notícias de tecnologia</h2><a href="${href(c.slug, "em-alta")}">Ver tudo</a></div><ul class="n-list n-cols">${techNews.map((n) => newsItem(n, c.slug)).join("")}</ul></div></section>` : ""}`;
   write(c.slug, layout({ from: c.slug, path: c.slug, title: c.name, description: c.intro, body }));
 }
 
@@ -508,19 +514,54 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
   const body = `
 <section class="page-head"><div class="wrap"><h1>Em alta agora</h1><p class="upd">Atualizado em ${brTime(trends.updated || new Date().toISOString())}</p></div></section>
 <section class="wrap section">
-  ${trends.searches.length ? `<div class="section-head"><h2>O Brasil está buscando</h2></div><ol class="s-list s-grid">${trends.searches.slice(0, 12).map(searchChip).join("")}</ol>` : ""}
+  ${trends.searches.length ? `<div class="section-head"><h2>O Brasil está buscando</h2></div><ol class="s-list s-grid">${trends.searches.slice(0, 12).map((s, i) => searchChip(s, i, "em-alta")).join("")}</ol>` : ""}
 </section>
 <section class="wrap section trend-cols">
-  ${deals.length ? `<div><div class="section-head"><h2>Ofertas e lançamentos</h2></div><ul class="n-list">${deals.map(newsItem).join("")}</ul></div>` : ""}
-  ${rest.length ? `<div><div class="section-head"><h2>Tecnologia hoje</h2></div><ul class="n-list">${rest.map(newsItem).join("")}</ul></div>` : ""}
+  ${deals.length ? `<div><div class="section-head"><h2>Ofertas e lançamentos</h2></div><ul class="n-list">${deals.map((n) => newsItem(n, "em-alta")).join("")}</ul></div>` : ""}
+  ${rest.length ? `<div><div class="section-head"><h2>Tecnologia hoje</h2></div><ul class="n-list">${rest.map((n) => newsItem(n, "em-alta")).join("")}</ul></div>` : ""}
 </section>`;
   write(from, layout({
     from, path: from, title: "Em alta agora: buscas e notícias do momento",
     description: "O que o Brasil está buscando agora e as notícias de tecnologia, ofertas e lançamentos do dia, atualizado várias vezes por dia.",
     body,
     jsonld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "Em alta agora", dateModified: trends.updated,
-      mainEntity: { "@type": "ItemList", itemListElement: trends.news.slice(0, 20).map((n, i) => ({ "@type": "ListItem", position: i + 1, url: n.url, name: n.title })) } },
+      mainEntity: { "@type": "ItemList", itemListElement: trends.news.slice(0, 20).map((n, i) => ({ "@type": "ListItem", position: i + 1, url: site.domain + "/noticias/" + n.slug + "/", name: n.title })) } },
   }));
+}
+
+// ---------- Notícias (abrem no nosso blog) ----------
+// Texto nosso em content/noticias.json: { "<slug>": { "intro": "...", "body": ["...", {"h": "..."}] } }
+const noticiasFile = join(root, "content/noticias.json");
+const nossas = existsSync(noticiasFile) ? JSON.parse(readFileSync(noticiasFile, "utf8")) : {};
+{
+  const allProds = sorted.flatMap((post) => post.products.map((p) => ({ ...p, post })));
+  const list = [...newsPages.values()];
+  for (const n of list) {
+    const from = "noticias/" + n.slug;
+    const ours = nossas[n.slug];
+    const words = n.title.toLowerCase().split(/[^a-z0-9à-ú]+/).filter((w) => w.length > 3);
+    const score = (t) => words.filter((w) => t.toLowerCase().includes(w)).length;
+    const rel = [...allProds].sort((a, b2) => score(b2.name + " " + b2.post.title) - score(a.name + " " + a.post.title)).slice(0, 8);
+    const relPosts = [...sorted].sort((a, b2) => score(b2.title + " " + b2.excerpt) - score(a.title + " " + a.excerpt)).slice(0, 3);
+    const more = list.filter((x) => x !== n && x.date).slice(0, 6);
+    const text = ours
+      ? `<p class="post-intro">${esc(ours.intro)}</p>${(ours.body || []).map((x) => (typeof x === "string" ? `<p>${esc(x)}</p>` : `<h2>${esc(x.h)}</h2>`)).join("")}`
+      : `${n.desc ? `<p class="post-intro">${esc(n.desc)}</p>` : ""}${n.term ? `<p>Esse assunto está entre os mais buscados do Google no Brasil agora: <b>${esc(n.term)}</b>.</p>` : ""}`;
+    const body = `
+<article class="post">
+  <header class="post-head wrap-narrow">
+    <p class="kicker"><a href="${href(from, "em-alta")}">Em alta</a></p>
+    <h1>${esc(n.title)}</h1>
+    ${n.date ? `<p class="post-meta">${brTime(n.date)}</p>` : ""}
+  </header>
+  <div class="wrap-narrow"><div class="prose post-body">${text}</div></div>
+</article>
+<section class="wrap section"><div class="section-head"><h2>Achados para você</h2></div>${productStrip(from, rel)}</section>
+<section class="wrap section"><div class="section-head"><h2>Leia no blog</h2></div><div class="grid">${relPosts.map((p) => card(from, p)).join("")}</div></section>
+${more.length ? `<section class="wrap section"><div class="section-head"><h2>Mais notícias</h2><a href="${href(from, "em-alta")}">Ver tudo</a></div><ul class="n-list n-cols">${more.map((x) => newsItem(x, from)).join("")}</ul></section>` : ""}
+<div class="wrap-narrow"><p class="fonte-mini">Fonte: ${esc(n.source)}. <a href="${esc(n.url)}" rel="nofollow noopener" target="_blank">original</a></p></div>`;
+    write(from, layout({ from, path: from, title: n.title, description: (ours?.intro || n.desc || n.title).slice(0, 155), body, type: "article", noindex: !ours }));
+  }
 }
 
 // ---------- Alertas ----------
@@ -595,7 +636,7 @@ writeFileSync(join(out, "404.html"), layout({
   body: `<section class="wrap section center"><h1>Ops, esse achado sumiu</h1><p>A página que você procura não existe mais.</p><a class="btn" href="/">Voltar para o início</a></section>`,
 }).replaceAll('href="./', 'href="/'));
 
-const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "em-alta", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug)];
+const urls = ["", ...categories.map((c) => c.slug), "achadinhos", "em-alta", "alertas", ...sorted.map((p) => p.slug), ...pages.map((p) => p.slug), ...[...newsPages.values()].filter((n) => nossas[n.slug]).map((n) => "noticias/" + n.slug)];
 writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${site.domain}/${u ? u + "/" : ""}</loc>${u === "" || u === "em-alta" ? `<lastmod>${(trends.updated || new Date().toISOString()).slice(0, 10)}</lastmod><changefreq>hourly</changefreq>` : ""}</url>`).join("\n")}

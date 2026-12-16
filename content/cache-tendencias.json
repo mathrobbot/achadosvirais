@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16T16:59:57.569Z",
+ "updated": "2026-12-16T17:19:02.740Z",
  "searches": [
+  {
+   "term": "haonê thinar",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Atriz de Quem Ama Cuida é internada e passa por cirurgia de emergência",
+     "url": "https://noticiasdatv.uol.com.br/noticia/celebridades/atriz-de-quem-ama-cuida-e-internada-e-passa-por-cirurgia-de-emergencia-160963",
+     "source": "Notícias da TV"
+    },
+    {
+     "title": "Atriz de ‘Quem Ama Cuida’, Haonê Thinar relata ‘dor descomunal’ antes de cirurgia de emergência",
+     "url": "https://www.terra.com.br/diversao/gente/videos/atriz-de-quem-ama-cuida-haone-thinar-relata-dor-descomunal-antes-de-cirurgia-de-emergencia,051b38b1c8800b3d4d497ffe855051d8kgq2s50c.html",
+     "source": "Terra"
+    }
+   ]
+  },
+  {
+   "term": "ato conjunto rfb 15 2026",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+     "source": "Governo Federal"
+    },
+    {
+     "title": "Reforma tributária prevê prazo maior para pagar impostos até implantação do split payment",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/reforma-tributaria-preve-prazo-maior-para-pagar-impostos-ate-implantacao-do-split-payment.shtml",
+     "source": "Folha de S.Paulo"
+    }
+   ]
+  },
   {
    "term": "vitor roque",
    "traffic": "1000+",
@@ -29,6 +61,22 @@
    ]
   },
   {
+   "term": "lucas beraldo",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Casagrande: Oscar e Darío foram a melhor dupla de zaga que enfrentei e com quem joguei",
+     "url": "https://www.uol.com.br/esporte/futebol/colunas/casagrande/2026/12/13/dario-pereyra-livro.htm",
+     "source": "UOL"
+    },
+    {
+     "title": "Oscar, Darío Pereyra, Lugano, Ronaldão, Miranda, Arboleda, Fabão, Alex Silva, Antônio Carlos, Válber, Adílson e Lucas Beraldo: as 7 melhores duplas de zaga da história do São Paulo",
+     "url": "https://www.terra.com.br/esportes/sao-paulo/oscar-dario-pereyra-lugano-ronaldao-miranda-arboleda-fabao-alex-silva-antonio-carlos-valber-adilson-e-lucas-beraldo-as-7-melhores-duplas-de-zaga-da-historia-do-sao-paulo,99f79980f17c0d305cfea6cc1193403cjg88iwek.html",
+     "source": "Terra"
+    }
+   ]
+  },
+  {
    "term": "arthur sales",
    "traffic": "2000+",
    "news": [
@@ -43,64 +91,63 @@
      "source": "ge"
     }
    ]
-  },
-  {
-   "term": "danilo palmeiras",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Veja o que o Palmeiras oferece ao Botafogo em proposta por Danilo",
-     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/veja-o-que-o-palmeiras-oferece-ao-botafogo-em-proposta-por-danilo.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Botafogo recusa R$ 92 milhões e um jogador do Palmeiras por Danilo",
-     "url": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17646528/botafogo-recusa-r-92-milhoes-e-um-jogador-do-palmeiras-por-danilo-quer-mais-dinheiro-e-deixa-verdao-pessimista-por-acordo",
-     "source": "ESPN Brasil"
-    }
-   ]
-  },
-  {
-   "term": "ps",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "PS Plus revela números impressionantes de horas jogadas em 2026 –...",
-     "url": "https://www.comboinfinito.com.br/principal/ps-plus-estatisticas-horas-jogadas-2026/",
-     "source": "Combo Infinito"
-    }
-   ]
-  },
-  {
-   "term": "lula",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano",
-     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/lula-paga-para-ver-ao-assumir-confronto-com-trump-empresarios-temem-reacao-do-americano.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
-     "source": "Agência Brasil"
-    }
-   ]
   }
  ],
  "news": [
+  {
+   "title": "Indicado ao GOTY, 007 First Light chega de graça ao catálogo do Amazon Luna",
+   "url": "https://canaltech.com.br/games/indicado-ao-goty-007-first-light-chega-de-graca-ao-catalogo-do-amazon-luna/",
+   "source": "Canaltech",
+   "date": "2026-12-16T17:14:00.000Z",
+   "desc": "A Amazon anunciou nesta terça-feira (15) que o indicado a Jogo do Ano pelo The Game Awards 2026, 007: First Light, chegou ao catálogo do serviço de streaming de jogos via nuvem Luna. Neste ano, o serviço recebeu diversos títulos de peso, entre eles: Warhammer 40,000: Space Marine II, Mouse: P.I. For Hire, LEGO Star…",
+   "deal": false
+  },
+  {
+   "title": "Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-16T17:06:13.000Z",
+   "desc": "Google faz acordo e escolas dos Estados Unidos poderão fazer buscas sem usar modo de IA. REUTERS / Dado Ruvic O Google vai pagar US$1 bilhão e permitir que pais e escolas dos Estados Unidos utilizem seu mecanismo de busca online sem o modo de inteligência artificial ativado para encerrar um caso que tramita na…",
+   "deal": false
+  },
+  {
+   "title": "Windows 11 não vai mais rodar em PCs antigos com BIOS a partir de 2027",
+   "url": "https://canaltech.com.br/software/windows-11-nao-vai-mais-rodar-em-pcs-antigos-com-bios-a-partir-de-2027/",
+   "source": "Canaltech",
+   "date": "2026-12-16T17:03:00.000Z",
+   "desc": "A Microsoft vai encerrar o suporte ao BIOS legado (Legacy BIOS) nas próximas versões do Windows 11. A partir de janeiro de 2027, computadores que utilizam essa tecnologia de inicialização não poderão instalar as novas versões de testes do sistema operacional. A mudança foi anunciada pela Microsoft no último sábado…",
+   "deal": false
+  },
+  {
+   "title": "Inteligência artificial entra na lista de critérios para escolher um computador",
+   "url": "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
+   "source": "Canaltech",
+   "date": "2026-12-16T17:00:00.000Z",
+   "desc": "A inteligência artificial vem mudando a forma como as pessoas trabalham, estudam e realizam tarefas cotidianas. Essa transformação também chegou ao mercado de computadores, com equipamentos que incorporam componentes específicos para executar aplicações de IA diretamente no dispositivo. Mas, em meio à popularização da…",
+   "deal": false
+  },
   {
    "title": "Governo sanciona novo imposto sobre big techs; veja o que muda",
    "url": "https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/",
    "source": "Tecnoblog",
    "date": "2026-12-16T16:32:13.000Z",
+   "desc": "Cide-Digital começa a valer em abril de 2027 e incide sobre receitas com publicidade, intermediação e exploração de dados.",
    "deal": false
+  },
+  {
+   "title": "Notebooks Gamer em promoção: confira uma seleção com ótimos processadores e placas dedicadas",
+   "url": "https://olhardigital.com.br/2026/12/16/reviews/notebooks-gamer-em-promocao-confira-uma-selecao-com-otimos-processadores-e-placas-dedicadas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-16T16:31:22.000Z",
+   "desc": "Se você está de olho em um notebook gamer para elevar sua experiência nos jogos — ou simplesmente quer uma máquina mais robusta para trabalho e entretenimento —, a Amazon reúne boas opções com hardware sólido e preços competitivos. Reunimos três modelos com placa de vídeo dedicada NVIDIA, telas de alta taxa de…",
+   "deal": true
   },
   {
    "title": "Biblioteca Nacional licencia acervo para criar IA brasileira",
    "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/biblioteca-nacional-licencia-acervo-para-criar-ia-brasileira/",
    "source": "Olhar Digital",
    "date": "2026-12-16T16:20:07.000Z",
+   "desc": "Acordo entre Cultura, Casa Civil e Ciência e Tecnologia cria modelo de linguagem para segurança cibernética, comunicações e português local",
    "deal": false
   },
   {
@@ -108,6 +155,7 @@
    "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-trocar-de-smartwatch-veja-uma-selecao-com-otimas-opcoes-em-promocao-2/",
    "source": "Olhar Digital",
    "date": "2026-12-16T16:06:22.000Z",
+   "desc": "Se você está pensando em investir em um smartwatch, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que cobrem desde modelos mais robustos com grau militar até relógios esportivos com tela HD e múltiplas modalidades de treino. Confira: Smartwatch com GPS, Grau Militar e Lanterna…",
    "deal": true
   },
   {
@@ -115,6 +163,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
    "source": "Canaltech",
    "date": "2026-12-16T16:02:00.000Z",
+   "desc": "O GPT-6.3 Astra, novo modelo de inteligência artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em quatro de cinco vídeos de pessoas digitando o código, mesmo com a tela do aparelho completamente escondida, segundo um experimento da startup americana Intelligence. A empresa,…",
    "deal": false
   },
   {
@@ -122,6 +171,7 @@
    "url": "https://canaltech.com.br/carros/byd-prepara-ofensiva-hibrida-flex-no-brasil-para-encarar-polo-toro-e-strada/",
    "source": "Canaltech",
    "date": "2026-12-16T16:02:00.000Z",
+   "desc": "A BYD se tornou uma das maiores fabricantes de automóveis do Brasil em 2026, ao registrar cerca de 217 mil emplacamentos entre janeiro e novembro. O número representa um salto de 123% em relação ao mesmo período de 2025 e vem na esteira do sucesso do elétrico Dolphin Mini, bem como de modelos híbridos flex. Com o…",
    "deal": false
   },
   {
@@ -129,6 +179,7 @@
    "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/niko-embaixador-cadeiras-razer-counter-strike/",
    "source": "Olhar Digital",
    "date": "2026-12-16T16:00:00.000Z",
+   "desc": "Jogador profissional amplia parceria com a fabricante de periféricos e passa a representar a linha de cadeiras gamer da marca, incluindo a Iskur V2 NewGen",
    "deal": false
   },
   {
@@ -136,6 +187,7 @@
    "url": "https://tecnoblog.net/achados/oferta-relampago-galaxy-a57-tem-queda-agressiva-de-53-no-mercado-livre/",
    "source": "Tecnoblog",
    "date": "2026-12-16T15:51:50.000Z",
+   "desc": "Galaxy A57 (128 GB) traz tela Super AMOLED+ e 8 GB de RAM; celular acessível da Samsung fica abaixo da metade do preço no Pix e chega a tempo do Natal",
    "deal": true
   },
   {
@@ -143,6 +195,7 @@
    "url": "https://canaltech.com.br/apps/o-que-e-o-alerta-extremo-da-defesa-civil-que-assustou-moradores-de-sp/",
    "source": "Canaltech",
    "date": "2026-12-16T15:44:40.000Z",
+   "desc": "Moradores de São Paulo receberam, por volta das 12h30 desta quarta-feira (16), um alerta extremo da Defesa Civil sobre as fortes chuvas que atingem a capital paulista. O aviso foi acompanhado de um sinal sonoro mais alto e prolongado do que o habitual, semelhante a uma sirene. “Chuva forte persistente nas zonas norte…",
    "deal": false
   },
   {
@@ -150,6 +203,7 @@
    "url": "https://olhardigital.com.br/2026/12/16/reviews/hora-de-investir-num-iphone-apple-veja-as-melhores-opcoes-em-promocao/",
    "source": "Olhar Digital",
    "date": "2026-12-16T15:41:22.000Z",
+   "desc": "Se você está pensando em trocar de celular ou presentear alguém com um iPhone, este é um bom momento para agir. Reunimos três ofertas de iPhones Apple disponíveis agora na Amazon, cobrindo desde o mais recente iPhone 16e até o consagrado iPhone 15 — em cores e configurações diferentes para todos os gostos. Confira…",
    "deal": true
   },
   {
@@ -157,6 +211,7 @@
    "url": "https://tecnoblog.net/noticias/marcas-de-tv-rastreiam-testes-e-mudam-imagem-para-melhorar-resultados/",
    "source": "Tecnoblog",
    "date": "2026-12-16T15:36:50.000Z",
+   "desc": "Modelos da LG, Samsung, TCL e Hisense teriam alterado o processamento para melhorar o desempenho nas avaliações.",
    "deal": false
   },
   {
@@ -164,6 +219,7 @@
    "url": "https://canaltech.com.br/entretenimento/quais-sao-os-poderes-do-doutor-destino-no-novo-vingadores/",
    "source": "Canaltech",
    "date": "2026-12-16T15:33:00.000Z",
+   "desc": "Os Vingadores encaram uma ameaça ainda maior nos cinemas, com o Doutor Destino como o mais novo vilão do filme que estreou nesta quarta-feira (16). Contudo, como apenas um homem pode rivalizar com os Heróis Mais Poderosos da Terra, o Quarteto Fantástico e os X-Men juntos? Thanos ao menos tinha a justificativa de ser…",
    "deal": false
   },
   {
@@ -171,6 +227,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/agente-do-google-flow-agora-cria-narra-e-edita-videos-inteiros-de-ate-60-segundos/",
    "source": "Canaltech",
    "date": "2026-12-16T15:32:00.000Z",
+   "desc": "O Google anunciou nesta terça-feira (15) uma atualização do agente de inteligência artificial (IA) do Flow que permite criar vídeos completos de até 60 segundos de duração. A ferramenta consegue planejar as cenas, gerar as imagens, produzir a narração e editar o conteúdo a partir de uma descrição do usuário. Por…",
    "deal": false
   },
   {
@@ -178,6 +235,7 @@
    "url": "https://tecnoblog.net/achados/galaxy-book-4-com-16-gb-de-ram-fica-39-mais-barato-no-magalu/",
    "source": "Tecnoblog",
    "date": "2026-12-16T15:23:51.000Z",
+   "desc": "Galaxy Book 4 traz 16 GB de RAM tem tela Full HD de 15,6\" e chip Intel Core i5; laptop intermediário da Samsung recebe desconto de 39% no Pix",
    "deal": true
   },
   {
@@ -185,6 +243,7 @@
    "url": "https://olhardigital.com.br/2026/12/16/reviews/sony-ult-field-7/",
    "source": "Olhar Digital",
    "date": "2026-12-16T15:20:00.000Z",
+   "desc": "O equipamento entrega uma experiência de som que destaca os graves, com bateria de longa duração e entrada para microfone e instrumentos",
    "deal": false
   },
   {
@@ -192,6 +251,7 @@
    "url": "https://olhardigital.com.br/2026/12/16/reviews/samsung-galaxy-a07-e-a17-em-promocao-veja-por-onde-comecar/",
    "source": "Olhar Digital",
    "date": "2026-12-16T15:16:22.000Z",
+   "desc": "A Samsung mantém uma das linhas de smartphones mais populares do Brasil, e agora é um bom momento para investir em um novo aparelho. Separamos três opções da série Galaxy A que combinam tela grande, câmera decente e armazenamento generoso — todas disponíveis na Amazon. Confira: Samsung Galaxy A17 128GB, 4GB RAM,…",
    "deal": true
   },
   {
@@ -199,6 +259,7 @@
    "url": "https://olhardigital.com.br/2026/12/16/pro/eua-e-china-acertam-cooperacao-no-setor-de-chips-usados-em-ia/",
    "source": "Olhar Digital",
    "date": "2026-12-16T15:14:41.000Z",
+   "desc": "O entendimento ocorre em meio à disputa por IA, mas ainda não define quais chips poderão ser vendidos nem em que condições",
    "deal": false
   },
   {
@@ -206,6 +267,7 @@
    "url": "https://canaltech.com.br/telecom/brasileiros-terao-desconto-de-r-37-na-conta-de-internet-veja-quem-tem-direito/",
    "source": "Canaltech",
    "date": "2026-12-16T15:02:27.000Z",
+   "desc": "Brasileiros de baixa renda poderão receber até R$ 37 de desconto nas contas de internet e telefonia a partir de janeiro. O benefício faz parte do cashback da Contribuição sobre Bens e Serviços (CBS), previsto na reforma tributária, e será aplicado diretamente nas faturas de famílias inscritas no Cadastro Único…",
    "deal": true
   },
   {
@@ -213,6 +275,7 @@
    "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/jogos-james-bond-ranking-metacritic/",
    "source": "Olhar Digital",
    "date": "2026-12-16T15:00:00.000Z",
+   "desc": "O Metacritic reúne 13 jogos de James Bond com nota. GoldenEye 007 segue na liderança com 96 pontos, e 007 First Light, lançado em 27 de maio de 2026, já aparece em segundo, com 87",
    "deal": false
   },
   {
@@ -220,20 +283,15 @@
    "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/microsoft-xbox-separacao-spin-off-2027/",
    "source": "Olhar Digital",
    "date": "2026-12-16T15:00:00.000Z",
+   "desc": "Segundo analista da Alinea Analytics, a divisão de games poderia se tornar uma empresa independente a partir de 2028, diante da crescente aposta na publicação multiplataforma",
    "deal": false
-  },
-  {
-   "title": "Fire TV ou Roku? Veja as melhores opções de streaming em promoção agora",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/fire-tv-ou-roku-veja-as-melhores-opcoes-de-streaming-em-promocao-agora/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T14:51:22.000Z",
-   "deal": true
   },
   {
    "title": "Galaxy Tab S11 para produtividade tem melhor oferta para o Natal na Amazon",
    "url": "https://tecnoblog.net/achados/galaxy-tab-s11-para-produtividade-tem-melhor-oferta-para-o-natal-na-amazon/",
    "source": "Tecnoblog",
    "date": "2026-12-16T14:43:52.000Z",
+   "desc": "Galaxy Tab S11 Wi-Fi (256 GB) tem tela AMOLED de 120 Hz e 12 GB de RAM; tablet de ponta da Samsung sai 29% mais em conta no Pix e chega a tempo do Natal",
    "deal": true
   },
   {
@@ -241,6 +299,7 @@
    "url": "https://tecnoblog.net/noticias/gemini-comeca-a-chegar-as-caixinhas-smart-do-google-no-brasil/",
    "source": "Tecnoblog",
    "date": "2026-12-16T14:29:40.000Z",
+   "desc": "Assistente com IA substitui o Google Assistente e passa a entender comandos em português. Liberação é gradual, e parte dos recursos exige assinatura paga.",
    "deal": false
   },
   {
@@ -248,6 +307,7 @@
    "url": "https://tecnoblog.net/achados/motorola-edge-70-fusion-plus-512-gb-tem-43-off-no-magazine-luiza/",
    "source": "Tecnoblog",
    "date": "2026-12-16T14:16:43.000Z",
+   "desc": "Edge 70 Fusion Plus (512 GB) traz câmera Sony de 50 MP e tela de 144 Hz; celular da Motorola volta ao menor preço que já vimos, com desconto de 43% no Pix com cupom",
    "deal": false
   },
   {
@@ -255,6 +315,7 @@
    "url": "https://canaltech.com.br/hardware/depois-da-nvidia-gangue-hacker-coloca-intel-na-mira-e-ameaca-vazar-dados/",
    "source": "Canaltech",
    "date": "2026-12-16T14:14:00.000Z",
+   "desc": "— The Robert Noyce Building in Santa Clara, California, is the headquarters for the Intel Corporation. (Credit: Intel Corporation)O grupo hacker The Gentlemen adicionou a Intel à sua lista de vítimas na dark web, exigindo o pagamento de um resgate até o dia 21 de dezembro para não vazar supostos dados internos da…",
    "deal": false
   },
   {
@@ -262,6 +323,7 @@
    "url": "https://tecnoblog.net/noticias/astra-consegue-prever-senha-do-celular-so-pelo-movimento-dos-dedos/",
    "source": "Tecnoblog",
    "date": "2026-12-16T14:09:21.000Z",
+   "desc": "IA da OpenAI descobriu PIN de segurança mesmo em vídeos com a tela oculta.",
    "deal": false
   },
   {
@@ -269,6 +331,7 @@
    "url": "https://canaltech.com.br/carros/carros-com-ia-ja-chamam-ambulancia-e-evitam-acidentes-com-pets-veja-como-funciona/",
    "source": "Canaltech",
    "date": "2026-12-16T14:02:00.000Z",
+   "desc": "A inteligência artificial (IA) já se tornou parte ativa da experiência ao volante nos carros modernos, conforme destaca levantamento recente da Quatro Rodas. Prova disso são as montadoras globais como Tesla, Volvo, BYD, Mercedes-Benz e Rivian, que integram sistemas inteligentes nos veículos para tornar a condução mais…",
    "deal": false
   },
   {
@@ -276,6 +339,7 @@
    "url": "https://canaltech.com.br/apps/gemini-notebook-vai-ganhar-resumos-em-audio-imersivos-com-trilha-sonora-de-fundo/",
    "source": "Canaltech",
    "date": "2026-12-16T13:55:00.000Z",
+   "desc": "O Google prepara uma atualização para o Gemini Notebook que vai adicionar trilhas sonoras aos resumos em áudio da plataforma. Chamado Immersive Audio Overviews (Resumos em Áudio Imersivos), o recurso promete transformar as sínteses em produções semelhantes a podcasts, com música e efeitos sonoros. A novidade foi…",
    "deal": false
   },
   {
@@ -283,6 +347,7 @@
    "url": "https://canaltech.com.br/casa-conectada/como-deixar-sua-arvore-de-natal-inteligente-usando-alexa/",
    "source": "Canaltech",
    "date": "2026-12-16T13:34:54.000Z",
+   "desc": "A decoração de Natal também pode fazer parte da sua casa conectada. Com poucos acessórios, é possível transformar uma árvore tradicional em um enfeite inteligente, que acende automaticamente no fim da tarde e apaga na hora de dormir. A configuração não exige trocar toda a iluminação: basta combinar um cordão de LED…",
    "deal": true
   },
   {
@@ -290,6 +355,7 @@
    "url": "https://canaltech.com.br/games/mercado-livre-derruba-preco-dos-controles-joy-con-do-switch-2-com-cupom-exclusivo/",
    "source": "Canaltech",
    "date": "2026-12-16T13:24:18.000Z",
+   "desc": "Chamar os amigos ou a família para jogar no sofá fica difícil quando falta controle em casa. Para resolver esse problema sem pesar no bolso, o Mercado Livre derrubou o preço do par de controles Joy-Con Nintendo para Switch 2 (azul claro e vermelho) para R$ 465,30 no pagamento via Pix. Para chegar a esse valor…",
    "deal": true
   },
   {
@@ -297,6 +363,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-16T13:18:55.000Z",
+   "desc": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A medida pode afetar os preços de produtos e serviços oferecidos por plataformas digitais. A lei foi sancionada na terça-feira (15) pelo…",
    "deal": false
   },
   {
@@ -304,6 +371,7 @@
    "url": "https://tecnoblog.net/noticias/shopee-e-youtube-se-unem-em-novo-plano-de-assinatura-do-e-commerce/",
    "source": "Tecnoblog",
    "date": "2026-12-16T13:12:04.000Z",
+   "desc": "ShopeeVIP+ custa R$ 19,90 ao mês e traz cupons, frete grátis e inclui YouTube Premium para músicas e vídeos sem anúncios.",
    "deal": false
   },
   {
@@ -311,6 +379,7 @@
    "url": "https://canaltech.com.br/tv/quanto-custaria-uma-tv-de-plasma-de-42-hoje-com-a-inflacao/",
    "source": "Canaltech",
    "date": "2026-12-16T13:09:08.000Z",
+   "desc": "As TVs de plasma de 42 polegadas já foram artigos de luxo no mercado brasileiro. Nos anos 2000, modelos de marcas como Gradiente, Philips e Panasonic chegavam a custar quase R$ 18 mil. Mas quanto seria necessário desembolsar para comprar uma dessas televisões em 2026? Entre 2005 e 2006, os preços caíram rapidamente,…",
    "deal": false
   },
   {
@@ -318,6 +387,7 @@
    "url": "https://canaltech.com.br/software/samsung-pode-ter-desistido-do-plano-pago-do-galaxy-ai-premium/",
    "source": "Canaltech",
    "date": "2026-12-16T12:51:31.000Z",
+   "desc": "A Samsung pode ter desistido de lançar uma assinatura paga para os recursos de inteligência artificial (IA) dos celulares Galaxy. Referências ao Galaxy AI Premium desapareceram da versão beta mais recente da One UI 9.5 para a linha Galaxy S26. A descoberta foi compartilhada pelo canal The Cipher Project, no Telegram,…",
    "deal": false
   },
   {
@@ -325,6 +395,7 @@
    "url": "https://canaltech.com.br/games/fim-de-uma-era-xbox-pode-se-separar-da-microsoft-em-2027/",
    "source": "Canaltech",
    "date": "2026-12-16T12:30:00.000Z",
+   "desc": "Em um texto de previsão publicado nesta terça-feira (15), o chefe de análise de mercado da Alinea Analytics, Rhys Elliot, aposta que a Microsoft irá se separar do XBOX antes de 2027. Para ele, o processo de separação deve se iniciar no próximo ano, mas sua conclusão não deve acontecer antes de 2028. O analista…",
    "deal": false
   },
   {
@@ -332,6 +403,7 @@
    "url": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-16T12:15:45.000Z",
+   "desc": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas regras para a cobrança de Imposto de Renda sobre aplicações financeiras. O texto…",
    "deal": false
   },
   {
@@ -339,6 +411,7 @@
    "url": "https://tecnoblog.net/noticias/wikipedia-triplica-gastos-com-servidores-e-culpa-robos-de-ia/",
    "source": "Tecnoblog",
    "date": "2026-12-16T12:11:12.000Z",
+   "desc": "Crise de chips e aumento dos acessos automatizados pressionam orçamento da Wikimedia.",
    "deal": false
   },
   {
@@ -346,6 +419,7 @@
    "url": "https://tecnoblog.net/noticias/gpt-6-3-astra-remonta-documentos-picados-em-20-minutos/",
    "source": "Tecnoblog",
    "date": "2026-12-16T12:07:07.000Z",
+   "desc": "Modelo GPT 6.3 Astra, da OpenAI, reorganizou quatro documentos passados por uma fragmentadora.",
    "deal": false
   },
   {
@@ -353,6 +427,7 @@
    "url": "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/",
    "source": "Canaltech",
    "date": "2026-12-16T12:05:02.000Z",
+   "desc": "A chinesa Eve Energy desenvolveu novas baterias de íon-lítio com capacidade impressionante: voltadas para o armazenamento de energia em carros elétricos, as novas baterias prometem recarregar completamente os veículos em apenas 36 segundos. Produzida na China, a tecnologia é capaz de levar o tempo de abastecimento…",
    "deal": false
   },
   {
@@ -360,6 +435,7 @@
    "url": "https://canaltech.com.br/smartphone/novo-celular-da-xiaomi-tem-data-de-estreia-e-versao-pro-max-que-muda-de-cor/",
    "source": "Canaltech",
    "date": "2026-12-16T11:47:32.000Z",
+   "desc": "A Xiaomi confirmou que a linha Redmi Note 18 será apresentada na China na próxima terça-feira (22). A nova família terá três modelos, incluindo o inédito Redmi Note 18 Pro Max, que estreia nessa geração chinesa. A fabricante também antecipou uma nova tecnologia de mudança de cor para o acabamento do modelo mais…",
    "deal": false
   },
   {
@@ -367,6 +443,7 @@
    "url": "https://canaltech.com.br/smartphone/dobravel-da-motorola-tem-preco-vazado-para-rivalizar-com-galaxy-z-fold-8/",
    "source": "Canaltech",
    "date": "2026-12-16T11:05:50.000Z",
+   "desc": "O Motorola Razr Flex 27 pode custar &euro; 1.799 (cerca de R$ 10.620) na Europa, segundo informações divulgadas pelo conhecido jornalista Roland Quandt. O valor corresponde à versão com 12 GB de RAM e 256 GB de armazenamento. Primeiro celular dobrável da Motorola nesse formato, o aparelho deve chegar para disputar…",
    "deal": false
   },
   {
@@ -374,6 +451,7 @@
    "url": "https://canaltech.com.br/tablet/redmi-pad-3-aparece-em-nova-certificacao-a-poucos-dias-da-estreia/",
    "source": "Canaltech",
    "date": "2026-12-16T10:06:12.000Z",
+   "desc": "O Redmi Pad 3 será lançado na China na sexta-feira (18) com bateria de 10.000 mAh e tela de 11 polegadas com resolução 2.5K. O novo tablet da Xiaomi teve parte de suas especificações confirmadas pela fabricante e também apareceu em uma certificação internacional de Bluetooth, indicando estreia cada vez mais próxima. O…",
    "deal": false
   },
   {
@@ -381,6 +459,7 @@
    "url": "https://canaltech.com.br/carros/volkswagen-leva-games-classicos-as-telas-dos-carros-saiba-mais/",
    "source": "Canaltech",
    "date": "2026-12-16T10:03:00.000Z",
+   "desc": "A Volkswagen encontrou uma maneira diferente de aproveitar as telas cada vez maiores dos carros: transformá-las em videogames. A montadora está ampliando a oferta de jogos clássicos na central multimídia de alguns modelos, incluindo títulos conhecidos por diferentes gerações, como Tetris e Pac-Man. A novidade faz…",
    "deal": false
   },
   {
@@ -388,6 +467,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/ceo-da-nvidia-admite-outros-casos-com-estrangeiras-diz-agencia.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-16T09:53:57.000Z",
+   "desc": "CEO da Nvidia Jensen Huang depõe no Senado dos EUA Kevin Lamarque / Reuters O CEO da Nvidia, Jensen Huang, admitiu ter mantido relacionamentos extraconjugais com várias mulheres estrangeiras durante uma audiência secreta no Congresso dos Estados Unidos na semana passada, segundo duas fontes ouvidas pela Reuters que…",
    "deal": false
   },
   {
@@ -395,6 +475,7 @@
    "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-intermediario-novo-ou-topo-de-linha-da-geracao-passada-saiba-o-que-vale-mais-a-pena-e-conheca-opcoes.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-16T05:00:00.000Z",
+   "desc": "Homem utiliza ChatGPT no celular Matheus Bertelli/Pexels Comprar um celular com sistema Android para presentear no Natal de 2026 vai exigir muita pesquisa. De um lado, há intermediários com preços altos, causados pela alta nos valores das memórias por causa da inteligência artificial. De outro, aparelhos topo de linha…",
    "deal": false
   },
   {
@@ -402,6 +483,7 @@
    "url": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-16T03:00:01.000Z",
+   "desc": "Congresso Nacional, em Brasília Leonardo Sá/Agência Senado Ao negociar uma dívida pelo WhatsApp, tentar remarcar uma passagem aérea ou entrar em contato com uma operadora de telefonia, você já ficou em dúvida se estava conversando com uma pessoa ou com um robô? O projeto de lei que pretende regulamentar o uso da…",
    "deal": false
   },
   {
@@ -409,6 +491,7 @@
    "url": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
    "source": "Tecnoblog",
    "date": "2026-12-16T02:28:57.000Z",
+   "desc": "Usuários repercutem nova capacidade do modelo da OpenAI na internet. Versão foi anunciada no último dia 11 de dezembro.",
    "deal": false
   },
   {
@@ -416,6 +499,7 @@
    "url": "https://canaltech.com.br/entretenimento/paolla-oliveira-estrela-suspense-sensual-na-netflix-em-janeiro-conheca/",
    "source": "Canaltech",
    "date": "2026-12-16T00:34:00.000Z",
+   "desc": "Se você gosta de suspense, precisa ficar de olho na Netflix em janeiro: o filme A Estranha na Cama, o novo thriller erótico da plataforma com Paolla Oliveira, chega ao streaming já no primeiro mês de 2027 com uma trama sedutora e muito intrigante. Inspirado no best-seller homônimo do escritor brasileiro Raphael…",
    "deal": false
   },
   {
@@ -423,6 +507,7 @@
    "url": "https://tecnoblog.net/noticias/windows-da-adeus-a-bios-dos-anos-1980/",
    "source": "Tecnoblog",
    "date": "2026-12-15T23:22:47.000Z",
+   "desc": "Mudança começa a ser testada em janeiro de 2027 e não afeta instalações atuais.",
    "deal": false
   },
   {
@@ -430,6 +515,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/engenheiro-usa-agente-de-ia-para-fazer-faculdade-inteira-e-ganha-diploma-sem-estudar/",
    "source": "Canaltech",
    "date": "2026-12-15T23:02:00.000Z",
+   "desc": "O engenheiro de software Riley Walz conseguiu um diploma de ensino superior sem estudar para uma única prova. Para isso, o americano criou um agente de inteligência artificial (IA) capaz de acompanhar as aulas, realizar avaliações e entregar trabalhos acadêmicos em seu lugar. O experimento foi detalhado pelo próprio…",
    "deal": false
   },
   {
@@ -437,6 +523,7 @@
    "url": "https://canaltech.com.br/entretenimento/critica-vingadores-doutor-destino-uma-tragedia-anunciada/",
    "source": "Canaltech",
    "date": "2026-12-15T23:00:00.000Z",
+   "desc": "Você sabe sobre aqueles filmes de tragédia, nos quais a humanidade luta contra ondas gigantes, caos climático e coisas do gênero? Vingadores: Doutor Destino, desde o início, se propõe a ser do mesmo modo. Porém, neste caso, Victor Von Doom é o desastre que todos tentam evitar. Uma verdadeira força da natureza, o…",
    "deal": false
   },
   {
@@ -444,6 +531,7 @@
    "url": "https://g1.globo.com/inovacao/noticia/2026/12/15/openai-afirma-que-resolveu-novo-problema-matematico-de-us-1-milhao.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-15T22:05:46.000Z",
+   "desc": "O logotipo OpenAI é exibido em um telefone celular com uma imagem em um monitor de computador gerada pelo modelo de texto para imagem Dall-E do ChatGPT, 8 de dezembro de 2023, em Boston. AP/Michael Dwyer A empresa OpenAI anunciou nesta terça-feira (15) que demonstrou a Conjectura de Beal, um problema matemático cuja…",
    "deal": false
   },
   {
@@ -451,6 +539,7 @@
    "url": "https://tecnoblog.net/guias/melhor-ar-condicionado-12000-btus/",
    "source": "Tecnoblog",
    "date": "2026-12-15T21:43:00.000Z",
+   "desc": "Guia de compras com os modelos de ar-condicionado Split Inverter mais indicados do mercado brasileiro, avaliando eficiência energética, conectividade, construção e custo-benefício",
    "deal": false
   },
   {
@@ -458,6 +547,7 @@
    "url": "https://canaltech.com.br/hardware/depois-da-rtx-3060-crise-de-chips-pode-trazer-de-volta-a-rtx-3070-ti/",
    "source": "Canaltech",
    "date": "2026-12-15T21:34:00.000Z",
+   "desc": "A atual crise de hardware tem impedido não só os compradores de adquirirem componentes a preços justos, como também tem limitado a produção de novas gerações. Essa situação tem exigido saídas inusitadas, como o relançamento de chips velhos. Isso aconteceu com a GeForce RTX 3060 12 GB no começo de 2026 e a NVIDIA…",
    "deal": false
   },
   {
@@ -465,6 +555,7 @@
    "url": "https://canaltech.com.br/apps/youtube-permite-trocar-icone-do-app-por-versoes-retro-no-android-e-no-iphone/",
    "source": "Canaltech",
    "date": "2026-12-15T21:30:00.000Z",
+   "desc": "O YouTube começou a liberar uma opção de personalização que permite trocar o ícone do aplicativo por versões clássicas e retrô em celulares Android e iPhone (iOS). A atualização é exclusiva para assinantes do YouTube Premium e altera apenas o símbolo mostrado na tela inicial do aparelho. Entre as oito alternativas…",
    "deal": false
   },
   {
@@ -472,6 +563,7 @@
    "url": "https://tecnoblog.net/achados/motorola-edge-70-pro-256-gb-fica-abaixo-de-r-3-mil-com-cupom-no-magalu/",
    "source": "Tecnoblog",
    "date": "2026-12-15T21:24:04.000Z",
+   "desc": "Celular premium da Motorola está com 34% de desconto no Pix em oferta no Magazine Luiza. Edge 70 Pro traz tela AMOLED de 144 Hz, câmeras de 50 MP e bateria de 6.500 mAh",
    "deal": true
   },
   {
@@ -479,6 +571,7 @@
    "url": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/",
    "source": "Tecnoblog",
    "date": "2026-12-15T21:13:10.000Z",
+   "desc": "Companhia aérea diz que o acesso, identificado em 10 de dezembro, atingiu também dados de reserva e de contato, mas não senhas nem cartões de crédito.",
    "deal": false
   },
   {
@@ -486,6 +579,7 @@
    "url": "https://g1.globo.com/economia/noticia/2026/12/15/gol-confirma-acesso-indevido-a-dados-de-passageiros-e-alerta-para-risco-de-golpes.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-15T21:03:55.000Z",
+   "desc": "Gol vai indenizar passageira de Formiga (MG) em R$ 10 mil por negar desconto Christyam de Lima/Divulgação A Gol Linhas Aéreas informou nesta terça-feira (15) que um de seus sistemas foi acessado sem autorização em 10 de dezembro e terceiros tiveram acesso a dados pessoais e de viagens de clientes. Foram vazados nome,…",
    "deal": false
   },
   {
@@ -493,6 +587,7 @@
    "url": "https://canaltech.com.br/ciencia-e-espaco/por-que-a-spacex-decidiu-destruir-mil-satelites-starlink-na-atmosfera-da-terra/",
    "source": "Canaltech",
    "date": "2026-12-15T21:00:00.000Z",
+   "desc": "A SpaceX está se preparando para tirar cerca de mil satélites Starlink da órbita da Terra. A decisão foi tomada como uma forma de ajudar a manter a segurança e sustentabilidade dos arredores do nosso planeta, que são o lar de milhares de satélites, mas também de inúmeros pedacinhos de lixo espacial. Em uma publicação…",
    "deal": false
   },
   {
@@ -500,6 +595,7 @@
    "url": "https://canaltech.com.br/smartphone/novo-celular-tanque-de-guerra-vem-com-trena-laser-que-mede-ate-12-km/",
    "source": "Canaltech",
    "date": "2026-12-15T20:51:42.000Z",
+   "desc": "A Ulefone lançou nesta segunda-feira (14) o Armor 35 Pro, seu novo celular \"tanque de guerra\" que tem uma trena laser integrada capaz de medir distâncias de até 1,2 km. O aparelho também oferece ferramentas que podem auxiliar profissionais da construção civil ou quem costuma praticar atividades ao ar livre. A trena…",
    "deal": false
   },
   {
@@ -507,6 +603,7 @@
    "url": "https://tecnoblog.net/achados/motorola-signature-256-gb-tem-menor-preco-que-ja-vimos-com-cupom/",
    "source": "Tecnoblog",
    "date": "2026-12-15T20:34:39.000Z",
+   "desc": "Topo de linha da Motorola com tela AMOLED de 165 Hz, câmeras de 50 MP e chip Snapdragon 8 Gen 5 está com 30% de desconto no Magazine Luiza",
    "deal": true
   },
   {
@@ -514,6 +611,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/meta-planejou-destruir-ate-20-milhoes-de-livros-fisicos-para-treinar-sua-ia/",
    "source": "Canaltech",
    "date": "2026-12-15T20:12:00.000Z",
+   "desc": "A Meta planejou comprar e destruir até 20 milhões de livros físicos em poucos meses para treinar seus modelos de inteligência artificial (IA), segundo documentos internos da empresa revelados pelo jornal Politico nesta segunda-feira (14). A estratégia consistia em cortar as lombadas dos livros e passar as páginas…",
    "deal": false
   },
   {
@@ -521,6 +619,7 @@
    "url": "https://canaltech.com.br/carros/leapmotor-derruba-precos-e-vende-suv-hibrido-mais-barato-que-t-cross/",
    "source": "Canaltech",
    "date": "2026-12-15T20:08:00.000Z",
+   "desc": "A Leapmotor derrubou os preços do C10 REEV em dezembro e colocou o SUV eletrificado em uma faixa mais competitiva na venda direta. Com abatimento de R$ 30.800, o modelo passou a custar menos que a versão mais cara do Volkswagen T-Cross, embora a condição seja restrita a empresas e produtores rurais. O desconto reduziu…",
    "deal": true
   },
   {
@@ -528,6 +627,7 @@
    "url": "https://canaltech.com.br/entretenimento/amor-possivel-filme-sul-coreano-cotado-ao-oscar-2027-ja-esta-na-netflix/",
    "source": "Canaltech",
    "date": "2026-12-15T20:01:00.000Z",
+   "desc": "Não é de hoje que o cinema sul-coreano vem marcando presença em diversas premiações importantes do cinema, e o filme Amor Possível é uma das grandes apostas para a temporada de premiações de 2027. O longa tem direção de Lee Chang-dong (Em Chamas) e já pode ser assistido no conforto da sua casa na Netflix.…",
    "deal": false
   },
   {
@@ -535,6 +635,7 @@
    "url": "https://canaltech.com.br/eletro/sul-coreanos-reinventam-a-vitrola-com-tecnologia-moderna-veja-o-que-mudou/",
    "source": "Canaltech",
    "date": "2026-12-15T19:59:58.000Z",
+   "desc": "A iRiver colocou à venda na China uma versão modernizada da tradicional vitrola. O toca-discos LP1000 combina o visual clássico dos aparelhos de vinil com um prato iluminado, braço de fibra de carbono e um mecanismo que promete melhorar a precisão da leitura dos discos. O aparelho já está disponível no varejista…",
    "deal": false
   },
   {
@@ -542,6 +643,7 @@
    "url": "https://canaltech.com.br/ciencia-e-espaco/venus-pode-ter-sido-habitavel-por-tempo-10-vezes-menor-do-que-se-pensava/",
    "source": "Canaltech",
    "date": "2026-12-15T19:59:46.000Z",
+   "desc": "Vênus, nosso vizinho no Sistema Solar, pode ter sido habitável por menos tempo do que se pensava. Segundo um novo estudo publicado na revista Nature Astronomy, aquele que é hoje um “planeta infernal” parece ter tido condições favoráveis para a vida como conhecemos por apenas 300 milhões de anos. Pode até parecer um…",
    "deal": false
   },
   {
@@ -549,6 +651,7 @@
    "url": "https://tecnoblog.net/noticias/hbo-max-aumenta-precos-em-ate-234-no-brasil/",
    "source": "Tecnoblog",
    "date": "2026-12-15T19:43:48.000Z",
+   "desc": "Reajuste de até R$ 11 ao mês já vale para novas assinaturas. Clientes atuais terão preços atualizados em janeiro de 2027.",
    "deal": true
   },
   {
@@ -556,6 +659,7 @@
    "url": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/",
    "source": "Canaltech",
    "date": "2026-12-15T19:35:08.000Z",
+   "desc": "A HBO Max aplicou um novo reajuste de preço e deixou os planos mais caros no Brasil. Os novos valores, que chegam a R$ 66,90 por mês no plano Platinum, já valem para novas assinaturas; para assinantes recorrentes, a mudança ocorre a partir de janeiro de 2027. O momento do reajuste chama a atenção: dezembro é um mês em…",
    "deal": true
   },
   {
@@ -563,6 +667,7 @@
    "url": "https://canaltech.com.br/eletro/novo-barbeador-da-xiaomi-tem-bateria-que-dura-60-dias-veja-o-preco/",
    "source": "Canaltech",
    "date": "2026-12-15T19:06:48.000Z",
+   "desc": "A Xiaomi iniciou as vendas de um novo barbeador elétrico portátil que promete até 60 dias de uso com uma única carga. O Mijia Portable Electric Shaver Pro chega ao mercado chinês por &yen; 369, ou cerca de R$ 319 em conversão direta. Apresentado em novembro na plataforma de financiamento coletivo Xiaomi Youpin, o…",
    "deal": true
   },
   {
@@ -570,6 +675,7 @@
    "url": "https://tecnoblog.net/guias/mouse-logitech-com-fio/",
    "source": "Tecnoblog",
    "date": "2026-12-15T18:47:57.000Z",
+   "desc": "Guia reúne os melhores mouses com fio da Logitech para jogos e trabalho; compare preços e escolha o modelo ideal para o seu uso no PC ou notebook",
    "deal": false
   },
   {
@@ -577,6 +683,7 @@
    "url": "https://tecnoblog.net/noticias/apple-comeca-a-vender-os-primeiros-mac-minis-montados-nos-eua/",
    "source": "Tecnoblog",
    "date": "2026-12-15T18:37:40.000Z",
+   "desc": "As entregas estão previstas para a semana de 21 de dezembro. A fábrica de Houston cuida da montagem final e recebe peças de fornecedores de vários países.",
    "deal": false
   },
   {
@@ -584,6 +691,7 @@
    "url": "https://tecnoblog.net/guias/melhor-mouse-custo-beneficio/",
    "source": "Tecnoblog",
    "date": "2026-12-15T18:35:49.000Z",
+   "desc": "Selecionamos mouses com o melhor custo-benefício para diversos perfis de uso: com e sem fio, compactos, silenciosos, ergonômicos e mais",
    "deal": false
   },
   {
@@ -591,6 +699,7 @@
    "url": "https://tecnoblog.net/responde/como-ganhar-robux-no-roblox/",
    "source": "Tecnoblog",
    "date": "2026-12-15T18:34:11.000Z",
+   "desc": "Saiba como obter robux de graça no Roblox utilizando programas de pontos da Microsoft e do Google para resgatar gift cards e créditos do jogo",
    "deal": false
   },
   {
@@ -598,6 +707,7 @@
    "url": "https://canaltech.com.br/entretenimento/dia-d-ficcao-cientifica-de-steven-spielberg-conquista-o-topo-do-prime-video-no-brasil/",
    "source": "Canaltech",
    "date": "2026-12-15T18:32:00.000Z",
+   "desc": "Dia D chegou ao catálogo do Prime Video no último sábado (12) fazendo barulho. Dirigido por Steven Spielberg, o longa estrelado por Emily Blunt e Josh O’Connor chegou ao topo do ranking de mais assistidos do streaming rapidamente, permanecendo na posição até o momento. Passando na frente de longas recentes, como o…",
    "deal": false
   },
   {
@@ -605,6 +715,7 @@
    "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/",
    "source": "Canaltech",
    "date": "2026-12-15T18:30:00.000Z",
+   "desc": "A OpenAI começou a unificar as abas “Chat” e “Work” em uma única interface do ChatGPT nas versões web, mobile e desktop. Com a mudança, a inteligência artificial pode voltar a ativar automaticamente níveis mais altos de raciocínio quando identifica tarefas complexas. A atualização começou a ser liberada em 14 de…",
    "deal": false
   },
   {
@@ -612,6 +723,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-15T18:20:02.000Z",
+   "desc": "Rússia teria milhares de militares na zona de guerra com a Ucrânia. Alexander Zemlianichenko/AFP Uma empresa russa de software utilizou indevidamente ferramentas de inteligência artificial e outros serviços tecnológicos da Anthropic, da OpenAI e da Meta para atrair homens da África, Ásia e América do Sul para lutar ao…",
    "deal": false
   },
   {
@@ -619,6 +731,7 @@
    "url": "https://canaltech.com.br/carros/rival-do-gwm-ora-5-versao-100-eletrica-do-jaecoo-5-prepara-estreia-no-brasil/",
    "source": "Canaltech",
    "date": "2026-12-15T18:18:26.000Z",
+   "desc": "O Jaecoo 5 híbrido mal chegou ao mercado brasileiro e a montadora já prepara o lançamento de uma versão totalmente elétrica do compacto. Ainda sem data de estreia, o novo modelo já aparece na atualização de dezembro da tabela do Programa Brasileiro de Etiquetagem Veicular (PBEV), do Inmetro, registrado sob o nome EV…",
    "deal": false
   },
   {
@@ -626,6 +739,7 @@
    "url": "https://canaltech.com.br/telecom/internet-movel-vira-prioridade-dos-brasileiros-em-viagens-veja-por-que/",
    "source": "Canaltech",
    "date": "2026-12-15T18:14:33.000Z",
+   "desc": "Ter acesso à internet móvel virou uma das prioridades dos brasileiros em viagens internacionais, e um dos motivos para isso é a sensação de segurança. Uma pesquisa da Airalo em parceria com a YouGov revelou que o nível médio de ansiedade dos brasileiros ao ficar sem internet no exterior chega a 8,22 em uma escala de 0…",
    "deal": false
   },
   {
@@ -633,6 +747,7 @@
    "url": "https://tecnoblog.net/noticias/ia-para-todos-coreia-do-sul-da-agentes-para-52-milhoes-de-pessoas/",
    "source": "Tecnoblog",
    "date": "2026-12-15T18:12:58.000Z",
+   "desc": "Assistentes gratuitos ajudam a reservar passagens, emitir certidões e consultar benefícios públicos.",
    "deal": false
   },
   {
@@ -640,6 +755,7 @@
    "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-15T18:04:59.000Z",
+   "desc": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos funcionários, que também prevê o direito de não responder a mensagens de…",
    "deal": false
   },
   {
@@ -647,6 +763,7 @@
    "url": "https://tecnoblog.net/noticias/celulares-podem-ganhar-memoria-ram-reciclada-para-driblar-crise-de-chips/",
    "source": "Tecnoblog",
    "date": "2026-12-15T17:42:57.000Z",
+   "desc": "Mais de 50 milhões de smartphones terão chips de memória reaproveitados em 2027, diz consultoria.",
    "deal": false
   },
   {
@@ -654,6 +771,7 @@
    "url": "https://canaltech.com.br/games/esqueca-os-tiroteios-fas-de-gta-6-estao-assaltando-bancos-usando-banho-de-coco/",
    "source": "Canaltech",
    "date": "2026-12-15T17:14:00.000Z",
+   "desc": "Jogadores de GTA 6 descobriram uma forma de realizar assaltos em Leonida ao dispersar qualquer testemunha utilizando esterco. O método viralizou graças a um vídeo do criador de conteúdo conhecido como Millzaaa, publicado no domingo (13). Desde o lançamento do jogo, em 19 de novembro, jogadores têm utilizado diversas…",
    "deal": false
   },
   {
@@ -661,6 +779,7 @@
    "url": "https://canaltech.com.br/telecom/elon-musk-agradece-starlink-chinesa-atrasa-chegada-ao-mercado-brasileiro/",
    "source": "Canaltech",
    "date": "2026-12-15T17:02:11.000Z",
+   "desc": "A Starlink vai ganhar mais tempo antes de enfrentar uma concorrente de peso no Brasil. A chinesa SpaceSail adiou os planos de estreia no mercado nacional, inicialmente previstos para o fim de 2026. A companhia enfrenta atrasos no lançamento de satélites e ainda não concluiu a infraestrutura necessária para começar a…",
    "deal": false
   },
   {
@@ -668,6 +787,7 @@
    "url": "https://canaltech.com.br/apps/whatsapp-vai-deixar-voce-aplicar-o-mesmo-tema-para-todas-as-pessoas-na-conversa/",
    "source": "Canaltech",
    "date": "2026-12-15T17:00:00.000Z",
+   "desc": "O WhatsApp liberou uma opção nesta terça-feira (15) para usar o mesmo tema visual com todas as pessoas presentes na conversa. A medida vale para chats individuais e grupos no app para Android e iOS. Antes, a mudança de tema era aplicada individualmente para a conta do usuário, ou seja, a outra pessoa não via o ajuste…",
    "deal": false
   },
   {
@@ -675,6 +795,7 @@
    "url": "https://canaltech.com.br/produtos/lembra-da-htc-marca-reaparece-com-gadget-para-tirar-sono-de-mark-zuckerberg/",
    "source": "Canaltech",
    "date": "2026-12-15T16:44:11.000Z",
+   "desc": "A HTC, que já foi uma das principais fabricantes de celulares Android do mundo, prepara um novo dispositivo para disputar espaço com a Meta, de Mark Zuckerberg, no segmento de vestíveis com inteligência artificial. A marca taiwanesa trabalha em um pingente inteligente com recursos de tradução simultânea. O acessório…",
    "deal": false
   },
   {
@@ -682,6 +803,7 @@
    "url": "https://canaltech.com.br/carros/alem-do-free-flow-como-a-camada-digital-esta-mudando-as-rodovias-brasileiras/",
    "source": "Canaltech",
    "date": "2026-12-15T16:11:00.000Z",
+   "desc": "As rodovias brasileiras vêm passando por uma série de mudanças tecnológicas que vão muito além da instalação dos pórticos Free Flow ou dos radares com inteligência artificial. Para isso, as concessionárias do país vêm substituindo a compra de equipamentos isolados por ecossistemas tecnológicos integrados, que realizam…",
    "deal": false
   },
   {
@@ -689,6 +811,7 @@
    "url": "https://canaltech.com.br/smartphone/arma-secreta-da-motorola-contra-o-iphone-duo-ja-tem-data-para-aparecer/",
    "source": "Canaltech",
    "date": "2026-12-15T16:10:23.000Z",
+   "desc": "A Motorola divulgou um teaser do seu próximo celular dobrável, que deve chegar ao mercado para rivalizar com o iPhone Duo e o Galaxy Z Fold 8. Em uma publicação no Instagram, a marca revelou que vai apresentar a novidade em 6 de janeiro de 2027, durante a CES. O vídeo é bem discreto e mostra apenas a silhueta do…",
    "deal": false
   },
   {
@@ -696,6 +819,7 @@
    "url": "https://tecnoblog.net/achados/redmi-watch-5-active-com-tela-de-2-custa-menos-de-r-280-no-mercado-livre/",
    "source": "Tecnoblog",
    "date": "2026-12-15T15:39:38.000Z",
+   "desc": "Redmi Watch 5 Active tem bateria vasta e suporte a +140 tipos de treino; smartwatch da Xiaomi fica abaixo da metade do preço no Pix e é opção de presente neste Natal",
    "deal": false
   },
   {
@@ -703,6 +827,7 @@
    "url": "https://tecnoblog.net/noticias/brisanet-e-a-grande-vencedora-e-vai-levar-4g-a-103-localidades-veja-lista/",
    "source": "Tecnoblog",
    "date": "2026-12-15T15:34:35.000Z",
+   "desc": "Edital do Gired antecipará cobertura em 151 pequenas localidades; recursos são do leilão de espectro de 2014",
    "deal": false
   },
   {
@@ -710,6 +835,7 @@
    "url": "https://canaltech.com.br/hardware/teaser-da-asus-fala-em-novas-placas-de-video-na-ces-2027-e-deixa-pc-gamers-em-alerta/",
    "source": "Canaltech",
    "date": "2026-12-15T15:34:00.000Z",
+   "desc": "A CES 2027, que começa em três semanas, será o palco para a próxima geração de hardware para PC. Sabemos que a AMD e a Intel têm novidades para apresentar em termos de CPUs, mas a indústria de rumores ainda não bateu o martelo sobre GPUs para games. No entanto, a ASUS, uma das maiores players nesse segmento, disse que…",
    "deal": false
   },
   {
@@ -717,6 +843,7 @@
    "url": "https://canaltech.com.br/apps/deu-para-perceber-google-tem-novo-logo-com-mudanca-sutil/",
    "source": "Canaltech",
    "date": "2026-12-15T15:30:00.000Z",
+   "desc": "O Google apresentou uma atualização em sua identidade visual para acompanhar a expansão da inteligência artificial em seus produtos. Uma das mudanças está no logo da empresa, que recebeu ajustes nas letras e nas cores pela primeira vez em mais de dez anos. O wordmark foi redesenhado manualmente com a tipografia Google…",
    "deal": false
   },
   {
@@ -724,6 +851,7 @@
    "url": "https://tecnoblog.net/noticias/latam-fica-fora-do-ar-nesta-terca-feira-15-voos-sao-cancelados-em-sp/",
    "source": "Tecnoblog",
    "date": "2026-12-15T15:20:28.000Z",
+   "desc": "Instabilidade afeta serviços digitais da companhia aérea no Brasil. Segundo a Latam, voos cancelados em Congonhas (SP) não têm relação com o problema.",
    "deal": false
   },
   {
@@ -731,6 +859,7 @@
    "url": "https://canaltech.com.br/carros/vai-viajar-de-carro-eletrico-veja-as-cidades-com-mais-carregadores/",
    "source": "Canaltech",
    "date": "2026-12-15T15:05:00.000Z",
+   "desc": "A rede pública de recarga para carros elétricos no Brasil cresceu 103% ao longo de 2026 na comparação com agosto do ano anterior, e agora soma 34.260 plugues em funcionamento até novembro. Os dados vêm de um levantamento recente da Associação Brasileira do Veículo Elétrico (ABVE) divulgado pelo portal AutoPapo. O…",
    "deal": false
   },
   {
@@ -738,6 +867,7 @@
    "url": "https://canaltech.com.br/eletro/nova-geladeira-gigante-da-xiaomi-promete-se-limpar-sozinha-entenda/",
    "source": "Canaltech",
    "date": "2026-12-15T14:49:59.000Z",
+   "desc": "A Xiaomi lançou na China uma nova geladeira de 513 litros que promete conservar alimentos por mais tempo, evitar a mistura de cheiros e até eliminar bactérias em seu interior. A Mijia Refrigerator Giant Capacity Pro 513L French Door tem sistema de purificação com taxa de eliminação de bactérias de até 99,999%, duas…",
    "deal": false
   },
   {
@@ -745,6 +875,7 @@
    "url": "https://tecnoblog.net/noticias/apos-falencia-empresa-de-ia-poe-a-venda-chats-de-usuarios/",
    "source": "Tecnoblog",
    "date": "2026-12-15T14:47:25.000Z",
+   "desc": "Proposta de compra da Character.AI inclui históricos de conversas e dados de milhões de contas. Procuradores dos EUA questionam a transferência por riscos à privacidade.",
    "deal": false
   },
   {
@@ -752,6 +883,7 @@
    "url": "https://tecnoblog.net/achados/bom-e-barato-galaxy-buds-core-com-anc-tem-oferta-de-natal-no-magalu/",
    "source": "Tecnoblog",
    "date": "2026-12-15T14:42:41.000Z",
+   "desc": "Galaxy Buds Core têm bateria de +30 horas e cancelamento ativo de ruído (ANC); fones baratinhos da Samsung saem pela metade do preço e chegam para presentear no Natal",
    "deal": true
   },
   {
@@ -759,27 +891,15 @@
    "url": "https://tecnoblog.net/achados/chega-pro-natal-galaxy-watch-9-lte-recebe-cupom-em-oferta-no-mercado-livre/",
    "source": "Tecnoblog",
    "date": "2026-12-15T14:16:17.000Z",
+   "desc": "Galaxy Watch 9 LTE (40 mm) com chip Snapdragon e funções de IA avançadas sai quase pela metade do preço no Pix com cupom, e chega antes do Natal",
    "deal": true
-  },
-  {
-   "title": "De Anthem a Apex Legends: relembre todos os jogos da EA cancelados em 2026",
-   "url": "https://canaltech.com.br/games/de-anthem-a-apex-legends-relembre-todos-os-jogos-da-ea-cancelados-em-2026/",
-   "source": "Canaltech",
-   "date": "2026-12-15T14:11:00.000Z",
-   "deal": false
-  },
-  {
-   "title": "Nubank ganha integração com o ChatGPT para organizar despesas pela IA",
-   "url": "https://canaltech.com.br/inteligencia-artificial/nubank-ganha-integracao-com-o-chatgpt-para-organizar-despesas-pela-ia/",
-   "source": "Canaltech",
-   "date": "2026-12-15T14:10:00.000Z",
-   "deal": false
   },
   {
    "title": "iPhone 17 Pro Max (2 TB) recebe maior desconto registrado pela curadoria",
    "url": "https://tecnoblog.net/achados/iphone-17-pro-max-2-tb-recebe-maior-desconto-registrado-pela-curadoria/",
    "source": "Tecnoblog",
    "date": "2026-12-15T13:57:14.000Z",
+   "desc": "Flagship da Apple com armazenamento interno 'infinito' despencou mais de R$ 7 mil em oferta na Amazon. Garanta 38% de desconto com pagamento à vista no cartão",
    "deal": true
   },
   {
@@ -787,6 +907,7 @@
    "url": "https://tecnoblog.net/achados/lenovo-idea-tab-128-gb-tem-o-melhor-preco-atual-no-magazine-luiza/",
    "source": "Tecnoblog",
    "date": "2026-12-15T13:54:13.000Z",
+   "desc": "Lenovo Idea Tab (128 GB) tem 8 GB de RAM e tela de 11\"; tablet com foco para uso na sala de aula sai 34% mais em conta no Pix com cupom",
    "deal": true
   },
   {
@@ -794,6 +915,7 @@
    "url": "https://tecnoblog.net/noticias/harry-potter-da-hbo-foi-feito-sem-um-pingo-de-ia-diz-diretor/",
    "source": "Tecnoblog",
    "date": "2026-12-15T13:52:14.000Z",
+   "desc": "Série priorizou cenários construídos fisicamente, enquanto a nova controladora da HBO investe cada vez mais na tecnologia.",
    "deal": false
   },
   {
@@ -801,13 +923,7 @@
    "url": "https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/",
    "source": "Tecnoblog",
    "date": "2026-12-15T13:34:10.000Z",
-   "deal": false
-  },
-  {
-   "title": "Justiça manda Volvo dar carro reserva ou pagar donos do EX30; veja quem tem direito",
-   "url": "https://canaltech.com.br/carros/justica-manda-volvo-dar-carro-reserva-ou-pagar-donos-do-ex30-veja-quem-tem-direito/",
-   "source": "Canaltech",
-   "date": "2026-12-15T13:21:20.000Z",
+   "desc": "Integração permite consultar gastos e investimentos pelo ChatGPT, Claude e Grok, mas não autoriza pagamentos ou transferências.",
    "deal": false
   },
   {
@@ -815,6 +931,7 @@
    "url": "https://tecnoblog.net/noticias/microsoft-confirma-bug-que-desconecta-usuarios-do-office-no-windows/",
    "source": "Tecnoblog",
    "date": "2026-12-15T13:11:42.000Z",
+   "desc": "Word, Excel e PowerPoint podem voltar a pedir login quando são reabertos. Pane ocorre no Windows.",
    "deal": false
   },
   {
@@ -822,6 +939,7 @@
    "url": "https://tecnoblog.net/noticias/apple-libera-ios-27-3-e-macos-27-3-veja-o-que-muda/",
    "source": "Tecnoblog",
    "date": "2026-12-15T13:00:16.000Z",
+   "desc": "Novidades incluem mudanças na Siri AI e no app Saúde, além de novos recursos de privacidade e controle no Mac.",
    "deal": false
   },
   {
@@ -829,6 +947,7 @@
    "url": "https://tecnoblog.net/noticias/chatgpt-agora-pode-controlar-o-mac-por-voz-ou-texto/",
    "source": "Tecnoblog",
    "date": "2026-12-15T12:45:46.000Z",
+   "desc": "Novo recurso Skydive move o cursor, clica e digita a partir de comandos de voz ou texto. Ferramenta já está disponível no Brasil para assinantes Pro.",
    "deal": false
   },
   {
@@ -836,6 +955,7 @@
    "url": "https://tecnoblog.net/achados/iphone-17-pro-512-gb-atinge-menor-preco-que-ja-vimos-na-amazon/",
    "source": "Tecnoblog",
    "date": "2026-12-15T12:31:54.000Z",
+   "desc": "iPhone 17 Pro com Apple Intelligence, tela de 120 Hz e bateria de até 31 horas recebe amplo desconto com pagamento via Pix",
    "deal": true
   },
   {
@@ -843,6 +963,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/15/site-e-app-da-latam-ficam-fora-do-ar.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-15T11:53:41.000Z",
+   "desc": "Site e app da Latam ficam fora do ar O site e o aplicativo da companhia aérea Latam estão fora do ar na manhã desta terça-feira (15). Ao mesmo tempo, mais de 10 voos da empresa foram cancelados hoje no Aeroporto de Congonhas, na Zona Sul de São Paulo. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Em uma…",
    "deal": false
   },
   {
@@ -850,6 +971,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-de-ia-falida-poe-a-venda-chats-privados-de-milhoes-de-usuarios.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-15T10:47:36.000Z",
+   "desc": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A empresa americana Character.AI, que declarou falência em outubro, agora tenta fazer caixa com um leilão de dados de uma parte das suas 163 milhões de contas registradas. A plataforma da…",
    "deal": false
   },
   {
@@ -857,6 +979,7 @@
    "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-inteligencia-artificial-no-recife.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-14T22:57:35.000Z",
+   "desc": "Ministra Luciana Santos anuncia Instituto Nacional de Inteligência Artificial no Recife A ministra da Ciência, Tecnologia e Inovação, Luciana Santos, esteve no Recife nesta segunda-feira (14) para anunciar a implantação do Instituto Nacional de Inteligência Artificial (Inia). Com investimento inicial de R$ 120…",
    "deal": false
   },
   {
@@ -864,6 +987,7 @@
    "url": "https://tecnoblog.net/guias/melhor-mouse-redragon/",
    "source": "Tecnoblog",
    "date": "2026-12-14T22:04:52.000Z",
+   "desc": "Guia reúne os melhores mouses da Redragon para maior precisão e conforto em suas partidas; marca é conhecida pelo bom custo-benefício para gamers",
    "deal": false
   },
   {
@@ -871,6 +995,7 @@
    "url": "https://tecnoblog.net/noticias/samsung-registra-nome-z-flex-e-reacende-expectativa-por-celular-de-tela-enrolavel/",
    "source": "Tecnoblog",
    "date": "2026-12-14T22:00:56.000Z",
+   "desc": "Pedidos feitos em quatro mercados incluem smartphones entre os produtos protegidos.",
    "deal": false
   },
   {
@@ -878,6 +1003,7 @@
    "url": "https://tecnoblog.net/guias/melhor-mouse-bluetooth-logitech/",
    "source": "Tecnoblog",
    "date": "2026-12-14T22:00:55.000Z",
+   "desc": "Guia reúne os melhores mouses Bluetooth da Logitech disponíveis no Brasil para produtividade, mobilidade e ergonomia, com análise de recursos, preços e indicações de uso",
    "deal": false
   },
   {
@@ -885,6 +1011,7 @@
    "url": "https://tecnoblog.net/achados/garmin-forerunner-965-para-atletas-aparece-em-oferta-no-magalu/",
    "source": "Tecnoblog",
    "date": "2026-12-14T21:07:07.000Z",
+   "desc": "Smartwatch entra em promoção com 41% de desconto no Magazine Luiza; dispositivo tem tela AMOLED, GPS multibanda, bateria de até 23 dias e cobertura de mais de 70 esportes",
    "deal": true
   },
   {
@@ -892,6 +1019,7 @@
    "url": "https://tecnoblog.net/achados/presentao-acer-aspire-go-16-com-tela-de-120-hz-tem-desconto-de-r-25-mil/",
    "source": "Tecnoblog",
    "date": "2026-12-14T20:32:58.000Z",
+   "desc": "Notebook Acer Aspire Go 16 com chip Intel Core 5 320 e display de 16 polegadas fica 43% mais barato em oferta com cupom no Mercado Livre",
    "deal": true
   },
   {
@@ -899,6 +1027,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-14T20:23:24.000Z",
+   "desc": ". Divulgação/OpenAI OpenAI lançou o Skydive, uma ferramenta que permite controlar o computador usando comandos de voz ou texto. Integrado ao aplicativo do ChatGPT para Mac, o recurso consegue abrir e navegar por programas, clicar em botões, digitar e executar tarefas na tela em tempo real. Segundo a empresa, a…",
    "deal": true
   },
   {
@@ -906,6 +1035,7 @@
    "url": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
    "source": "Tecnoblog",
    "date": "2026-12-14T19:58:40.000Z",
+   "desc": "Novo agente de IA do Google reúne conversas e tarefas no mesmo chat. Integração permite que IA aja de forma autônoma em segundo plano.",
    "deal": false
   },
   {
@@ -913,6 +1043,7 @@
    "url": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-14T19:05:32.000Z",
+   "desc": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB A fintech norte-americana Circle Internet Group solicitou ao Banco Central uma licença para atuar como prestadora de serviços de ativos virtuais no Brasil. A empresa também planeja abrir um escritório no Brasil no início de 2027, que…",
    "deal": false
   },
   {
@@ -920,6 +1051,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-14T18:54:06.000Z",
+   "desc": "DeepSeek, ChatGPT e Gemini: qual é a melhor inteligência artificial? O Google lançou nesta segunda-feira (14) um assistente de inteligência artificial do Gemini que pode destacar e-mails urgentes, organizar a agenda e executar tarefas em segundo plano. Ou seja, o usuário pode pedir, por exemplo, que a ferramenta…",
    "deal": true
   },
   {
@@ -927,6 +1059,7 @@
    "url": "https://tecnoblog.net/noticias/motorola-razr-27-esta-a-caminho-do-brasil/",
    "source": "Tecnoblog",
    "date": "2026-12-14T18:47:48.000Z",
+   "desc": "Smartphone dobrável flip foi homologado pela Anatel e pode estrear em janeiro. Modelo deve ter especificações semelhantes às do antecessor Razr 70.",
    "deal": false
   },
   {
@@ -934,6 +1067,7 @@
    "url": "https://tecnoblog.net/publieditoriais/nova-versao-do-zabbix-traz-mais-recursos-e-solucoes-para-monitoramento-de-mercado/",
    "source": "Tecnoblog",
    "date": "2026-12-14T18:41:32.000Z",
+   "desc": "Software traz APM com OpenTelemetry, processamento complexo de eventos e servidor MCP para agentes de IA para reforçar o controle das empresas sobre seus dados, custos e decisões.",
    "deal": false
   },
   {
@@ -941,6 +1075,7 @@
    "url": "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
    "source": "Tecnoblog",
    "date": "2026-12-14T18:20:14.000Z",
+   "desc": "Documentos revelam projeto que previa cortar lombadas e digitalizar até 20 milhões de obras.",
    "deal": false
   },
   {
@@ -948,6 +1083,7 @@
    "url": "https://tecnoblog.net/noticias/jbl-se-surpreende-com-sucesso-dos-paredoes-no-brasil/",
    "source": "Tecnoblog",
    "date": "2026-12-14T18:15:28.000Z",
+   "desc": "Executivo da JBL conta ao Tecnoblog que o Brasil representa cerca de dois terços das vendas de Boombox no mundo.",
    "deal": false
   },
   {
@@ -955,6 +1091,7 @@
    "url": "https://tecnoblog.net/achados/galaxy-s26-fe-filma-em-8k-e-sai-46-mais-barato-para-o-natal/",
    "source": "Tecnoblog",
    "date": "2026-12-14T17:59:57.000Z",
+   "desc": "Galaxy S26 FE de 128 GB com tela de 120 Hz e suporte ao Galaxy AI fica próximo da metade do preço com cupom e pagamento via Pix no Magalu",
    "deal": true
   },
   {
@@ -962,6 +1099,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/o-testamento-de-warren-buffett.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-14T17:56:39.000Z",
+   "desc": "Warren Buffett deixa 0,5% da fortuna para herdeiros, mas quantia é bilionária O testamento de Warren Buffett prevê que sua esposa receberá US$ 100 milhões e cada um de seus três filhos herdará US$ 20 milhões. O bilionário também deixou dinheiro para todos os funcionários mais antigos da sede da Berkshire Hathaway. 🗒️…",
    "deal": false
   },
   {
@@ -969,6 +1107,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/onda-de-ataques-com-ia-atinge-nasa-e-outros-orgaos-dos-eua.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-14T17:51:10.000Z",
+   "desc": "Ataque hacker Markus Spiske Uma nova onda de ataques digitais com uso de inteligência artificial atingiu a Nasa, o Departamento de Energia e o Escritório de Patentes dos Estados Unidos, além de quase 80 outros órgãos governamentais federais, estaduais e locais. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Os…",
    "deal": false
   },
   {
@@ -976,6 +1115,7 @@
    "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta/",
    "source": "Tecnoblog",
    "date": "2026-12-14T17:43:48.000Z",
+   "desc": "Novidade chega primeiro a parte dos clientes Croma e Ultravioleta. Compras preparadas por agentes de IA dependem de aprovação no app do banco.",
    "deal": false
   },
   {
@@ -983,6 +1123,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/instagram-whatsapp-e-outras-plataformas-da-meta-tem-instabilidade.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-14T06:39:45.000Z",
+   "desc": "Facebook, Instagram e WhatsApp, plataformas da Meta Richard Drew/AP Os aplicativos WhatsApp, Instagram e Facebook, todos da Meta, apresentaram instabilidade na madrugada desta segunda-feira (14), segundo o Downdetector, site que monitora falhas em serviços digitais e redes sociais. Em sua página oficial de…",
    "deal": false
   },
   {
@@ -990,6 +1131,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-13T06:00:00.000Z",
+   "desc": "Para especialistas, cibersegurança está passando por um renascimento BBC/Serenity Strull/Getty Images Talvez você já tenha ouvido previsões sobre um iminente \"apocalipse hacker\" — um colapso na cibersegurança, impulsionado pela inteligência artificial, tão grave que a vida moderna chegaria a uma paralisação duradoura…",
    "deal": false
   },
   {
@@ -997,6 +1139,7 @@
    "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/foto-com-o-celular-de-ponta-cabeca-a-imagem-fica-melhor-ou-e-so-um-mito.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-13T05:00:00.000Z",
+   "desc": "Foto no celular: como fica melhor a imagem – com a câmera na posição correta ou de ponta cabeça? Henrique Martin/g1 Existe uma crença popular de que deixar o celular de ponta-cabeça faz a câmera tirar fotos melhores. Mas será que as imagens ficam boas mesmo ou é só impressão? 📸Fato é que a resolução da câmera do…",
    "deal": false
   },
   {
@@ -1004,6 +1147,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-12T14:29:54.000Z",
+   "desc": "Aviões da Ryanair no aeroporto de Weeze, na Alemanha Wolfgang Rattay/Reuters Três companhias aéreas europeias de baixo custo informaram que os dados de mais de 575 mil passageiros foram comprometidos em ataques cibernéticos, em meio a uma lista cada vez maior de incidentes de segurança cibernética em todo o mundo. A…",
    "deal": false
   },
   {
@@ -1011,6 +1155,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-12T13:15:48.000Z",
+   "desc": "Bandeira britânica, em Londres, em foto de arquivo Neil Hall/ Reuters A Autoridade de Energia Atômica do Reino Unido sofreu um incidente de segurança cibernética na quarta-feira (9) e, por precaução, suspendeu o acesso a alguns de seus serviços da Microsoft, informou o jornal britânico Financial Times neste sábado…",
    "deal": false
   },
   {
@@ -1018,6 +1163,7 @@
    "url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-12T08:00:00.000Z",
+   "desc": "Dario Amodei é a Pessoa do Ano da revista Time Dario Amodei, CEO da Anthropic, empresa que desenvolveu o chatbot Claude, costuma conversar com seu cavalo, Calypso, quando precisa tomar decisões importantes. O executivo contou o hábito em uma entrevista à revista americana \"Time\", publicada em um perfil sobre sua…",
    "deal": false
   },
   {
@@ -1025,6 +1171,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-12T00:33:30.000Z",
+   "desc": "Segundo governador, ataques que exploram brechas de sistemas do governo são impulsionados por inteligência artificial Kevin Horvart/Unplash O governador de Maryland, Wes Moore, declarou o estado americano em situação de emergência após ataques cibernéticos que obrigaram autoridades a suspender temporariamente o…",
    "deal": false
   },
   {
@@ -1032,6 +1179,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/11/mark-zuckerberg-ceo-da-meta-anuncia-que-sera-pai-pela-quarta-vez.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-11T12:26:52.000Z",
+   "desc": "Reprodução/Instagram Mark Zuckerberg, CEO da Meta, anunciou na quinta-feira (10) que será pai pela quarta vez. Ele deu a notícia em uma publicação conjunta no Instagram com a esposa, a médica Priscilla Chan. \"A Priscilla grávida é uma fofura\", escreveu Zuckerberg. O casal já tem três filhas: Maxima Chan Zuckerberg,…",
    "deal": false
   },
   {
@@ -1039,6 +1187,7 @@
    "url": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-11T09:30:40.000Z",
+   "desc": "'Hacker do bem' diz ter vazado passaportes de Harry, Meghan e de autoridades mundiais Um pesquisador, apelidado de \"hacker do bem\" pela imprensa britânica, afirmou nesta sexta-feira (11) que vazou os passaportes do príncipe Harry, de sua esposa, Meghan Markle, e de outras autoridades internacionais e personalidades. O…",
    "deal": false
   },
   {
@@ -1046,6 +1195,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-11T08:00:00.000Z",
+   "desc": "Entenda como vai funcionar o imposto sobre as big techs Duas propostas que mudam as regras de atuação das grandes empresas de tecnologia, conhecidas como big techs, avançaram no Congresso Nacional e podem afetar como os brasileiros utilizam aplicativos e plataformas. Embora tratem do mesmo setor, os projetos têm…",
    "deal": false
   },
   {
@@ -1053,6 +1203,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/em-meio-a-ataques-hackers-nova-zelandia-recomenda-ter-conta-em-mais-de-um-banco.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-11T06:00:00.000Z",
+   "desc": "Homem segura cartão de crédito na mão enquanto digita em um notebook Rupixen.com/Unsplash/Reprodução O banco central da Nova Zelândia (RBNZ) recomendou que clientes de bancos no país abram contas em uma segunda instituição financeira. A medida busca reduzir transtornos causados por eventuais ataques cibernéticos ou…",
    "deal": false
   },
   {
@@ -1060,6 +1211,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T19:44:17.000Z",
+   "desc": "Escola Secundária Tumbler Ridge em Tumbler Ridge, na província de Colúmbia Britânica, no Canadá, foi alvo de ataque a tiros no dia 10 de fevereiro de 2026 Trent Ernst/AFP Quando uma jovem canadense perguntou ao ChatGPT o que aconteceria se ela realizasse um ataque a uma escola, o popular modelo de linguagem respondeu…",
    "deal": false
   },
   {
@@ -1067,6 +1219,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T19:09:36.000Z",
+   "desc": "Serviços de streaming como a Netflix pagarão 3% de imposto sobre sua renda bruta apenas para fortalecer a produção do audiovisual brasileiro Michael Yanow/NurPhoto via Getty Images/BBC Após quase uma década de negociações em Brasília, a regulamentação das plataformas de streaming no Brasil foi aprovada na noite da…",
    "deal": false
   },
   {
@@ -1074,6 +1227,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T18:26:19.000Z",
+   "desc": "DeepSeek Reuters/Dado Ruvic A startup chinesa de inteligência artificial (IA) DeepSeek busca uma avaliação de cerca de US$ 250 bilhões (R$ 1,35 trilhão) em sua planejada oferta inicial de ações (IPO, na sigla em inglês), segundo duas pessoas familiarizadas com o assunto ouvidas pela Reuters. A empresa pretende…",
    "deal": false
   },
   {
@@ -1081,6 +1235,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/hacker-onda-nestle-singapura.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T16:23:06.000Z",
+   "desc": "Empresas e órgãos públicos de SC investem em cibersegurança Uma onda de ataques hackers e incidentes cibernéticos atingiu sistemas de seguro-desemprego nos Estados Unidos, dados de 1,7 milhão de passageiros em Singapura e arquivos internos da Nestlé nos últimos dias. ➡️ Nos EUA, pelo menos 17 estados tiveram sistemas…",
    "deal": false
   },
   {
@@ -1088,6 +1243,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-164-bilhoes-em-investimentos.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T15:52:27.000Z",
+   "desc": "Starship, da SpaceX, retorna da órbita e é capturada pelos braços mecânicos da plataforma de lançamento Reprodução/ Spacex A SpaceX anunciou que está desenvolvendo uma tecnologia de inteligência artificial (IA) avançada, chamada de superinteligência, com o objetivo de criar um futuro mais próspero e com novas…",
    "deal": false
   },
   {
@@ -1095,6 +1251,7 @@
    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/nestle-confirma-ataque-hacker-contra-a-empresa-criminosos-pediram-resgate-de-80-milhoes-de-dolares.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T12:56:42.000Z",
+   "desc": "Logotipo da Nestlé em uma de suas fábricas em Konolfingen, na Suíça. Arnd Wiegmann/Reuters A Nestlé confirmou, nesta quinta-feira (10), que foi vítima de um ataque hacker que permitiu o acesso não autorizado a dados da empresa, incluindo informações de funcionários, consumidores e parceiros comerciais. A multinacional…",
    "deal": false
   },
   {
@@ -1102,6 +1259,7 @@
    "url": "https://g1.globo.com/economia/noticia/2026/12/10/caixa-bolsa-instabilidade.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T12:53:53.000Z",
+   "desc": "Novo app da Caixa Lucas Marreiros/g1 O aplicativo da Caixa Econômica Federal apresenta instabilidade nesta quinta-feira (10), dia de pagamento unificado do Bolsa Família. Segundo o Downdetector, plataforma que monitora o funcionamento de serviços digitais, foram registradas cerca de 1.195 reclamações de usuários por…",
    "deal": false
   },
   {
@@ -1109,6 +1267,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/dario-amodei-e-eleito-a-pessoa-do-ano-pela-revista-time.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T12:50:50.000Z",
+   "desc": "Dario Amodei, CEO da Anthropic, foi eleito a Pessoa do Ano de 2026 pela revista norte-americana \"Time\". O resultado foi divulgado nesta quinta-feira (10). Amodei fundou a empresa que criou a inteligência artificial (IA) Claude em 2021, ao lado da irmã, Daniela Amodei, e de outros ex-executivos da OpenAI, dona do…",
    "deal": false
   },
   {
@@ -1116,6 +1275,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/chatgpt-foi-o-app-gratuito-mais-baixado-no-iphone-no-brasil-veja-a-lista-completa.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T11:47:27.000Z",
+   "desc": "Os assuntos que bombaram no Brasil em 2026, segundo o Google O ChatGPT foi o aplicativo gratuito mais baixado no iPhone em 2026 no Brasil, segundo ranking divulgado pela Apple. O app também ficou em primeiro lugar nos Estados Unidos. No Brasil, WhatsApp, TikTok, Instagram e Gov.br completam os cinco primeiros lugares,…",
    "deal": false
   },
   {
@@ -1123,6 +1283,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T05:00:00.000Z",
+   "desc": "Jovem usa o celular em Sidney, na Austrália; país aprovou lei que proíbe acesso de menores de 16 anos às redes sociais Hollie Adams/Reuters Já faz quase um ano que a Austrália introduziu as primeiras restrições do mundo às redes sociais para menores de 16 anos. Desde então, com o crescimento da preocupação com o…",
    "deal": false
   },
   {
@@ -1130,6 +1291,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-10T01:38:01.000Z",
+   "desc": "Europa e Estados Unidos buscam regulação comum para ChatGPT Reuters/Florence Lo A OpenAI publicou nesta quarta-feira (9) um relatório com dados sobre o consumo de água e energia do ChatGPT e do Codex, seu assistente de programação. O tema tem sido debatido por especialistas por conta da preocupação com os impactos…",
    "deal": false
   },
   {
@@ -1137,6 +1299,7 @@
    "url": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-09T22:02:46.000Z",
+   "desc": "CEO da Nvidia Jensen Huang depõe no Senado dos EUA Kevin Lamarque / Reuters O presidente e CEO da Nvidia, Jensen Huang, terá seu salário-base anual reduzido para US$ 1 (cerca de R$ 5,80) até o fim do ano fiscal de 2028, segundo documento enviado pela fabricante de chips à Comissão de Valores Mobiliários dos Estados…",
    "deal": false
   }
  ]
