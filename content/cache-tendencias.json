@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-16T16:53:07.995Z",
+ "updated": "2026-12-16T16:56:50.264Z",
  "searches": [
+  {
+   "term": "vitor roque",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Vitor Roque, do Palmeiras, é punido com um jogo de suspensão por expulsão na final da Copa do Brasil",
+     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/vitor-roque-e-punido-pelo-stjd-com-um-jogo-de-suspensao-por-expulsao-na-final-da-copa-do-brasil.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "STJD suspende Vitor Roque, e atacante do Palmeiras fica fora da Supercopa",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/stjd-vitor-roque-palmeiras-supercopa.ghtm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "warren zaïre-emery",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Vitinha, João Neves, Kvaratskhelia, Doué, Dembélé, Pacho, Hakimi, Nuno Mendes, Zaïre-Emery, Ferran Torres, Akliouche e Zabarnyi: os 12 jogadores mais valiosos do PSG",
+     "url": "https://www.terra.com.br/esportes/futebol/vitinha-joao-neves-kvaratskhelia-doue-dembele-pacho-hakimi-nuno-mendes-zaire-emery-ferran-torres-akliouche-e-zabarnyi-os-12-jogadores-mais-valiosos-do-psg,02c9c5a64159dabca622e57361b799d3j0roeu69.html",
+     "source": "Terra"
+    }
+   ]
+  },
   {
    "term": "arthur sales",
    "traffic": "2000+",
@@ -45,18 +72,18 @@
    ]
   },
   {
-   "term": "mundial de clubes de vôlei masculino",
-   "traffic": "500+",
+   "term": "lula",
+   "traffic": "10000+",
    "news": [
     {
-     "title": "Ao vivo: Jakarta Bhayangkara Presisi x Cruzeiro | Rodada 2 | Mundial de Clubes de Vôlei Masculino",
-     "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/16-12-2026/jakarta-bhayangkara-presisi-cruzeiro.ghtml",
-     "source": "ge"
+     "title": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano",
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/lula-paga-para-ver-ao-assumir-confronto-com-trump-empresarios-temem-reacao-do-americano.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Brasileiros perdem na estreia do Mundial de Clubes de vôlei masculino",
-     "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/brasileiros-perdem-na-estreia-do-mundial-de-clubes-de-volei-masculino-cmxpcr59200hk01heg3jsn8g7.html",
-     "source": "GZH"
+     "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+     "source": "Agência Brasil"
     }
    ]
   }

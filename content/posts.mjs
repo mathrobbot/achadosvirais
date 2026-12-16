@@ -15,6 +15,54 @@
 //   achadinho -> true para o produto aparecer também na página /achadinhos/
 
 export const posts = [
+  {
+    slug: "gta-6-um-mes-depois",
+    category: "games",
+    image: "assets/img/games-capa.jpg",
+    date: "2026-12-16",
+    title: "GTA 6 um mês depois: o assalto com esterco que viralizou e o que saber antes de comprar",
+    excerpt: "Jogadores estão esvaziando bancos de Leonida com esterco de vaca. Juntamos a moda do momento, a classificação +18 e onde comprar a versão de PS5.",
+    intro: "GTA 6 saiu em 19 de novembro e, um mês depois, a internet continua descobrindo jeitos absurdos de jogar. A moda desta semana envolve trator, esterco e assalto a banco. A gente conta o que está rolando e o que você precisa saber antes de comprar.",
+    body: [
+      { h: "O golpe do esterco" },
+      "O truque viralizou com um vídeo do criador Millzaaa, publicado no domingo (13). A ideia é rebocar um implemento agrícola cheio de esterco de vaca até a porta de uma loja, joalheria ou banco e despejar tudo em cima das pessoas. Os moradores de Leonida saem correndo, ninguém fica para chamar a polícia, e Jason e Lucia fazem o serviço sem testemunha.",
+      "A tática parece ter saído do evento aleatório Vingança do Trator, em que um fazendeiro bêbado pede para você cobrir de esterco a casa do ex-patrão. Ela nem sempre funciona e não é a mais rápida, mas é de longe a mais engraçada.",
+      { h: "Liberdade é o ponto forte" },
+      "Desde o lançamento, os jogadores já usaram carcaça de animal, demonstração exagerada de carinho em público e até garrafa de cerveja para distrair as pessoas e assaltar em paz. No mês passado, outra moda foi ganhar dinheiro fácil com um guincho e um caixa eletrônico. É esse tipo de liberdade que faz GTA virar assunto toda semana.",
+      { h: "Classificação: +18 no Brasil" },
+      "Como os anteriores, GTA 6 tem violência, crime, drogas e conteúdo sexual. No Brasil a classificação é 18 anos. Nos Estados Unidos o selo é Mature 17+. O jogo também tem aviso de compras dentro do jogo.",
+      { h: "Tem criança em casa? Configure o console" },
+      "No PS5, o controle parental fica nas configurações do console e no app gratuito PlayStation Family: dá para limitar jogos por idade, definir gastos e horários. No Xbox, o app Xbox Family Settings faz o mesmo. O mais importante é cada criança ter a própria conta, com a data de nascimento certa, e a conta do adulto protegida por senha.",
+      { h: "Vale comprar agora?" },
+      "Se você tem PS5 e curte mundo aberto, é o jogo do ano e o assunto de todo grupo de amigos. Separamos abaixo a versão de PS5 e os acessórios que fazem diferença em sessões longas.",
+    ],
+    fonte: [
+      { name: "Canaltech", url: "https://canaltech.com.br/games/esqueca-os-tiroteios-fas-de-gta-6-estao-assaltando-bancos-usando-banho-de-coco/" },
+      { name: "Olhar Digital", url: "https://olhardigital.com.br/2026/12/16/games-e-consoles/gta-6-classificacao-indicativa-controle-parental-ps5-xbox/" },
+    ],
+    products: [
+      {
+        name: "GTA VI (Grand Theft Auto VI) para PlayStation 5",
+        image: "assets/img/gta6.jpg",
+        why: "O jogo do ano. Mundo aberto em Leonida com Jason e Lucia, e um mês depois ainda rende vídeo viral toda semana.",
+        specs: ["Lançado em 19 de novembro de 2026", "Classificação: 18 anos", "Mídia para PS5"],
+        link: "https://meli.la/32TCgKQ",
+        achadinho: true,
+      },
+      {
+        name: "Controle DualSense PS5 Midnight Black",
+        image: "assets/img/controle.jpg",
+        why: "Segundo controle para revezar com os amigos, com vibração háptica e gatilhos adaptativos.",
+        link: "",
+      },
+      {
+        name: "Headset gamer Corsair HS35 v2",
+        image: "assets/img/headset.jpg",
+        why: "Som de 50 mm e microfone removível para jogar online sem incomodar a casa.",
+        link: "",
+      },
+    ],
+  },
   // ---------------------------------------------------------------- NOTÍCIAS DA SEMANA
   {
     slug: "sony-ult-field-7-vale-a-pena",

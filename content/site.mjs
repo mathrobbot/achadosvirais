@@ -30,6 +30,13 @@ export const categories = [
       "Gadgets, acessórios de celular, fones e casa inteligente. Os eletrônicos que todo mundo está comprando, explicados de forma simples.",
   },
   {
+    slug: "games",
+    name: "Games",
+    image: "assets/img/games-capa.jpg",
+    intro:
+      "Lançamentos, consoles, controles e acessórios. O que está bombando entre quem joga, com as notícias da semana.",
+  },
+  {
     slug: "fitness",
     name: "Fitness",
     image: "assets/img/fitness-capa.jpg",

@@ -86,7 +86,7 @@ function cover(from, post, size = "") {
 
 function productImage(from, p, post) {
   if (p.image) return `<img class="product-img" src="${href(from, p.image)}" alt="${esc(p.name)}" loading="lazy" width="600" height="600">`;
-  return `<div class="product-img ptile ptile-${post.category}" aria-hidden="true"><b>${esc(p.name.split(/\s+/).slice(0, 3).join(" "))}</b><small>${esc(catBySlug[post.category]?.name || "")}</small></div>`;
+  return `<div class="product-img ptile ptile-${post.category}" aria-hidden="true"><b>${esc(p.name.replace(/\s*\(.*?\)/g, "").split(/\s+/).slice(0, 4).join(" "))}</b><small>${esc(catBySlug[post.category]?.name || "")}</small></div>`;
 }
 
 function card(from, post) {
@@ -419,7 +419,7 @@ for (const c of categories) {
   const body = `
 <section class="cat-hero">
   ${c.image ? `<img src="${href(c.slug, c.image)}" alt="">` : ""}
-  <div class="wrap"><h1>${esc(c.name)}</h1><p>${esc(c.intro)}</p><span class="cat-count">${list.length} posts · ${prods.length} achados</span></div>
+  <div class="wrap"><h1>${esc(c.name)}</h1><p>${esc(c.intro)}</p><span class="cat-count">${list.length} ${list.length === 1 ? "post" : "posts"} · ${prods.length} ${prods.length === 1 ? "achado" : "achados"}</span></div>
 </section>
 ${top ? `<section class="wrap lead-story">
   <a class="lead-img" href="${href(c.slug, top.slug)}">${cover(c.slug, top, "cover-lg")}<span class="badge">Novo</span></a>
