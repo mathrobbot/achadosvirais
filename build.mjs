@@ -413,8 +413,14 @@ function shortName(n) {
     </div>
   </div>
 </section>
-<section class="wrap stories" aria-label="Achados em destaque">
-  ${prodImg.slice(0, 10).map((p) => `<a class="story" href="${href("", p.post.slug)}#p${p.post.products.indexOf(p.post.products.find((x) => x.name === p.name)) + 1}"><span class="ring"><img src="${thumb("", p.image)}" alt="" loading="lazy"></span><small>${esc(shortName(p.name))}</small></a>`).join("")}
+<section class="wrap alert-card">
+  <img class="alert-vivi" src="${href("", "assets/img/vivi.webp")}" alt="Vivi" width="190" height="216">
+  <div class="alert-text">
+    <p class="alert-kicker">Alerta semanal</p>
+    <h2>Os virais da semana, antes de todo mundo.</h2>
+    <p>Toda sexta a Vivi manda uma seleção curta, só com o que vale a pena. No e-mail ou no WhatsApp.</p>
+  </div>
+  <button class="alert-btn" type="button" data-open>Quero receber</button>
 </section>
 <section class="wrap lead-story">
   <div class="lead-card">
@@ -458,15 +464,7 @@ ${trends.searches.length || trends.news.length ? `<section class="band"><div cla
 <section class="wrap cat-banners">
   ${shownCats.filter((c) => c.image).map((c) => `<a class="cat-banner${c.image ? "" : " ctile ptile-" + c.slug}" href="${href("", c.slug)}">${c.image ? `<img src="${thumb("", c.image)}" alt="" loading="lazy">` : ""}<span><b>${esc(c.name)}</b><i>Ver tudo</i></span></a>`).join("")}
 </section>
-<section class="wrap alert-card">
-  <img class="alert-vivi" src="${href("", "assets/img/vivi.webp")}" alt="Vivi" width="190" height="216" loading="lazy">
-  <div class="alert-text">
-    <p class="alert-kicker">Alerta semanal</p>
-    <h2>Os virais da semana, antes de todo mundo.</h2>
-    <p>Toda sexta a Vivi manda uma seleção curta, só com o que vale a pena. No e-mail ou no WhatsApp.</p>
-  </div>
-  <button class="alert-btn" type="button" data-open>Quero receber</button>
-</section>
+
 <section class="wrap section">
   <div class="section-head"><h2>Últimos posts</h2></div>
   <div class="grid">${rest.slice(0, Math.max(3, rest.length - (rest.length % 3))).map((p) => card("", p)).join("")}</div>

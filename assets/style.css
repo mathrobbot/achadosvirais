@@ -739,3 +739,7 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .lead-prod b{font-size:13px;min-height:2.6em}
 .lead-prod small{white-space:nowrap;margin-top:8px}
 @media (max-width:600px){.lead-prod{grid-template-columns:64px minmax(0,1fr);align-items:center}.lead-prod img{width:64px;height:64px}.lead-prod b{min-height:0}}
+/* Alerta semanal logo abaixo do topo da home */
+.feed-hero+.alert-card{margin-top:28px;margin-bottom:8px}
+.alert-card.wrap{max-width:1140px;width:calc(100% - 40px);margin-left:auto;margin-right:auto;box-sizing:border-box}
+@media (max-width:760px){.alert-card{gap:12px;align-items:flex-end}.alert-card .alert-btn{align-self:center;margin:0 0 20px}.alert-vivi{width:120px}}
