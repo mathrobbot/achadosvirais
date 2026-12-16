@@ -417,12 +417,15 @@ function shortName(n) {
   ${prodImg.slice(0, 10).map((p) => `<a class="story" href="${href("", p.post.slug)}#p${p.post.products.indexOf(p.post.products.find((x) => x.name === p.name)) + 1}"><span class="ring"><img src="${thumb("", p.image)}" alt="" loading="lazy"></span><small>${esc(shortName(p.name))}</small></a>`).join("")}
 </section>
 <section class="wrap lead-story">
-  <a class="lead-img" href="${href("", hero.slug)}">${cover("", hero, "cover-lg")}<span class="badge">Viral</span></a>
+  <div class="lead-card">
+    <a class="lead-img" href="${href("", hero.slug)}">${cover("", hero, "cover-lg")}<span class="badge">Viral</span><span class="lead-over"><span class="lead-ex">${esc(hero.excerpt || "")}</span><span class="lead-read">Ler o post</span></span></a>
+    <div class="lead-prods">${[...hero.products.filter((x) => x.image && x.link), ...vitrine.filter((v) => v.cat === hero.category)].filter((x, i, a) => a.findIndex((y) => y.name === x.name) === i).slice(0, 3).map((x) => `<a class="lead-prod" href="${esc(buyUrl(x))}" target="_blank" rel="sponsored nofollow noopener"><img src="${href("", x.image)}" alt="" loading="lazy"><span><b>${esc(x.name)}</b><small><i class="ml-ic" aria-hidden="true"></i>Compre aqui</small></span></a>`).join("")}</div>
+  </div>
   <div class="lead-text">
     <p class="kicker">${esc(heroCat.name)}</p>
     <h1><a href="${href("", hero.slug)}">${esc(hero.title)}</a></h1>
     <ol class="rank">
-      ${rest.slice(0, 3).map((p, k) => `<li><a href="${href("", p.slug)}"><em>${k + 1}</em><span><small>${esc(catBySlug[p.category].name)}</small>${esc(p.title)}</span>${p.image ? `<img src="${thumb("", p.image)}" alt="" loading="lazy">` : ""}</a></li>`).join("")}
+      ${rest.slice(0, 3).map((p, k) => `<li><a href="${href("", p.slug)}"><em>${k + 1}</em><span><small>${esc(catBySlug[p.category].name)}</small>${esc(p.title)}</span>${(p.image || p.products.find((x) => x.image)?.image) ? `<img src="${thumb("", p.image || p.products.find((x) => x.image).image)}" alt="" loading="lazy">` : ""}</a></li>`).join("")}
     </ol>
   </div>
 </section>
