@@ -1,99 +1,59 @@
 {
- "updated": "2026-12-17T00:59:48.313Z",
+ "updated": "2026-12-17T03:59:15.594Z",
  "searches": [
   {
-   "term": "brad pitt",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Filha de Angelina Jolie pede privacidade: 'Nunca dei consentimento'",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/16/filha-de-angelina-jolie-pede-privacidade-nunca-dei-consentimento.ghtm",
-     "source": "UOL"
-    }
-   ]
-  },
-  {
-   "term": "lotomania 3012",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Lotomania hoje: resultado do concurso 3012 e números sorteados",
-     "url": "https://g1.globo.com/loterias/lotomania/noticia/2026/12/16/lotomania-hoje-resultado-do-concurso-3012-e-numeros-sorteados.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Lotomania: confira o resultado do concurso 3012 sorteado nesta quarta-feira (16)",
-     "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3012-sorteado-nesta-quarta-feira-16/",
-     "source": "InfoMoney"
-    }
-   ]
-  },
-  {
-   "term": "resultado da quina de hoje",
+   "term": "doença mpox no brasil",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Quina 7188 hoje (16/12): veja números e resultado dos R$ 17,5 milhões",
-     "url": "https://www.acheconcursos.com.br/loterias/quina-7188-hoje-16-12-veja-numeros-e-resultado-95404",
-     "source": "Ache Concursos"
-    },
-    {
-     "title": "Quina 7187: quatro apostas de MT acertam quatro números e ganham até R$ 12,9 mil",
-     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/quina-7187-quatro-apostas-de-mt-acertam-quatro-numeros-e-ganham-ate-r-129-mil.ghtml",
+     "title": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença",
+     "url": "https://g1.globo.com/saude/noticia/2026/12/16/por-que-o-brasil-vive-surto-de-mpox-o-que-se-sabe-e-o-que-nao-se-sabe-sobre-os-novos-casos-da-doenca.ghtml",
      "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "gemini titanium",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Gemini Titanium: nova IA do Google chega para corrigir e explorar brechas",
-     "url": "https://www.estadao.com.br/tecmundo/ciberseguranca/gemini-titanium-nova-ia-do-google-chega-para-corrigir-e-explorar-brechas/",
-     "source": "Estadão"
     },
     {
-     "title": "Google lança Gemini Titanium, modelo de IA para ciberdefesa com acesso restrito a parceiros",
-     "url": "https://www.gazetadopovo.com.br/economia/google-lanca-gemini-titanium-modelo-de-ia-para-ciberdefesa-com-acesso-restrito-a-parceiros/",
-     "source": "Gazeta do Povo"
+     "title": "SP confirma segunda morte por mpox em 2026; estado registra 932 casos",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos.ghtm",
+     "source": "UOL Notícias"
     }
    ]
   },
   {
-   "term": "palmeiras x ferroviária",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Ao vivo: Palmeiras x Ferroviária | Final | Campeonato Paulista Feminino",
-     "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/jogo/16-12-2026/palmeiras-ferroviaria.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Paulistão F: ingressos gratuitos para decisão contra Ferroviária em Barueri",
-     "url": "https://palmeiras.com.br/noticias/paulistao-f-ingressos-gratuitos-para-decisao-contra-ferroviaria-em-barueri/",
-     "source": "Palmeiras"
-    }
-   ]
-  },
-  {
-   "term": "ticiane pinheiro",
+   "term": "proximos filmes da marvel",
    "traffic": "100+",
    "news": [
     {
-     "title": "É só pagar? Como funciona a admissão em universidades dos EUA como a UMiami",
-     "url": "https://educacao.uol.com.br/noticias/2026/12/16/e-so-pagar-como-funciona-a-admissao-em-universidades-dos-eua-como-a-umiami.ghtm",
-     "source": "uol educacao"
-    },
-    {
-     "title": "Rafa Justus é aprovada em universidade americana; saiba qual",
-     "url": "https://vejasp.abril.com.br/coluna/pop/rafa-justus-e-aprovada-em-universidade-americana-saiba-qual/",
-     "source": "VEJA SÃO PAULO"
+     "title": "Lista completa dos próximos filmes e séries da Marvel: veja as datas de estreia do MCU",
+     "url": "https://www.oficinadanet.com.br/entretenimento/74888-lista-completa-proximos-filmes-series-marvel-mcu",
+     "source": "Oficina da Net"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Confira o Olhar Digital News na íntegra (16/12/2026)",
+   "url": "https://olhardigital.com.br/2026/12/16/videos/confira-o-olhar-digital-news-na-integra-16-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T02:32:55.000Z",
+   "desc": "Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje!",
+   "deal": false
+  },
+  {
+   "title": "Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível?",
+   "url": "https://olhardigital.com.br/2026/12/16/colunistas/olhar-do-amanha-brasil-quer-regular-ia-e-treinar-modelo-nacional-e-possivel/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T02:28:28.000Z",
+   "desc": "Álvaro Machado Dias, colunista do Olhar Digital News, analisa os planos do Brasil para o futuro da IA",
+   "deal": false
+  },
+  {
+   "title": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate",
+   "url": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T01:33:57.000Z",
+   "desc": "Grupo criminoso analisou milhares de prontuários com ferramentas como ChatGPT, Claude e DeepSeek; dados de 5.468 pessoas foram comprometidos",
+   "deal": false
+  },
   {
    "title": "Anvisa suspende importação de insumos para canetas emagrecedoras por 270 dias",
    "url": "https://olhardigital.com.br/2026/12/16/medicina-e-saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-por-270-dias/",
@@ -199,22 +159,6 @@
    "deal": false
   },
   {
-   "title": "Samsung Galaxy Fit3: o smartwatch que você estava esperando está em promoção",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/samsung-galaxy-fit3-o-smartwatch-que-voce-estava-esperando-esta-em-promocao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T21:31:22.000Z",
-   "desc": "Se você está pensando em investir em um smartwatch, esta é uma boa hora para agir. Reunimos três opções do Samsung Galaxy Fit3 em promoção na Amazon — nas versões Grafite, Rosé e Prata — para você comparar e escolher a que mais combina com o seu estilo. Samsung Galaxy Fit3 — Grafite O Galaxy […]",
-   "deal": true
-  },
-  {
-   "title": "GTA VI chegou e ainda tem LEGO Harry Potter: confira as melhores ofertas de Jogos XBOX na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/16/reviews/gta-vi-chegou-e-ainda-tem-lego-harry-potter-confira-as-melhores-ofertas-de-jogos-xbox-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T21:06:22.000Z",
-   "desc": "Se você tem um Xbox e está em busca de bons jogos para adicionar à sua biblioteca, a Amazon reúne agora uma seleção interessante de títulos para diferentes perfis de jogadores. Da aguardada estreia de GTA VI ao clássico universo de LEGO Harry Potter, há opções tanto para quem quer o melhor dos gráficos no […]",
-   "deal": true
-  },
-  {
    "title": "Muse, da Meta, vai conversar por voz em português e reagir em tempo real",
    "url": "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
    "source": "Canaltech",
@@ -229,14 +173,6 @@
    "date": "2026-12-16T21:00:00.000Z",
    "desc": "Por Rodrigo Schiavini — Enquanto o mercado internacional discute como a inteligência artificial vai transformar a maneira de comprar, o Brasil já possui uma característica que pode acelerar esse movimento: o hábito de fazer negócios por meio de conversas. Pedir fotos de produtos, consultar preços, negociar condições…",
    "deal": false
-  },
-  {
-   "title": "Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança",
-   "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T20:52:24.000Z",
-   "desc": "Modelo ajudou pesquisadores a identificar mais de 100 vulnerabilidades em apenas 48 horas; acesso será restrito a empresas e especialistas aprovados pelo Google",
-   "deal": true
   },
   {
    "title": "Gigantes chinesas apostam no Brasil para crescer em robô aspirador",
