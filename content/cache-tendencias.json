@@ -1,35 +1,187 @@
 {
- "updated": "2026-12-17T06:59:21.522Z",
+ "updated": "2026-12-17T09:59:37.002Z",
  "searches": [
   {
-   "term": "fontes",
+   "term": "previsão do tempo recife",
    "traffic": "100+",
    "news": [
     {
-     "title": "Fortuna de chefe da Nvidia encolhe US$ 78,4 bi em um mês e meio",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/fortuna-de-chefe-da-nvidia-encolhe-us-784-bi-em-menos-de-sete-semanas.ghtm",
-     "source": "UOL Economia"
+     "title": "Previsão do tempo hoje para o Recife (PE): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/pe/pernambuco/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-o-recife-pe-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Clima para amanhã em Recife: céu começa limpo e fecha com nuvens ao entardecer",
+     "url": "https://novo2026.portaldoholanda.com.br/recife/clima-para-amanha-em-recife-ceu-comeca-limpo-e-fecha-com-nuvens-ao-entardecer",
+     "source": "Portal do Holanda"
     }
    ]
   },
   {
-   "term": "endometriose",
+   "term": "metro sp",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Linha 15-Prata do Metrô volta a operar normalmente após falha provocar caos e protestos na Zona Leste de SP",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/falha-em-equipamento-de-via-fecha-estacoes-da-linha-15-prata-do-metro-de-sp-nesta-quarta-feira.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Passageiros protestam após falha no transporte público em São Paulo #shorts #balançogeral",
+     "url": "https://record.r7.com/balanco-geral/passageiros-protestam-apos-falha-no-transporte-publico-em-sao-paulo-shorts-balancogeral-16122026/",
+     "source": "R7"
+    }
+   ]
+  },
+  {
+   "term": "circuito mundial masculino de surfe",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "WSL terá duas etapas da elite no Brasil pela primeira vez; veja o calendário completo de 2027",
+     "url": "https://ge.globo.com/surfe/wsl/noticia/2026/12/16/wsl-tera-duas-etapas-da-elite-no-brasil-pela-primeira-vez-veja-o-calendario-completo-de-2027.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Com 'casa de Medina' como novidade, Brasil terá duas etapas da elite do surfe mundial",
+     "url": "https://www.espn.com.br/surfe/artigo/_/id/17648905/brasil-tera-duas-etapas-elite-surfe-mundial-casa-de-medina-como-novidade",
+     "source": "ESPN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "clima",
+   "traffic": "200000+",
+   "news": [
+    {
+     "title": "Clima: quinta tem frente fria no Sudeste e temporais em várias regiões",
+     "url": "https://www.metropoles.com/brasil/clima-quinta-tem-frente-fria-no-sudeste-e-temporais-em-varias-regioes",
+     "source": "Metrópoles"
+    }
+   ]
+  },
+  {
+   "term": "previsão do tempo campinas",
    "traffic": "100+",
    "news": [
     {
-     "title": "Cirurgia robótica amplia possibilidades de tratamento para endometriose e preserva fertilidade",
-     "url": "https://www.folhape.com.br/radio-folha/cirurgia-robotica-amplia-possibilidades-de-tratamento-para/529645/",
-     "source": "Folha PE"
+     "title": "Regiões de Campinas e Piracicaba seguem em alerta para temporais nesta quinta-feira (17)",
+     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/regioes-de-campinas-e-piracicaba-seguem-em-alerta-para-temporais-nesta-quinta-feira-17-15340980.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Mater Dei Salvador inaugura Núcleo de Endometriose e Cirurgia Robótica Ginecológica",
-     "url": "https://gnoticia.com.br/mater-dei-salvador-inaugura-nucleo-de-endometriose-e-cirurgia-robotica-ginecologica/",
-     "source": "Gnoticia"
+     "title": "Temperaturas sobem e semana começa quente e com chuvas",
+     "url": "https://jornal.unicamp.br/audio/2026/12/15/temperaturas-sobem-e-semana-comeca-quente-e-com-chuvas/",
+     "source": "Jornal da Unicamp"
+    }
+   ]
+  },
+  {
+   "term": "maraisa",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Maraisa reúne convidadas em chá de lingerie antes do casamento",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/16/maraisa-reune-convidadas-em-cha-de-lingerie-antes-de-casamento.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Maraisa reúne convidadas em chá de lingerie antes do casamento com Fernando Mocó",
+     "url": "https://www.metropolitana.com.br/noticias-dos-famosos/maraisa-reune-convidadas-em-cha-de-lingerie-antes-do-casamento-com-fernando-moco/",
+     "source": "Metropolitana"
+    }
+   ]
+  },
+  {
+   "term": "previsão do tempo santos",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Previsão do tempo hoje para Simões Filho (BA): Sol com algumas nuvens; não chove",
+     "url": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-simoes-filho-ba-sol-com-algumas-nuvens-nao-chove.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Previsão do tempo em Teresina hoje: veja como fica o clima nesta quarta-feira",
+     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-teresina-hoje-veja-como-fica-o-clima-nesta-quarta-feira,6ec20a88d7154bd4fa62d88afc2f3c43nulgz6cj.html",
+     "source": "Terra"
+    }
+   ]
+  },
+  {
+   "term": "cptm agora",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "CPTM doa equipamentos para trem turístico em Sorocaba",
+     "url": "https://viatrolebus.com.br/2026/12/cptm-doa-equipamentos-para-trem-turistico-em-sorocaba/",
+     "source": "Via Trolebus"
+    },
+    {
+     "title": "Após intervenção na ViaMobilidade, Tarcísio defende novas concessões e diz que governo vai aperfeiçoar contratos",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/apos-intervencao-na-viamobilidade-tarcisio-defende-novas-concessoes-e-diz-que-governo-vai-aperfeicoar-contratos.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "água",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Mais de 10 bairros de Salvador terão abastecimento de água suspenso na quinta-feira (17)",
+     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/bairros-de-salvador-ficarao-sem-agua-na-quinta-feira-17.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Abastecimento de água será suspenso em 15 bairros de Salvador nesta quinta-feira (16)",
+     "url": "https://www.correio24horas.com.br/salvador/abastecimento-de-agua-sera-suspenso-em-15-bairros-de-salvador-nesta-quinta-feira-16-1226",
+     "source": "Jornal Correio"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Resumo do OD: regras para as big techs no Brasil; Starship vai decolar",
+   "url": "https://olhardigital.com.br/2026/12/17/pro/resumo-do-od-regras-para-as-big-techs-no-brasil-starship-vai-decolar/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T09:08:25.000Z",
+   "desc": "Olhar Digital vai transmitir o voo da Starship marcado para domingo; lançamento pode ter feito inédito",
+   "deal": false
+  },
+  {
+   "title": "Câmara funerária de faraó é descoberta em pirâmide após erro de quase 200 anos",
+   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/camara-funeraria-de-farao-e-descoberta-em-piramide-apos-erro-de-quase-200-anos/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T08:30:00.000Z",
+   "desc": "Arqueólogos encontraram o verdadeiro local de sepultamento de Sahure, governante do Egito Antigo; sala identificada como câmara funerária em 1837 era, na verdade, uma antecâmara",
+   "deal": false
+  },
+  {
+   "title": "Hubble revela aglomerações escuras onde novas estrelas estão nascendo",
+   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/hubble-revela-aglomeracoes-escuras-onde-novas-estrelas-estao-nascendo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T08:00:00.000Z",
+   "desc": "Imagem do telescópio mostra aglomerados de gás e poeira que resistem à radiação de estrelas e ainda permitem o nascimento de novos astros",
+   "deal": false
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta quinta-feira 17/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quinta-feira-17-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T07:57:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 17 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Fatal Fury: City of the Wolves traz Reina, de “Tekken 8”, em nova DLC; testamos a lutadora",
+   "url": "https://olhardigital.com.br/2026/12/17/games-e-consoles/reina-tekken-8-fatal-fury-city-of-the-wolves-dlc/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T07:00:00.000Z",
+   "desc": "Filha de Heihachi Mishima chega em 17 de dezembro de 2026 e fecha a Temporada 3 do jogo de luta da SNK; jogamos com ela antecipadamente.",
+   "deal": false
+  },
   {
    "title": "Confira o Olhar Digital News na íntegra (16/12/2026)",
    "url": "https://olhardigital.com.br/2026/12/16/videos/confira-o-olhar-digital-news-na-integra-16-12-2026/",
@@ -71,22 +223,6 @@
    "deal": false
   },
   {
-   "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7188 (quarta, 16/12)",
-   "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7188-quarta-16-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T23:40:00.000Z",
-   "desc": "O sorteio de R$ 17,5 milhões do concurso 7188 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio",
-   "deal": false
-  },
-  {
-   "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3856 (quarta, 16/12)",
-   "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3856-quarta-16-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T23:40:00.000Z",
-   "desc": "O sorteio do concurso 3856 da Lotofácil acontece na noite desta quarta-feira (16), às 21h. O prêmio está estimado em R$ 2 milhões",
-   "deal": false
-  },
-  {
    "title": "Polícia recupera mais de US$ 200 milhões em chips roubados da Nvidia",
    "url": "https://tecnoblog.net/noticias/policia-recupera-mais-de-us-200-milhoes-em-chips-roubados-da-nvidia/",
    "source": "Tecnoblog",
@@ -95,27 +231,11 @@
    "deal": false
   },
   {
-   "title": "Bill Gates recomenda cinco livros para ler nas férias; veja a lista",
-   "url": "https://olhardigital.com.br/2026/12/16/pro/bill-gates-recomenda-cinco-livros-para-ler-nas-ferias-veja-a-lista/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T23:26:31.000Z",
-   "desc": "Lista inclui obras sobre o corpo humano, história e Steve Jobs, além de dois romances que ajudaram o bilionário a descansar das preocupações com IA",
-   "deal": false
-  },
-  {
    "title": "Kevin Feige abre portas para retorno de James Gunn à Marvel após saída da DC",
    "url": "https://canaltech.com.br/entretenimento/kevin-feige-abre-portas-para-retorno-de-james-gunn-a-marvel-apos-saida-da-dc/",
    "source": "Canaltech",
    "date": "2026-12-16T23:03:00.000Z",
    "desc": "James Gunn pode estar fora do comando do DC Studios, mas parece que o diretor não irá sofrer com a falta de emprego. Conhecido por comandar a saga dos Guardiões da Galáxia no MCU, Gunn recebeu sinal verde de Kevin Feige para um possível retorno. Questionado pelo New Rockstars sobre a dança das cadeiras na DC, que…",
-   "deal": false
-  },
-  {
-   "title": "SpaceX desenvolve chip próprio de IA em parceria com a Broadcom",
-   "url": "https://olhardigital.com.br/2026/12/16/pro/spacex-desenvolve-chip-proprio-de-ia-em-parceria-com-a-broadcom/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T22:55:08.000Z",
-   "desc": "Projeto busca reduzir dependência da Nvidia e pode chegar à fabricação em 2028; produção deve ficar a cargo da taiwanesa TSMC",
    "deal": false
   },
   {
@@ -148,14 +268,6 @@
    "source": "Canaltech",
    "date": "2026-12-16T21:37:00.000Z",
    "desc": "Fabricantes parceiras da AMD começaram a liberar atualizações de firmware (VBIOS) para placas de vídeo Radeon RX 7000 há alguns meses depois que falhas de segurança foram identificadas. Porém, só agora a AMD detalhou publicamente esses problemas e foi além, listando também outras gerações afetadas, como as GPUs…",
-   "deal": false
-  },
-  {
-   "title": "Senado aprova projeto que cria regras para big techs no Brasil",
-   "url": "https://olhardigital.com.br/2026/12/16/pro/senado-aprova-projeto-que-cria-regras-para-big-techs-no-brasil/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T21:33:19.000Z",
-   "desc": "Projeto amplia poderes do Cade para fiscalizar grandes plataformas digitais e adotar medidas preventivas contra práticas anticompetitivas",
    "deal": false
   },
   {

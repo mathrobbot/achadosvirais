@@ -1,4 +1,38 @@
 {
+ "resumo-do-od-regras-para-as-big-techs-no-brasil-starship-vai-decolar": {
+  "title": "Starship tenta neste domingo pegar o foguete inteiro de volta com a torre",
+  "intro": "A SpaceX já tem data para o 16º teste do Starship, o maior foguete que a empresa de Elon Musk já construiu. A decolagem está prevista para domingo, 20 de dezembro, e a meta é ousada: trazer de volta as duas partes do veículo e segurá-las com os braços da torre de lançamento. Se der certo, será a primeira vez na história que um lançador orbital é recuperado por completo.",
+  "body": [
+   {
+    "h": "Dia, hora e plano B"
+   },
+   "Quem quiser acompanhar precisa reservar o começo da noite. A janela abre às 18h, no horário de Brasília, e dura 75 minutos, encerrando às 19h15. Como acontece com quase todo lançamento, o clima e a checagem técnica podem empurrar a data. Por isso a empresa já deixou reservadas outras duas oportunidades, em 21 ou 22 de dezembro.",
+   {
+    "h": "O que a SpaceX quer provar"
+   },
+   "O Starship tem duas partes. Embaixo fica o Super Heavy, o propulsor gigante que dá o empurrão inicial. Em cima fica a nave propriamente dita, chamada de estágio superior. A ideia deste voo é que as duas voltem para a base e sejam agarradas pela torre, sem cair no mar e sem precisar de pernas de pouso.",
+   "Reaproveitar um foguete inteiro é o grande sonho da indústria espacial. Cada peça que volta inteira pode voar de novo, e isso derruba o custo de cada viagem. Até hoje nenhum lançador orbital conseguiu esse feito completo.",
+   {
+    "h": "A tentativa de novembro chegou perto"
+   },
+   "Não é a primeira vez que a empresa mira esse objetivo. No teste anterior, feito em novembro, o plano era o mesmo. Naquela ocasião a parte de cima voltou e foi capturada pelos braços da torre, algo inédito que entrou para a história do programa.",
+   "O problema ficou com o propulsor. Faltou combustível, e a queima que deveria levar o Super Heavy de volta para casa acabou antes da hora. O sistema de segurança abortou a manobra de forma automática enquanto o foguete estava em voo livre, e ele foi desviado para descer no oceano.",
+   "Para não repetir o susto, a SpaceX mexeu na operação. A principal mudança é guardar mais propelente de reserva justamente para as manobras de retorno e de pouso.",
+   {
+    "h": "Carga a bordo e câmeras de olho no escudo"
+   },
+   "O voo não serve só como teste de recuperação. A nave vai levar 24 satélites Starlink da versão V3 para a órbita, reforçando a rede de internet via satélite da empresa.",
+   "Três desses satélites ganharam câmeras adaptadas. Elas vão filmar o escudo térmico da Starship, a camada que protege a nave do calor extremo na volta à atmosfera, e mandar as imagens para a equipe em terra. A técnica já apareceu em voos anteriores e ajuda os engenheiros a entender se a proteção está em boas condições antes da reentrada.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Para quem usa tecnologia no dia a dia, o efeito mais direto vem dos satélites. Cada lote novo de Starlink amplia a capacidade da internet via satélite, que já chega a lugares onde o cabo e a fibra não alcançam. E se a recuperação completa funcionar, colocar coisas no espaço tende a ficar mais barato, o que pode acelerar novos serviços de conexão e de observação nos próximos anos."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/17/pro/resumo-do-od-regras-para-as-big-techs-no-brasil-starship-vai-decolar/",
+  "date": "2026-12-17T09:08:25.000Z",
+  "written": "2026-12-17T09:59:31.666Z"
+ },
  "justica-dos-eua-autoriza-venda-da-character-ai-por-us-25-mi-chats-priv": {
   "title": "Character.AI troca de dono por US$ 24,7 milhões, e o destino das conversas dos usuários vira briga",
   "intro": "O aplicativo que ficou famoso por deixar qualquer pessoa bater papo com personagens criados por inteligência artificial acaba de ganhar um novo dono. Um tribunal americano deu sinal verde, na quarta-feira (16), para vender a divisão de aplicativos e robôs de conversa da Character.AI, num negócio de US$ 24,7 milhões, algo perto de R$ 132 milhões. A empresa pediu falência em outubro, e a venda abre outro debate: o que acontece com milhões de conversas privadas guardadas nos servidores.",
