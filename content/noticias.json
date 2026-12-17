@@ -1,4 +1,37 @@
 {
+ "justica-dos-eua-autoriza-venda-da-character-ai-por-us-25-mi-chats-priv": {
+  "title": "Character.AI troca de dono por US$ 24,7 milhões, e o destino das conversas dos usuários vira briga",
+  "intro": "O aplicativo que ficou famoso por deixar qualquer pessoa bater papo com personagens criados por inteligência artificial acaba de ganhar um novo dono. Um tribunal americano deu sinal verde, na quarta-feira (16), para vender a divisão de aplicativos e robôs de conversa da Character.AI, num negócio de US$ 24,7 milhões, algo perto de R$ 132 milhões. A empresa pediu falência em outubro, e a venda abre outro debate: o que acontece com milhões de conversas privadas guardadas nos servidores.",
+  "body": [
+   {
+    "h": "Quem levou a empresa"
+   },
+   "Quem compra é a Smirks and Pangs, nova empresa bancada pelo fundo Octave. A proposta dela saiu vencedora de um leilão organizado pela própria Character.AI no dia 2 de dezembro. Havia um lance mais alto na mesa: a Blackrand, ligada ao empresário Justin Sun, de Hong Kong, chegou a oferecer US$ 40 milhões, cerca de R$ 224 milhões.",
+   "O juiz Brendan Shannon, porém, deu razão à Character.AI em deixar essa oferta de lado. Na avaliação dele, o lance maior trazia risco jurídico, já que uma lei dos Estados Unidos impede que dados pessoais de americanos sejam vendidos para empresas chinesas. E a empresa não tinha caixa para esperar o aval dos reguladores.",
+   {
+    "h": "Uma empresa que sangrava dinheiro"
+   },
+   "Antes do pedido de falência, a empresa queimava mais de US$ 8 milhões por mês, o equivalente a uns R$ 44,8 milhões. O buraco vinha de várias frentes ao mesmo tempo: custo alto de computação, salários disputados de especialistas em IA, saída de funcionários, cobrança de autoridades e uma fila de ações judiciais. Em parte dessas ações, famílias afirmam que os robôs expuseram crianças e adolescentes a interações inadequadas. A empresa já fez acordos preliminares com cinco delas.",
+   {
+    "h": "O problema dos chats privados"
+   },
+   "O ponto mais sensível é que os registros de conversa fazem parte dos ativos à venda. A plataforma soma 163 milhões de contas, e uma avaliação independente pedida pelo tribunal indicou que mais de 100 milhões podem ser de menores de idade. No começo, a estimativa era de que dados de uns 20 milhões de pessoas nos Estados Unidos entrassem no pacote, número que tende a cair porque contas de menores devem ficar de fora.",
+   "A checagem de idade, aliás, ainda está em curso e nem sempre é conclusiva. Um grupo de 42 procuradores-gerais estaduais contestou a operação, lembrando que as conversas podem conter informações íntimas. Os procuradores da Califórnia e de Nova York também se posicionaram contra. Qualquer transferência desses registros ainda vai depender de autorização da Justiça.",
+   {
+    "h": "Disney na jogada e o Brasil no mapa"
+   },
+   "Em paralelo, a Disney oferece US$ 20 milhões para licenciar um pedaço da tecnologia sem exclusividade, ou seja, poderia usá-la sem impedir que outros façam o mesmo. O juiz ainda vai analisar essa proposta. A Disney, aliás, já trouxe boa parte da equipe da Character.AI e entregou o comando da área de tecnologia a Karandeep Anand, que presidia a startup.",
+   "Entre os mercados fora do eixo ocidental, o país lidera em downloads, com 7 milhões. Nas economias em desenvolvimento, o app passou de 50 milhões de instalações, quase 55% do total mundial.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Para quem usa aplicativos de IA no dia a dia, o caso é um lembrete prático: aquilo que você digita num chatbot fica guardado e pode virar parte do patrimônio de uma empresa, inclusive numa venda. Vale revisar o que já foi compartilhado, apagar conversas quando o app permitir e ficar de olho no uso que crianças da casa fazem desses serviços."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
+  "date": "2026-12-16T23:33:14.000Z",
+  "written": "2026-12-17T00:59:46.476Z"
+ },
  "por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo": {
   "title": "Comprar conversando: a IA pode fazer do WhatsApp a maior loja do Brasil",
   "intro": "O brasileiro já faz compra pelo chat há anos. Manda mensagem para a loja, pede foto, pergunta o preço, pechincha. Agora a chegada dos agentes de inteligência artificial promete transformar esse costume em algo bem maior: um balcão de vendas que funciona sem parar e entende o que o cliente quer, mesmo quando ele não sabe explicar direito. É essa a aposta de um executivo do Grupo Magalu, que vê o país em posição privilegiada nessa virada.",
