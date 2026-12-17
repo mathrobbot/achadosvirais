@@ -28,8 +28,8 @@ for (const post of posts) {
 }
 const out = join(root, "dist");
 const PREVIEW = !!process.env.PREVIEW;
-// Visual 3D (item 7): só entra quando VISUAL3D=1, até ser aprovado
-const V3D = !!process.env.VISUAL3D;
+// Visual 3D (item 7)
+const V3D = process.env.VISUAL3D !== "0"; // ligado (aprovado pelo Math em 17/12); VISUAL3D=0 desliga
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
