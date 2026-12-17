@@ -29,7 +29,7 @@ for (const post of posts) {
 const out = join(root, "dist");
 const PREVIEW = !!process.env.PREVIEW;
 // Visual 3D (item 7)
-const V3D = process.env.VISUAL3D !== "0"; // ligado (aprovado pelo Math em 17/12); VISUAL3D=0 desliga
+const V3D = !!process.env.VISUAL3D; // desligado até o Math aprovar; VISUAL3D=1 liga (prévia)
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
