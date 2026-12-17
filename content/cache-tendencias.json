@@ -1,30 +1,73 @@
 {
- "updated": "2026-12-17T09:59:37.002Z",
+ "updated": "2026-12-17T12:59:41.983Z",
  "searches": [
   {
-   "term": "previsão do tempo recife",
+   "term": "sorteio libertadores 2027",
    "traffic": "100+",
    "news": [
     {
-     "title": "Previsão do tempo hoje para o Recife (PE): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-     "url": "https://g1.globo.com/pe/pernambuco/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-o-recife-pe-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-     "source": "G1"
+     "title": "Libertadores 2027: veja classificados, potes do sorteio e datas da competição",
+     "url": "https://ge.globo.com/ba/futebol/libertadores/noticia/2026/12/16/libertadores-2027-veja-classificados-potes-do-sorteio-e-datas-da-competicao.ghtml",
+     "source": "ge"
     },
     {
-     "title": "Clima para amanhã em Recife: céu começa limpo e fecha com nuvens ao entardecer",
-     "url": "https://novo2026.portaldoholanda.com.br/recife/clima-para-amanha-em-recife-ceu-comeca-limpo-e-fecha-com-nuvens-ao-entardecer",
-     "source": "Portal do Holanda"
+     "title": "Sorteio da Pré-Libertadores com Santos e Athletico-PR: horário, onde assistir e regras",
+     "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/17/sorteio-da-pre-libertadores-com-santos-e-athletico-pr-horario-onde-assistir-e-regras.htm",
+     "source": "UOL"
     }
    ]
   },
   {
-   "term": "metro sp",
+   "term": "mpox virus",
    "traffic": "500+",
    "news": [
     {
-     "title": "Linha 15-Prata do Metrô volta a operar normalmente após falha provocar caos e protestos na Zona Leste de SP",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/falha-em-equipamento-de-via-fecha-estacoes-da-linha-15-prata-do-metro-de-sp-nesta-quarta-feira.ghtml",
+     "title": "Grupos prioritários relatam dificuldades para se vacinar contra mpox em SP",
+     "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/grupos-prioritarios-relatam-dificuldades-para-se-vacinar-contra-mpox-em-sp.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Vacina contra mpox: por que ela não está disponível para todos",
+     "url": "https://saude.abril.com.br/medicina/vacina-contra-mpox-por-que-ela-nao-esta-disponivel-para-todos/",
+     "source": "Assine Abril"
+    }
+   ]
+  },
+  {
+   "term": "o estado de s. paulo",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Os empresários que se lasquem",
+     "url": "https://www.estadao.com.br/opiniao/os-empresarios-que-se-lasquem/",
+     "source": "Estadão"
+    }
+   ]
+  },
+  {
+   "term": "polícia militar",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Policial militar é preso suspeito de comandar esquema de agiotagem em Divinópolis",
+     "url": "https://g1.globo.com/mg/triangulo-mineiro/mg2-uberaba/video/policial-militar-e-preso-suspeito-de-comandar-esquema-de-agiotagem-em-divinopolis-15341156.ghtml",
      "source": "G1"
+    },
+    {
+     "title": "Policial militar é apontado como chefe de esquema de agiotagem e cobrança de dívidas em MG",
+     "url": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/policial-militar-e-apontado-como-chefe-de-esquema-de-agiotagem-e-cobranca-de-dividas-em-mg.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "linha verde",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Falha reduz velocidade em toda a linha 2-verde do Metrô de São Paulo",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/falha-reduz-velocidade-em-toda-a-linha-2-verde-do-metro-de-sao-paulo.shtml",
+     "source": "Folha de S.Paulo"
     },
     {
      "title": "Passageiros protestam após falha no transporte público em São Paulo #shorts #balançogeral",
@@ -34,192 +77,157 @@
    ]
   },
   {
-   "term": "circuito mundial masculino de surfe",
-   "traffic": "2000+",
+   "term": "jcp bradesco",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "WSL terá duas etapas da elite no Brasil pela primeira vez; veja o calendário completo de 2027",
-     "url": "https://ge.globo.com/surfe/wsl/noticia/2026/12/16/wsl-tera-duas-etapas-da-elite-no-brasil-pela-primeira-vez-veja-o-calendario-completo-de-2027.ghtml",
-     "source": "ge"
+     "title": "Mariana Barbosa: Bradesco distribui R$ 3,9 bi a acionistas após 'desenrola dos bancos'",
+     "url": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/16/bradesco-distribui-r-39-bi-a-acionistas-apos-desenrola-dos-bancos.htm",
+     "source": "UOL Economia"
     },
     {
-     "title": "Com 'casa de Medina' como novidade, Brasil terá duas etapas da elite do surfe mundial",
-     "url": "https://www.espn.com.br/surfe/artigo/_/id/17648905/brasil-tera-duas-etapas-elite-surfe-mundial-casa-de-medina-como-novidade",
-     "source": "ESPN Brasil"
-    }
-   ]
-  },
-  {
-   "term": "clima",
-   "traffic": "200000+",
-   "news": [
-    {
-     "title": "Clima: quinta tem frente fria no Sudeste e temporais em várias regiões",
-     "url": "https://www.metropoles.com/brasil/clima-quinta-tem-frente-fria-no-sudeste-e-temporais-em-varias-regioes",
-     "source": "Metrópoles"
-    }
-   ]
-  },
-  {
-   "term": "previsão do tempo campinas",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Regiões de Campinas e Piracicaba seguem em alerta para temporais nesta quinta-feira (17)",
-     "url": "https://g1.globo.com/sp/campinas-regiao/videos-jornal-da-eptv-2-edicao-campinas-e-piracicaba/video/regioes-de-campinas-e-piracicaba-seguem-em-alerta-para-temporais-nesta-quinta-feira-17-15340980.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Temperaturas sobem e semana começa quente e com chuvas",
-     "url": "https://jornal.unicamp.br/audio/2026/12/15/temperaturas-sobem-e-semana-comeca-quente-e-com-chuvas/",
-     "source": "Jornal da Unicamp"
-    }
-   ]
-  },
-  {
-   "term": "maraisa",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Maraisa reúne convidadas em chá de lingerie antes do casamento",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/16/maraisa-reune-convidadas-em-cha-de-lingerie-antes-de-casamento.ghtm",
-     "source": "UOL"
-    },
-    {
-     "title": "Maraisa reúne convidadas em chá de lingerie antes do casamento com Fernando Mocó",
-     "url": "https://www.metropolitana.com.br/noticias-dos-famosos/maraisa-reune-convidadas-em-cha-de-lingerie-antes-do-casamento-com-fernando-moco/",
-     "source": "Metropolitana"
-    }
-   ]
-  },
-  {
-   "term": "previsão do tempo santos",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Previsão do tempo hoje para Simões Filho (BA): Sol com algumas nuvens; não chove",
-     "url": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-simoes-filho-ba-sol-com-algumas-nuvens-nao-chove.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Previsão do tempo em Teresina hoje: veja como fica o clima nesta quarta-feira",
-     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-teresina-hoje-veja-como-fica-o-clima-nesta-quarta-feira,6ec20a88d7154bd4fa62d88afc2f3c43nulgz6cj.html",
-     "source": "Terra"
-    }
-   ]
-  },
-  {
-   "term": "cptm agora",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "CPTM doa equipamentos para trem turístico em Sorocaba",
-     "url": "https://viatrolebus.com.br/2026/12/cptm-doa-equipamentos-para-trem-turistico-em-sorocaba/",
-     "source": "Via Trolebus"
-    },
-    {
-     "title": "Após intervenção na ViaMobilidade, Tarcísio defende novas concessões e diz que governo vai aperfeiçoar contratos",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/apos-intervencao-na-viamobilidade-tarcisio-defende-novas-concessoes-e-diz-que-governo-vai-aperfeicoar-contratos.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "água",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Mais de 10 bairros de Salvador terão abastecimento de água suspenso na quinta-feira (17)",
-     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/bairros-de-salvador-ficarao-sem-agua-na-quinta-feira-17.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Abastecimento de água será suspenso em 15 bairros de Salvador nesta quinta-feira (16)",
-     "url": "https://www.correio24horas.com.br/salvador/abastecimento-de-agua-sera-suspenso-em-15-bairros-de-salvador-nesta-quinta-feira-16-1226",
-     "source": "Jornal Correio"
+     "title": "Bradesco anuncia R$ 3,9 bilhões em JCP; prazo para ter direito ao pagamento está próximo do fim",
+     "url": "https://www.estadao.com.br/einvestidor/onde-investir/bradesco-vai-distribuir-r-39-bilhoes-em-jcp-confira-quem-tem-direito-ao-pagamento/",
+     "source": "Estadão"
     }
    ]
   }
  ],
  "news": [
   {
+   "title": "Galaxy S25 (256 GB) cai de preço com cupom em oferta no Magazine Luiza",
+   "url": "https://tecnoblog.net/achados/galaxy-s25-256-gb-cai-de-preco-com-cupom-em-oferta-no-magazine-luiza/",
+   "source": "Tecnoblog",
+   "date": "2026-12-17T12:57:03.000Z",
+   "desc": "Galaxy S25 (256 GB) traz chip Snapdragon e tela AMOLED de 120 Hz; premium compacto da Samsung fica abaixo da metade do preço no Pix com cupom",
+   "deal": true
+  },
+  {
+   "title": "Google passa a exigir login após 3 páginas de busca no modo anônimo",
+   "url": "https://canaltech.com.br/apps/google-passa-a-exigir-login-apos-3-paginas-de-busca-no-modo-anonimo/",
+   "source": "Canaltech",
+   "date": "2026-12-17T12:30:45.000Z",
+   "desc": "O Google começou a exigir que os usuários façam login em uma conta para acessar resultados de pesquisa a partir da quarta página. A restrição limita a navegação sem autenticação aos primeiros 30 links, distribuídos em três páginas com dez resultados cada. Ao tentar avançar, a plataforma mostra uma mensagem que…",
+   "deal": false
+  },
+  {
+   "title": "Ridge Racer 2 de fliperama chega aos consoles pela 1ª vez após 32 anos",
+   "url": "https://canaltech.com.br/games/ridge-racer-2-de-fliperama-chega-aos-consoles-pela-1-vez-apos-32-anos/",
+   "source": "Canaltech",
+   "date": "2026-12-17T12:23:00.000Z",
+   "desc": "A Hamster Corporation anunciou que Arcade Archives 2: Ridge Racer 2 será lançado no PS5, XBOX Series e Nintendo Switch 2 nesta quinta-feira (17) e trará um marco histórico. O título chegou em 1994 exclusivamente aos fliperamas e estará disponível para consoles pela primeira vez desde então. Isso representa 32 anos nos…",
+   "deal": false
+  },
+  {
+   "title": "Fire TV ou Roku? Veja as melhores opções de streaming à venda agora",
+   "url": "https://olhardigital.com.br/2026/12/17/reviews/fire-tv-ou-roku-veja-as-melhores-opcoes-de-streaming-a-venda-agora/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T12:21:50.000Z",
+   "desc": "Transformar qualquer televisão em uma smart TV nunca foi tão simples — e acessível. Reunimos três dos melhores dispositivos de streaming disponíveis agora na Amazon para você comparar, escolher o que se encaixa melhor na sua rotina e garantir logo. Confira: Amazon Fire TV Stick HD — modelo mais recente O Fire TV Stick…",
+   "deal": true
+  },
+  {
+   "title": "Carros chineses podem ficar fora dos EUA até pelo menos 2042",
+   "url": "https://olhardigital.com.br/2026/12/17/carros-e-tecnologia/carros-chineses-podem-ficar-fora-dos-eua-ate-pelo-menos-2042/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T12:07:52.000Z",
+   "desc": "Senado dos EUA aprovou projeto para barrar carros chineses até 2042 após pressão de montadoras; texto segue para a Câmara e Donald Trump",
+   "deal": false
+  },
+  {
+   "title": "Nissan confirma dois carros elétricos para o Brasil em 2027",
+   "url": "https://canaltech.com.br/carros/nissan-confirma-dois-carros-eletricos-para-o-brasil-em-2027/",
+   "source": "Canaltech",
+   "date": "2026-12-17T12:02:00.000Z",
+   "desc": "Depois de renovar sua atuação entre os SUVs compactos com Kicks e Kait, a Nissan vai ampliar o portfólio brasileiro em 2027 com modelos de categorias superiores. A fabricante confirmou a chegada de dois carros totalmente elétricos, desenvolvidos em parceria com a chinesa Dongfeng. As novidades são o sedan Primera e o…",
+   "deal": false
+  },
+  {
+   "title": "Galaxy S27 Ultra pode ter módulo de câmeras ainda maior",
+   "url": "https://canaltech.com.br/smartphone/galaxy-s27-ultra-pode-ter-modulo-de-cameras-ainda-maior/",
+   "source": "Canaltech",
+   "date": "2026-12-17T12:00:57.000Z",
+   "desc": "O Galaxy S27 Ultra pode chegar com um módulo de câmeras ainda maior que o do seu antecessor. Novas informações divulgadas pelo leaker Ice Universe detalham as dimensões do próximo celular da Samsung, que deve ficar ligeiramente mais grosso na região das câmeras. Apesar disso, a mudança no visual pode ajudar a corrigir…",
+   "deal": false
+  },
+  {
+   "title": "Na ponta do lápis: quanto da venda de cada cópia de GTA 6 fica com a PS Store",
+   "url": "https://olhardigital.com.br/2026/12/17/games-e-consoles/gta-6-quanto-ps-store-fica-cada-copia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T12:00:00.000Z",
+   "desc": "Com a Standard a R$ 449,90 no Brasil, parte do valor de cada cópia digital de GTA 6 fica com a Sony, e a conta mostra quanto",
+   "deal": false
+  },
+  {
+   "title": "Hora de renovar a sala: Smart TVs 4K em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/17/reviews/hora-de-renovar-a-sala-smart-tvs-4k-em-promocao-na-amazon-103/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T11:57:21.000Z",
+   "desc": "Se você está pensando em trocar a televisão ou presentear alguém com uma tela maior e mais moderna, este é um bom momento para pesquisar. Reunimos três Smart TVs 4K em promoção na Amazon — modelos de LG e Philips com recursos como HDR, Dolby Atmos e conectividade avançada. Confira cada uma delas abaixo. Smart […]",
+   "deal": true
+  },
+  {
+   "title": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time",
+   "url": "https://canaltech.com.br/smartphone/alexa-com-relogio-comeca-a-ser-vendida-no-brasil-veja-preco-da-echo-time/",
+   "source": "Canaltech",
+   "date": "2026-12-17T11:37:54.000Z",
+   "desc": "A Amazon começou a vender oficialmente a Echo Time no Brasil na última quarta-feira (16). O dispositivo chega ao mercado nacional por R$ 1.499 e combina os tradicionais recursos das caixas de som com Alexa com novas funções voltadas para a rotina de sono. A Echo Time foi desenvolvida especialmente para ficar na mesa…",
+   "deal": true
+  },
+  {
+   "title": "Avião supersônico silencioso X-59, da NASA, completa seu 50º voo",
+   "url": "https://olhardigital.com.br/2026/12/17/carros-e-tecnologia/aviao-supersonico-silencioso-x-59-da-nasa-completa-seu-50o-voo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T11:32:10.000Z",
+   "desc": "Após completar 50 voos, a missão Quesst vai medir o som do X-59 para apoiar novas regras de ruído em voos comerciais supersônicos",
+   "deal": false
+  },
+  {
+   "title": "Suas conversas com a Character.AI podem ser vendidas; entenda o que vai acontecer",
+   "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/suas-conversas-com-a-character-ai-podem-ser-vendidas-entenda-o-que-vai-acontecer/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T11:06:55.000Z",
+   "desc": "Com 9 milhões de contas de brasileiros, a Character.AI enfrenta disputa sobre dados privados; contas de menores deverão ficar fora da transferência",
+   "deal": false
+  },
+  {
+   "title": "Jogos de hoje (17/12/26): onde assistir futebol ao vivo e horários das partidas",
+   "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/jogos-de-hoje-17-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T11:00:00.000Z",
+   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (17/12/26) do futebol do Brasil e do mundo na TV e no streaming",
+   "deal": false
+  },
+  {
+   "title": "Tempestades avançam sobre Sul, MS e SP a partir desta sexta-feira",
+   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/tempestades-avancam-sobre-sul-ms-e-sp-a-partir-desta-sexta-feira/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T10:33:00.000Z",
+   "desc": "Em situações mais favoráveis, as tempestades no Centro-Sul podem provocar granizo, microexplosões e até tornados entre sexta e domingo",
+   "deal": false
+  },
+  {
+   "title": "Chegada do Argo X aposenta SUV híbrido da Fiat",
+   "url": "https://canaltech.com.br/carros/chegada-do-argo-x-aposenta-suv-hibrido-da-fiat/",
+   "source": "Canaltech",
+   "date": "2026-12-17T10:06:00.000Z",
+   "desc": "A chegada do Fiat Argo X ao mercado brasileiro já provocou mudanças na gama da marca. Poucos dias depois da apresentação do novo compacto, a fabricante encerrou a oferta da versão Audace T200 MHEV do Pulse, que era a última configuração do SUV equipada com tecnologia híbrida leve. A movimentação também representa o…",
+   "deal": false
+  },
+  {
+   "title": "IA já substituiu trabalhadores em quase metade das pequenas e médias empresas brasileiras",
+   "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/ia-ja-substituiu-trabalhadores-em-quase-metade-das-pequenas-e-medias-empresas-brasileiras/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T10:00:00.000Z",
+   "desc": "Pesquisa aponta que 81% das companhias ouvidas utilizam ferramentas de IA com resultados práticos nos negócios",
+   "deal": false
+  },
+  {
    "title": "Resumo do OD: regras para as big techs no Brasil; Starship vai decolar",
    "url": "https://olhardigital.com.br/2026/12/17/pro/resumo-do-od-regras-para-as-big-techs-no-brasil-starship-vai-decolar/",
    "source": "Olhar Digital",
    "date": "2026-12-17T09:08:25.000Z",
    "desc": "Olhar Digital vai transmitir o voo da Starship marcado para domingo; lançamento pode ter feito inédito",
-   "deal": false
-  },
-  {
-   "title": "Câmara funerária de faraó é descoberta em pirâmide após erro de quase 200 anos",
-   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/camara-funeraria-de-farao-e-descoberta-em-piramide-apos-erro-de-quase-200-anos/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T08:30:00.000Z",
-   "desc": "Arqueólogos encontraram o verdadeiro local de sepultamento de Sahure, governante do Egito Antigo; sala identificada como câmara funerária em 1837 era, na verdade, uma antecâmara",
-   "deal": false
-  },
-  {
-   "title": "Hubble revela aglomerações escuras onde novas estrelas estão nascendo",
-   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/hubble-revela-aglomeracoes-escuras-onde-novas-estrelas-estao-nascendo/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T08:00:00.000Z",
-   "desc": "Imagem do telescópio mostra aglomerados de gás e poeira que resistem à radiação de estrelas e ainda permitem o nascimento de novos astros",
-   "deal": false
-  },
-  {
-   "title": "Lua hoje: confira a fase da Lua desta quinta-feira 17/12/2026",
-   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quinta-feira-17-12-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T07:57:00.000Z",
-   "desc": "Em qual fase a Lua está hoje, 17 de dezembro de 2026? Confira e veja o calendário completo do mês",
-   "deal": false
-  },
-  {
-   "title": "Fatal Fury: City of the Wolves traz Reina, de “Tekken 8”, em nova DLC; testamos a lutadora",
-   "url": "https://olhardigital.com.br/2026/12/17/games-e-consoles/reina-tekken-8-fatal-fury-city-of-the-wolves-dlc/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T07:00:00.000Z",
-   "desc": "Filha de Heihachi Mishima chega em 17 de dezembro de 2026 e fecha a Temporada 3 do jogo de luta da SNK; jogamos com ela antecipadamente.",
-   "deal": false
-  },
-  {
-   "title": "Confira o Olhar Digital News na íntegra (16/12/2026)",
-   "url": "https://olhardigital.com.br/2026/12/16/videos/confira-o-olhar-digital-news-na-integra-16-12-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T02:32:55.000Z",
-   "desc": "Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje!",
-   "deal": false
-  },
-  {
-   "title": "Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível?",
-   "url": "https://olhardigital.com.br/2026/12/16/colunistas/olhar-do-amanha-brasil-quer-regular-ia-e-treinar-modelo-nacional-e-possivel/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T02:28:28.000Z",
-   "desc": "Álvaro Machado Dias, colunista do Olhar Digital News, analisa os planos do Brasil para o futuro da IA",
-   "deal": false
-  },
-  {
-   "title": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate",
-   "url": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T01:33:57.000Z",
-   "desc": "Grupo criminoso analisou milhares de prontuários com ferramentas como ChatGPT, Claude e DeepSeek; dados de 5.468 pessoas foram comprometidos",
-   "deal": false
-  },
-  {
-   "title": "Anvisa suspende importação de insumos para canetas emagrecedoras por 270 dias",
-   "url": "https://olhardigital.com.br/2026/12/16/medicina-e-saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-por-270-dias/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T00:23:16.000Z",
-   "desc": "Medida atinge farmácias de manipulação que produzem medicamentos à base de GLP-1; estoques já liberados poderão ser utilizados",
-   "deal": false
-  },
-  {
-   "title": "Meta começa a limitar uso de redes sociais por adolescentes e cobra TikTok e YouTube",
-   "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/meta-comeca-a-limitar-uso-de-redes-sociais-por-adolescentes-e-cobra-tiktok-e-youtube/",
-   "source": "Olhar Digital",
-   "date": "2026-12-16T23:57:14.000Z",
-   "desc": "Instagram e Facebook terão lembretes de pausa a cada 15 minutos; novas restrições, incluindo limite diário de duas horas, estão previstas para fevereiro de 2027",
    "deal": false
   },
   {
@@ -799,59 +807,11 @@
    "deal": true
   },
   {
-   "title": "Meta planejou destruir até 20 milhões de livros físicos para treinar sua IA",
-   "url": "https://canaltech.com.br/inteligencia-artificial/meta-planejou-destruir-ate-20-milhoes-de-livros-fisicos-para-treinar-sua-ia/",
-   "source": "Canaltech",
-   "date": "2026-12-15T20:12:00.000Z",
-   "desc": "A Meta planejou comprar e destruir até 20 milhões de livros físicos em poucos meses para treinar seus modelos de inteligência artificial (IA), segundo documentos internos da empresa revelados pelo jornal Politico nesta segunda-feira (14). A estratégia consistia em cortar as lombadas dos livros e passar as páginas…",
-   "deal": false
-  },
-  {
-   "title": "Leapmotor derruba preços e vende SUV híbrido mais barato que T-Cross",
-   "url": "https://canaltech.com.br/carros/leapmotor-derruba-precos-e-vende-suv-hibrido-mais-barato-que-t-cross/",
-   "source": "Canaltech",
-   "date": "2026-12-15T20:08:00.000Z",
-   "desc": "A Leapmotor derrubou os preços do C10 REEV em dezembro e colocou o SUV eletrificado em uma faixa mais competitiva na venda direta. Com abatimento de R$ 30.800, o modelo passou a custar menos que a versão mais cara do Volkswagen T-Cross, embora a condição seja restrita a empresas e produtores rurais. O desconto reduziu…",
-   "deal": true
-  },
-  {
-   "title": "Amor Possível: filme sul-coreano cotado ao Oscar 2027 já está na Netflix",
-   "url": "https://canaltech.com.br/entretenimento/amor-possivel-filme-sul-coreano-cotado-ao-oscar-2027-ja-esta-na-netflix/",
-   "source": "Canaltech",
-   "date": "2026-12-15T20:01:00.000Z",
-   "desc": "Não é de hoje que o cinema sul-coreano vem marcando presença em diversas premiações importantes do cinema, e o filme Amor Possível é uma das grandes apostas para a temporada de premiações de 2027. O longa tem direção de Lee Chang-dong (Em Chamas) e já pode ser assistido no conforto da sua casa na Netflix.…",
-   "deal": false
-  },
-  {
-   "title": "Sul-coreanos reinventam a vitrola com tecnologia moderna; veja o que mudou",
-   "url": "https://canaltech.com.br/eletro/sul-coreanos-reinventam-a-vitrola-com-tecnologia-moderna-veja-o-que-mudou/",
-   "source": "Canaltech",
-   "date": "2026-12-15T19:59:58.000Z",
-   "desc": "A iRiver colocou à venda na China uma versão modernizada da tradicional vitrola. O toca-discos LP1000 combina o visual clássico dos aparelhos de vinil com um prato iluminado, braço de fibra de carbono e um mecanismo que promete melhorar a precisão da leitura dos discos. O aparelho já está disponível no varejista…",
-   "deal": false
-  },
-  {
-   "title": "Vênus pode ter sido habitável por tempo 10 vezes menor do que se pensava",
-   "url": "https://canaltech.com.br/ciencia-e-espaco/venus-pode-ter-sido-habitavel-por-tempo-10-vezes-menor-do-que-se-pensava/",
-   "source": "Canaltech",
-   "date": "2026-12-15T19:59:46.000Z",
-   "desc": "Vênus, nosso vizinho no Sistema Solar, pode ter sido habitável por menos tempo do que se pensava. Segundo um novo estudo publicado na revista Nature Astronomy, aquele que é hoje um “planeta infernal” parece ter tido condições favoráveis para a vida como conhecemos por apenas 300 milhões de anos. Pode até parecer um…",
-   "deal": false
-  },
-  {
    "title": "HBO Max sofre alta de preços de até 23,4%",
    "url": "https://tecnoblog.net/noticias/hbo-max-aumenta-precos-em-ate-234-no-brasil/",
    "source": "Tecnoblog",
    "date": "2026-12-15T19:43:48.000Z",
    "desc": "Reajuste de até R$ 11 ao mês já vale para novas assinaturas. Clientes atuais terão preços atualizados em janeiro de 2027.",
-   "deal": true
-  },
-  {
-   "title": "HBO Max aumenta preço da assinatura no Brasil às vésperas da estreia de Harry Potter",
-   "url": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/",
-   "source": "Canaltech",
-   "date": "2026-12-15T19:35:08.000Z",
-   "desc": "A HBO Max aplicou um novo reajuste de preço e deixou os planos mais caros no Brasil. Os novos valores, que chegam a R$ 66,90 por mês no plano Platinum, já valem para novas assinaturas; para assinantes recorrentes, a mudança ocorre a partir de janeiro de 2027. O momento do reajuste chama a atenção: dezembro é um mês em…",
    "deal": true
   },
   {
@@ -1013,14 +973,6 @@
    "date": "2026-12-15T12:31:54.000Z",
    "desc": "iPhone 17 Pro com Apple Intelligence, tela de 120 Hz e bateria de até 31 horas recebe amplo desconto com pagamento via Pix",
    "deal": true
-  },
-  {
-   "title": "Melhor mouse Redragon: 10 modelos com ou sem fio para comprar em 2026",
-   "url": "https://tecnoblog.net/guias/melhor-mouse-redragon/",
-   "source": "Tecnoblog",
-   "date": "2026-12-14T22:04:52.000Z",
-   "desc": "Guia reúne os melhores mouses da Redragon para maior precisão e conforto em suas partidas; marca é conhecida pelo bom custo-benefício para gamers",
-   "deal": false
   }
  ]
 }
