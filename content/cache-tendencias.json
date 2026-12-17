@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-17T03:59:15.594Z",
+ "updated": "2026-12-17T06:59:21.522Z",
  "searches": [
   {
-   "term": "doença mpox no brasil",
-   "traffic": "1000+",
+   "term": "fontes",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença",
-     "url": "https://g1.globo.com/saude/noticia/2026/12/16/por-que-o-brasil-vive-surto-de-mpox-o-que-se-sabe-e-o-que-nao-se-sabe-sobre-os-novos-casos-da-doenca.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "SP confirma segunda morte por mpox em 2026; estado registra 932 casos",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/sp-confirma-segunda-morte-por-mpox-em-2026-estado-registra-932-casos.ghtm",
-     "source": "UOL Notícias"
+     "title": "Fortuna de chefe da Nvidia encolhe US$ 78,4 bi em um mês e meio",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/fortuna-de-chefe-da-nvidia-encolhe-us-784-bi-em-menos-de-sete-semanas.ghtm",
+     "source": "UOL Economia"
     }
    ]
   },
   {
-   "term": "proximos filmes da marvel",
+   "term": "endometriose",
    "traffic": "100+",
    "news": [
     {
-     "title": "Lista completa dos próximos filmes e séries da Marvel: veja as datas de estreia do MCU",
-     "url": "https://www.oficinadanet.com.br/entretenimento/74888-lista-completa-proximos-filmes-series-marvel-mcu",
-     "source": "Oficina da Net"
+     "title": "Cirurgia robótica amplia possibilidades de tratamento para endometriose e preserva fertilidade",
+     "url": "https://www.folhape.com.br/radio-folha/cirurgia-robotica-amplia-possibilidades-de-tratamento-para/529645/",
+     "source": "Folha PE"
+    },
+    {
+     "title": "Mater Dei Salvador inaugura Núcleo de Endometriose e Cirurgia Robótica Ginecológica",
+     "url": "https://gnoticia.com.br/mater-dei-salvador-inaugura-nucleo-de-endometriose-e-cirurgia-robotica-ginecologica/",
+     "source": "Gnoticia"
     }
    ]
   }
