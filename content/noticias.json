@@ -1,4 +1,104 @@
 {
+ "a-culpa-e-da-ia-por-que-consoles-e-pcs-gamers-podem-ficar-mais-caros-e": {
+  "title": "Corrida da inteligência artificial ameaça deixar videogame e PC gamer mais salgados em 2027",
+  "intro": "Quem pensa em trocar de console ou montar um computador para jogar pode ter um novo motivo de preocupação no ano que vem. O apetite das gigantes de tecnologia por chips de memória para seus centros de dados está apertando a fabricação desses componentes, e o efeito pode respingar no bolso de quem joga.",
+  "body": [
+   {
+    "h": "O alerta veio do comando da Sony"
+   },
+   "A discussão ganhou força depois que Hiroki Totoki, que comanda a Sony, falou sobre a passagem para a próxima geração do PlayStation, o PS6, e sobre como os gastos para produzir o aparelho estão crescendo. As falas repercutiram na imprensa internacional nesta sexta-feira, dia 18, e acenderam a luz amarela no setor.",
+   "A própria empresa japonesa já admite que o valor das memórias pode pesar tanto no preço quanto na velocidade com que o público vai aderir aos futuros consoles. Ainda assim, nada disso está cravado para 2027.",
+   {
+    "h": "Por que a IA mexe com o seu videogame"
+   },
+   "O centro da questão está nos data centers. Meta, Amazon, Google e Microsoft vêm despejando dinheiro em estruturas gigantes que consomem enormes volumes de memória, em especial a HBM, sigla em inglês para memória de alta largura de banda, usada nos aceleradores de inteligência artificial.",
+   "Consoles e PCs de jogos não usam exatamente esse tipo de chip, mas dividem com ele boa parte da cadeia de produção. Como Micron, SK Hynix e Samsung ganham mais vendendo para o mercado de IA, faz sentido para elas dar prioridade a esse público, e sobra menos capacidade de fábrica para o resto.",
+   {
+    "h": "Memória comum deve continuar subindo"
+   },
+   "Projeções da consultoria Omdia, divulgadas pela agência Reuters, apontam que a DRAM tradicional, presente em computadores e aparelhos do dia a dia, deve seguir em alta ao longo de 2027 e só depois começar a cair. Vale lembrar que a alta no custo dos fabricantes não vira automaticamente um reajuste do mesmo tamanho na prateleira.",
+   "O problema também não fica restrito à Sony. Quem fabrica placas de vídeo, computadores e outros consoles pode sentir o mesmo aperto, e marcas como Nintendo e Microsoft podem ter dificuldade para manter suas margens de lucro com componentes mais caros.",
+   {
+    "h": "No Brasil, o cenário pode pesar mais"
+   },
+   "Por aqui, outros fatores entram na conta e podem ampliar qualquer aumento: a variação do dólar, os impostos, o custo de transporte e a quantidade de produto disponível nas lojas. E máquinas com peças de gerações recentes já pedem um investimento alto no varejo nacional.",
+   "Por outro lado, a inteligência artificial não é a única força em jogo. A ampliação das fábricas, a briga entre concorrentes e o próprio ritmo de procura também vão ajudar a definir quanto o hardware gamer vai custar no próximo ano.",
+   {
+    "h": "O que isso muda para quem compra"
+   },
+   "Para quem já tinha planos de fazer um upgrade, as promoções de fim de ano podem ser uma boa janela. Só não vale sair comprando peças apenas por medo de reajustes futuros. O caminho mais esperto é descobrir qual componente realmente está segurando o desempenho da sua máquina, comparar o histórico de preços e só então fechar negócio, sem pressa e sem pânico."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/inteligencia-artificial-precos-consoles-pc-gamer-2027/",
+  "date": "2026-12-18T21:00:00.000Z",
+  "written": "2026-12-18T21:59:26.405Z"
+ },
+ "sem-esperar-a-retrospectiva-spotify-testa-painel-com-seus-habitos-musi": {
+  "title": "Spotify prepara tela que mostra quanto você ouve a qualquer momento do ano",
+  "intro": "Ficar esperando dezembro para descobrir quantas horas você passou com o fone no ouvido pode estar com os dias contados. O Spotify trabalha em um painel de estatísticas que reúne seus hábitos de escuta e pode ser consultado quando você quiser, sem depender da famosa Retrospectiva.",
+  "body": [
+   {
+    "h": "Como a novidade foi descoberta"
+   },
+   "O recurso apareceu escondido no código do aplicativo para Android, na versão 9.2.12.2992. A descoberta veio de uma análise do pacote do app, técnica conhecida como APK teardown, feita pelo site especializado Android Authority. O nome provisório da função é Hábitos de escuta.",
+   "A ideia é mostrar quanto tempo cada pessoa dedica a músicas, podcasts e audiolivros, tudo reunido em um só lugar.",
+   {
+    "h": "Gráficos por dia e por período"
+   },
+   "Logo na abertura, o painel traz barras que indicam quanto se ouviu em cada dia da semana, acompanhado da soma total do período. Escolhendo uma data específica, dá para ver como as horas de escuta se dividiram entre manhã, tarde e noite.",
+   "Há ainda um gráfico de bolhas que separa o consumo nas três categorias: música, podcast e audiolivro. Na versão testada, tocar em uma bolha apenas a destaca na tela, sem abrir mais detalhes.",
+   {
+    "h": "Interface controlada pelos servidores"
+   },
+   "Um detalhe técnico chama atenção: os indícios no código mostram que textos e gráficos virão direto dos servidores da empresa. Na prática, isso permite que o Spotify altere o visual do painel sem precisar publicar uma atualização do aplicativo nas lojas.",
+   {
+    "h": "O que ainda não se sabe"
+   },
+   "Não existe data de estreia confirmada. A função segue em desenvolvimento e, durante a análise, mostrava somente números de mentira. Como tudo foi achado em uma versão de testes, nomes, gráficos e outros elementos podem mudar, e a empresa pode até engavetar a ideia antes de liberar para o público.",
+   "Também não há pistas sobre quem vai ter acesso. Ninguém sabe se o painel ficará restrito aos assinantes do plano Premium ou se chegará a todos os usuários, inclusive quem usa a versão gratuita.",
+   {
+    "h": "O que isso muda para quem usa"
+   },
+   "Se o recurso sair do papel, quem gosta de acompanhar os próprios números vai ganhar uma forma simples de entender sua rotina de áudio ao longo do ano, e não só no fim dele. Dá para perceber em que horário você mais ouve, se os podcasts estão tomando o lugar das músicas e quanto tempo os audiolivros ocupam na semana. Por enquanto, o jeito é aguardar um anúncio oficial e manter o aplicativo atualizado."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/apps/sem-esperar-a-retrospectiva-spotify-testa-painel-com-seus-habitos-musicais/",
+  "date": "2026-12-18T20:06:00.000Z",
+  "written": "2026-12-18T21:59:31.258Z"
+ },
+ "fiat-derrete-precos-e-vende-suv-esportivo-pelo-valor-do-hyundai-i20": {
+  "title": "Pulse Abarth ganha desconto de R$ 23.500 e fica no preço de um hatch",
+  "intro": "A Fiat resolveu mexer forte na etiqueta do Pulse Abarth, a versão esportiva do seu SUV compacto. O modelo ficou R$ 23.500 mais barato em uma campanha com poucas unidades e prazo curto, e passou a custar o mesmo que um hatch topo de linha da concorrência.",
+  "body": [
+   {
+    "h": "Quanto custa agora"
+   },
+   "Com o abatimento, o SUV sai por R$ 139.990. É exatamente o valor de tabela do Hyundai i20 na versão Ultimate. Os dois carros têm propostas bem diferentes, mas agora disputam a mesma fatia do orçamento de quem vai à concessionária.",
+   "O corte representa algo perto de 14,4% em relação ao preço cheio do Pulse Abarth, um desconto pouco comum para um modelo esportivo.",
+   {
+    "h": "As regras da promoção"
+   },
+   "A condição vale para carros da linha 2026/2027 e tem várias exigências. O comprador precisa ser pessoa física, pagar à vista e aceitar uma única opção de pintura, o Preto Vulcano. Não há outras cores ou formas de pagamento na campanha.",
+   "São só 50 carros disponíveis, e o prazo para fazer o pedido termina em 5 de janeiro de 2027. Com estoque pequeno, a oferta pode acabar antes desse prazo.",
+   {
+    "h": "O que tem debaixo do capô"
+   },
+   "O Pulse Abarth traz o motor T270, um 1.3 turbo flex. Ele rende 180 cv quando abastecido com gasolina e chega a 185 cv no etanol, com torque de 27,5 kgf/m. A transmissão é automática de seis velocidades, com calibração feita especialmente para a proposta esportiva.",
+   "De acordo com a montadora, bastam 7,6 segundos com etanol no tanque para o SUV sair do zero e chegar aos 100 km/h. Suspensão, freios, direção e escapamento também receberam acertos exclusivos.",
+   {
+    "h": "O botão que muda o comportamento"
+   },
+   "Um dos detalhes mais curiosos do carro é o botão Poison. Ao acioná-lo, o motorista muda a resposta do pedal do acelerador, deixando o carro mais esperto nas acelerações.",
+   {
+    "h": "O que isso muda para quem compra"
+   },
+   "Para quem queria um carro com pegada esportiva e estava olhando hatches mais caros, a campanha abre uma alternativa na mesma faixa de preço. A combinação de cor única, pagamento à vista e apenas 50 unidades, porém, pede decisão rápida e dinheiro em mãos. Vale comparar custo de seguro, consumo e manutenção antes de fechar, já que um motor mais potente costuma pesar nesses itens do dia a dia."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/carros/fiat-derrete-precos-e-vende-suv-esportivo-pelo-valor-do-hyundai-i20/",
+  "date": "2026-12-18T20:05:00.000Z",
+  "written": "2026-12-18T21:59:34.876Z"
+ },
  "xiaomi-revela-redmi-note-18-pro-max-com-bateria-tao-grande-quanto-o-no": {
   "title": "Redmi Note 18 Pro Max chega com 10.080 mAh e garantia de troca de bateria",
   "intro": "A Xiaomi abriu o jogo sobre o Redmi Note 18 Pro Max antes mesmo da estreia oficial, marcada para 22 de dezembro na China. O que mais chama atenção na ficha técnica é a capacidade: 10.080 mAh, número que faz dela a maior célula da tecnologia Jinshajiang que a fabricante já produziu. Junto com ela vem um pacote de proteção que promete trocar a bateria se ela perder fôlego com o tempo, além de uma lista generosa de certificações de resistência.",

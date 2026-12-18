@@ -1,110 +1,374 @@
 {
- "updated": "2026-12-18T18:59:50.175Z",
+ "updated": "2026-12-18T21:59:34.949Z",
  "searches": [
   {
-   "term": "mineração",
-   "traffic": "200+",
+   "term": "defesa civil do rio grande do sul",
+   "traffic": "500000+",
    "news": [
     {
-     "title": "Pivetta diz que setor da mineração é privilegiado em MT",
-     "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/pivetta-diz-que-setor-da-mineracao-e-privilegiado-em-mt/868363",
-     "source": "Gazeta Digital"
+     "title": "Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atuam nas proximidades de Independência",
+     "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atuam-nas-proximidades-de-independencia",
+     "source": "Defesa Civil do Rio Grande do Sul"
     },
     {
-     "title": "\"Extraíram muita riqueza e as cidades continuam pobres em MT”, diz governador sobre mineração",
-     "url": "https://www.vgnoticias.com.br/politica/extrairam-muita-riqueza-e-as-cidades-continuam-pobres-em-mt-diz-governador-sobre-mineracao/156613",
-     "source": "VG Notícias"
+     "title": "Chuva e risco de temporais voltam ao RS nesta sexta-feira; veja áreas sob alerta",
+     "url": "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/chuva-e-risco-de-temporais-voltam-ao-rs-nesta-sexta-feira-veja-areas-sob-alerta-cmxrx0tag010201g9sk90yhuf.html",
+     "source": "GZH"
     }
    ]
   },
   {
-   "term": "península da crimeia",
+   "term": "assembleia legislativa do estado do rio de janeiro",
    "traffic": "100+",
    "news": [
     {
-     "title": "Ucrânia ataca ponte da Crimeia antes de trégua com a Rússia",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ucrania-ataca-ponte-da-crimeia-antes-de-tregua-com-a-russia.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "ALERJ DERRUBA 25 VETOS DO PODER EXECUTIVO",
+     "url": "https://www.alerj.rj.gov.br/Visualizar/Noticia/89541",
+     "source": "Alerj"
     },
     {
-     "title": "Ucrânia ataca ponte estratégica na Península Crimeia com drones",
-     "url": "https://record.r7.com/fala-brasil/video/ucrania-ataca-ponte-estrategica-na-peninsula-crimeia-com-drones-18122026/",
-     "source": "R7"
+     "title": "Alerj derruba 25 vetos e mantém propostas sobre consignado e saúde",
+     "url": "https://ofluminense.com.br/alerj-derruba-25-vetos-e-mantem-propostas-sobre-consignado-e-saude/",
+     "source": "O Fluminense"
     }
    ]
   },
   {
-   "term": "carlo ancelotti",
-   "traffic": "1000+",
+   "term": "recessao",
+   "traffic": "100+",
    "news": [
     {
-     "title": "OPINIÃO: O estranho ano de Carlo Ancelotti",
-     "url": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17652025/opiniao-estranho-ano-carlo-ancelotti",
-     "source": "ESPN Brasil"
+     "title": "Javier Milei está transformando a economia da Argentina?",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/javier-milei-esta-transformando-a-economia-da-argentina.shtml",
+     "source": "Folha de S.Paulo"
     },
     {
-     "title": "CBF aumentará cobrança sobre Ancelotti em 2027",
-     "url": "https://odia.ig.com.br/esporte/2026/12/7332587-cbf-aumentara-cobranca-sobre-ancelotti-em-2027.html",
+     "title": "G20: Argentina e Brasil amargam as maiores quedas do PIB no 3º trimestre",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/g20-argentina-e-brasil-amargam-as-maiores-quedas-do-pib-no-3-trimestre",
+     "source": "SBT News"
+    }
+   ]
+  },
+  {
+   "term": "mundial de surf",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Conheça Maresias, terra de Gabriel Medina e estreante na elite mundial de surfe em 2027",
+     "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/surfe/noticia/2026/12/17/conheca-maresias-terra-de-gabriel-medina-e-estreante-na-elite-mundial-de-surfe-em-2027.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Brasil terá duas etapas do Mundial de surfe em 2027 - 17/12/2026 - Esporte",
+     "url": "https://www1.folha.uol.com.br/esporte/2026/12/brasil-tera-duas-etapas-do-mundial-de-surfe-em-2027.shtml",
+     "source": "Folha de S.Paulo"
+    }
+   ]
+  },
+  {
+   "term": "crimeia",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Ucrânia ataca ponte da Crimeia antes de tréguas de fim de ano",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/18/ucrania-ataca-ponte-da-crimeia-antes-de-treguas-de-fim-de-ano.ghtm",
+     "source": "UOL Notícias"
+    },
+    {
+     "title": "Quarto golpe em dois meses: trens voltam a circular na ponte da Crimeia horas após ataque de drones",
+     "url": "https://www.gazetadopovo.com.br/mundo/quarto-golpe-em-dois-meses-trens-voltam-a-circular-na-ponte-da-crimeia-horas-apos-ataque-de-drones/",
+     "source": "Gazeta do Povo"
+    }
+   ]
+  },
+  {
+   "term": "felipe garcia",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Marcio Garcia celebra aprovação do filho em universidade nos EUA",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/17/filho-de-marcio-garcia-e-aprovado-na-universidade-cornell-nos-eua.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Filhos de Marcio Garcia e Marcos Mion vão estudar nos EUA",
+     "url": "https://odia.ig.com.br/diversao/celebridades/2026/12/7332954-filhos-de-marcio-garcia-e-marcos-mion-vao-estudar-nos-eua.html",
      "source": "O Dia"
     }
    ]
   },
   {
-   "term": "audo faleiro",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Divergência no G20 impulsou saída de Vieira do Itamaraty",
-     "url": "https://www.poder360.com.br/poder-governo/divergencia-no-g20-impulsou-saida-de-vieira-do-itamaraty/",
-     "source": "Poder360"
-    },
-    {
-     "title": "Janaína Figueiredo: Lula escolhe Audo Faleiro para assumir comando do Itamaraty",
-     "url": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/18/lula-escolhe-audo-faleiro-diplomata-do-povo-para-assumir-o-itamaraty.htm",
-     "source": "UOL Notícias"
-    }
-   ]
-  },
-  {
-   "term": "nuremberg fc",
+   "term": "csmg3",
    "traffic": "100+",
    "news": [
     {
-     "title": "Nurnberg x Osnabruck hoje: onde assistir ao vivo e escalações",
-     "url": "https://jovempan.com.br/esportes/futebol/nurnberg-x-osnabruck-hoje-escalacoes-18-12-2026/",
-     "source": "Jovem Pan"
+     "title": "Copasa (CSMG3) aprova JCP de R$ 0,1706 por ação; data com em 22/12",
+     "url": "https://visnoinvest.com.br/news/17214/copasa-csmg3-aprova-jcp-de-r-01706-por-acao-data-com-em-22-12",
+     "source": "Visno Invest"
     },
     {
-     "title": "Nuremberg x Osnabrück hoje: horário, transmissão e escalações da 16ª rodada da 2ª divisão alemã",
-     "url": "https://www.bra1.com.br/esportes/id-752848/nuremberg_x_osnabruck_hoje_horario_transmissao_e_escalacoes_da_16_rodada_da_2_divisao_alema",
-     "source": "www.bra1.com.br"
+     "title": "Copasa vai pagar R$ 0,17 por ação em JCP; veja data-com e data ex",
+     "url": "https://www.spacemoney.com.br/investimentos/acoes/proventos/dividendos/copasa-csmg3-jcp-data-com-2026-12-22/",
+     "source": "SpaceMoney"
     }
    ]
   },
   {
-   "term": "lazio x",
-   "traffic": "500+",
+   "term": "sada cruzeiro vôlei",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Transmissão ao vivo de Frosinone x Lazio pelo Italiano: veja onde assistir",
-     "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/18/transmissao-ao-vivo-de-frosinone-x-lazio-pelo-italiano-veja-onde-assistir.ghtm",
-     "source": "UOL"
+     "title": "Al Ahly 3 x 1 Cruzeiro | Mundial de Clubes de Vôlei Masculino: melhores momentos",
+     "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/17-12-2026/al-ahly-cruzeiro.ghtml",
+     "source": "ge"
     },
     {
-     "title": "Frosinone x Lazio: onde assistir, escalações e arbitragem",
-     "url": "https://www.terra.com.br/esportes/italia/frosinone-x-lazio-onde-assistir-escalacoes-e-arbitragem,3dd50503fa5d73b034d3b1151193c93ajdg9j0ts.html",
-     "source": "Terra"
+     "title": "De virada, Campinas perde a terceira e termina na lanterna do Mundial de Clubes de vôlei",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/de-virada-campinas-perde-a-terceira-e-termina-na-lanterna-do-mundial-de-clubes-de-volei-cmxs9jcou010101he4g2ck6sp.html",
+     "source": "GZH"
+    }
+   ]
+  },
+  {
+   "term": "sesc rj flamengo",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Sesc RJ Flamengo enfrenta o Brusque fora de casa para fechar 2026 invicto",
+     "url": "https://www.flamengo.com.br/noticias/volei/sesc-rj-flamengo-enfrenta-o-brusque-fora-de-casa-para-fechar-2026-invicto",
+     "source": "Clube de Regatas do Flamengo"
+    },
+    {
+     "title": "Central do Praia Clube se joga para tentar salvar bola, fica sem o tênis e o ponto; assista",
+     "url": "https://ge.globo.com/volei/noticia/2026/12/15/central-do-praia-clube-se-joga-para-tentar-salvar-bola-fica-sem-o-tenis-e-o-ponto-assista.ghtml",
+     "source": "ge"
+    }
+   ]
+  },
+  {
+   "term": "dona do pedaço",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Resumo de A Dona do Pedaço: Próximo capítulo da novela, sexta, 18 de dezembro",
+     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-a-dona-do-pedaco-proximo-capitulo-da-novela-sexta-18-de-dezembro-160644",
+     "source": "Notícias da TV"
+    },
+    {
+     "title": "Amadeu flagra Régis com Maria da Paz em A Dona do Pedaço",
+     "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/amadeu-flagra-regis-com-maria-da-paz-em-a-dona-do-pedaco/",
+     "source": "Jornal de Brasília"
     }
    ]
   }
  ],
  "news": [
   {
+   "title": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
+   "url": "https://tecnoblog.net/achados/garmin-forerunner-70-tem-32-de-desconto-em-ate-10x-na-amazon/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T21:47:58.000Z",
+   "desc": "Novo smartwatch da Garmin voltado principalmente para corredores traz tela AMOLED, bateria para até 13 dias, métricas de desempenho e recursos para recuperação",
+   "deal": true
+  },
+  {
+   "title": "YouTube Music estreia novo visual com capa do álbum em tela cheia; usuários reclamam",
+   "url": "https://canaltech.com.br/apps/youtube-music-estreia-novo-visual-com-capa-do-album-em-tela-cheia-usuarios-reclamam/",
+   "source": "Canaltech",
+   "date": "2026-12-18T21:37:00.000Z",
+   "desc": "O YouTube Music começou a liberar uma reformulação da tela “Tocando Agora”, que amplia a capa do álbum para ocupar boa parte da tela. A novidade chega cerca de cinco meses após o início dos testes, mas ainda está em distribuição gradual. A mudança já aparece na versão 9.49.53 do aplicativo. O novo visual transforma a…",
+   "deal": false
+  },
+  {
+   "title": "EUA: bancos temem ataques de IA e suspeitam de operação ligada à China",
+   "url": "https://olhardigital.com.br/2026/12/18/seguranca/eua-bancos-temem-ataques-de-ia-e-suspeitam-de-operacao-ligada-a-china/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T21:34:31.000Z",
+   "desc": "Executivos de grandes instituições financeiras avaliam que governos estrangeiros podem estar por trás de parte das invasões; IA aumenta a velocidade e a sofisticação das ameaças",
+   "deal": false
+  },
+  {
+   "title": "A culpa é da IA? Por que consoles e PCs gamers podem ficar mais caros em 2027",
+   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/inteligencia-artificial-precos-consoles-pc-gamer-2027/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T21:00:00.000Z",
+   "desc": "A expansão da inteligência artificial (IA) pode ter consequências para o mercado de videogames. A crescente demanda por componentes utilizados em data centers pressiona a produção de semicondutores, especialmente de memórias. Nesta sexta-feira (18), a imprensa internacional repercutiu as declarações de Hiroki Totoki,…",
+   "deal": false
+  },
+  {
+   "title": "Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
+   "url": "https://tecnoblog.net/achados/novo-echo-dot-com-alexa-sai-r-300-mais-barato-em-ate-10x-com-cupom/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T20:52:07.000Z",
+   "desc": "Echo Dot (2026) com alto-falante potente recebe ótimo desconto com opção de pagamento parcelado na Amazon",
+   "deal": true
+  },
+  {
+   "title": "Chega pro Natal: Galaxy Z Fold 8 atinge menor preço que já vimos",
+   "url": "https://tecnoblog.net/achados/chega-pro-natal-galaxy-z-fold-8-atinge-menor-preco-que-ja-vimos/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T20:40:43.000Z",
+   "desc": "Galaxy Z Fold 8 (256 GB) traz alto desempenho, bateria de longa duração e novo formato passaporte; oferta de hoje no Mercado Livre supera até a Black Friday",
+   "deal": true
+  },
+  {
+   "title": "Suspeita de contrabando de chips da Nvidia leva EUA a punir unidade da Megaspeed",
+   "url": "https://olhardigital.com.br/2026/12/18/pro/suspeita-de-contrabando-de-chips-da-nvidia-leva-eua-a-punir-unidade-da-megaspeed/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T20:28:13.000Z",
+   "desc": "Governo estadunidense incluiu 47 entidades na relação de empresas impedidas de receber tecnologias avançadas dos EUA",
+   "deal": false
+  },
+  {
+   "title": "Melhor monitor de 27 polegadas curvo em 2026: 10 modelos para maior imersão",
+   "url": "https://tecnoblog.net/guias/monitor-27-polegadas-curvo/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T20:26:29.000Z",
+   "desc": "De monitores QHD de 165Hz a telas competitivas de até 300Hz, veja os os prós e contras dos principais monitores curvos de 27 polegadas à venda no Brasil em 2026",
+   "deal": false
+  },
+  {
+   "title": "Conectar Nubank ao ChatGPT é seguro? Entenda o que acontece com seus dados",
+   "url": "https://olhardigital.com.br/2026/12/18/pro/entenda-o-que-acontece-com-seus-dados-quando-voce-usa-nubank-para-ias/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T20:16:17.000Z",
+   "desc": "Nova função deixa você consultar saldo e preparar Pix com IA, mas especialista alerta sobre riscos; entenda até que ponto isso é seguro",
+   "deal": false
+  },
+  {
+   "title": "Melhor headset em 2026: 10 modelos para trabalho ou lazer",
+   "url": "https://tecnoblog.net/guias/melhor-headset/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T20:14:13.000Z",
+   "desc": "Encontre o headset ideal para reuniões, atendimento, home office ou jogos; guia reúne modelos que entregam boa qualidade de som, microfone e conforto",
+   "deal": false
+  },
+  {
+   "title": "Sem esperar a Retrospectiva: Spotify testa painel com seus hábitos musicais",
+   "url": "https://canaltech.com.br/apps/sem-esperar-a-retrospectiva-spotify-testa-painel-com-seus-habitos-musicais/",
+   "source": "Canaltech",
+   "date": "2026-12-18T20:06:00.000Z",
+   "desc": "O Spotify está desenvolvendo um novo painel com estatísticas sobre os hábitos de escuta dos usuários. Chamado “Hábitos de escuta”, o recurso deve mostrar dados sobre o tempo dedicado a músicas, podcasts e audiolivros, sem que seja necessário esperar pela tradicional Retrospectiva, lançada no fim do ano. A novidade foi…",
+   "deal": false
+  },
+  {
+   "title": "Fiat derrete preços e vende SUV esportivo pelo valor do Hyundai i20",
+   "url": "https://canaltech.com.br/carros/fiat-derrete-precos-e-vende-suv-esportivo-pelo-valor-do-hyundai-i20/",
+   "source": "Canaltech",
+   "date": "2026-12-18T20:05:00.000Z",
+   "desc": "A Fiat colocou o Pulse Abarth em uma condição especial de venda, ao \"derreter\" o preço do SUV esportivo em R$ 23.500. A campanha contempla unidades da linha 2026/2027 e tem prazo limitado. A oferta é válida para pessoas físicas, exclusivamente na cor Preto Vulcano e com pagamento à vista. A promoção contempla apenas…",
+   "deal": true
+  },
+  {
+   "title": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
+   "url": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T20:02:49.000Z",
+   "desc": "Hiroki Totoki afirmou que o PlayStation 5 chegou a 100 milhões de unidades vendidas. Sucessor segue sem previsão.",
+   "deal": true
+  },
+  {
+   "title": "Fone da Samsung vai pausar música automaticamente se você cair no sono",
+   "url": "https://canaltech.com.br/fone-de-ouvido/fone-da-samsung-vai-pausar-musica-automaticamente-se-voce-cair-no-sono/",
+   "source": "Canaltech",
+   "date": "2026-12-18T20:00:34.000Z",
+   "desc": "A Samsung pode facilitar a vida de quem gosta de ouvir música, podcasts ou audiolivros antes de dormir. Os Galaxy Buds4 e Galaxy Buds4 Pro devem receber um recurso capaz de pausar a reprodução automaticamente quando o usuário pegar no sono. A novidade foi identificada em uma versão recente do aplicativo Galaxy Buds…",
+   "deal": false
+  },
+  {
+   "title": "Stranger Than Heaven ganha demo gratuita do prólogo no PS5 e Xbox, e música-tema com Snoop Dogg e Ado chega ao streaming",
+   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/stranger-than-heaven-demo-gratuita-prologo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T20:00:00.000Z",
+   "desc": "A SEGA e o RGG Studio liberaram a Kokura de 1915 para jogar de graça, com save transferível e arma exclusiva, a 29 dias do lançamento marcado para 15 de janeiro de 2027",
+   "deal": false
+  },
+  {
+   "title": "IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson",
+   "url": "https://canaltech.com.br/games/io-interactive-anuncia-sequencia-de-007-first-light-e-descarta-robert-pattinson/",
+   "source": "Canaltech",
+   "date": "2026-12-18T19:51:00.000Z",
+   "desc": "A IO Interactive e a MGM Studios anunciaram nesta sexta-feira (18) a sequência oficial de 007 First Light. O estúdio afirmou que o desenvolvimento ainda está em estágios iniciais, mas que a história de James Bond nos videogames continuará. Ainda que o projeto não tenha um nome oficial, a desenvolvedora revelou o que o…",
+   "deal": false
+  },
+  {
+   "title": "IA acelera riscos à criptografia e Microsoft corre para reforçar segurança",
+   "url": "https://olhardigital.com.br/2026/12/18/seguranca/ia-acelera-riscos-a-criptografia-e-microsoft-corre-para-reforcar-seguranca/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T19:49:27.000Z",
+   "desc": "Empresa mudou prazo de 2029 para o fim de 2027 e cita riscos associados ao avanço da inteligência artificial e da computação quântica; iniciativa também inclui novas ferramentas para identificar fragilidades em sistemas",
+   "deal": false
+  },
+  {
+   "title": "Como ver os livros do Kindle+ (antigo Kindle Unlimited)",
+   "url": "https://tecnoblog.net/responde/como-encontrar-livros-disponiveis-do-kindle-unlimited/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T19:34:54.000Z",
+   "desc": "A Amazon oferece dois meios de checar os livros do Kindle+: como acessar a página individual do título ou explorar a vitrine de obras disponíveis para os assinantes",
+   "deal": false
+  },
+  {
+   "title": "Brasileiros querem tirar o Muse do WhatsApp, mas a Meta não deixa",
+   "url": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T19:30:00.000Z",
+   "desc": "Ícone do agente de IA aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%.",
+   "deal": false
+  },
+  {
+   "title": "James Webb pode ter encontrado as primeiras estrelas do Universo",
+   "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/james-webb-pode-ter-encontrado-as-primeiras-estrelas-do-universo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T19:20:08.000Z",
+   "desc": "Telescópio identificou possíveis estrelas de primeira geração em uma galáxia que existia apenas 440 milhões de anos após o Big Bang; algumas delas poderiam ter até 100 vezes a massa do Sol",
+   "deal": false
+  },
+  {
+   "title": "10 presentes de Natal que todo mundo que trabalha em home office vai querer",
+   "url": "https://canaltech.com.br/produtos/10-presentes-de-natal-que-todo-mundo-que-trabalha-em-home-office-vai-querer/",
+   "source": "Canaltech",
+   "date": "2026-12-18T19:18:59.000Z",
+   "desc": "Quem trabalha em home office sabe que alguns acessórios fazem muita diferença na rotina, e o Natal é uma boa oportunidade para presentear quem passa boa parte do dia trabalhando em casa. Para facilitar essa missão, montamos uma lista de presentes. Um bom fone ajuda a manter a concentração, uma iluminação adequada…",
+   "deal": true
+  },
+  {
+   "title": "IA ajuda pesquisador chinês a encontrar falha na criptografia",
+   "url": "https://olhardigital.com.br/2026/12/18/seguranca/ia-ajuda-pesquisador-chines-a-encontrar-falha-na-criptografia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T19:17:54.000Z",
+   "desc": "A descoberta ainda é teórica, mas especialistas avaliam os possíveis riscos de avanços da IA para sistemas de criptografia",
+   "deal": false
+  },
+  {
+   "title": "Microsoft volta atrás e adia fim do Outlook clássico",
+   "url": "https://tecnoblog.net/noticias/microsoft-volta-atras-e-adia-fim-do-outlook-classico/",
+   "source": "Tecnoblog",
+   "date": "2026-12-18T19:12:19.000Z",
+   "desc": "A versão clássica para Windows terá suporte até pelo menos 2035. Em janeiro, um botão permitirá abrir o Novo Outlook sem fechar o clássico.",
+   "deal": false
+  },
+  {
+   "title": "The Witcher 4 diz ter solução para os finais do Witcher 3 e terá consequências adiadas nas escolhas",
+   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/the-witcher-4-solucao-finais-witcher-3/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T19:00:00.000Z",
+   "desc": "Diretor diz que a CD Projekt RED tem solução para os finais do Witcher 3 e dá a Conjunção das Esferas como pista, e o diretor narrativo afirma que o jogo adia consequências de propósito",
+   "deal": false
+  },
+  {
    "title": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
    "url": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
    "source": "Tecnoblog",
    "date": "2026-12-18T18:59:33.000Z",
    "desc": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes.",
+   "deal": false
+  },
+  {
+   "title": "Dunesday: duas maneiras de fazer cinema",
+   "url": "https://olhardigital.com.br/2026/12/18/cinema-e-streaming/dunesday-duas-maneiras-de-fazer-cinema/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T18:58:00.000Z",
+   "desc": "Duna: Parte Três e Vingadores: Doutor Destino representam duas formas diferentes de construir grandes eventos cinematográficos",
    "deal": false
   },
   {
@@ -132,14 +396,6 @@
    "deal": true
   },
   {
-   "title": "Gemini Helium: novo modelo do Google promete corte de até 30% nos custos",
-   "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/gemini-helium-novo-modelo-do-google-promete-corte-de-ate-30-nos-custos/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T18:29:53.000Z",
-   "desc": "O Gemini Helium trabalha com agentes em paralelo, analisa documentos e chega a serviços do Google para assinantes e desenvolvedores",
-   "deal": false
-  },
-  {
    "title": "Coifa inteligente da Xiaomi consegue detectar vazamento de gás na cozinha",
    "url": "https://canaltech.com.br/eletro/coifa-inteligente-da-xiaomi-consegue-detectar-vazamento-de-gas-na-cozinha/",
    "source": "Canaltech",
@@ -148,27 +404,11 @@
    "deal": false
   },
   {
-   "title": "Como os aplicativos manipulam suas escolhas sem que você perceba",
-   "url": "https://olhardigital.com.br/2026/12/18/internet-e-redes-sociais/como-os-aplicativos-manipulam-suas-escolhas-sem-que-voce-perceba/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T18:09:04.000Z",
-   "desc": "Quase 98% dos aplicativos analisados apresentam padrões obscuros. Entenda como essas estratégias influenciam decisões e afetam consumidores",
-   "deal": false
-  },
-  {
    "title": "ChatGPT chega ao Apple Watch para disputar com a Siri",
    "url": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
    "source": "Tecnoblog",
    "date": "2026-12-18T18:06:25.000Z",
    "desc": "Agentes Dots agora podem ser acionados no Apple Watch e acessar apps nativos, como Casa, Lembretes e Contatos.",
-   "deal": false
-  },
-  {
-   "title": "ChatGPT consegue ver o ambiente ao redor e responder em tempo real",
-   "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/novo-chatgpt-consegue-ver-a-camera-e-ouvir-ao-mesmo-tempo-no-app/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T18:00:32.000Z",
-   "desc": "GPT-Live-1.2 permite que o ChatGPT acompanhe imagens da câmera e da tela enquanto conversa por voz com o usuário no celular",
    "deal": false
   },
   {
@@ -188,22 +428,6 @@
    "deal": false
   },
   {
-   "title": "Sony não tem pressa para lançar PS6 após PlayStation 5 superar 100 milhões de unidades",
-   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/sony-playstation-6-lancamento-ps5-100-milhoes-unidades/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T18:00:00.000Z",
-   "desc": "CEO da Sony destaca continuidade das vendas e engajamento dos jogadores, enquanto aumento no custo de componentes pode influenciar a estratégia da próxima geração",
-   "deal": true
-  },
-  {
-   "title": "Câmara adia votação do marco legal da IA após críticas e pressão de entidades",
-   "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/camara-adia-votacao-do-marco-legal-da-ia-apos-criticas-e-pressao-de-entidades/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T17:35:19.000Z",
-   "desc": "Projeto enfrenta críticas de parlamentares e de cerca de 70 entidades empresariais, que pedem mais transparência e tempo para discutir as regras da inteligência artificial no Brasil",
-   "deal": false
-  },
-  {
    "title": "LG é acusada de fazer TV \"trapacear\" em testes; rivais também foram citadas",
    "url": "https://canaltech.com.br/tv/lg-e-acusada-de-fazer-tv-trapacear-em-testes-rivais-tambem-foram-citadas/",
    "source": "Canaltech",
@@ -217,14 +441,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-18T17:20:42.000Z",
    "desc": "iPhone 6s Plus e iPhone XS Max deixam de receber reparos nas lojas da Apple e em assistências técnicas autorizadas.",
-   "deal": false
-  },
-  {
-   "title": "Testamos o agente Muse, da Meta, que agora conversa em português fluido como em uma ligação",
-   "url": "https://olhardigital.com.br/2026/12/18/reviews/testamos-o-agente-muse-da-meta-que-agora-conversa-em-portugues-fluido-como-em-uma-ligacao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T17:19:00.000Z",
-   "desc": "Duas semanas depois de chegar o agente pessoal da Meta ganhou voz, avatar expressivo e acesso direto pelo WhatsApp, Facebook e Messenger. O resultado é menos uma caixa de texto e mais uma presença — com tudo o que isso tem de bom e de preocupante",
    "deal": false
   },
   {
@@ -252,43 +468,11 @@
    "deal": false
   },
   {
-   "title": "Fortnite cancela colaboração com Palworld e Epic Games anuncia reembolsos",
-   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/fortnite-palworld-colaboracao-cancelada-epic-games-reembolso/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T17:00:00.000Z",
-   "desc": "Parceria anunciada durante o The Game Awards 2026 foi interrompida poucas horas antes do lançamento da skin de Depresso; Epic assumiu responsabilidade pelo problema",
-   "deal": false
-  },
-  {
-   "title": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta agora",
-   "url": "https://olhardigital.com.br/2026/12/18/reviews/gta-vi-no-xbox-e-mais-confira-uma-selecao-de-jogos-em-oferta-agora/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T16:57:54.000Z",
-   "desc": "O catálogo de jogos para Xbox está recheado de boas pedidas, e reunimos aqui uma seleção com três títulos que valem atenção — de um dos lançamentos mais aguardados dos últimos anos a um clássico para toda a família. Seja para presentear ou para você mesmo, as opções abaixo merecem uma olhada. Grand Theft Auto […]",
-   "deal": true
-  },
-  {
-   "title": "Wolverine, Spider-Man e FC 27: grandes jogos de PS5 em oferta agora",
-   "url": "https://olhardigital.com.br/2026/12/18/reviews/wolverine-spider-man-e-fc-27-grandes-jogos-de-ps5-em-oferta-agora/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T16:32:54.000Z",
-   "desc": "Se você tem um PS5 e ainda não completou sua biblioteca, este é um bom momento para dar uma olhada nas ofertas disponíveis na Amazon. Reunimos três títulos em promoção que vão do mundo Marvel ao futebol — tem opção para todos os gostos. Marvel’s Spider-Man 2 PS5 O segundo capítulo da saga do Homem-Aranha […]",
-   "deal": true
-  },
-  {
    "title": "Usuário derrete Galaxy S26 Ultra no fogão aceso mas celular sobrevive às chamas",
    "url": "https://canaltech.com.br/smartphone/usuario-derrete-galaxy-s26-ultra-no-fogao-aceso-mas-celular-sobrevive-as-chamas/",
    "source": "Canaltech",
    "date": "2026-12-18T16:26:31.000Z",
    "desc": "Um usuário derreteu parte de um Galaxy S26 Ultra ao deixar o celular em contato com o calor de um fogão aceso por cerca de 30 segundos. Apesar de a carcaça e a capinha derreterem, o aparelho voltou a ligar normalmente durante uma avaliação em uma assistência técnica da Samsung. O relato foi publicado em uma comunidade…",
-   "deal": false
-  },
-  {
-   "title": "Sinal de rádio a 11,5 anos-luz pode indicar planeta oculto",
-   "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/sinal-de-radio-a-115-anos-luz-pode-indicar-planeta-oculto/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T16:21:53.000Z",
-   "desc": "A emissão de sinais de rádio vindos de GJ 725A pode ajudar a investigar exoplanetas e seus campos magnéticos, propriedades difíceis de estudar por outros métodos",
    "deal": false
   },
   {
@@ -636,7 +820,7 @@
    "deal": false
   },
   {
-   "title": "Galaxy Watch 8 sai por menos de R$ 950 em oferta de Natal no Mercado Livre",
+   "title": "Galaxy Watch 8 sai por menos de R$ 900 em oferta de Natal no Magalu",
    "url": "https://tecnoblog.net/achados/galaxy-watch-8-sai-por-menos-de-r-900-em-oferta-de-natal-no-magalu/",
    "source": "Tecnoblog",
    "date": "2026-12-17T19:31:16.000Z",
@@ -708,52 +892,12 @@
    "deal": false
   },
   {
-   "title": "Samsung prepara cooktop que baixa o fogo sozinho antes de a água transbordar",
-   "url": "https://canaltech.com.br/eletro/samsung-prepara-cooktop-que-baixa-o-fogo-sozinho-antes-de-a-agua-transbordar/",
-   "source": "Canaltech",
-   "date": "2026-12-17T17:31:02.000Z",
-   "desc": "A Samsung prepara um novo cooktop de indução capaz de reduzir a intensidade do aquecimento sozinho antes de a água transbordar da panela. O eletrodoméstico será apresentado oficialmente durante a CES 2027, em janeiro, em Las Vegas. Para isso, o aparelho conta com uma tecnologia chamada Boil Sensor, que identifica…",
-   "deal": false
-  },
-  {
    "title": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
    "url": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
    "source": "Tecnoblog",
    "date": "2026-12-17T17:30:24.000Z",
    "desc": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro.",
    "deal": false
-  },
-  {
-   "title": "Vingadores: Doutor Destino estreia com a pior nota da história do MCU",
-   "url": "https://canaltech.com.br/entretenimento/vingadores-doutor-destino-estreia-com-a-pior-nota-da-historia-do-mcu/",
-   "source": "Canaltech",
-   "date": "2026-12-17T17:01:00.000Z",
-   "desc": "Vingadores: Doutor Destino quebrou um recorde infame para o MCU nesta semana: o novo filme da equipe se tornou a estreia com a pior nota da história do estúdio no Rotten Tomatoes. O filme estreou nos cinemas brasileiros na quarta-feira (16) e vem recebendo uma enxurrada de críticas, tanto de especialistas quanto do…",
-   "deal": false
-  },
-  {
-   "title": "Nova IA da Meta transforma uma foto em vídeo cinematográfico para Stories do Instagram",
-   "url": "https://canaltech.com.br/inteligencia-artificial/nova-ia-da-meta-transforma-uma-foto-em-video-cinematografico-para-stories-do-instagram/",
-   "source": "Canaltech",
-   "date": "2026-12-17T17:00:55.000Z",
-   "desc": "A Meta anunciou dois novos modelos de inteligência artificial para criação e edição de mídia: Muse Video 2 e Muse Image 2. As ferramentas começaram a ser liberadas no aplicativo Muse e também estão disponíveis para desenvolvedores por meio da Meta Model API e do Muse Code. Além disso, os modelos foram integrados a…",
-   "deal": false
-  },
-  {
-   "title": "Celular chinês promete fotos com visual de cinema e bateria de sobra",
-   "url": "https://canaltech.com.br/smartphone/celular-chines-promete-fotos-com-visual-de-cinema-e-bateria-de-sobra/",
-   "source": "Canaltech",
-   "date": "2026-12-17T16:55:06.000Z",
-   "desc": "A chinesa Vivo lançou nesta quinta-feira (17), na Índia, o Vivo V80 FE. O celular aposta em recursos de fotografia desenvolvidos em parceria com a ZEISS para dar um aspecto cinematográfico aos retratos, além de uma bateria de 7.000 mAh. O smartphone, que estreou nas Filipinas no mês passado, é uma alternativa mais…",
-   "deal": false
-  },
-  {
-   "title": "Nintendo Switch 2 com Sports Resort cai de preço no KaBuM! com cupom",
-   "url": "https://canaltech.com.br/games/nintendo-switch-2-com-sports-resort-cai-de-preco-no-kabum-com-cupom/",
-   "source": "Canaltech",
-   "date": "2026-12-17T16:53:43.000Z",
-   "desc": "Adquirir um console da nova geração sem comprometer o orçamento exige atenção às oportunidades certas. No caso do Nintendo Switch 2, encontrar reduções expressivas em pacotes completos é raro, sobretudo com parcelamento sem juros. O KaBuM! derrubou o valor do bundle com o lançamento Nintendo Switch Sports Resort…",
-   "deal": true
   },
   {
    "title": "Chega de IA? Photoshop ganha botão que desliga geração de imagens",
@@ -769,14 +913,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-17T16:07:13.000Z",
    "desc": "Empresa permitirá que escolas desativem o Modo IA e as Visões Gerais Criadas por IA.",
-   "deal": false
-  },
-  {
-   "title": "Carro com IPVA mais caro do Brasil em 2027 é \"filho único\" no país",
-   "url": "https://canaltech.com.br/carros/carro-com-ipva-mais-caro-do-brasil-em-2027-e-filho-unico-no-pais/",
-   "source": "Canaltech",
-   "date": "2026-12-17T15:56:00.000Z",
-   "desc": "Ter uma Ferrari na garagem já é um privilégio para poucos, mas o proprietário de uma F80 terá um motivo extra para chamar a atenção em 2027: o IPVA 2027 do supercarro pode ultrapassar a marca de R$ 1 milhão. A estimativa coloca o modelo no topo do ranking, como o imposto mais caro do Brasil. O exemplar foi flagrado em…",
    "deal": false
   },
   {
@@ -905,78 +1041,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-16T18:28:47.000Z",
    "desc": "Saiba quais recursos definem um ar-condicionado conectado de verdade e o que deixa o aparelho fora da categoria",
-   "deal": false
-  },
-  {
-   "title": "Motorola signature 27: conheça o sistema de câmeras que conquistou 173 pontos no DXOMARK",
-   "url": "https://tecnoblog.net/publieditoriais/motorola-signature-27-conheca-o-sistema-de-cameras-que-conquistou-173-pontos-no-dxomark/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T18:19:07.000Z",
-   "desc": "Smartphone ultra premium da Motorola traz recursos inéditos como Action Sensor, e é equipado com sensor Sony LYTIA de 50 MP, teleobjetiva de 200 MP e zoom de até 100x.",
-   "deal": false
-  },
-  {
-   "title": "Google lança IA de cibersegurança com acesso restrito",
-   "url": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T18:12:52.000Z",
-   "desc": "Gemini Titanium ajudou pesquisadores a identificar mais de 100 falhas desconhecidas em 48 horas, segundo a empresa.",
-   "deal": true
-  },
-  {
-   "title": "Claude permite criar widgets personalizados no iPhone e Android",
-   "url": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T17:48:48.000Z",
-   "desc": "Recurso está em beta para assinantes Pro, Max e Ultra. Widgets que consultam a IA consomem a cota do plano.",
-   "deal": false
-  },
-  {
-   "title": "Governo sanciona novo imposto sobre big techs; veja o que muda",
-   "url": "https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T16:32:13.000Z",
-   "desc": "Cide-Digital começa a valer em abril de 2027 e incide sobre receitas com publicidade, intermediação e exploração de dados.",
-   "deal": false
-  },
-  {
-   "title": "Oferta relâmpago: Galaxy A57 tem queda agressiva de 53% no Mercado Livre",
-   "url": "https://tecnoblog.net/achados/oferta-relampago-galaxy-a57-tem-queda-agressiva-de-53-no-mercado-livre/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T15:51:50.000Z",
-   "desc": "Galaxy A57 (128 GB) traz tela Super AMOLED+ e 8 GB de RAM; celular acessível da Samsung fica abaixo da metade do preço no Pix e chega a tempo do Natal",
-   "deal": true
-  },
-  {
-   "title": "Marcas de TV rastreiam testes e mudam imagem para melhorar resultados",
-   "url": "https://tecnoblog.net/noticias/marcas-de-tv-rastreiam-testes-e-mudam-imagem-para-melhorar-resultados/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T15:36:50.000Z",
-   "desc": "Modelos da LG, Samsung, TCL e Hisense teriam alterado o processamento para melhorar o desempenho nas avaliações.",
-   "deal": false
-  },
-  {
-   "title": "Galaxy Book 4 com 16 GB de RAM fica 37% mais barato no Magalu",
-   "url": "https://tecnoblog.net/achados/galaxy-book-4-com-16-gb-de-ram-fica-39-mais-barato-no-magalu/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T15:23:51.000Z",
-   "desc": "Galaxy Book 4 traz 16 GB de RAM tem tela Full HD de 15,6\" e chip Intel Core i5; laptop intermediário da Samsung recebe desconto de 37% no Pix",
-   "deal": true
-  },
-  {
-   "title": "Galaxy Tab S11 para produtividade tem melhor oferta para o Natal na Amazon",
-   "url": "https://tecnoblog.net/achados/galaxy-tab-s11-para-produtividade-tem-melhor-oferta-para-o-natal-na-amazon/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T14:43:52.000Z",
-   "desc": "Galaxy Tab S11 Wi-Fi (256 GB) tem tela AMOLED de 120 Hz e 12 GB de RAM; tablet de ponta da Samsung sai 29% mais em conta no Pix e chega a tempo do Natal",
-   "deal": true
-  },
-  {
-   "title": "Gemini começa a chegar às caixinhas smart do Google no Brasil",
-   "url": "https://tecnoblog.net/noticias/gemini-comeca-a-chegar-as-caixinhas-smart-do-google-no-brasil/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T14:29:40.000Z",
-   "desc": "Assistente com IA substitui o Google Assistente e passa a entender comandos em português. Liberação é gradual, e parte dos recursos exige assinatura paga.",
    "deal": false
   }
  ]
