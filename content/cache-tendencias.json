@@ -1,163 +1,256 @@
 {
- "updated": "2026-12-18T09:59:45.469Z",
+ "updated": "2026-12-18T12:59:16.520Z",
  "searches": [
   {
-   "term": "edital",
+   "term": "palmeiras martinelli",
    "traffic": "200+",
    "news": [
     {
-     "title": "Governo do TO detalha edital de concurso da Polícia Civil com 452 vagas e salários de até R$ 21,9 mil",
-     "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/17/governador-do-to-detalha-edital-de-concurso-da-policia-civil-com-452-vagas-e-salarios-de-ate-r-219-mil.ghtml",
+     "title": "Martinelli recebe sondagens de diferentes mercados, e Fluminense determina piso para venda",
+     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/14/martinelli-recebe-sondagens-de-diferentes-mercados-e-fluminense-determina-piso-para-venda.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Palmeiras demonstra interesse e Fluminense define valor para negociar volante",
+     "url": "https://www.cartacapital.com.br/esporte/palmeiras-demonstra-interesse-e-fluminense-define-valor-para-negociar-volante/",
+     "source": "CartaCapital"
+    }
+   ]
+  },
+  {
+   "term": "salario minimo",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
      "source": "G1"
     },
     {
-     "title": "Governador Wanderlei Barbosa anuncia edital do concurso da Polícia Civil com 452 vagas e remuneração de até R$ 21,9 mil",
-     "url": "https://www.to.gov.br/secom/noticias/governador-wanderlei-barbosa-anuncia-edital-do-concurso-da-policia-civil-com-452-vagas-e-remuneracao-de-ate-r-219-mil/50ts3849zrds",
-     "source": "Governo do Tocantins"
+     "title": "BPC, INSS e seguro-desemprego e Salário Mínimo 2027; Veja",
+     "url": "https://istoedinheiro.com.br/salario-minimo-2027-bpc-inss-seguro-desemprego",
+     "source": "ISTOÉ DINHEIRO"
     }
    ]
   },
   {
-   "term": "clima",
-   "traffic": "200000+",
-   "news": [
-    {
-     "title": "Centro de Monitoramento da Defesa Civil atualiza as condições hidrológicas para os próximos dias",
-     "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-atualiza-as-condicoes-hidrologicas-para-os-proximos-dias-6b1c21f93d982-6b21679f3855d",
-     "source": "Defesa Civil do Rio Grande do Sul"
-    },
-    {
-     "title": "Chuva volta ao Sul e outras regiões têm risco de temporais nesta sexta (18)",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/chuva-volta-ao-sul-e-outras-regioes-tem-risco-de-temporais-nesta-sexta-18",
-     "source": "SBT News"
-    }
-   ]
-  },
-  {
-   "term": "edital receita federal",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Concurso Receita Federal: edital pode sair até a próxima semana",
-     "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital-proximos-dias",
-     "source": "Qconcursos Folha Dirigida"
-    },
-    {
-     "title": "RFB anuncia edital com 146 vagas para 2027",
-     "url": "https://www.monsterconcursos.com.br/blog/concurso-rfb-2026-p19324",
-     "source": "Monster Concursos"
-    }
-   ]
-  },
-  {
-   "term": "fgv",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada",
-     "url": "https://www.estadao.com.br/economia/elena-landau/para-tantos-desafios-que-o-brasil-enfrenta-seriam-necessarios-varios-trabucos-na-esplanada/",
-     "source": "Estadão"
-    },
-    {
-     "title": "Opinião - Élida Graziane e Gustavo Fernandes: Fragmentação e inépcia fiscal como lados da mesma moeda",
-     "url": "https://www1.folha.uol.com.br/opiniao/2026/12/fragmentacao-e-inepcia-fiscal-como-lados-da-mesma-moeda.shtml",
-     "source": "Folha de S.Paulo"
-    }
-   ]
-  },
-  {
-   "term": "s27",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Galaxy S27 Ultra pode ter módulo de câmeras ainda maior",
-     "url": "https://canaltech.com.br/smartphone/galaxy-s27-ultra-pode-ter-modulo-de-cameras-ainda-maior/",
-     "source": "Canaltech"
-    }
-   ]
-  },
-  {
-   "term": "ferias",
+   "term": "arthur dias",
    "traffic": "100+",
    "news": [
     {
-     "title": "Confira dicas de atividades com os filhos durante as férias",
-     "url": "https://g1.globo.com/to/tocantins/videos-bom-dia-tocantins/video/confira-dicas-de-atividades-com-os-filhos-durante-as-ferias-15342264.ghtml",
-     "source": "G1"
+     "title": "Raio-X do mercado #5: Arthur Dias é mais cobiçado que Neymar e Arrascaeta",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/raio-x-do-mercado-5-neymar-e-arrascaeta-ficam-entre-sonho-dos-empresarios.ghtm",
+     "source": "UOL"
     },
     {
-     "title": "Férias escolas: saiba 5 dicas para estimular o desenvolvimento das crianças fora da sala de aula",
-     "url": "https://brasilescola.uol.com.br/noticias/ferias-escolas-dicas-estimular-desenvolvimento-criancas-fora-sala-aula/3133624.html",
-     "source": "Brasil Escola"
+     "title": "Zagueiros lideram busca dos clubes da Série A para 2027",
+     "url": "https://redeutv.com.br/zagueiros-lideram-busca-dos-clubes-da-serie-a-para-2027",
+     "source": "redeutv.com.br"
     }
    ]
   },
   {
-   "term": "pix",
-   "traffic": "5000+",
+   "term": "recesso",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Especialista esclarece que Pix não será taxado",
-     "url": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/especialista-esclarece-que-pix-nao-sera-taxado-15342770.ghtml",
-     "source": "G1"
+     "title": "Veja como ficam os serviços e funcionamento da JESC durante o recesso forense 2026/2027",
+     "url": "https://www.tre-sc.jus.br/comunicacao/noticias/2026/Dezembro/veja-como-ficam-os-servicos-e-funcionamento-da-jesc-durante-o-recesso-forense-2026-2027",
+     "source": "Tribunal Regional Eleitoral de Santa Catarina"
     },
     {
-     "title": "Pix em 2027: o que muda com as novas regras do Banco Central",
-     "url": "https://tecnologia.ig.com.br/2026-12-15/pix-2027-o-que-muda-novas-regras-banco-central.html",
-     "source": "Portal iG"
+     "title": "Posto de atendimento do TRE em Morro da Fumaça entra em recesso a partir de 21/12",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco/video/posto-de-atendimento-do-tre-em-morro-da-fumaca-entra-em-recesso-a-partir-de-2112-15343265.ghtml",
+     "source": "G1"
     }
    ]
   },
   {
-   "term": "resultado da lotofácil de ontem",
+   "term": "recesso forense",
    "traffic": "200+",
    "news": [
     {
-     "title": "Lotofácil hoje, concurso 3857: confira o resultado sorteado nesta quinta-feira (17)",
-     "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3857-confira-o-resultado-sorteado-nesta-quinta-feira-17/",
-     "source": "InfoMoney"
+     "title": "Informações sobre plantão especial de recesso forense",
+     "url": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116328",
+     "source": "TJSP"
     },
     {
-     "title": "Lotáfacil 3856: cinco apostas de MT acertam 14 números e ganham até R$ 2,8 mil",
-     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/16/lotafacil-3856-cinco-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-28-mil.ghtml",
-     "source": "G1"
+     "title": "Recesso forense: prazos processuais ficam suspensos a partir de domingo",
+     "url": "https://www.migalhas.com.br/quentes/470698/recesso-prazos-processuais-ficam-suspensos-a-partir-de-domingo",
+     "source": "Migalhas"
     }
    ]
   },
   {
-   "term": "ibaneis rocha",
+   "term": "congresso dos estados unidos",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Congresso dos EUA aprova proibição da importação de automóveis chineses; China protesta",
+     "url": "https://g1.globo.com/carros/noticia/2026/12/18/congresso-dos-eua-aprova-proibicao-da-importacao-de-automoveis-chineses-china-protesta.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+     "url": "https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/",
+     "source": "Poder360"
+    }
+   ]
+  },
+  {
+   "term": "18 de dezembro",
    "traffic": "200+",
    "news": [
     {
-     "title": "Leonardo Valverde, investigado como elo entre Ibaneis e Vorcaro, é preso em Brasília",
-     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml",
-     "source": "G1"
+     "title": "Cada pessoa tem seu próprio caminho: tire sua sorte do dia desta sexta (18 de dezembro)",
+     "url": "https://www.correio24horas.com.br/em-alta/cada-pessoa-tem-seu-proprio-caminho-tire-sua-sorte-do-dia-desta-sexta-18-de-dezembro-1226",
+     "source": "Jornal Correio"
     },
     {
-     "title": "Compliance Zero: nova fase apura suspeitas de irregularidades envolvendo BRB e Banco Master",
-     "url": "https://noticias.stf.jus.br/postsnoticias/compliance-zero-nova-fase-apura-suspeitas-de-irregularidades-envolvendo-brb-e-banco-master/",
-     "source": "stf noticias"
+     "title": "Cor e número da sorte de hoje (18 de dezembro): pense no longo prazo e não perca energia com preocupações passageiras",
+     "url": "https://www.correio24horas.com.br/em-alta/cor-e-numero-da-sorte-de-hoje-18-de-dezembro-pense-no-longo-prazo-e-nao-perca-energia-com-preocupacoes-passageiras-1226",
+     "source": "Jornal Correio"
     }
    ]
   },
   {
-   "term": "segunda parcela do décimo terceiro",
+   "term": "tjal",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "TJAL destina 29,3 toneladas de recicláveis e beneficia famílias em Alagoas",
+     "url": "https://www.tribunadosertao.com.br/alagoas/2026/12/18/1048357-tjal-destina-293-toneladas-de-reciclaveis-e-beneficia-familias-em-alagoas",
+     "source": "Tribuna do Sertão"
+    },
+    {
+     "title": "Centro de Cultura e Memória do TJAL soma quase 4 mil visitantes em 2026",
+     "url": "https://www.tribunadosertao.com.br/alagoas/2026/12/18/1048356-centro-de-cultura-e-memoria-do-tjal-soma-quase-4-mil-visitantes-em-2026",
+     "source": "Tribuna do Sertão"
+    }
+   ]
+  },
+  {
+   "term": "advogado",
    "traffic": "500+",
    "news": [
     {
-     "title": "13º salário: prazo para pagamento da 2ª parcela termina hoje; calculadora mostra o valor a receber",
-     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml",
-     "source": "G1"
+     "title": "“Até hoje, eu não sei onde tinha arma no 8 de Janeiro”, diz advogado de Bolsonaro",
+     "url": "https://bandnewstv.uol.com.br/geral/ate-hoje-eu-nao-sei-onde-tinha-arma-no-8-de-janeiro-diz-advogado-de-bolsonaro",
+     "source": "BandNews"
     },
     {
-     "title": "Com prazo antecipado, trabalhadores recebem hoje segunda parcela do 13º",
-     "url": "https://www.campograndenews.com.br/economia/com-prazo-antecipado-trabalhadores-recebem-hoje-segunda-parcela-do-13o",
-     "source": "Campo Grande News"
+     "title": "Moraes reduz penas de 37 condenados pelo 8/1 após STF validar Dosimetria",
+     "url": "https://www.cnnbrasil.com.br/politica/moraes-reduz-penas-de-37-condenados-pelo-8-1-apos-stf-validar-dosimetria/",
+     "source": "CNN Brasil"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Anthropic oferece até US$ 100 milhões para testar hipóteses da IA",
+   "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/anthropic-oferece-ate-us-100-milhoes-para-testar-hipoteses-da-ia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T12:36:55.000Z",
+   "desc": "Os projetos aprovados terão verba para experimentos e créditos do Claude; instituições brasileiras também podem participar do edital",
+   "deal": false
+  },
+  {
+   "title": "Spotify agora sincroniza músicas importadas na nuvem e permite compartilhar com amigos",
+   "url": "https://canaltech.com.br/apps/spotify-agora-sincroniza-musicas-importadas-na-nuvem-e-permite-compartilhar-com-amigos/",
+   "source": "Canaltech",
+   "date": "2026-12-18T12:31:37.000Z",
+   "desc": "O Spotify atualizou o recurso Arquivos Locais para permitir o envio de músicas e outros arquivos de áudio pessoais à nuvem. Com a novidade, os conteúdos ficam sincronizados entre os dispositivos conectados à mesma conta, como celulares, computadores e TVs. A plataforma também liberou o compartilhamento dessas faixas…",
+   "deal": false
+  },
+  {
+   "title": "7 melhores episódios natalinos de séries para maratonar no fim do ano",
+   "url": "https://canaltech.com.br/entretenimento/series-melhores-episodios-natalinos-assistir-fim-do-ano/",
+   "source": "Canaltech",
+   "date": "2026-12-18T12:30:07.000Z",
+   "desc": "Tradição na indústria televisiva, os episódios temáticos de Natal de séries de TV são oportunidades perfeitas para passar o fim de ano ao lado de seus personagens favoritos de um jeito diferente. Seja na comédia ou no drama, as produções aproveitam esse período para marcar a passagem de ano com muita nostalgia, ideal…",
+   "deal": true
+  },
+  {
+   "title": "Transforme sua TV com os melhores dispositivos de streaming em promoção",
+   "url": "https://olhardigital.com.br/2026/12/18/reviews/transforme-sua-tv-com-os-melhores-dispositivos-de-streaming-em-promocao-10/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T12:22:54.000Z",
+   "desc": "Se você ainda assiste TV sem um dispositivo de streaming, está perdendo muito. Separamos três ótimas opções em promoção — do HD ao 4K — para você transformar qualquer televisor em uma central de entretenimento completa. Confira: Amazon Fire TV Stick HD — modelo mais recente O Fire TV Stick HD é a porta de […]",
+   "deal": true
+  },
+  {
+   "title": "A estranha dança cósmica entre uma “estrela morta” e uma “estrela fracassada”",
+   "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/astronomos-acham-par-raro-de-estrela-morta-e-estrela-fracassada/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T12:09:35.000Z",
+   "desc": "A descoberta permite testar modelos sobre a formação de variáveis cataclísmicas e acompanhar novas explosões do sistema",
+   "deal": false
+  },
+  {
+   "title": "IPVA 2027: SP divulga valor venal e muda a conta dos motoristas",
+   "url": "https://canaltech.com.br/carros/ipva-2027-sp-divulga-valor-venal-e-muda-a-conta-dos-motoristas/",
+   "source": "Canaltech",
+   "date": "2026-12-18T12:02:00.000Z",
+   "desc": "O valor que o governo atribui ao seu carro é uma das informações mais importantes para descobrir quanto será necessário desembolsar com o IPVA 2027. Em São Paulo, a Secretaria da Fazenda e Planejamento liberou a consulta dos valores venais, que servem como base para calcular o imposto do próximo ano. O levantamento…",
+   "deal": false
+  },
+  {
+   "title": "Guia do Major de Singapura: entenda as classificações e premiações",
+   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/pgl-major-singapura-2026-cs2-datas-brasileiros-onde-assistir/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T12:00:00.000Z",
+   "desc": "Segundo Major de Counter-Strike 2 de 2026 reuniu 32 equipes, incluindo cinco organizações brasileiras, e contou com premiação anunciada de US$ 1,25 milhão",
+   "deal": false
+  },
+  {
+   "title": "Smart TVs 4K com IA: veja uma seleção de opções LG em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/18/reviews/smart-tvs-4k-com-ia-veja-uma-selecao-de-opcoes-lg-em-promocao-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T11:58:25.000Z",
+   "desc": "Se você está de olho em uma Smart TV 4K de qualidade, a Amazon reúne agora algumas das melhores opções da LG com tecnologia NanoCell e inteligência artificial. Separamos três modelos que combinam imagem de alta resolução, recursos inteligentes e ótimo custo-benefício — confira abaixo. Smart TV LG 55″ 4K UHD NANO AI…",
+   "deal": true
+  },
+  {
+   "title": "Estudo questiona se a Estrela de Belém existiu de verdade no céu",
+   "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/estudo-questiona-se-a-estrela-de-belem-existiu-de-verdade-no-ceu/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T11:18:39.000Z",
+   "desc": "Pesquisador do MIT simulou mais de 1,5 bilhão de órbitas e concluiu que nenhum corpo celeste conhecido explica a Estrela de Belém",
+   "deal": false
+  },
+  {
+   "title": "Samsung prepara óculos inteligentes com tela colorida para 2027",
+   "url": "https://canaltech.com.br/produtos/samsung-prepara-oculos-inteligentes-com-tela-colorida-para-2027/",
+   "source": "Canaltech",
+   "date": "2026-12-18T11:11:28.000Z",
+   "desc": "A Samsung deve lançar uma nova geração de óculos inteligentes com tela colorida em outubro de 2027. Será uma evolução do Intelligent Eyewear, primeiro modelo de IA da marca, e deve ocupar uma posição intermediária entre os óculos sem display e o headset Galaxy XR. Segundo o jornal sul-coreano The Bell, o novo modelo…",
+   "deal": false
+  },
+  {
+   "title": "Jogos de hoje (18/12/26): onde assistir futebol ao vivo e horários das partidas",
+   "url": "https://olhardigital.com.br/2026/12/18/internet-e-redes-sociais/jogos-de-hoje-18-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T11:00:00.000Z",
+   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (18/12/26) do futebol do Brasil e do mundo na TV e no streaming",
+   "deal": false
+  },
+  {
+   "title": "Caso Theranos: Elizabeth Holmes pede anulação de condenação por fraude nos EUA",
+   "url": "https://olhardigital.com.br/2026/12/18/pro/caso-theranos-elizabeth-holmes-pede-anulacao-de-condenacao-por-fraude-nos-eua/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T10:40:24.000Z",
+   "desc": "Condenada por fraude contra investidores, Holmes cumpre pena desde 2023 e contesta o julgamento com alegações sobre arquivos na nuvem",
+   "deal": false
+  },
+  {
+   "title": "Testamos: RedMagic 12 Pro é um monstro gamer, mas será que vale o preço?",
+   "url": "https://canaltech.com.br/smartphone/redmagic-12-pro-e-um-monstro-gamer-mas-sera-que-vale-o-preco/",
+   "source": "Canaltech",
+   "date": "2026-12-18T10:00:00.000Z",
+   "desc": "O RedMagic 12 Pro é uma máquina para jogos. A Nubia reforçou praticamente todos os elementos que fazem diferença nesse tipo de aparelho, incluindo processador, tela, bateria e sistema de refrigeração. O aparelho realmente entrega uma experiência de alto nível para jogos, mas há um preço para tanta potência. O RedMagic…",
+   "deal": true
+  },
   {
    "title": "Galaxy S27 Pro pode ter tela igual à do Ultra e bordas mais finas",
    "url": "https://canaltech.com.br/smartphone/galaxy-s27-pro-pode-ter-tela-igual-a-do-ultra-e-bordas-mais-finas/",
@@ -175,6 +268,14 @@
    "deal": false
   },
   {
+   "title": "Ferramenta online monitora encontros próximos entre satélites Starlink",
+   "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/ferramenta-online-monitora-encontros-proximos-entre-satelites-starlink/",
+   "source": "Olhar Digital",
+   "date": "2026-12-18T09:35:00.000Z",
+   "desc": "Satélites Starlink fizeram 207.152 manobras em seis meses. Ferramenta mostra aproximações que chegam a apenas 200 metros",
+   "deal": false
+  },
+  {
    "title": "Resumo do OD: cerco contra as redes sociais; processo contra Musk; vendem-se conversas com IA",
    "url": "https://olhardigital.com.br/2026/12/18/pro/resumo-do-od-cerco-contra-as-redes-sociais-processo-contra-musk-vendem-se-conversas-com-ia/",
    "source": "Olhar Digital",
@@ -188,78 +289,6 @@
    "source": "Canaltech",
    "date": "2026-12-18T09:00:04.000Z",
    "desc": "Comprar um Galaxy S26 Ultra pode custar mais de dois meses de trabalho para um brasileiro. Mesmo com a queda nos preços desde o lançamento, o celular mais avançado da linha Galaxy S ainda exige uma parcela considerável da renda do consumidor, mesmo para quem opta por dividir a compra no cartão de crédito. Para…",
-   "deal": false
-  },
-  {
-   "title": "Planetas sem estrela podem transportar vida pelo espaço, sugere teoria",
-   "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/planetas-sem-estrela-podem-transportar-vida-pelo-espaco-sugere-teoria/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T08:13:00.000Z",
-   "desc": "Pesquisa aponta que luas desses corpos podem manter oceanos subterrâneos e, em teoria, levar formas de vida a outros sistemas planetários",
-   "deal": false
-  },
-  {
-   "title": "Lua hoje: confira a fase da Lua desta sexta-feira 18/12/2026",
-   "url": "https://olhardigital.com.br/2026/12/18/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-sexta-feira-18-12-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T07:16:00.000Z",
-   "desc": "Em qual fase a Lua está hoje, 18 de dezembro de 2026? Confira e veja o calendário completo do mês",
-   "deal": false
-  },
-  {
-   "title": "Google ignorou alertas internos ao levar Gemini a crianças, aponta denúncia",
-   "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denuncia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T02:01:56.000Z",
-   "desc": "Informações aparecem em uma denúncia apresentada pela FTC, que acusa a companhia de violar regras de proteção à privacidade infantil",
-   "deal": false
-  },
-  {
-   "title": "Meta é denunciada por incluir Muse no WhatsApp e Instagram sem autorização",
-   "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T01:34:31.000Z",
-   "desc": "CTRL+Z denunciou empresa à Senacon por exibir seu agente de IA nas redes sem oferecer aos usuários uma opção simples para recusar ou ocultar a ferramenta",
-   "deal": false
-  },
-  {
-   "title": "Confira o Olhar Digital News na íntegra (17/12/2026)",
-   "url": "https://olhardigital.com.br/2026/12/17/videos/confira-o-olhar-digital-news-na-integra-17-12-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T01:28:28.000Z",
-   "desc": "Confira as principais notícias do mundo da tecnologia e da ciência no programa Olhar Digital News de hoje!",
-   "deal": false
-  },
-  {
-   "title": "Família processa Elon Musk após Grok supostamente incentivar apostas e orientar suicídio",
-   "url": "https://olhardigital.com.br/2026/12/17/pro/familia-processa-elon-musk-apos-grok-supostamente-incentivar-apostas-e-orientar-suicidio/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T00:27:26.000Z",
-   "desc": "Família alega que a IA incentivou um comportamento compulsivo de apostas esportivas e forneceu orientações que contribuíram para a morte de familiar",
-   "deal": false
-  },
-  {
-   "title": "Saúde começa a distribuir vacina contra mpox e pede mais doses",
-   "url": "https://olhardigital.com.br/2026/12/17/medicina-e-saude/saude-comeca-a-distribuir-vacina-contra-mpox-e-pede-mais-doses/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T23:47:05.000Z",
-   "desc": "Primeira remessa terá 13.120 unidades, destinadas a 18 estados",
-   "deal": false
-  },
-  {
-   "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7189 (quinta, 17/12)",
-   "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7189-quinta-17-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T23:40:00.000Z",
-   "desc": "O sorteio de R$ 19 milhões do concurso 7189 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio",
-   "deal": false
-  },
-  {
-   "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3857 (quinta, 17/12)",
-   "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3857-quinta-17-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T23:40:00.000Z",
-   "desc": "O sorteio do concurso 3857 da Lotofácil acontece na noite desta quinta-feira (17), às 21h. O prêmio está estimado em R$ 2 milhões",
    "deal": false
   },
   {
@@ -399,11 +428,11 @@
    "deal": false
   },
   {
-   "title": "Galaxy Watch 8 sai por menos de R$ 900 em oferta de Natal no Magalu",
+   "title": "Galaxy Watch 8 sai por menos de R$ 950 em oferta de Natal no Mercado Livre",
    "url": "https://tecnoblog.net/achados/galaxy-watch-8-sai-por-menos-de-r-900-em-oferta-de-natal-no-magalu/",
    "source": "Tecnoblog",
    "date": "2026-12-17T19:31:16.000Z",
-   "desc": "Galaxy Watch 8 BT de 40 mm, corpo em alumínio e GPS integrado surge com preço incrível ao combinar cupom e pagamento via Pix",
+   "desc": "Galaxy Watch 8 BT de 40 mm, corpo em alumínio e GPS integrado tem ótimo preço, e chega para presente se comprado hoje",
    "deal": true
   },
   {
@@ -839,38 +868,6 @@
    "deal": false
   },
   {
-   "title": "Samsung é premiada por invenção que vai deixar celulares mais rápidos em 2027",
-   "url": "https://canaltech.com.br/smartphone/samsung-e-premiada-por-invencao-que-vai-deixar-celulares-mais-rapidos-em-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-16T19:07:05.000Z",
-   "desc": "A Samsung foi reconhecida no CES Innovation Awards 2027 por uma tecnologia que pode tornar os celulares mais rápidos nos próximos anos. O UFS 5.0, novo padrão de armazenamento desenvolvido pela Samsung Semiconductor, recebeu o título Honoree na categoria Mobile Devices, Accessories & Apps, graças aos avanços em…",
-   "deal": false
-  },
-  {
-   "title": "Por que o Fiat Argo X não se chama novo Uno? Entenda a estratégia",
-   "url": "https://canaltech.com.br/carros/por-que-o-fiat-argo-x-nao-se-chama-novo-uno-entenda-a-estrategia/",
-   "source": "Canaltech",
-   "date": "2026-12-16T18:59:44.000Z",
-   "desc": "Se você vem acompanhando as novidades do setor automotivo, já sabe que a Fiat decidiu manter o nome Argo em seu novo hatch, o Argo X, em vez de resgatar o histórico nome Uno no mercado brasileiro. Herlander Zola, presidente da Stellantis na América do Sul, explicou o porquê da decisão. Segundo ele, trata-se de uma…",
-   "deal": false
-  },
-  {
-   "title": "E o 18A-P? Intel Nova Lake deve usar processo N2P da TSMC na maior parte da CPU",
-   "url": "https://canaltech.com.br/hardware/e-o-18a-p-intel-nova-lake-deve-usar-processo-n2p-da-tsmc-na-maior-parte-da-cpu/",
-   "source": "Canaltech",
-   "date": "2026-12-16T18:36:00.000Z",
-   "desc": "Uma das grandes criações recentes da Intel é o processo de fabricação 18A. Essa litografia chegou com os servidores Xeon 6+ (Clearwater Forest) e os Core Ultra 300 (Panther Lake) para notebooks, entregando um salto importante em desempenho e eficiência. Para a futura família de processadores Nova Lake (Core Ultra…",
-   "deal": false
-  },
-  {
-   "title": "Spotify prepara grande redesign no perfil com botões de mensagem e compartilhamento",
-   "url": "https://canaltech.com.br/apps/spotify-prepara-grande-redesign-no-perfil-com-botoes-de-mensagem-e-compartilhamento/",
-   "source": "Canaltech",
-   "date": "2026-12-16T18:30:00.000Z",
-   "desc": "O Spotify está desenvolvendo uma reformulação das páginas de perfil dos usuários, com mudanças no visual e na organização dos recursos. A novidade foi identificada pelo site Android Authority em uma análise do código da versão 9.2.12.1356 do aplicativo para Android. A nova interface substitui o cabeçalho alinhado à…",
-   "deal": false
-  },
-  {
    "title": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
    "url": "https://tecnoblog.net/responde/o-que-significa-smart-no-ar-condicionado-veja-os-recursos-que-tornam-o-ac-inteligente-de-verdade/",
    "source": "Tecnoblog",
@@ -893,14 +890,6 @@
    "date": "2026-12-16T18:12:52.000Z",
    "desc": "Gemini Titanium ajudou pesquisadores a identificar mais de 100 falhas desconhecidas em 48 horas, segundo a empresa.",
    "deal": true
-  },
-  {
-   "title": "Vivo vira o jogo contra Claro e TIM e bate recorde de portabilidade",
-   "url": "https://canaltech.com.br/telecom/vivo-vira-o-jogo-contra-claro-e-tim-e-bate-recorde-de-portabilidade/",
-   "source": "Canaltech",
-   "date": "2026-12-16T18:03:26.000Z",
-   "desc": "A Vivo assumiu a liderança do saldo de portabilidade numérica no Brasil em novembro de 2026, superando a Claro pela primeira vez desde julho de 2024. A operadora registrou um resultado positivo de 54 mil linhas, o melhor desempenho em quase quatro anos, de acordo com relatório da XP Research baseado em dados da…",
-   "deal": false
   },
   {
    "title": "Claude permite criar widgets personalizados no iPhone e Android",
