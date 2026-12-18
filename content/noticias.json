@@ -1,4 +1,69 @@
 {
+ "google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denu": {
+  "title": "Gemini para crianças: acordo bilionário expõe a pressa do Google",
+  "intro": "O Google vai desembolsar US$ 1 bilhão, valor que passa de R$ 5,7 bilhões na conversão, e assim fecha as acusações da FTC, a agência americana de defesa do consumidor, de que desrespeitou as regras de privacidade infantil ao liberar o Gemini para crianças. O processo, tornado público na quarta-feira (16), traz detalhes de bastidores nada lisonjeiros: segundo a agência, a empresa colocou o crescimento do chatbot à frente das dúvidas de seus próprios funcionários, de pais e de escolas.",
+  "body": [
+   {
+    "h": "Avisos que ficaram na gaveta"
+   },
+   "De acordo com a denúncia, a pessoa que comandava o projeto infantil chegou a avisar a equipe de que o ritmo do lançamento não deixava espaço para testar o serviço com crianças de verdade nem para consertar falhas de segurança e qualidade. Testes internos ainda teriam flagrado respostas fora das regras da casa, incluindo conteúdo sexual explícito e conselhos médicos.",
+   "Mesmo com esse cenário, o chatbot foi aberto em maio de 2025 para crianças abaixo dos 13 anos cuja conta era supervisionada pelos responsáveis. A FTC diz que o produto entregue a esse público era a versão pensada para adolescentes, sem nenhuma camada extra de proteção para os mais novos.",
+   {
+    "h": "Pais desconfiados desde 2023"
+   },
+   "Em conversas feitas pela empresa em 2023, pais já temiam que a IA generativa atrapalhasse o senso crítico dos filhos e que respostas prontas tomassem o lugar da busca, afastando as crianças de fontes variadas.",
+   "Ainda assim, mensagens internas mostram uma virada de mentalidade: parte da equipe achava que o Google tinha sido cauteloso demais no passado e pedia uma postura mais agressiva para ganhar usuários. O comunicado mandado aos pais não deixava claro que o Gemini viria ligado por padrão, e só cerca de um quarto dos administradores de escolas abriu o e-mail sobre a novidade nas contas educacionais.",
+   {
+    "h": "Pausas recusadas e salas de aula"
+   },
+   "Houve ainda a ideia de incluir recursos de bem-estar digital para sugerir intervalos depois de conversas longas. Segundo a FTC, a liderança barrou a proposta com o argumento de que o foco era aumentar o uso, não interrompê-lo.",
+   "Nas escolas, a ferramenta chegou em agosto de 2025 e, em meados de setembro, já tinha mais de 100 mil alunos usando todo dia. Houve reação, e em 2026 as redes públicas de Nova York e Los Angeles restringiram o uso pelos estudantes.",
+   {
+    "h": "O que muda com o acordo"
+   },
+   "Agora a empresa terá de oferecer uma busca sem Lens, AI Mode e AI Overviews para crianças, famílias e escolas, mantendo as abas clássicas de imagens, vídeos, notícias e livros. Os pais ganham controle para ligar ou desligar o Gemini nas contas dos filhos, e os dados coletados de crianças devem ser apagados, salvo autorização dos responsáveis ou quando a gestão couber à escola. Para a FTC, é a maior multa já aplicada com base na COPPA, a lei americana de privacidade infantil online.",
+   "O Google contesta. Um porta-voz disse que a agência pinçou trechos de conversas sem contexto e lembrou que o Gemini já vem desligado por padrão quando a conta supervisionada é de alguém com menos de 13 anos, com mudança igual anunciada para as contas escolares. O acordo ainda precisa do aval da Justiça federal da Califórnia.",
+   "Para quem tem filhos usando celular, tablet ou Chromebook, o recado é simples: vale entrar nas configurações das contas supervisionadas e conferir o que está ativado. Recursos de IA chegam cada vez mais ligados de fábrica, e a decisão sobre usá-los deveria ficar com a família, não com o padrão do aparelho."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denuncia/",
+  "date": "2026-12-18T02:01:56.000Z",
+  "written": "2026-12-18T03:59:59.943Z"
+ },
+ "meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autoriz": {
+  "title": "Muse, a IA da Meta, vira alvo de queixa por aparecer sem pedir licença",
+  "intro": "O agente de inteligência artificial Muse, da Meta, foi parar na Senacon, a secretaria do governo federal que cuida dos direitos do consumidor. A organização CTRL+Z protocolou uma representação na quarta-feira (16) acusando a empresa de exibir a ferramenta no WhatsApp e no Instagram sem dar ao usuário um jeito fácil de recusar ou esconder o recurso.",
+  "body": [
+   {
+    "h": "O que a entidade quer"
+   },
+   "O pedido é duplo: abrir um processo administrativo contra a Meta e, enquanto isso, adotar uma medida cautelar que impeça o agente de ser oferecido a quem não pediu. Para a CTRL+Z, empurrar o serviço dessa forma pode ser enquadrado como venda casada, o que fere o Código de Defesa do Consumidor.",
+   "O ponto central da queixa é a teimosia do atalho. Mesmo depois que a pessoa desconecta o Muse, o botão continua lá dentro dos aplicativos. Na visão da entidade, esse desenho atrapalha quem quer dizer não e acaba levando o público a usar algo que nunca solicitou. Até agora, a Senacon não abriu investigação nem se pronunciou sobre a suspensão provisória.",
+   {
+    "h": "Por que um agente preocupa mais que um chatbot"
+   },
+   "O Muse não se limita a conversar. Ele foi feito para agir no lugar do usuário: conforme as permissões dadas, pode navegar na web, entrar em serviços conectados, abrir documentos, ler a caixa de e-mail, colocar informações em ordem e até fechar compras. Isso amplia o alcance de qualquer erro ou abuso.",
+   "A organização lembra também de quem nem usa a ferramenta. Se os dados de alguém aparecem em uma conversa, um e-mail ou um arquivo de outra pessoa que conectou suas contas ao agente, essas informações também passam pelo sistema, sem que o dono delas tenha concordado.",
+   {
+    "h": "As 15 perguntas para a Meta"
+   },
+   "A representação traz uma lista de 15 questionamentos. A entidade quer saber, por exemplo, como funciona o caminho para contestar ou pedir o dinheiro de volta em compras feitas sem autorização, se eventuais incidentes foram informados à ANPD, órgão federal que fiscaliza o uso de dados pessoais, e quantos brasileiros já ligaram o agente.",
+   "Além das respostas, a CTRL+Z pede mudanças práticas: que o uso das conversas para treinar a IA venha desligado por padrão e que o Muse peça uma confirmação específica antes de qualquer pagamento ou de repassar dados a terceiros. A Meta foi procurada para comentar e ainda não respondeu.",
+   {
+    "h": "Dá para se livrar do Muse?"
+   },
+   "Em parte. O atalho não pode ser removido dos apps, mas quem já conectou o agente consegue cortar a integração. Isso bloqueia novas trocas de dados por aquele canal, só que não garante que tudo o que foi guardado antes seja apagado, e o histórico pode seguir visível no aplicativo do próprio Muse.",
+   "Vale separar as coisas: o Cade, órgão que fiscaliza a concorrência, já investiga a Meta por possíveis práticas anticompetitivas, mas esse é outro assunto. A queixa da CTRL+Z mira especificamente a maneira como o agente é apresentado ao consumidor.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Agentes de IA que fazem compras e leem seus e-mails são práticos, mas pedem cuidado redobrado. Antes de conectar qualquer conta, confira quais permissões está liberando, prefira exigir confirmação em pagamentos e, se desistir, lembre que desconectar não é o mesmo que apagar: procure a opção de excluir o histórico."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/meta-e-denunciada-por-incluir-muse-no-whatsapp-e-instagram-sem-autorizacao/",
+  "date": "2026-12-18T01:34:31.000Z",
+  "written": "2026-12-18T03:59:59.946Z"
+ },
  "conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia": {
   "title": "Tech a Tech: novo programa em vídeo leva criadores da tecnologia para a mesa de conversa",
   "intro": "Quem gosta de entender o porquê das novidades tecnológicas ganha uma nova opção no YouTube a partir de 20 de dezembro. Estreia o Tech a Tech, um mesacast que coloca executivos, pesquisadores e especialistas frente a frente com jornalistas para falar de inovação sem o tom engessado das apresentações de empresa. A ideia é simples: mostrar o lado de dentro de produtos e decisões que já fazem parte da rotina de todo mundo.",
