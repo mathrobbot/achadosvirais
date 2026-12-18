@@ -1,4 +1,70 @@
 {
+ "o-anjo-da-guarda-da-bagagem-como-os-rastreadores-podem-salvar-ou-nao-s": {
+  "title": "Rastreador na mala: o que essas tags fazem de verdade nas viagens de fim de ano",
+  "intro": "Perder a mala no aeroporto ou passar meia hora procurando a chave do carro antes de sair de férias é o tipo de dor de cabeça que as pequenas tags rastreadoras prometem acabar. Elas viraram acessório comum, com modelos de Apple, Samsung, Motorola e Xiaomi, e hoje aparecem até embutidas em capa de passaporte, cartão e cadeado. Mas, antes de colocar uma dentro da bagagem, vale entender como elas funcionam e onde falham.",
+  "body": [
+   {
+    "h": "Sem GPS: quem localiza a tag são os celulares dos outros"
+   },
+   "O ponto que mais confunde é este: a tag não tem GPS nem conexão Wi-Fi. Ela apenas solta um sinal curto por bluetooth ou por banda ultralarga, a chamada UWB. Qualquer celular compatível que passe por perto capta esse sinal sem identificar ninguém e manda a posição para o mapa do dono. Ou seja, a localização depende de uma rede colaborativa formada por milhões de aparelhos da mesma marca.",
+   "Dentro de casa, a lógica é outra. A tag toca um som para você achar o objeto, e nos modelos com UWB o celular mostra uma seta que aponta a direção exata. Para quem vive esquecendo a chave no sofá, essa é a parte que mais funciona.",
+   {
+    "h": "Onde ela ajuda na viagem"
+   },
+   "No aeroporto, a tag dentro da mala responde a uma pergunta importante: a bagagem entrou no mesmo voo que você? Se não entrou, dá para avisar a companhia com informação concreta. Há quem também use o acessório em bicicleta ou até no carro. Não é o uso pensado pelos fabricantes, mas, se o bem for levado, o dono consegue ver onde ele está e passar o endereço à polícia.",
+   "Na parte prática, a maioria resiste a água e poeira, com certificação IP67 ou IP68. A bateria costuma ser uma pilha moeda CR2032, que dura perto de um ano e é trocada em casa sem ferramenta. Alguns acessórios mais novos dispensam a pilha e recarregam por USB-C ou por indução.",
+   {
+    "h": "O problema da compatibilidade"
+   },
+   "Aqui está o maior tropeço. Cada marca joga no seu próprio time: a AirTag 2 conversa apenas com iPhone, e a Galaxy SmartTag 2 só funciona com celulares Samsung. Marcas de acessórios como iPlace e Geonav preferem seguir a rede da Apple. A Motorola fugiu da regra com o Moto Tag 2, que usa a rede de localização do Google e atende o Android de forma geral. A tag da Xiaomi diz servir aos dois sistemas, mas isso ainda não foi confirmado em teste. A boa notícia é que modelos compatíveis com Android e iOS ao mesmo tempo devem chegar às lojas em 2027.",
+   {
+    "h": "Limitações que pouca gente conta"
+   },
+   "Como tudo depende de outros celulares, a tag perde força em lugares vazios. Em estrada deserta ou área com pouca gente, ela praticamente some do mapa. Paredes, interferências e o porão de um avião também atrasam a atualização, que pode demorar de alguns minutos a várias horas.",
+   "Existe ainda um efeito colateral do sistema contra perseguição. Para impedir que alguém seja seguido sem saber, o celular avisa quando uma tag desconhecida anda junto com a pessoa. Isso protege a privacidade, mas também alerta um ladrão, que pode simplesmente jogar a tag fora. E vale lembrar: o rastreador ajuda a achar, mas não impede o furto. Se o objeto for roubado, a orientação das autoridades é nunca ir atrás sozinho e entregar a localização para a polícia.",
+   {
+    "h": "Vale comprar?"
+   },
+   "Os modelos estavam custando de R$ 150 a R$ 340 em lojas on-line em meados de dezembro. Para quem viaja com mala despachada ou perde chave com frequência, é um investimento pequeno que dá tranquilidade. A regra de ouro é escolher a tag da mesma família do seu celular, porque uma AirTag não serve para quem usa Android, e vice-versa. Quem pretende trocar de sistema em breve pode valer a pena esperar os modelos universais prometidos para 2027."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/o-anjo-da-guarda-da-bagagem-como-os-rastreadores-podem-salvar-ou-nao-sua-viagem-de-fim-de-ano.ghtml",
+  "date": "2026-12-18T06:00:56.000Z",
+  "written": "2026-12-18T06:59:43.811Z"
+ },
+ "iphone-duo-tela-fosca-e-visual-de-mini-tablet-acertam-mas-software-nao": {
+  "title": "iPhone Duo na mão: design de luxo, tela sem reflexo e um sistema que ainda tropeça",
+  "intro": "O primeiro dobrável da Apple chegou em outubro custando a partir de R$ 22 mil, valor que compra um carro popular usado. Depois de semanas com prazos longos de entrega, o aparelho agora aparece nas lojas on-line com chegada antes do Natal. Depois de um teste prático, o veredito é misto: o aparelho é bonito e tem uma tela interna que se destaca, só que o sistema ainda deixa a desejar para quem paga tanto.",
+  "body": [
+   {
+    "h": "Um mini tablet de titânio"
+   },
+   "Aberto, o Duo parece um pequeno tablet, com cantos arredondados de titânio e pegada confortável. Há duas cores: preto, chamado de Céu Noturno, e branco, chamado de Branco-estrela. O concorrente direto no Brasil, o Galaxy Z Fold8 da Samsung, custa em média de R$ 10,5 mil a R$ 12,6 mil e tem quatro opções de cor, incluindo lavanda e verde-pistache.",
+   "Os dois têm tamanho próximo ao de um passaporte quando fechados. O Samsung é mais alto e mais leve, com 201 gramas e 12,3 cm, enquanto o Duo pesa 254 gramas e mede 11,7 cm. Por dentro, ambos abrem para uma tela de 7,6 polegadas. Por fora, o Galaxy tem 5,5 polegadas e o iPhone, 5,4.",
+   {
+    "h": "A tela fosca é o grande trunfo"
+   },
+   "O melhor do Duo está no painel interno. A Apple usou acabamento fosco, algo que os rivais não faziam, já que apostavam em telas brilhantes. O resultado é menos reflexo, digitais quase invisíveis e um vinco da dobra que mal se percebe, dando a impressão de uma superfície única.",
+   "A câmera também aproveita o formato. No modo Captura Inteligente, o celular fica apoiado em ângulo de 90 graus na mesa, como um tripé, e dispara sozinho quando reconhece uma pose. A tela externa pode ficar ligada durante a foto, como no Fold8, e a Apple ainda colocou animações do Snoopy no visor de fora para prender a atenção das crianças.",
+   {
+    "h": "Onde o software decepciona"
+   },
+   "O iOS 27 roda bem nos iPhones comuns, mas parece ainda se ajustando ao dobrável. A divisão de dois aplicativos na tela interna só funciona com o aparelho na horizontal; basta girar para ela sumir. Mesmo na posição certa, houve problemas: com mapa e YouTube abertos juntos, o mapa parou de responder e o vídeo congelou, tocando só o áudio. Com a câmera em uma das metades, a tela ficou toda preta. Travamento assim é raro em iPhone, ainda mais num modelo que usa o mesmo chip do iPhone 18 Pro.",
+   "Há também relatos pelo mundo de linhas que inutilizam a tela interna, problema apelidado de crackgate, e a Apple vem trocando os painéis afetados. Na tela externa, uma barra de navegação fixa à direita deixa espaço vazio em alguns apps, como o Spotify. E os botões de volume foram para o topo, enquanto o botão lateral com leitor de digital ficou à direita, o que quebra o hábito de quem já sabe onde cada botão costuma ficar.",
+   {
+    "h": "Atualizações devem ajudar"
+   },
+   "A tendência é que boa parte disso seja corrigida por atualização. O Duo já ganhou desbloqueio pelo rosto usando a câmera, já que não tem Face ID, além da digital. Mas apps como Instagram, TikTok e Spotify também têm de ser ajustados pelos próprios desenvolvedores, sem que a Apple controle esse ritmo.",
+   {
+    "h": "Para quem faz sentido"
+   },
+   "Para ver vídeos, jogar ou trabalhar com um teclado bluetooth, o hardware entrega uma boa experiência, e quem busca status e um aparelho chamativo pode se encantar. Para o consumidor comum, porém, o Galaxy Z Fold8 oferece um sistema mais maduro para dobráveis por perto de R$ 12,6 mil, quase metade do preço. Quem quer o Duo talvez ganhe esperando algumas atualizações antes de pagar tão caro."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/iphone-duo-tela-fosca-e-visual-de-mini-tablet-acertam-mas-software-nao-esta-no-nivel-do-preco-cobrado.ghtml",
+  "date": "2026-12-18T05:00:00.000Z",
+  "written": "2026-12-18T07:00:08.036Z"
+ },
  "google-ignorou-alertas-internos-ao-levar-gemini-a-criancas-aponta-denu": {
   "title": "Gemini para crianças: acordo bilionário expõe a pressa do Google",
   "intro": "O Google vai desembolsar US$ 1 bilhão, valor que passa de R$ 5,7 bilhões na conversão, e assim fecha as acusações da FTC, a agência americana de defesa do consumidor, de que desrespeitou as regras de privacidade infantil ao liberar o Gemini para crianças. O processo, tornado público na quarta-feira (16), traz detalhes de bastidores nada lisonjeiros: segundo a agência, a empresa colocou o crescimento do chatbot à frente das dúvidas de seus próprios funcionários, de pais e de escolas.",

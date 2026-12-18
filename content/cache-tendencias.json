@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T04:00:09.200Z",
+ "updated": "2026-12-18T07:00:08.103Z",
  "searches": [
   {
-   "term": "elenco rauls",
-   "traffic": "100+",
+   "term": "rauls elenco",
+   "traffic": "500+",
    "news": [
     {
      "title": "Com elenco e diretor ideais, 'Rauls' acerta ao expor o impacto real por trás dos golpes virtuais",
@@ -18,8 +18,24 @@
    ]
   },
   {
+   "term": "everton cebolinha santos",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Santos renova com Everton Cebolinha",
+     "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/17/santos-renova-com-everton-cebolinha.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Odorico Roman fala sobre interesse do Grêmio em Arthur e Cebolinha: \"Renato teve sucesso com eles\"",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/odorico-roman-fala-sobre-interesse-do-gremio-em-arthur-e-cebolinha-renato-teve-sucesso-com-eles-cmxs67vke01kg017fi2iad83a.html",
+     "source": "GZH"
+    }
+   ]
+  },
+  {
    "term": "split payment",
-   "traffic": "200+",
+   "traffic": "100+",
    "news": [
     {
      "title": "Especialista esclarece que Pix não será taxado",
@@ -30,54 +46,6 @@
      "title": "Pix em 2027: o que muda com as novas regras do Banco Central",
      "url": "https://tecnologia.ig.com.br/2026-12-15/pix-2027-o-que-muda-novas-regras-banco-central.html",
      "source": "Portal iG"
-    }
-   ]
-  },
-  {
-   "term": "lua hoje",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Qual é a fase da lua hoje: 1",
-     "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/qual-a-fase-da-lua-nesta-sexta-18-veja-o-calendario-lunar-de-dezembro-cmxqz2qi9018s0189oehyuds2.html",
-     "source": "GZH"
-    },
-    {
-     "title": "Último dia da Lua Crescente de dezembro é hoje (16); veja o que esperar",
-     "url": "https://www.oficinadanet.com.br/ciencia/74935-fase-da-lua-hoje-quarta-feira-16-dezembro-2026",
-     "source": "Oficina da Net"
-    }
-   ]
-  },
-  {
-   "term": "quarteto fantástico",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Vingadores: Doutor Destino | Quem é Malice, versão maligna de Sue Storm? Entenda",
-     "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-explicado-sue-storm-malice-versao-maligna",
-     "source": "Omelete"
-    },
-    {
-     "title": "Estrela de Quarteto Fantástico Vislumbra o Futuro no MCU Após Avengers: Doomsday",
-     "url": "https://thunderwave.com.br/2026/12/15/estrela-quarteto-fantastico-futuro-mcu/",
-     "source": "Thunder Wave"
-    }
-   ]
-  },
-  {
-   "term": "trump",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Congresso dos EUA derruba veto de Trump e abre caminho para divulgação de mais documentos do caso Epstein",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/17/senado-dos-eua-comeca-a-votar-derrubada-de-veto-de-trump-a-divulgacao-de-novos-arquivos-do-caso-epstein.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Departamento de Justiça dos EUA planeja contestar nos tribunais a lei dos arquivos de Epstein",
-     "url": "https://www.gazetadopovo.com.br/mundo/departamento-de-justica-dos-eua-planeja-contestar-nos-tribunais-a-lei-dos-arquivos-de-epstein/",
-     "source": "Gazeta do Povo"
     }
    ]
   }
