@@ -1,115 +1,192 @@
 {
- "updated": "2026-12-17T21:59:50.203Z",
+ "updated": "2026-12-18T00:59:37.126Z",
  "searches": [
   {
-   "term": "monaco fc",
-   "traffic": "1000+",
+   "term": "meteorito",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Monaco - Lincoln Red Imps 5 - 0 | DEFESA DO GOLEIRO - Nauzet García",
-     "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/monaco-lincoln-red-imps-5-0-defesa-do-goleiro-nauzet-garcia-cmxs2gsrz01j50189hvkvgufs.html",
+     "title": "O olho cósmico de 72 km visto do espaço: como a colisão de um meteorito há 214 milhões de anos criou um misterioso anel de água",
+     "url": "https://www.cnnbrasil.com.br/curiosidades/o-olho-cosmico-de-72-km-visto-do-espaco-como-a-colisao-de-um-meteorito-ha-214-milhoes-de-anos-criou-um-misterioso-anel-de-agua/",
+     "source": "CNN Brasil"
+    },
+    {
+     "title": "Cratera formada há 214 milhões de anos cria anel de água visível do espaço no Canadá",
+     "url": "https://paiquerefm.com.br/cratera-formada-ha-214-milhoes-de-anos-cria-anel-de-agua-visivel-do-espaco-no-canada/",
+     "source": "Rádio Paiquerê FM 98.9"
+    }
+   ]
+  },
+  {
+   "term": "airbus a330neo",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Azul recebe segundo Airbus A330neo previsto em contrato de 11 aeronaves",
+     "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/azul-recebe-segundo-airbus-a330neo-previsto-em-contrato-de-11-aeronaves_234501.html",
+     "source": "Panrotas"
+    },
+    {
+     "title": "Azul recebe segundo Airbus A330neo para ampliar voos internacionais",
+     "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/correio-de-campinas/2026/12/343244-azul-recebe-segundo-airbus-a330neo-para-ampliar-voos-internacionais.html",
+     "source": "www.correiodamanha.com.br"
+    }
+   ]
+  },
+  {
+   "term": "dan stulbach",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Ademir leva rasteira e descobre que perdeu sua maior arma em Quem Ama Cuida",
+     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/ademir-leva-rasteira-e-descobre-que-perdeu-sua-maior-arma-em-quem-ama-cuida-160992",
+     "source": "Notícias da TV"
+    },
+    {
+     "title": "Quem Ama Cuida: Ademir descobre que foi traído por Fábia e perdeu os documentos que usava para chantagear André",
+     "url": "https://resumodasnovelas.ig.com.br/quem-ama-cuida-ademir-descobre-que-foi-traido-por-fabia-e-perdeu-os-documentos-que-usava-para-chantagear-andre/",
+     "source": "Portal iG"
+    }
+   ]
+  },
+  {
+   "term": "félix torres",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Zagueiro emprestado ao Inter está de saída para o Tijuana-MEX",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/inter/noticia/2026/12/zagueiro-emprestado-ao-inter-esta-de-saida-para-o-tijuana-mex-cmxs1qjaw00yk01hemii72njv.html",
      "source": "GZH"
     },
     {
-     "title": "Transmissão ao vivo de Monaco x Lincoln Red Imps pela Liga Conferência: onde assistir",
-     "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/17/transmissao-ao-vivo-de-monaco-x-lincoln-red-imps-pela-liga-conferencia-veja-onde-assistir.ghtm",
-     "source": "UOL"
+     "title": "Defensor do Corinthians tem acerto com o Tijuana, do México, aponta jornalista",
+     "url": "https://www.cartacapital.com.br/esporte/defensor-do-corinthians-tem-acerto-com-o-tijuana-do-mexico-aponta-jornalista/",
+     "source": "CartaCapital"
     }
    ]
   },
   {
-   "term": "vale-refeição",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Escala 5 X 2 faz comércio cortar horário de funcionamento",
-     "url": "https://www.poder360.com.br/poder-economia/escala-5x2-faz-comercio-cortar-horario-de-funcionamento/",
-     "source": "Poder360"
-    },
-    {
-     "title": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
-     "url": "https://g1.globo.com/g1-em-1-minuto/video/vale-refeicao-alimentacao-e-transporte-vao-diminuir-com-a-escala-5x2-veja-o-que-muda-15343394.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "desembargador",
+   "term": "superliga masculina",
    "traffic": "200+",
    "news": [
     {
-     "title": "Governador, deputados e senadores eleitos são diplomados em Cuiabá",
-     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/17/governador-deputados-e-senadores-eleitos-sao-diplomados-em-cuiaba.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "ASSISTA AQUI À CERIMÔNIA DE DIPLOMAÇÃO DE ELEITOS(AS) DE 2026",
-     "url": "https://www.tre-mt.jus.br/comunicacao/noticias/2026/Dezembro/assista-aqui-a-cerimonia-de-diplomacao-de-eleitos-as-de-2026",
-     "source": "Tribunal Regional Eleitoral de Mato Grosso"
-    }
-   ]
-  },
-  {
-   "term": "jablonec",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Jablonec x FC Iberia 1999: palpites 17 dez",
-     "url": "https://www.netflu.com.br/jablonec-x-fc-iberia-1999-palpites-europa-conference-league-17-12-2026/",
-     "source": "NETFLU"
-    }
-   ]
-  },
-  {
-   "term": "claudio spinelli",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Mirassol faz proposta de empréstimo por Spinelli, do Vasco",
-     "url": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/mirassol-faz-proposta-de-emprestimo-por-spinelli-do-vasco.ghtml",
+     "title": "Sesi-Bauru vence Suzano de virada e emenda a sétima vitória consecutiva na Superliga",
+     "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/volei/noticia/2026/12/17/sesi-bauru-vence-suzano-de-virada-e-emenda-a-setima-vitoria-consecutiva-na-superliga.ghtml",
      "source": "ge"
     },
     {
-     "title": "Mirassol negocia com o Vasco pelo empréstimo de Cláudio Spinelli",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/mirassol-negocia-com-o-vasco-pelo-emprestimo-de-claudio-spinelli.ghtm",
-     "source": "UOL"
+     "title": "Sesi Bauru masculino enfrenta o Suzano em último jogo em casa no 1º turno da Superliga",
+     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-2-edicao/video/sesi-bauru-masculino-enfrenta-o-suzano-em-ultimo-jogo-em-casa-no-1o-turno-da-superliga-15344065.ghtml",
+     "source": "G1"
     }
    ]
   },
   {
-   "term": "br-153",
-   "traffic": "200+",
+   "term": "quina 7189",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Mortos em acidente entre carreta e carro na BR-153 são identificados",
-     "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/17/mortos-em-acidente-entre-carreta-e-carro-na-br-153-sao-identificados.ghtml",
+     "title": "Resultado da Quina 7188: veja as dezenas e os prêmios",
+     "url": "https://istoedinheiro.com.br/resultado-quina-7188-2",
+     "source": "ISTOÉ DINHEIRO"
+    },
+    {
+     "title": "Resultado da Quina 7189: confira as dezenas sorteadas nesta quinta-feira (17)",
+     "url": "https://www.estadao.com.br/einvestidor/loterias/resultado-da-quina-7189-confira-as-dezenas-sorteadas-nesta-quinta-feira-17/",
+     "source": "Estadão"
+    }
+   ]
+  },
+  {
+   "term": "pegadinha",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Policial mineira viraliza ao sacar arma no metrô de SP durante ‘pegadinha’: ‘Isso não é humor. Tá todo mundo aqui trabalhando, sô’",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/policial-mineira-viraliza-ao-sacar-arma-no-metro-de-sp-durante-pegadinha-isso-nao-e-humor-ta-todo-mundo-aqui-trabalhando-so.ghtml",
      "source": "G1"
     },
     {
-     "title": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins",
-     "url": "https://www.jornaldotocantins.com.br/cidades/acidente-na-br-153-mata-duas-mulheres-e-duas-criancas-no-tocantins-1.3492490",
-     "source": "Jornal do Tocantins"
+     "title": "VÍDEO: Policial saca arma após ‘pegadinha’ em trem de SP: ‘Pegadinha do quê, sô? Você tá louco?’",
+     "url": "https://www.estadao.com.br/sao-paulo/video-policial-saca-arma-pegadinha-trem-sp-pegadinha-do-que-so-voce-ta-louco-npr/",
+     "source": "Estadão"
     }
    ]
   },
   {
-   "term": "recopa sul-americana",
+   "term": "joaquín piquerez",
    "traffic": "200+",
    "news": [
     {
-     "title": "Conmebol define datas de Palmeiras x Boca Juniors pela Recopa Sul-Americana",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/recopa-sul-americana-datas-palmeiras-x-boca-juniors.ghtm",
-     "source": "UOL"
+     "title": "Empresário cobra quase R$ 2 milhões do Palmeiras por imbróglio envolvendo Piquerez",
+     "url": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17651470/empresario-justica-cobra-quase-r-2-milhoes-palmeiras-imbroglio-piquerez",
+     "source": "ESPN Brasil"
     },
     {
-     "title": "Conmebol divulga datas dos duelos da Recopa entre Palmeiras e Boca Juniors",
-     "url": "https://www.metropoles.com/esportes/conmebol-divulga-datas-dos-duelos-da-recopa-entre-palmeiras-e-boca-juniors",
-     "source": "Metrópoles"
+     "title": "Quase R$ 2 milhões! Leila Pereira é avisada sobre processo envolvendo Piquerez",
+     "url": "https://1news.correiobraziliense.com.br/noticia/916382/esportes/quase-r-2-milhoes-leila-pereira-e-avisada-sobre-processo-envolvendo-piquerez-17122026",
+     "source": "1News Brasil"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Saúde começa a distribuir vacina contra mpox e pede mais doses",
+   "url": "https://olhardigital.com.br/2026/12/17/medicina-e-saude/saude-comeca-a-distribuir-vacina-contra-mpox-e-pede-mais-doses/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T23:47:05.000Z",
+   "desc": "Primeira remessa terá 13.120 unidades, destinadas a 18 estados",
+   "deal": false
+  },
+  {
+   "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7189 (quinta, 17/12)",
+   "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7189-quinta-17-12/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T23:40:00.000Z",
+   "desc": "O sorteio de R$ 19 milhões do concurso 7189 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio",
+   "deal": false
+  },
+  {
+   "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3857 (quinta, 17/12)",
+   "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3857-quinta-17-12/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T23:40:00.000Z",
+   "desc": "O sorteio do concurso 3857 da Lotofácil acontece na noite desta quinta-feira (17), às 21h. O prêmio está estimado em R$ 2 milhões",
+   "deal": false
+  },
+  {
+   "title": "Google passa a exigir login para mostrar resultados após 30 resultados",
+   "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/google-passa-a-exigir-login-para-mostrar-resultados-apos-30-resultados/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T23:12:12.000Z",
+   "desc": "Desde quarta-feira (16), usuários sem login conseguem consultar as três primeiras páginas de uma busca, mas precisam entrar em uma conta Google para continuar",
+   "deal": false
+  },
+  {
+   "title": "Claude ganha tradução em tempo real e novos comandos de voz",
+   "url": "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/claude-ganha-traducao-em-tempo-real-e-novos-comandos-de-voz/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T22:37:06.000Z",
+   "desc": "Atualização amplia o número de idiomas compatíveis com o chatbot e permite que usuários ditem textos em diferentes aplicativos e executem tarefas por meio de comandos falados",
+   "deal": false
+  },
+  {
+   "title": "Spotify agora permite ouvir arquivos de áudio próprios em diferentes dispositivos",
+   "url": "https://olhardigital.com.br/2026/12/17/cinema-e-streaming/spotify-agora-permite-ouvir-arquivos-de-audio-proprios-em-diferentes-dispositivos/",
+   "source": "Olhar Digital",
+   "date": "2026-12-17T22:22:09.000Z",
+   "desc": "Recurso atualizado permite importar músicas, gravações de voz e anotações para a biblioteca; usuários também podem compartilhar arquivos com até dez pessoas",
+   "deal": false
+  },
+  {
+   "title": "Conheça o Tech a Tech, novo programa sobre os bastidores da tecnologia",
+   "url": "https://canaltech.com.br/canaltech/conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia/",
+   "source": "Canaltech",
+   "date": "2026-12-17T22:01:00.000Z",
+   "desc": "Você não precisa saber tudo sobre tecnologia. Mas já imaginou sentar à mesa com quem está criando as inovações que fazem parte da sua vida? É com essa proposta que o Canaltech lança o Tech a Tech, seu novo programa audiovisual, que reúne grandes nomes da tecnologia, inovação e negócios para conversar sobre o que está…",
+   "deal": false
+  },
   {
    "title": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
    "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
@@ -279,51 +356,11 @@
    "deal": true
   },
   {
-   "title": "PL dos Mercados Digitais: o que muda na prática após a sanção?",
-   "url": "https://olhardigital.com.br/2026/12/17/pro/entenda-o-que-muda-apos-sancao-do-pl-dos-mercados-digitais/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T19:25:06.000Z",
-   "desc": "O projeto amplia poderes do Cade sobre grandes plataformas, mas efeitos não são automáticos; entenda o que muda para você e para empresas",
-   "deal": false
-  },
-  {
-   "title": "Artemis 4: NASA avalia motor extra para chegar à Lua antes da China",
-   "url": "https://olhardigital.com.br/2026/12/17/ciencia-e-espaco/artemis-4-nasa-avalia-motor-extra-para-chegar-a-lua-antes-da-china/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T19:11:44.000Z",
-   "desc": "Nasa avalia acoplar o motor Castor 30B como estágio extra na nave Orion para ampliar chances de pouso lunar antes da China na Artemis IV",
-   "deal": false
-  },
-  {
-   "title": "Electronic Arts integrará nova gigante saudita de games e entretenimento",
-   "url": "https://olhardigital.com.br/2026/12/17/games-e-consoles/electronic-arts-savvy-entertainment-arabia-saudita/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T19:00:00.000Z",
-   "desc": "Fundo de Investimento Público da Arábia Saudita anuncia criação da Savvy Entertainment, que reunirá Electronic Arts, Scopely e ESL FACEIT Group sob a liderança de Andrew Wilson",
-   "deal": false
-  },
-  {
-   "title": "Google critica pressa do Congresso em aprovar regras para IA e big techs",
-   "url": "https://olhardigital.com.br/2026/12/17/pro/google-critica-pressa-do-congresso-em-aprovar-regras-para-ia-e-big-techs/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T18:56:21.000Z",
-   "desc": "Empresa afirma que votações aceleradas podem afastar investimentos, prejudicar pequenos negócios e colocar em risco acordos comerciais com mais de 170 veículos de imprensa",
-   "deal": false
-  },
-  {
    "title": "Google passa a exigir login para mostrar mais resultados na busca",
    "url": "https://tecnoblog.net/noticias/google-passa-a-exigir-login-para-mostrar-mais-resultados-na-busca/",
    "source": "Tecnoblog",
    "date": "2026-12-17T18:52:09.000Z",
    "desc": "Três primeiras páginas continuam abertas, mas acesso à quarta exige entrar na conta. Segundo o Google, exigência busca combater a coleta automatizada.",
-   "deal": false
-  },
-  {
-   "title": "Denza Z bate recorde entre elétricos de série em Nürburgring",
-   "url": "https://olhardigital.com.br/2026/12/17/carros-e-tecnologia/denza-z-bate-recorde-entre-eletricos-de-serie-em-nurburgring/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T18:47:07.000Z",
-   "desc": "Com 1.604 cv, o Denza Z Racing fez 6min50s964 em Nürburgring usando pneus de rua e pode ser recarregado em apenas nove minutos",
    "deal": false
   },
   {
@@ -356,14 +393,6 @@
    "source": "Canaltech",
    "date": "2026-12-17T18:28:00.000Z",
    "desc": "Um speedrunner conseguiu zerar a campanha de GTA 6 em 21h38m14s, o menor tempo já registrado desde o lançamento do título da Rockstar. O jogador English_Ben realizou a façanha durante uma transmissão ao vivo na Twitch. Esse é o recorde atual do game na categoria “Any%” — que considera apenas a conclusão da história…",
-   "deal": false
-  },
-  {
-   "title": "PL dos Mercados Digitais: entenda o projeto aprovado pelo Senado que mira em big techs",
-   "url": "https://olhardigital.com.br/2026/12/17/pro/pl-dos-mercados-digitais-entenda-o-projeto-aprovado-pelo-senado-que-mira-em-big-techs/",
-   "source": "Olhar Digital",
-   "date": "2026-12-17T18:25:24.000Z",
-   "desc": "Projeto que cria regras de concorrência para big techs e dá mais poder ao Cade e segue para sanção presidencial; entenda o que ele propõe",
    "deal": false
   },
   {
@@ -852,14 +881,6 @@
    "source": "Canaltech",
    "date": "2026-12-16T17:03:00.000Z",
    "desc": "A Microsoft vai encerrar o suporte ao BIOS legado (Legacy BIOS) nas próximas versões do Windows 11. A partir de janeiro de 2027, computadores que utilizam essa tecnologia de inicialização não poderão instalar as novas versões de testes do sistema operacional. A mudança foi anunciada pela Microsoft no último sábado…",
-   "deal": false
-  },
-  {
-   "title": "Inteligência artificial entra na lista de critérios para escolher um computador",
-   "url": "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
-   "source": "Canaltech",
-   "date": "2026-12-16T17:00:00.000Z",
-   "desc": "A inteligência artificial vem mudando a forma como as pessoas trabalham, estudam e realizam tarefas cotidianas. Essa transformação também chegou ao mercado de computadores, com equipamentos que incorporam componentes específicos para executar aplicações de IA diretamente no dispositivo. Mas, em meio à popularização da…",
    "deal": false
   },
   {

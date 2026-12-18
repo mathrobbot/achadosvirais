@@ -1,4 +1,59 @@
 {
+ "conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia": {
+  "title": "Tech a Tech: novo programa em vídeo leva criadores da tecnologia para a mesa de conversa",
+  "intro": "Quem gosta de entender o porquê das novidades tecnológicas ganha uma nova opção no YouTube a partir de 20 de dezembro. Estreia o Tech a Tech, um mesacast que coloca executivos, pesquisadores e especialistas frente a frente com jornalistas para falar de inovação sem o tom engessado das apresentações de empresa. A ideia é simples: mostrar o lado de dentro de produtos e decisões que já fazem parte da rotina de todo mundo.",
+  "body": [
+   {
+    "h": "Como funciona o programa"
+   },
+   "A apresentação fica com os jornalistas Marcelo Fischer e Fernanda Santos, que conduzem os papos em clima leve, com curiosidade e algumas provocações. Os convidados são estimulados a contar histórias pessoais, explicar escolhas difíceis, admitir erros e responder às dúvidas que o público costuma ter. Além disso, repórteres de várias editorias entram em vídeo durante a conversa com perguntas, dados, notícias e pontos de vista contrários, para que nenhum tema passe sem questionamento.",
+   "O formato aposta em exemplos do dia a dia, demonstrações práticas e recursos visuais para explicar assuntos complicados de um jeito acessível, mas sem perder profundidade. Mais do que anunciar qual será a próxima grande invenção, a proposta é ajudar o espectador a entender para que ela serve, que problema tenta resolver e se faz sentido na vida dele.",
+   {
+    "h": "Inteligência artificial abre a temporada"
+   },
+   "A primeira leva de episódios gira em torno da IA, tecnologia que vem mudando o trabalho, o consumo, o estudo e até as relações pessoais. Na pauta estão o crescimento dos golpes digitais, as transformações nos processos de seleção de emprego, a dificuldade de reconhecer deepfakes e o modo como as empresas usam a IA longe dos holofotes. A conversa deve separar o que já funciona hoje do que ainda é só promessa, e olhar para os próximos anos. Depois, comportamento, ciência, produtos e novas tendências também devem entrar na roda.",
+   {
+    "h": "Onde e quando assistir"
+   },
+   "Os episódios são gravados em São Paulo, num estúdio na Arena Magalu, e saem em temporadas, cada um com duração entre 45 minutos e uma hora. A estreia acontece no canal de notícias da marca no YouTube, que está sendo relançado junto com o programa e deve ganhar boletins e outros formatos. Trechos, cortes e materiais de bastidor vão circular também nas redes sociais. O lançamento faz parte de uma ampliação da produção em vídeo de um portal que chega aos 15 anos em 2027.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "Para quem compra gadgets ou depende de aplicativos no dia a dia, programas assim ajudam a decidir com mais calma. Entender como a IA está sendo aplicada, como identificar um vídeo falso e quais golpes estão em alta é uma forma de se proteger e de não cair em promessas exageradas na hora de escolher um produto ou serviço."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/canaltech/conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia/",
+  "date": "2026-12-17T22:01:00.000Z",
+  "written": "2026-12-18T00:59:30.422Z"
+ },
+ "google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-con": {
+  "title": "Gemini Titanium: a IA do Google que caça falhas de segurança antes dos hackers",
+  "intro": "O Google apresentou na quarta-feira (16) o Gemini Titanium, um modelo de inteligência artificial feito sob medida para a segurança digital. A proposta é usar a IA como uma espécie de detetive de sistemas: ela procura brechas, aponta como fechá-las e até encena invasões para mostrar onde uma empresa está exposta. A novidade, porém, não vai parar no celular de ninguém tão cedo, porque o acesso está trancado a poucos convidados.",
+  "body": [
+   {
+    "h": "O que a ferramenta faz"
+   },
+   "O Titanium foi treinado para três tarefas centrais. A primeira é encontrar vulnerabilidades, ou seja, pontos fracos em softwares e redes. A segunda é recomendar a correção para cada problema encontrado. A terceira é simular ataques, reproduzindo o comportamento de um invasor para testar se as defesas aguentam. O próprio Google já colocou o modelo para trabalhar na proteção dos serviços da casa.",
+   {
+    "h": "Números que chamaram atenção"
+   },
+   "Os resultados divulgados pela empresa são o que mais impressiona. Pesquisadores com acesso antecipado acharam, em dois dias de uso, mais de cem falhas de dia zero, aquelas que ninguém conhecia e que podem ser aproveitadas por criminosos antes de existir qualquer conserto. Na comparação com rivais da mesma categoria, o Google afirma que o Titanium confirmou cinco vezes mais vulnerabilidades, somando 140 brechas inéditas.",
+   "Houve também testes conduzidos por empresas do grupo. Na Wiz, especializada em nuvem, a IA levou um quarto de hora para descobrir um caminho que dava entrada em um ambiente sem pedir login. Outros agentes de IA já tinham passado mais de 370 horas mexendo no mesmo alvo sem achar nada grave. Já a Mandiant montou uma rede fechada com nove máquinas e 37 falhas plantadas, e o modelo refez todas as rotas conhecidas de elevação de permissões em menos de duas horas.",
+   {
+    "h": "Por que o acesso é tão restrito"
+   },
+   "Uma IA que acha brechas com essa facilidade também seria uma arma nas mãos erradas. Por isso, o Google limitou o uso a organizações e pesquisadores aprovados previamente e criou o Fairwind Beacon, uma versão mais fechada do seu programa de cibersegurança, com checagens extras e regras mais duras para quem quer entrar. Equipes que simulam ataques estão entre o público-alvo, e companhias como SentinelOne, Palo Alto Networks, Fortinet e CrowdStrike já participaram dos testes.",
+   "A estratégia lembra a que a Anthropic adotou com o Claude Mythos Preview, que também teve a distribuição restrita a parceiros escolhidos por conseguir localizar e explorar falhas em programas.",
+   {
+    "h": "O que muda para você"
+   },
+   "Para quem compra e usa tecnologia, o efeito é indireto, mas importante. Se ferramentas como essa ajudarem empresas a fechar buracos mais cedo, aplicativos, contas e serviços na nuvem tendem a ficar mais protegidos, e as atualizações de segurança podem chegar com mais frequência. Vale manter o celular, o computador e os apps sempre atualizados, já que é por ali que essas correções acabam chegando até a sua casa."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
+  "date": "2026-12-17T21:30:00.000Z",
+  "written": "2026-12-18T00:59:30.418Z"
+ },
  "exodus-supera-1-milhao-de-wishlists-e-650-mil-downloads-da-demo-em-men": {
   "title": "EXODUS vira febre antes da estreia: 1 milhão na lista de desejos",
   "intro": "Faltando meses para chegar às lojas, o RPG de ficção científica EXODUS já mostra fôlego de grande lançamento. Em menos de uma semana, o jogo da Archetype Entertainment passou de 1 milhão de inclusões em listas de desejos, e a demo gratuita somou mais de 650 mil downloads.",
