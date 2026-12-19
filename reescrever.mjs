@@ -3,6 +3,8 @@
 //   1) node reescrever.mjs fila            -> atualiza as notícias e mostra até 3 para escrever
 //   2) o Claude escreve matérias completas (300-600 palavras) num JSON, com os fatos do campo "materia"
 //   3) node reescrever.mjs salvar novas.json -> confere a regra anticópia e guarda em content/noticias.json
+//   Pulou alguma da fila (tema sensível, lista de ofertas etc.)? node reescrever.mjs pular <slug> [<slug>...]
+//   As puladas ficam em content/noticias-puladas.json e nunca mais voltam para a fila.
 //
 // Regras de cópia (importante):
 //  - A matéria original é lida só para tirar os fatos. O texto publicado é escrito do zero.
@@ -17,6 +19,12 @@ import { loadTrends } from "./trends.mjs";
 const POR_RODADA = +(process.env.NEWS_PER_RUN || 3);
 const file = new URL("./content/noticias.json", import.meta.url);
 const cacheFile = new URL("./content/cache-tendencias.json", import.meta.url);
+const puladasFile = new URL("./content/noticias-puladas.json", import.meta.url);
+const puladas = existsSync(puladasFile) ? JSON.parse(readFileSync(puladasFile, "utf8")) : {};
+const salvarPuladas = () => { const keep = Object.entries(puladas).sort((a, b) => String(b[1].em).localeCompare(String(a[1].em))).slice(0, 1000); writeFileSync(puladasFile, JSON.stringify(Object.fromEntries(keep), null, 1)); };
+// Listas de ofertas de loja (ex.: "ofertas da Amazon") não viram matéria: são puladas sozinhas
+const listaOfertas = /(amazon|shopee|magalu|aliexpress|mercado livre)[^.]{0,80}(ofertas?|promo\w*|descontos?|cupo\w+|black friday|liquida\w*|pre[cç]o baixo|baratos?)|(ofertas?|promo\w*|descontos?|cupo\w+|liquida\w*|pre[cç]o baixo|baratos?)[^.]{0,80}(amazon|shopee|magalu|aliexpress)/i;
+const selecaoLoja = /sele[cç][aã]o de [^.]{0,80}em (promo|oferta)|dispon[ií]ve(l|is) agora na|(reunimos|separamos|selecionamos) [^.]{0,40}(op[cç][oõ]es|modelos|produtos)[^.]{0,120}(promo|oferta|dispon[ií]ve)/i;
 
 const nslug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70).replace(/-$/, "");
 const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter(Boolean);
@@ -46,14 +54,16 @@ if (cmd === "fila") {
   const cands = trends.news
     .filter((n) => n.desc && n.desc.length > 80 && temas.test(n.title + " " + n.desc) && !sensivel.test(n.title + " " + n.desc))
     .map((n) => ({ slug: nslug(n.title), title: n.title, desc: n.desc, source: n.source, url: n.url }))
-    .filter((n) => !nossas[n.slug]);
+    .filter((n) => !nossas[n.slug] && !puladas[n.slug]);
   const fila = [];
   for (const n of cands) {
     if (fila.length >= POR_RODADA) break;
+    if (listaOfertas.test(n.title + " " + n.desc) || selecaoLoja.test(n.title + " " + n.desc)) { puladas[n.slug] = { motivo: "lista de ofertas", em: new Date().toISOString() }; continue; }
     const texto = await materia(n.url);
     if (texto.split(/\s+/).length < 150) continue; // sem a matéria completa não dá para escrever direito
     fila.push({ ...n, materia: texto });
   }
+  salvarPuladas();
   writeFileSync(new URL("./content/.fila-fontes.json", import.meta.url), JSON.stringify(Object.fromEntries(fila.map((n) => [n.slug, n.materia]))));
   console.log(JSON.stringify(fila, null, 1));
 } else if (cmd === "salvar" && arg) {
@@ -78,6 +88,10 @@ if (cmd === "fila") {
   const keep = Object.entries(nossas).sort((a, b) => String(b[1].date).localeCompare(String(a[1].date))).slice(0, 400);
   writeFileSync(file, JSON.stringify(Object.fromEntries(keep), null, 1));
   console.log(`Guardadas: ${ok}. Total: ${keep.length}.`);
+} else if (cmd === "pular" && arg) {
+  for (const slug of process.argv.slice(3)) puladas[slug] = { motivo: "pulada na rodada", em: new Date().toISOString() };
+  salvarPuladas();
+  console.log("Puladas:", process.argv.slice(3).length);
 } else {
-  console.log("Uso: node reescrever.mjs fila | node reescrever.mjs salvar novas.json");
+  console.log("Uso: node reescrever.mjs fila | node reescrever.mjs salvar novas.json | node reescrever.mjs pular <slug>...");
 }
