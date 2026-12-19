@@ -835,3 +835,9 @@ a.btn:has(.ml-ic),.slide-buy{display:inline-flex;align-items:center}
 .btn,.btn-sm,.hot-buy,.slide-buy,.alert-btn,.footer-cta,.v-filter button,.tabs button{min-height:44px;box-sizing:border-box}
 .btn-sm{display:inline-flex;align-items:center;justify-content:center}
 .arw{display:none}
+
+.footer-wpp{margin-top:8px}
+.footer-social{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px}
+.footer-social a{display:inline}
+.wpp-box{margin:24px 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font-size:15px}
+.wpp-box a{font-weight:600}

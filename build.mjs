@@ -272,7 +272,9 @@ const msg=f.querySelector('.signup-msg'),btn=f.querySelector('button[type=submit
 data.set('interesses',data.getAll('interesses').join(','));data.set('origem',location.pathname);
 btn.disabled=true;msg.hidden=false;msg.className='signup-msg';
 if(!ENDPOINT){msg.textContent='Prévia: o cadastro ainda não está ligado a um serviço de e-mail, então nada foi enviado.';btn.disabled=false;return}
-try{const r=await fetch(ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}});if(!r.ok)throw 0;
+let url=ENDPOINT,body=data;
+if(/sibforms\.com/.test(ENDPOINT)){body=new FormData();body.set('EMAIL',data.get('email')||'');body.set('FIRSTNAME',data.get('nome')||'');body.set('OPT_IN','1');body.set('email_address_check','');body.set('locale','pt');url+=(url.includes('?')?'&':'?')+'isAjax=1'}
+try{const r=await fetch(url,{method:'POST',body,headers:{Accept:'application/json'}});if(!r.ok)throw 0;const j=await r.json().catch(()=>({}));if(j&&j.success===false)throw 0;
 f.reset();msg.textContent='Pronto! Você vai receber os próximos achadinhos.';msg.classList.add('ok');store.set('av-pop','cadastrado');setTimeout(close,2500)}
 catch(err){msg.textContent='Não deu certo agora. Tente de novo em instantes.';msg.classList.add('err')}
 btn.disabled=false}));
@@ -284,6 +286,8 @@ function searchIndex(from) {
     ...sorted.flatMap((p) => p.products.map((x) => ({ t: x.name, c: catBySlug[p.category].name, u: productAnchor(from, p, x), i: x.image ? href(from, x.image) : "" }))),
   ];
 }
+const redes = [["Instagram", site.instagram], ["TikTok", site.tiktok], ["YouTube", site.youtube], ["Pinterest", site.pinterest]].filter(([, u]) => u);
+const wppBox = site.whatsappCanal ? `<p class="wpp-box"><a href="${esc(site.whatsappCanal)}" target="_blank" rel="noopener">Entre no canal de ofertas do WhatsApp</a> e receba os achados do dia com o preço.</p>` : "";
 function layout({ from, path, title, description, body, type = "website", jsonld, noindex = false, image }) {
   const ogImg = site.domain + "/" + (image && !/^https?:/.test(image) ? image : "assets/og.jpg");
   const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
@@ -316,6 +320,8 @@ function layout({ from, path, title, description, body, type = "website", jsonld
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap"></noscript>
 <link rel="stylesheet" href="${href(from, "assets/style.css")}">${V3D ? `
 <script>addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='${href(from, "assets/v3d.js")}';document.body.appendChild(s)},700)})</script>` : ""}
+${site.goatcounter ? `<script data-goatcounter="https://${site.goatcounter}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a||!window.goatcounter||!goatcounter.count)return;var n=(a.querySelector('b')||a.closest('[data-produto]')||a).textContent.trim().slice(0,80);goatcounter.count({path:'clique/'+a.href.replace(/^https?:\/\//,'').slice(0,120),title:'Compre aqui: '+n,event:true})})</script>` : ""}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ""}
 </head>
 <body${V3D ? ' class="v3d"' : ""}>
@@ -342,6 +348,8 @@ ${body}
       <a class="logo" href="${href(from, "")}"><img class="logo-av" src="${href(from, "assets/img/vivi-busto.webp")}" alt="Vivi" width="100" height="82"><em class="logo-word">achados<span>virais</span></em></a>
       <p>Toda semana a Vivi garimpa os produtos que viralizam nas redes sociais e mostra onde comprar, pelo nosso parceiro <span class="ml-name"><i class="ml-ic" aria-hidden="true"></i>Mercado Livre</span>.</p>
       <a class="footer-cta" href="${href(from, "alertas")}">Receber os achados da semana</a>
+      ${site.whatsappCanal ? `<a class="footer-cta footer-wpp" href="${esc(site.whatsappCanal)}" target="_blank" rel="noopener">Ofertas no WhatsApp</a>` : ""}
+      ${redes.length ? `<div class="footer-social">${redes.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener me">${n}</a>`).join("")}</div>` : ""}
     </div>
     <div>
       <h4>Categorias</h4>
@@ -727,6 +735,7 @@ for (const post of sorted) {
     </section>`
       )
       .join("")}
+    ${wppBox}
     ${affNote(from)}
     ${post.fonte ? `<p class="fonte">Fonte: ${post.fonte.map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a>`).join(", ")}</p>` : ""}
   </div>
@@ -813,6 +822,7 @@ ${more.length ? `<section class="wrap section"><div class="section-head"><h2>Mai
       <h1>Crie seu alerta de achadinhos</h1>
       <p class="lead">Uma vez por semana, os produtos que mais bombaram no TikTok e no Reels, separados por categoria.</p>
       <ul class="alert-points"><li>Um e-mail por semana</li><li>Só as categorias que você escolher</li><li>Cancele com um clique</li></ul>
+      ${wppBox}
     </div>
     <div class="alert-form">${signupForm("page-form", from)}</div>
   </div>
@@ -854,7 +864,7 @@ const pages = [
     title: "Política de privacidade",
     html: `<p>Esta política explica como o ${esc(site.name)} trata dados pessoais, de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018). Última atualização: ${fmtDate(new Date().toISOString().slice(0, 10))}.</p>
 <h2>Navegar pelo site</h2>
-<p>Para ler o blog você não precisa se cadastrar. ${site.estatistica ? `Usamos o <b>${esc(site.estatistica)}</b> para contar visitas de forma agregada (páginas vistas, tipo de aparelho e cidade aproximada), sem identificar você.` : "No momento não usamos nenhuma ferramenta de estatística, pixel de anúncio nem cookies de rastreamento no nosso site."} Guardamos no seu próprio navegador (armazenamento local) apenas um aviso de que você já fechou ou respondeu o convite do alerta semanal, para não mostrar de novo.</p>
+<p>Para ler o blog você não precisa se cadastrar. ${(site.estatistica || (site.goatcounter && "GoatCounter")) ? `Usamos o <b>${esc(site.estatistica || "GoatCounter")}</b> para contar visitas de forma agregada (páginas vistas, tipo de aparelho e cidade aproximada), sem identificar você.` : "No momento não usamos nenhuma ferramenta de estatística, pixel de anúncio nem cookies de rastreamento no nosso site."} Guardamos no seu próprio navegador (armazenamento local) apenas um aviso de que você já fechou ou respondeu o convite do alerta semanal, para não mostrar de novo.</p>
 <h2>Alerta semanal (newsletter)</h2>
 <p>Se você se cadastrar no alerta "Os achadinhos da semana", coletamos:</p>
 <ul>
