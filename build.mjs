@@ -302,6 +302,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* se uma foto .webp falhar no navegador, tenta a versão .jpg/.png original */addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var s=t.getAttribute('src')||'',n=+(t.dataset.fb||0);if(/\.webp$/.test(s)&&n<2){t.dataset.fb=n+1;t.src=s.replace(/\.webp$/,n?'.png':'.jpg')}else if(/\.jpg$/.test(s)&&n===1){t.dataset.fb=2;t.src=s.replace(/\.jpg$/,'.png')}},true)</script>
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description || site.description)}">
 <link rel="canonical" href="${canonical}">${noindex ? '\n<meta name="robots" content="noindex,follow">' : ""}
