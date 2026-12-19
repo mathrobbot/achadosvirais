@@ -304,7 +304,7 @@ function layout({ from, path, title, description, body, type = "website", jsonld
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>/* se uma foto .webp falhar no navegador, tenta a versão .jpg/.png original */addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var s=t.getAttribute('src')||'',n=+(t.dataset.fb||0);if(/\.webp$/.test(s)&&n<2){t.dataset.fb=n+1;t.src=s.replace(/\.webp$/,n?'.png':'.jpg')}else if(/\.jpg$/.test(s)&&n===1){t.dataset.fb=2;t.src=s.replace(/\.jpg$/,'.png')}},true)</script>
+<script>/* foto que falhar: tenta de novo (servidor oscilou) e depois a versão .jpg/.png original */addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG')return;var n=+(t.dataset.fb||0),s=(t.dataset.src0=t.dataset.src0||t.getAttribute('src')||'');t.dataset.fb=n+1;if(n===0)setTimeout(function(){t.src=s+(s.indexOf('?')<0?'?':'&')+'r=1'},900);else if(n===1&&/\.webp$/.test(s))t.src=s.replace(/\.webp$/,'.jpg');else if(n===2&&/\.webp$/.test(s))t.src=s.replace(/\.webp$/,'.png')},true)</script>
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description || site.description)}">
 <link rel="canonical" href="${canonical}">${noindex ? '\n<meta name="robots" content="noindex,follow">' : ""}
