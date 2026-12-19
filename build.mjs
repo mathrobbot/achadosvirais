@@ -168,13 +168,28 @@ function productButton(p, extraClass = "") {
 }
 // Preço: só aparece quando o dado existe (campos preco, preco_antigo, preco_data no produto). Nunca inventar.
 const brl = (n) => "R$ " + Number(n).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+// Preços coletados no ML ficam em content/precos.json, por link meli.la: {"https://meli.la/x": {"preco": 99.9, "preco_antigo": 129.9, "data": "2026-12-19T11:00:00Z"}}.
+// Trava contra propaganda enganosa: preço com mais de PRECO_MAX_HORAS some sozinho do site (o build roda a cada 3h).
+const PRECO_MAX_HORAS = 48;
+const precos = (() => { try { return JSON.parse(readFileSync(join(root, "content/precos.json"), "utf8")); } catch { return {}; } })();
+const BUILD_NOW = Date.now();
+function precoDe(p) {
+  const r = p.link && precos[p.link];
+  if (!r || !Number(r.preco) || !r.data) return null;
+  const age = (BUILD_NOW - Date.parse(r.data)) / 36e5;
+  if (!(age >= -1 && age <= PRECO_MAX_HORAS)) return null;
+  return r;
+}
 function priceTag(p) {
+  const r = precoDe(p);
+  if (!r) return "";
+  p = { preco: r.preco, preco_antigo: r.preco_antigo, preco_data: new Date(r.data).toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" }) };
   const now = Number(p.preco);
   if (!now) return "";
   const old = Number(p.preco_antigo);
   const off = old > now ? Math.round((1 - now / old) * 100) : 0;
   const d = p.preco_data ? `${String(p.preco_data).slice(8, 10)}/${String(p.preco_data).slice(5, 7)}` : "";
-  return `<div class="price"><b>${brl(now)}</b>${off ? `<s>${brl(old)}</s><em class="off"><span data-count="${off}">${off}</span>% OFF</em>` : ""}${d ? `<small>preço de ${d}</small>` : ""}</div>`;
+  return `<div class="price"><b>${brl(now)}</b>${off ? `<s>${brl(old)}</s><em class="off"><span data-count="${off}">${off}</span>% OFF</em>` : ""}${d ? `<small>preço no Mercado Livre em ${d}, pode mudar</small>` : ""}</div>`;
 }
 // Aviso curto de afiliado, uma vez por seção com botões de compra
 const affNote = (from) => `<p class="aff-note">Links de afiliado: podemos ganhar comissão, sem custo extra pra você. <a href="${href(from, "aviso-de-afiliados")}">Saiba mais</a></p>`;
