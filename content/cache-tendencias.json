@@ -1,72 +1,128 @@
 {
- "updated": "2026-12-19T06:59:48.218Z",
+ "updated": "2026-12-19T09:59:54.173Z",
  "searches": [
   {
-   "term": "latvéria",
-   "traffic": "200+",
+   "term": "simepar",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Novos detalhes de história sobre as bruxas de Latveria em Avengers: Doomsday",
-     "url": "https://thunderwave.com.br/2026/12/12/novos-detalhes-bruxas-latveria-avengers-doomsday/",
-     "source": "Thunder Wave"
-    },
-    {
-     "title": "Quem são as bruxas da Latvéria em Vingadores: Doutor Destino?",
-     "url": "https://www.legiaodosherois.com.br/2026/quem-sao-as-bruxas-da-latveria-em-vingadores-doutor-destino.html",
-     "source": "Legião dos Heróis"
-    }
-   ]
-  },
-  {
-   "term": "recuperação judicial vasco",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Justiça determina o fim da recuperação judicial do Vasco; entenda",
-     "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/18/justica-determina-o-fim-da-recuperacao-judicial-do-vasco-entenda.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Justiça decreta o fim da recuperação judicial do Vasco",
-     "url": "https://odia.ig.com.br/esporte/vasco/2026/12/7333192-justica-decreta-o-fim-da-recuperacao-judicial-do-vasco.html",
-     "source": "O Dia"
-    }
-   ]
-  },
-  {
-   "term": "clima em porto alegre",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Previsão do tempo hoje para Arambaré (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-arambare-rs-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+     "title": "Paraná tem 148 cidades que podem registrar temporais com ventos de até 60 km/h, diz Inmet; veja a lista",
+     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/18/previsao-tempo-parana.ghtml",
      "source": "G1"
     },
     {
-     "title": "Frio pela manhã, calorão à tarde; veja a previsão do tempo para esta quinta-feira",
-     "url": "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/frio-pela-manha-calorao-a-tarde-veja-a-previsao-do-tempo-para-esta-quinta-feira-cmxqfxy1n01110189xcusryjy.html",
-     "source": "GZH"
+     "title": "Paraná tem alertas de temporais para sexta-feira e fim de semana",
+     "url": "https://www.tribunapr.com.br/noticias/parana/alerta-tempestades-parana-granizo-ventos-fim-de-semana/",
+     "source": "Tribuna do Paraná"
     }
    ]
   },
   {
-   "term": "lyoto machida",
+   "term": "gisele bündchen",
    "traffic": "200+",
    "news": [
     {
-     "title": "Lenda brasileira do UFC sai da aposentadoria e luta no Natal",
-     "url": "https://www.lance.com.br/lutas/ultimo-dragao-ex-campeao-do-ufc-lyoto-machida-sai-da.html",
-     "source": "LANCE!"
+     "title": "Estilo brasileiro: Gisele Bündchen combina regata de tricô vazado e jeans de cintura baixa",
+     "url": "https://ffw.com.br/noticias/moda/estilo-brasileiro-gisele-bundchen-combina-regata-de-trico-vazado-e-jeans-de-cintura-baixa/",
+     "source": "FFW"
     },
     {
-     "title": "Lyoto Machida retorna após quatro anos e luta no Natal",
-     "url": "https://www.spacemoney.com.br/esportes/lyoto-machida-volta-luta-natal-dolidze/",
-     "source": "SpaceMoney"
+     "title": "Ex-BBB Samira Sagr posa de lingerie e asas à la Gisele Bündchen; fotos",
+     "url": "https://natelinha.uol.com.br/famosos/2026/12/17/ex-bbb-samira-sagr-posa-de-lingerie-e-asas-a-la-gisele-bundchen-fotos-251988.php",
+     "source": "NaTelinha"
+    }
+   ]
+  },
+  {
+   "term": "ana elisa",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "MPF processa influenciador e redes sociais por discurso de ódio contra deputada Ana Elisa",
+     "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/18/mpf-processa-influenciador-e-redes-sociais-por-discurso-de-odio-contra-deputada-ana-elisa.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "MPF processa influenciador e redes por ofensas contra deputada Ana Elisa",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/mpf-processa-influenciador-e-redes-por-discurso-de-odio-contra-deputada-eleita.ghtm",
+     "source": "UOL Notícias"
+    }
+   ]
+  },
+  {
+   "term": "botafogo",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Botafogo se reúne com Rodrigo Caetano, ex-CBF, em busca de novo executivo de futebol",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/18/botafogo-se-reune-com-rodrigo-caetano-ex-cbf-em-busca-de-novo-executivo-de-futebol.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Rodrigo Caetano abre conversas com Botafogo para cargo no departamento de futebol; veja bastidores",
+     "url": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17656159/botafogo-rodrigo-caetano-abre-conversas-por-cargo-departamento-futebol-veja-bastidores",
+     "source": "ESPN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "loteria",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Loterias: Caixa antecipa sorteios do domingo para este sábado",
+     "url": "https://g1.globo.com/loterias/noticia/2026/12/19/loterias-caixa-antecipa-sorteios-do-domingo-para-este-sabado.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Loterias da Caixa terão sorteios mais cedo na véspera de Natal; veja os horários",
+     "url": "https://www.infomoney.com.br/consumo/loterias-da-caixa-terao-sorteios-mais-cedo-na-vespera-de-natal-veja-os-horarios/",
+     "source": "InfoMoney"
+    }
+   ]
+  },
+  {
+   "term": "richarlison jogador",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Richarlison nega investida em Belle Kinzel e questiona exposição em vídeo",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/18/richarlison-nega-segunda-intencao-e-questiona-exposicao-por-influencer.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Influenciadora expõe mensagens de Richarlison e relata contatos por e-mail",
+     "url": "https://www.terra.com.br/esportes/futebol/influenciadora-expoe-mensagens-de-richarlison-e-relata-contatos-por-e-mail,41c44738aef9aae9b151b95212263f9b7foo4ujr.html",
+     "source": "Terra"
+    }
+   ]
+  },
+  {
+   "term": "início",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "STF mantém início da reforma tributária em janeiro de 2027",
+     "url": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+     "source": "Migalhas"
+    },
+    {
+     "title": "Reforma tributária é importante, mas é preciso mais prazo, diz CNI",
+     "url": "https://www.poder360.com.br/poder-economia/reforma-tributaria-e-importante-mas-e-preciso-mais-prazo-diz-cni/",
+     "source": "Poder360"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Lua hoje: confira a fase da Lua deste sábado 19/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-sabado-19-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-19T07:38:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 19 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
   {
    "title": "Skydive chega ao Windows e permite controlar o computador falando com o ChatGPT",
    "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
@@ -177,14 +233,6 @@
    "source": "Olhar Digital",
    "date": "2026-12-18T21:34:31.000Z",
    "desc": "Executivos de grandes instituições financeiras avaliam que governos estrangeiros podem estar por trás de parte das invasões; IA aumenta a velocidade e a sofisticação das ameaças",
-   "deal": false
-  },
-  {
-   "title": "A culpa é da IA? Por que consoles e PCs gamers podem ficar mais caros em 2027",
-   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/inteligencia-artificial-precos-consoles-pc-gamer-2027/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T21:00:00.000Z",
-   "desc": "A expansão da inteligência artificial (IA) pode ter consequências para o mercado de videogames. A crescente demanda por componentes utilizados em data centers pressiona a produção de semicondutores, especialmente de memórias. Nesta sexta-feira (18), a imprensa internacional repercutiu as declarações de Hiroki Totoki,…",
    "deal": false
   },
   {

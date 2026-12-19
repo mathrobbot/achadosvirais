@@ -1,4 +1,70 @@
 {
+ "como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela": {
+  "title": "Férias sem vazamento: o caminho invisível dos seus dados quando você reserva uma viagem",
+  "intro": "Comprar passagem e reservar hotel pela internet virou rotina, mas pouca gente para pra pensar em quantas mãos recebem nome, documento e até detalhes de saúde no processo. Com ataques digitais cada vez mais frequentes, e com o medo de que a inteligência artificial deixe os criminosos ainda mais rápidos, o turismo entrou na mira. Vale entender o que acontece com suas informações e o que dá para fazer para se expor menos.",
+  "body": [
+   {
+    "h": "Vazamentos recentes acenderam o alerta"
+   },
+   "Em dezembro, o aeroporto Changi, de Singapura, informou que invasores levaram informações de aproximadamente 1,7 milhão de viajantes, inclusive dados de passaporte. Pouco antes, a australiana Flight Centre relatou um problema numa plataforma terceirizada de hospedagem, que guardava datas de nascimento, passaportes e, em poucos casos, dados de saúde. Ao longo do ano, nomes grandes do setor, como Booking.com, Expedia e Amadeus, também passaram por falhas.",
+   {
+    "h": "Uma reserva, dezenas de empresas"
+   },
+   "O problema não é só a quantidade de dados pedidos, mas a fila de empresas que recebe tudo sem o cliente saber. A marca estampada no bilhete é apenas uma peça. Entram na conta a agência que vendeu, companhias parceiras que fazem trechos do roteiro, administradoras de aeroportos, empresas de serviço em solo e os grandes sistemas de distribuição que conectam reservas no mundo inteiro.",
+   "Esses registros de passageiro podem acumular anotações que o viajante nunca vê, como comentários de funcionários, informações de parentes que nem vão viajar e até se o casal pediu cama de casal ou duas de solteiro. Basta que o criminoso entre em uma única conta dessa corrente para chegar aos dados.",
+   {
+    "h": "Página de confirmação também pode vazar"
+   },
+   "Hotéis que colocam anúncios ou botões de redes sociais na tela de confirmação podem, por má configuração, entregar e-mail e código da reserva a terceiros. Com esses dois itens, alguém consegue abrir a reserva, mudar, cancelar e ver o que foi enviado ali, às vezes até cópia de passaporte. Hoje mais hotéis pedem um código de uso único para confirmar a identidade, mas sistemas antigos e frágeis seguem em uso.",
+   "Outro ponto: muita empresa pede mais do que precisa, por via das dúvidas, e guarda por tempo indefinido. Mesmo pedindo exclusão, cópias podem continuar com outros parceiros. Em novembro, sites falsos de hotel foram flagrados exibindo nomes, telefones, datas e valores de hóspedes reais, matéria-prima perfeita para mensagens de golpe bem convincentes.",
+   {
+    "h": "Hotel pequeno não é garantia"
+   },
+   "Reservar direto no site do hotel parece mais seguro, mas a tecnologia por trás pode ser de outra empresa. Estabelecimentos pequenos costumam ter sistemas defasados e pouca estrutura de proteção, enquanto os grandes atraem ataques pelo volume de clientes. No fim, o que pesa é a tecnologia usada e como ela foi configurada.",
+   "A dica dos especialistas é ler a política de privacidade, mesmo sendo chata: veja quais dados são pedidos, com quem são divididos, por quanto tempo ficam guardados, se dá para reservar sem criar conta e se existe um jeito simples de consultar ou apagar suas informações. E cuidado ao planejar a viagem com um assistente de IA: a conversa amigável faz muita gente contar problemas de saúde ou situação financeira sem perceber.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "Na prática, quem viaja deve tratar cada formulário como uma pequena exposição. Informe só o obrigatório, prefira compras sem cadastro quando possível, ative a verificação extra nas contas e desconfie de qualquer mensagem que cite detalhes da sua reserva pedindo pagamento ou login. Menos dados espalhados significa menos chance de virar alvo."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+  "date": "2026-12-19T08:00:00.000Z",
+  "written": "2026-12-19T09:59:43.890Z"
+ },
+ "seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do": {
+  "title": "Conversa com o ChatGPT no computador da firma pode virar prova contra você",
+  "intro": "Um caso julgado em São Paulo trouxe uma pergunta que muita gente nem tinha se feito: a empresa pode olhar o que você digita no ChatGPT? A resposta curta é que depende do aparelho, do aviso dado ao funcionário e do motivo da checagem. E os advogados não concordam totalmente sobre onde fica a linha.",
+  "body": [
+   {
+    "h": "O caso que levantou a discussão"
+   },
+   "Uma trabalhadora grávida foi dispensada por justa causa depois de entregar um atestado com data e horário alterados para justificar uma falta. Ao investigar, a empresa achou no histórico pessoal dela no ChatGPT um pedido para a ferramenta fazer justamente essa alteração. Ela recorreu, dizendo que o acesso feriu sua intimidade e o sigilo dos seus dados, e pediu de volta a estabilidade da gestante, o plano de saúde, verbas da rescisão e indenização.",
+   "A magistrada de Diadema, na Grande São Paulo, responsável pelo processo na 4ª Vara Trabalhista, negou tudo. Para ela, a prova era válida porque a empresa tinha regras de monitoramento, e o documento adulterado já configurava falta grave. Um levantamento encontrou quatro processos trabalhistas em que a ferramenta de IA serviu de prova, com a justa causa mantida em três.",
+   {
+    "h": "O que a lei diz"
+   },
+   "A Constituição protege vida privada, intimidade e dados pessoais. A CLT, por outro lado, garante ao patrão o poder de organizar e fiscalizar o trabalho. A LGPD também entra no jogo: a empresa não precisa necessariamente de consentimento, mas precisa de uma base legal, deixar claro para que serve o monitoramento e olhar só o necessário.",
+   {
+    "h": "Onde os advogados divergem"
+   },
+   "Uma corrente entende que o que manda é o equipamento. Se o computador ou celular é da empresa, o funcionário foi avisado antes e a checagem tem objetivo profissional, como segurança ou apuração de irregularidade, o conteúdo pode ser visto, mesmo numa conta pessoal. Quem usa o aparelho da firma para assuntos próprios assume esse risco.",
+   "Outra corrente defende que conta pessoal tem proteção maior, mesmo aberta numa máquina corporativa. O acesso só seria legítimo em situações excepcionais ligadas ao trabalho, e é preciso avaliar se havia caminho menos invasivo. Se a prova vier de violação de privacidade, pode ser descartada, e a justa causa cai se não houver outras provas.",
+   "Há ainda um alerta técnico: um pedido feito à IA não prova, sozinho, que a fraude aconteceu. É preciso checar contexto, autenticidade e outras evidências. No caso de Diadema, pesaram a autorização de acesso ao equipamento, a política interna de segurança, a ligação direta com a irregularidade e informações da própria clínica.",
+   {
+    "h": "Se acessarem suas conversas"
+   },
+   "Quem desconfiar de acesso indevido pode pedir à empresa explicações sobre o que foi visto, por qual motivo e se algo foi repassado a terceiros, direito garantido pela LGPD. Comprovada a violação, é possível pedir indenização na Justiça do Trabalho, mesmo sem demissão, ou contestar as provas de uma justa causa.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "A lição é simples: computador e celular de trabalho não são lugar para assuntos pessoais, e isso inclui chatbots. Faça login nas suas contas só nos seus aparelhos, leia o manual interno sobre uso de tecnologia e lembre que o histórico de uma IA fica guardado e pode ser lido por quem tiver acesso à máquina."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
+  "date": "2026-12-19T06:00:01.000Z",
+  "written": "2026-12-19T09:59:50.012Z"
+ },
  "skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com": {
   "title": "Agora o ChatGPT mexe no seu PC com Windows: conheça o Skydive",
   "intro": "A OpenAI levou para o Windows o Skydive, recurso em que a inteligência artificial assume o mouse e o teclado para cumprir pedidos feitos em voz alta ou por texto. A estreia tinha acontecido poucos dias antes no macOS, só para quem paga os planos mais caros. Agora, além do novo sistema, a empresa liberou um período de teste gratuito para mais gente.",
@@ -32,6 +98,39 @@
   "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
   "date": "2026-12-19T01:58:31.000Z",
   "written": "2026-12-19T03:59:22.716Z"
+ },
+ "dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-w": {
+  "title": "Taxa de embarque pendente no WhatsApp? É golpe com dados de passageiros da Gol",
+  "intro": "Passageiros da Gol estão recebendo no WhatsApp uma cobrança que parece oficial: uma suposta taxa de embarque em aberto, com ameaça de perder o voo se não pagarem rápido. A mensagem é falsa e usa informações reais que vazaram da companhia, o que deixa tudo mais crível. O alerta partiu da empresa de segurança Kaspersky.",
+  "body": [
+   {
+    "h": "Como a cobrança chega"
+   },
+   "O texto traz detalhes verdadeiros do voo da pessoa, e é isso que engana. O valor pedido é pequeno, perto de R$ 50, e o prazo é apertado: até duas horas para pagar, senão o embarque seria bloqueado. A combinação de quantia baixa com pressa faz muita gente pagar sem parar para conferir.",
+   {
+    "h": "O caminho do dinheiro"
+   },
+   "O link leva a uma página criada há pouco tempo que copia o visual da companhia aérea. Ali o pagamento é pedido por Pix, com um QR Code dinâmico que expira. Depois da transferência, o valor passa por intermediários e cai em contas de terceiros sem ligação com a Gol, o que torna difícil seguir a pista. A Kaspersky diz já ter derrubado cinco endereços usados no esquema.",
+   "Segundo o pesquisador-líder de segurança da empresa, Fabio Assolini, ter os dados reais nas mãos é o que dá força à abordagem, e o prazo curto completa a armadilha ao impedir que a vítima pense com calma.",
+   {
+    "h": "O que a Gol diz"
+   },
+   "A companhia afirmou não ter achado sinal de que senhas ou informações de cartão e pagamento tenham sido expostas. Informou ainda que levou o caso à ANPD, o órgão federal que fiscaliza o uso de informações pessoais, e contratou especialistas independentes para apurar o incidente.",
+   {
+    "h": "Como se proteger"
+   },
+   "Recebeu cobrança assim? Ignore e confira direto nos canais oficiais: site, aplicativo ou central de atendimento pelo 0300 115 2121. Nunca use o link da mensagem.",
+   "Antes de confirmar qualquer Pix, olhe o nome de quem vai receber. Se aparecer uma pessoa física ou uma empresa que não tem nada a ver com a Gol, cancele. Esse é um dos sinais mais fáceis de perceber e um dos mais ignorados na pressa.",
+   "Quem pode ter tido dados expostos deve acompanhar o próprio CPF no Registrato, serviço gratuito do Banco Central. Lá dá para ver contas abertas, chaves Pix cadastradas e empréstimos ligados ao documento, o que ajuda a flagrar algo estranho cedo.",
+   {
+    "h": "O que muda para quem compra e usa tecnologia"
+   },
+   "Golpes com dados verdadeiros estão ficando mais comuns, e a regra passa a ser desconfiar até de mensagem que acerta seus detalhes. Companhia aérea não cobra taxa surpresa por WhatsApp com prazo de horas. Sempre que pedirem dinheiro com urgência, feche a conversa, abra o aplicativo oficial e confirme por lá. E deixe o Registrato nos favoritos: leva poucos minutos e pode evitar dor de cabeça grande."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
+  "date": "2026-12-18T23:09:00.000Z",
+  "written": "2026-12-19T09:59:54.069Z"
  },
  "xbox-em-2026-como-foi-o-ano-da-microsoft-nos-videogames": {
   "title": "Nova chefe, cortes e jogos de peso: o ano em que o Xbox se reinventou",
