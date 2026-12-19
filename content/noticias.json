@@ -1,4 +1,70 @@
 {
+ "como-acontece-o-burn-in-em-monitores-oled-e-como-evita-lo": {
+  "title": "Monitor OLED marcado para sempre? Entenda o burn-in e saiba como fugir dele",
+  "intro": "Quem comprou ou está de olho em um monitor OLED já ouviu falar do tal burn-in, aquela sombra que fica gravada na tela e não sai mais. O medo é compreensível, mas a explicação é mais simples do que parece: não se trata de um defeito de fábrica, e sim de um efeito natural de como esse tipo de painel funciona. Com alguns cuidados básicos, dá para usar a tela por anos sem dor de cabeça.",
+  "body": [
+   {
+    "h": "Por que o OLED é diferente"
+   },
+   "Nas telas LCD, como as de painel IPS ou VA, existe uma luz de fundo sempre acesa que atravessa uma camada de cristal líquido. No OLED a lógica muda: cada ponto da imagem produz a própria luz, ligando e desligando de forma independente. Daí vêm o preto de verdade e o contraste altíssimo que conquistaram gamers e editores de imagem.",
+   "O outro lado da moeda é que esses pontos de luz são feitos de material orgânico, que se desgasta com o uso. Um pixel que passa muito tempo mostrando branco ou cores fortes no brilho máximo gasta mais energia, esquenta mais e envelhece antes dos vizinhos que estão desligados ou mostrando cores escuras.",
+   {
+    "h": "Como a marca fantasma aparece"
+   },
+   "O problema surge quando uma mesma área da tela mostra algo parado por centenas de horas somadas, enquanto o resto da imagem vive mudando. Aquela região perde parte do brilho que conseguia atingir, e o contorno do elemento fixo passa a aparecer, principalmente sobre fundos claros. Os exemplos clássicos são ícones da área de trabalho, a barra do navegador e os indicadores de vida em jogos.",
+   "Nem todas as cores envelhecem no mesmo ritmo. O subpixel azul costuma pedir mais energia e se desgasta antes do verde e do vermelho. Por isso as fabricantes vêm adotando camadas emissoras adicionais, dissipação de calor com grafeno e ajustes automáticos de voltagem que deixam o envelhecimento do painel mais uniforme.",
+   {
+    "h": "PC é o cenário mais exigente"
+   },
+   "Uma TV OLED passa a maior parte do tempo exibindo filmes e séries, com imagem sempre em movimento. No computador é outra história: ficamos horas com janelas maximizadas, menus laterais, abas fixas e a barra do sistema sempre no mesmo lugar, seja no Windows, no macOS ou no Linux. Nos games, o risco cresce para quem joga um único título por centenas de horas, com minimapa, munição e status brilhantes sempre na tela.",
+   {
+    "h": "Hábitos que protegem a tela"
+   },
+   "Os modelos atuais já trazem proteções, mas o usuário ajuda muito. Deixar a barra de tarefas se escondendo sozinha e ligar o modo escuro em apps e navegadores mantém boa parte dos pixels apagados ou com pouco brilho. Para o fundo de tela, o ideal é preto, imagens escuras que trocam sozinhas de tempos em tempos ou um protetor de tela que entre após dois ou três minutos parado.",
+   "No dia a dia de trabalho, use um brilho confortável para o ambiente e guarde o brilho máximo e o HDR para jogos e filmes. E nunca desligue as funções de manutenção do monitor: o leve deslocamento de pixels deve ficar sempre ativo, e o ciclo de atualização do painel precisa rodar quando a tela entra em repouso.",
+   {
+    "h": "O que isso muda para quem vai comprar"
+   },
+   "O burn-in não deve assustar quem quer um OLED, mas precisa entrar na conta. Se você passa o dia com planilhas e janelas fixas, os cuidados acima viram rotina obrigatória. Se o uso mistura jogos, filmes e trabalho, a tecnologia entrega uma imagem difícil de bater e, com hábitos simples, dura por muitos anos."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/hardware/burn-in-monitores-como-acontece-como-evitar/",
+  "date": "2026-12-19T18:00:00.000Z",
+  "written": "2026-12-19T18:59:59.079Z"
+ },
+ "regulacao-dos-streamings-pode-deixar-netflix-prime-video-e-disney-mais": {
+  "title": "Lei dos streamings aprovada: sua assinatura da Netflix vai subir?",
+  "intro": "O Brasil está perto de ter regras próprias para os serviços de streaming. O Senado aprovou o projeto de lei 2.331/2022, que agora depende apenas de sanção presidencial. A proposta obriga plataformas como Netflix, Prime Video e Disney+ a investir mais em conteúdo nacional e cria uma nova contribuição sobre o faturamento delas no país. A pergunta que todo assinante faz é inevitável: isso vai pesar no bolso?",
+  "body": [
+   {
+    "h": "Mais filmes e séries brasileiras no catálogo"
+   },
+   "O ponto mais visível da lei é a cota de conteúdo nacional. As plataformas vão precisar reservar pelo menos 10% do catálogo para títulos brasileiros. A mudança não acontece de uma vez: depois do primeiro ano de vigência, a exigência começa em 2% e cresce 1,6 ponto a cada ano até chegar aos 10%.",
+   "Não basta ter as produções escondidas no catálogo. O texto exige que filmes e séries nacionais ganhem destaque na página inicial, nos resultados de busca e nas recomendações, facilitando que o público encontre esse conteúdo.",
+   {
+    "h": "A nova cobrança sobre as plataformas"
+   },
+   "A lei também estende aos streamings a Condecine, contribuição criada para financiar o cinema nacional. A alíquota pode chegar a 3% do que cada empresa fatura por ano em território brasileiro. Há um incentivo embutido: até 60% do valor devido pode ser abatido se a plataforma licenciar produções nacionais independentes ou investir na formação de profissionais do setor.",
+   "Os defensores do projeto lembram que cinemas e TV por assinatura já pagam essa contribuição desde os anos 2000. Na visão deles, a regra corrige uma diferença de tratamento entre quem distribui conteúdo audiovisual no país.",
+   {
+    "h": "Então a mensalidade vai aumentar?"
+   },
+   "Não existe resposta definitiva. Quem paga a contribuição são as plataformas, e não o assinante, por isso o reajuste não faz parte do que a lei determina. Ao mesmo tempo, o texto não proíbe que as plataformas repassem os novos custos para o preço final.",
+   "A preocupação é que a soma das obrigações, entre contribuição e cotas, aumente o custo de operar no Brasil. Especula-se que serviços estrangeiros possam diluir esse gasto em reajustes anuais. Mas tudo depende de a lei ser sancionada sem vetos e de uma implementação longa, então não há efeito imediato na fatura.",
+   {
+    "h": "Quem ganha com a mudança"
+   },
+   "A expectativa é de mais dinheiro circulando na produção audiovisual brasileira, sobretudo entre produtoras independentes e em regiões fora do eixo Rio-São Paulo, que devem ganhar prioridade. A lei ainda impede que o desconto fiscal seja usado para bancar produções originais de outros países, protegendo a propriedade intelectual nacional e a geração de empregos no setor.",
+   {
+    "h": "O que isso muda para quem assina streaming"
+   },
+   "No curto prazo, nada muda na sua conta. Com o tempo, a tendência é ver mais produções brasileiras em destaque nas telas iniciais e, possivelmente, reajustes justificados pelos novos custos. Vale acompanhar os comunicados das plataformas e revisar quantos serviços você mantém ao mesmo tempo, porque somar várias assinaturas pode ficar mais caro nos próximos anos."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/entretenimento/regulacao-dos-streamings-pode-deixar-netflix-prime-video-disney-mais-caros/",
+  "date": "2026-12-19T17:30:05.000Z",
+  "written": "2026-12-19T18:59:59.080Z"
+ },
  "5-melhores-jogos-exclusivos-de-xbox-series-para-jogar-agora": {
   "title": "Ainda vale ter um Xbox? Cinco jogos que só rodam no console da Microsoft",
   "intro": "Quem comprou um Xbox Series nos últimos anos viu boa parte dos jogos da casa ganhar versões para PlayStation 5 e Nintendo Switch. Mesmo assim, o console ainda guarda alguns títulos que não saíram de lá, ao menos por enquanto. E a própria Microsoft já dá sinais de que quer voltar a segurar parte dos lançamentos só para a sua plataforma.",
