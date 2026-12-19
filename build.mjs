@@ -700,6 +700,28 @@ if (videos.length) {
   write(from, layout({ from, path: from, title: "Vídeos virais", description: "Vídeos curtos dos produtos úteis que viralizaram, com o link para comprar logo embaixo.", body }));
 }
 
+// ---------- Link da bio (/links/) ----------
+// content/bio.json: [{ "n": número que aparece no vídeo, "produto": "nome igual ao da vitrine" }]
+// O vídeo diz "produto 12 no link da bio"; a página lista do mais novo para o mais antigo e tem busca pelo número.
+{
+  const bioFile = join(root, "content/bio.json");
+  const bio = (existsSync(bioFile) ? JSON.parse(readFileSync(bioFile, "utf8")) : [])
+    .map((b) => ({ ...b, prod: b.link ? { name: b.produto || "", link: b.link, image: b.image || "" } : findProduct(b.produto) }))
+    .filter((b) => b.prod && b.prod.link)
+    .sort((a, b) => b.n - a.n);
+  const from = "links";
+  const body = `
+<section class="bio wrap-narrow">
+  <div class="bio-head"><img src="${href(from, "assets/img/vivi-rosto.jpg")}" alt="" width="64" height="64"><h1>Achados dos vídeos</h1><p>Viu um achado no vídeo? Procure pelo número.</p>
+  <input class="bio-busca" type="search" inputmode="numeric" placeholder="Número do vídeo" aria-label="Número do vídeo" data-bio-busca></div>
+  ${site.whatsappCanal ? `<a class="bio-wpp" href="${esc(site.whatsappCanal)}" target="_blank" rel="noopener">Ofertas do dia no WhatsApp</a>` : ""}
+  <ol class="bio-list">${bio.map((b) => `<li data-n="${b.n}"><a href="${esc(buyUrl(b.prod))}" target="_blank" rel="sponsored nofollow noopener"><em>${b.n}</em>${b.prod.image ? `<img src="${href(from, b.prod.image)}" alt="" loading="lazy" width="64" height="64">` : ""}<span><b>${esc(b.prod.name)}</b><small><i class="ml-ic" aria-hidden="true"></i>Compre aqui</small></span></a></li>`).join("")}</ol>
+  <p class="bio-mais"><a href="${href(from, "")}">Ver todos os achados no site</a></p>
+</section>
+<script>{const i=document.querySelector('[data-bio-busca]');i&&i.addEventListener('input',()=>{const q=i.value.replace(/\\D/g,'');document.querySelectorAll('.bio-list li').forEach(li=>{li.hidden=!!q&&li.dataset.n!==q})})}</script>`;
+  write(from, layout({ from, path: from, title: "Achados dos vídeos", description: "Os produtos que aparecem nos vídeos do Achados Virais, pelo número do vídeo.", body, noindex: true }));
+}
+
 // ---------- Posts ----------
 for (const post of sorted) {
   const from = post.slug;
