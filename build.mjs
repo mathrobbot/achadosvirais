@@ -21,6 +21,20 @@ for (const post of posts) for (const p of post.products) {
   if (m.name) p.name = m.name;
   for (const k of ["preco", "preco_antigo", "preco_data"]) if (m[k] != null) p[k] = m[k];
 }
+// Preços coletados no ML ficam em content/precos.json, por link meli.la: {"https://meli.la/x": {"preco": 99.9, "preco_antigo": 129.9, "data": "2026-12-19T11:00:00Z"}}.
+// Trava contra propaganda enganosa: preço com mais de PRECO_MAX_HORAS some sozinho do site (o build roda a cada 3h).
+const PRECO_MAX_HORAS = 48;
+const precos = (() => { try { return JSON.parse(readFileSync(join(root, "content/precos.json"), "utf8")); } catch { return {}; } })();
+const BUILD_NOW = Date.now();
+function precoDe(p) {
+  const r = p.link && precos[p.link];
+  if (!r || !r.data) return null;
+  const age = (BUILD_NOW - Date.parse(r.data)) / 36e5;
+  if (!(age >= -1 && age <= PRECO_MAX_HORAS)) return null;
+  return r;
+}
+// Fora de estoque no ML (coleta recente): sai das vitrines e não mostra preço
+const indisponivel = (link) => precoDe({ link })?.disponivel === false;
 const hasImg = (src) => !!src && (/^https?:/.test(src) || existsSync(join(dirname(fileURLToPath(import.meta.url)), src)));
 for (const post of posts) {
   if (!hasImg(post.image)) delete post.image;
@@ -96,7 +110,7 @@ const vitrine = (() => {
   }
   const extra = existsSync(vitrineFile) ? JSON.parse(readFileSync(vitrineFile, "utf8")) : [];
   for (const v of extra) { if (!v.link || !v.image || seen.has(v.link)) continue; seen.add(v.link); const cat = String(v.cat || "").toLowerCase(); out.push({ ...v, cat: catAlias[cat] || cat, pack: true, specs: v.specs || [] }); }
-  return out;
+  return out.filter((v) => !indisponivel(v.link));
 })();
 // Categorias só aparecem no menu quando já têm pelo menos 4 produtos (nada de página vazia)
 const catCount = (slug) => vitrine.filter((v) => v.cat === slug).length + posts.filter((p) => p.category === slug).flatMap((p) => p.products).filter((x) => !x.link || !vitrine.some((v) => v.link === x.link)).length;
@@ -168,21 +182,11 @@ function productButton(p, extraClass = "") {
 }
 // Preço: só aparece quando o dado existe (campos preco, preco_antigo, preco_data no produto). Nunca inventar.
 const brl = (n) => "R$ " + Number(n).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-// Preços coletados no ML ficam em content/precos.json, por link meli.la: {"https://meli.la/x": {"preco": 99.9, "preco_antigo": 129.9, "data": "2026-12-19T11:00:00Z"}}.
-// Trava contra propaganda enganosa: preço com mais de PRECO_MAX_HORAS some sozinho do site (o build roda a cada 3h).
-const PRECO_MAX_HORAS = 48;
-const precos = (() => { try { return JSON.parse(readFileSync(join(root, "content/precos.json"), "utf8")); } catch { return {}; } })();
-const BUILD_NOW = Date.now();
-function precoDe(p) {
-  const r = p.link && precos[p.link];
-  if (!r || !Number(r.preco) || !r.data) return null;
-  const age = (BUILD_NOW - Date.parse(r.data)) / 36e5;
-  if (!(age >= -1 && age <= PRECO_MAX_HORAS)) return null;
-  return r;
-}
 function priceTag(p) {
   const r = precoDe(p);
   if (!r) return "";
+  if (r.disponivel === false) return `<div class="price"><small>Indisponível no Mercado Livre agora</small></div>`;
+  if (!Number(r.preco)) return "";
   p = { preco: r.preco, preco_antigo: r.preco_antigo, preco_data: new Date(r.data).toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" }) };
   const now = Number(p.preco);
   if (!now) return "";
@@ -410,7 +414,7 @@ function write(path, html) {
 
 // Coleta os achadinhos de todos os posts
 const achadinhos = sorted.flatMap((post) =>
-  post.products.filter((p) => p.achadinho).map((p) => ({ ...p, post }))
+  post.products.filter((p) => p.achadinho && !indisponivel(p.link)).map((p) => ({ ...p, post }))
 );
 
 function achadinhoCard(from, a) {
@@ -482,7 +486,7 @@ function shortName(n) {
 {
   const [hero, ...rest] = sorted;
   const heroCat = catBySlug[hero.category];
-  const allProducts = sorted.flatMap((post) => post.products.map((p) => ({ ...p, post })));
+  const allProducts = sorted.flatMap((post) => post.products.filter((p) => !indisponivel(p.link)).map((p) => ({ ...p, post })));
   const prodImg = allProducts.filter((p) => p.image);
   const achImg = achadinhos.filter((p) => p.image);
   const thumb = (from, img) => href(from, img);
