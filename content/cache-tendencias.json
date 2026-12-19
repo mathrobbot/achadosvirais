@@ -1,142 +1,104 @@
 {
- "updated": "2026-12-19T00:59:45.203Z",
+ "updated": "2026-12-19T03:59:30.001Z",
  "searches": [
   {
-   "term": "ceará sporting club",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Em apresentação oficial, Alex explica por que escolheu o Ceará",
-     "url": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/17/em-apresentacao-oficial-alex-explica-por-que-escolheu-o-ceara.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Alex diz que nunca conversou com João Paulo Silva: \"Só conheço pela internet\"",
-     "url": "https://mais.opovo.com.br/jornal/esportes/2026/12/18/alex-diz-que-nunca-conversou-com-joao-paulo-silva-so-conheco-pela-internet.html",
-     "source": "O POVO"
-    }
-   ]
-  },
-  {
-   "term": "diretor financeiro",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Casas Bahia aprova troca de CFO e mudanças no conselho",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/casas-bahia-aprova-troca-de-cfo-e-mudancas-no-conselho.htm",
-     "source": "UOL Economia"
-    },
-    {
-     "title": "Casas Bahia anuncia Frederico Oldani como novo CFO",
-     "url": "https://neofeed.com.br/negocios/casas-bahia-anuncia-frederico-oldani-como-novo-cfo/",
-     "source": "NeoFeed"
-    }
-   ]
-  },
-  {
-   "term": "grizzlies x rockets",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Memphis Grizzlies xHouston Rockets palpites, NBA",
-     "url": "https://www.netflu.com.br/memphis-grizzlies-x-houston-rockets-palpites-nba-18-dez-2026/",
-     "source": "NETFLU"
-    }
-   ]
-  },
-  {
-   "term": "resultado da quina de hoje",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Quina: aposta de Mairinque leva R$ 19 milhões",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/18/quina-aposta-de-mairinque-leva-r-19-milhoes.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Quina sorteia prêmio de R$ 577 mil; confira dezenas",
-     "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/18/quina-concurso-7190-sorteio-18-de-dezembro.htm",
-     "source": "UOL Notícias"
-    }
-   ]
-  },
-  {
-   "term": "doença mpox sintomas",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "De uma \"espinha\" a um mês de isolamento: o relato de quem já teve Mpox",
-     "url": "https://www.cnnbrasil.com.br/saude/de-uma-espinha-a-um-mes-de-isolamento-o-relato-de-quem-ja-teve-mpox/",
-     "source": "CNN Brasil"
-    },
-    {
-     "title": "Em meio ao avanço da mpox, sociedade civil cobra do Ministério da Saúde respostas que vão além da vacinação",
-     "url": "https://agenciaaids.com.br/noticias/em-meio-ao-avanco-da-mpox-sociedade-civil-cobra-do-ministerio-da-saude-respostas-que-vao-alem-da-vacinacao/",
-     "source": "Agência Aids"
-    }
-   ]
-  },
-  {
-   "term": "mato grosso do sul",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Chuvas interditam 36 trechos de rodovias em MS; veja quais foram liberados e onde ainda há risco",
-     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/17/chuvas-interditam-28-trechos-de-rodovias-em-ms-veja-quais-foram-liberados-e-onde-ainda-ha-risco.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "MS registra em 100 dias volume de chuva equivalente à média esperada para o ano inteiro",
-     "url": "https://noticias.r7.com/jr-na-tv/video/ms-registra-em-100-dias-volume-de-chuva-equivalente-a-media-esperada-para-o-ano-inteiro-18122026/",
-     "source": "R7"
-    }
-   ]
-  },
-  {
-   "term": "spurs x bulls",
+   "term": "previsão do tempo porto alegre",
    "traffic": "500+",
    "news": [
     {
-     "title": "Spurs de Wembanyama enfrentam Bulls nesta sexta na NBA",
-     "url": "https://imprensa24h.com.br/spurs-de-wembanyama-enfrentam-bulls-nesta-sexta-na-nba/",
-     "source": "Imprensa 24h"
-    }
-   ]
-  },
-  {
-   "term": "gilmar mendes",
-   "traffic": "1000+",
-   "news": [
+     "title": "Frio pela manhã, calorão à tarde; veja a previsão do tempo para esta quinta-feira",
+     "url": "https://gauchazh.clicrbs.com.br/ambiente/noticia/2026/12/frio-pela-manha-calorao-a-tarde-veja-a-previsao-do-tempo-para-esta-quinta-feira-cmxqfxy1n01110189xcusryjy.html",
+     "source": "GZH"
+    },
     {
-     "title": "Gilmar Mendes critica excesso de decisões individuais no STF: 'Comprometem seriedade da Corte'",
-     "url": "https://g1.globo.com/politica/noticia/2026/12/18/gilmar-critica-guerra-de-decisoes-individuais-e-diz-que-embates-comprometem-seriedade-da-corte.ghtml",
+     "title": "Previsão do tempo hoje para Porto Alegre (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-porto-alegre-rs-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
      "source": "G1"
-    },
-    {
-     "title": "Gilmar questiona liminar de Fux que garantiu diplomação de Deltan",
-     "url": "https://www.migalhas.com.br/quentes/470837/gilmar-questiona-liminar-de-fux-que-garantiu-diplomacao-de-deltan",
-     "source": "Migalhas"
     }
    ]
   },
   {
-   "term": "lotofacil 3858",
-   "traffic": "1000+",
+   "term": "lyoto machida",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Resultado da Lotofácil 3857 tem três apostas com 15 acertos",
-     "url": "https://istoedinheiro.com.br/resultado-lotofacil-3857",
-     "source": "ISTOÉ DINHEIRO"
+     "title": "Lenda brasileira do UFC sai da aposentadoria e luta no Natal",
+     "url": "https://www.lance.com.br/lutas/ultimo-dragao-ex-campeao-do-ufc-lyoto-machida-sai-da.html",
+     "source": "LANCE!"
     },
     {
-     "title": "Resultado da Lotofácil 3858: confira as dezenas sorteadas nesta sexta-feira (18)",
-     "url": "https://www.estadao.com.br/einvestidor/loterias/resultado-da-lotofacil-3858-confira-as-dezenas-sorteadas-nesta-sexta-feira-18/",
-     "source": "Estadão"
+     "title": "Campeão do UFC, Lyoto Machida deixa aposentadoria após quatro anos e anuncia nova luta",
+     "url": "https://www.nsctotal.com.br/esportes/campeao-do-ufc-lyoto-machida-deixa-aposentadoria-apos-quatro-anos-e-anuncia-nova-luta",
+     "source": "NSC Total"
+    }
+   ]
+  },
+  {
+   "term": "memphis depay",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Memphis vai render bolada aos cofres do Corinthians",
+     "url": "https://www.terra.com.br/esportes/corinthians/memphis-vai-render-bolada-aos-cofres-do-corinthians,bf85008b40e35e70c05d611dacd935daqvx6b73u.html",
+     "source": "Terra"
+    },
+    {
+     "title": "Reação nas redes e influencers podem definir o próximo reforço do seu clube",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/mercado-da-bola-como-funciona.ghtm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "nba hoje",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Nikola Jokic e Ja Morant são multados em R$ 141 mil cada após briga em vitória dos Nuggets",
+     "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/18/nikola-jokic-e-ja-morant-sao-multados-em-r-141-mil-cada-apos-briga-em-vitoria-dos-nuggets.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Jokic e Morant levam multa de R$ 140 mil cada após briga na NBA",
+     "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/18/jokic-e-morant-levam-multa-de-us-25-mil-cada-apos-briga-na-nba.ghtm",
+     "source": "UOL"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Skydive chega ao Windows e permite controlar o computador falando com o ChatGPT",
+   "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
+   "source": "Olhar Digital",
+   "date": "2026-12-19T01:58:31.000Z",
+   "desc": "Ferramenta permite que a IA veja a tela, clique, digite e execute tarefas no computador; novidade também chega temporariamente a mais assinantes",
+   "deal": false
+  },
+  {
+   "title": "Google é pressionado a permitir que usuários desliguem recursos de IA",
+   "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/google-e-pressionado-a-permitir-que-usuarios-desliguem-recursos-de-ia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-19T01:41:50.000Z",
+   "desc": "Fundação de defesa dos direitos digitais lançou extensão que remove resumos gerados por IA do Google e do Bing",
+   "deal": false
+  },
+  {
+   "title": "OpenAI muda comando da segurança após conflitos entre pesquisadores",
+   "url": "https://olhardigital.com.br/2026/12/18/pro/openai-muda-comando-da-seguranca-apos-conflitos-entre-pesquisadores/",
+   "source": "Olhar Digital",
+   "date": "2026-12-19T00:58:01.000Z",
+   "desc": "Empresa reverte reorganização feita no meio do ano e coloca novamente as equipes de segurança sob supervisão de Mark Chen",
+   "deal": false
+  },
+  {
+   "title": "Brasil pode perder R$ 85 bilhões em data centers por atraso do governo",
+   "url": "https://olhardigital.com.br/2026/12/18/pro/brasil-pode-perder-r-85-bilhoes-em-data-centers-por-atraso-do-governo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-19T00:31:56.000Z",
+   "desc": "Setor afirma que R$ 28,4 bilhões já foram direcionados a outros países e alerta que mais R$ 56,8 bilhões podem deixar o Brasil nos próximos meses; falta de regulamentação trava benefícios fiscais",
+   "deal": false
+  },
   {
    "title": "Olhar Espacial: conheça a história da imagem que mudou nossa forma de ver o mundo",
    "url": "https://olhardigital.com.br/2026/12/18/colunistas/olhar-espacial-conheca-a-historia-da-imagem-que-mudou-nossa-forma-de-ver-o-mundo/",
@@ -242,27 +204,11 @@
    "deal": true
   },
   {
-   "title": "Suspeita de contrabando de chips da Nvidia leva EUA a punir unidade da Megaspeed",
-   "url": "https://olhardigital.com.br/2026/12/18/pro/suspeita-de-contrabando-de-chips-da-nvidia-leva-eua-a-punir-unidade-da-megaspeed/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T20:28:13.000Z",
-   "desc": "Governo estadunidense incluiu 47 entidades na relação de empresas impedidas de receber tecnologias avançadas dos EUA",
-   "deal": false
-  },
-  {
    "title": "Melhor monitor de 27 polegadas curvo em 2026: 10 modelos para maior imersão",
    "url": "https://tecnoblog.net/guias/monitor-27-polegadas-curvo/",
    "source": "Tecnoblog",
    "date": "2026-12-18T20:26:29.000Z",
    "desc": "De monitores QHD de 165Hz a telas competitivas de até 300Hz, veja os os prós e contras dos principais monitores curvos de 27 polegadas à venda no Brasil em 2026",
-   "deal": false
-  },
-  {
-   "title": "Conectar Nubank ao ChatGPT é seguro? Entenda o que acontece com seus dados",
-   "url": "https://olhardigital.com.br/2026/12/18/pro/entenda-o-que-acontece-com-seus-dados-quando-voce-usa-nubank-para-ias/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T20:16:17.000Z",
-   "desc": "Nova função deixa você consultar saldo e preparar Pix com IA, mas especialista alerta sobre riscos; entenda até que ponto isso é seguro",
    "deal": false
   },
   {
@@ -306,27 +252,11 @@
    "deal": false
   },
   {
-   "title": "Stranger Than Heaven ganha demo gratuita do prólogo no PS5 e Xbox, e música-tema com Snoop Dogg e Ado chega ao streaming",
-   "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/stranger-than-heaven-demo-gratuita-prologo/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T20:00:00.000Z",
-   "desc": "A SEGA e o RGG Studio liberaram a Kokura de 1915 para jogar de graça, com save transferível e arma exclusiva, a 29 dias do lançamento marcado para 15 de janeiro de 2027",
-   "deal": false
-  },
-  {
    "title": "IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson",
    "url": "https://canaltech.com.br/games/io-interactive-anuncia-sequencia-de-007-first-light-e-descarta-robert-pattinson/",
    "source": "Canaltech",
    "date": "2026-12-18T19:51:00.000Z",
    "desc": "A IO Interactive e a MGM Studios anunciaram nesta sexta-feira (18) a sequência oficial de 007 First Light. O estúdio afirmou que o desenvolvimento ainda está em estágios iniciais, mas que a história de James Bond nos videogames continuará. Ainda que o projeto não tenha um nome oficial, a desenvolvedora revelou o que o…",
-   "deal": false
-  },
-  {
-   "title": "IA acelera riscos à criptografia e Microsoft corre para reforçar segurança",
-   "url": "https://olhardigital.com.br/2026/12/18/seguranca/ia-acelera-riscos-a-criptografia-e-microsoft-corre-para-reforcar-seguranca/",
-   "source": "Olhar Digital",
-   "date": "2026-12-18T19:49:27.000Z",
-   "desc": "Empresa mudou prazo de 2029 para o fim de 2027 e cita riscos associados ao avanço da inteligência artificial e da computação quântica; iniciativa também inclui novas ferramentas para identificar fragilidades em sistemas",
    "deal": false
   },
   {

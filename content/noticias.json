@@ -1,4 +1,38 @@
 {
+ "skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com": {
+  "title": "Agora o ChatGPT mexe no seu PC com Windows: conheça o Skydive",
+  "intro": "A OpenAI levou para o Windows o Skydive, recurso em que a inteligência artificial assume o mouse e o teclado para cumprir pedidos feitos em voz alta ou por texto. A estreia tinha acontecido poucos dias antes no macOS, só para quem paga os planos mais caros. Agora, além do novo sistema, a empresa liberou um período de teste gratuito para mais gente.",
+  "body": [
+   {
+    "h": "O que o Skydive faz na prática"
+   },
+   "A proposta é simples de explicar: você diz o que quer e a IA executa. Dá para pedir que ela ache um ajuste escondido nas configurações, mude partes de um documento, abra e percorra aplicativos ou encadeie etapas em programas diferentes. Enquanto trabalha, o assistente enxerga a tela, move o cursor, clica e digita sozinho.",
+   "Quando a ideia é ensinar em vez de fazer, ele também pode desenhar e marcar pontos na própria interface, mostrando onde a pessoa deve clicar. E nada impede misturar os jeitos de conversar: começar falando e terminar digitando, ou o contrário, sem reiniciar a tarefa.",
+   {
+    "h": "Por que ficou mais rápido"
+   },
+   "A grande mudança técnica está na forma de olhar o computador. A versão anterior do controle de PC do ChatGPT funcionava com uma sequência de capturas de tela. O Skydive recebe um vídeo contínuo da área de trabalho, o que permite acompanhar o que muda enquanto age.",
+   "Pelas contas da OpenAI, as respostas chegam a ser 17 vezes mais rápidas no modo padrão e 26 vezes no modo turbo, sempre em comparação com a ferramenta antiga. No teste OSWorld 2.1, que mede o desempenho de IAs em programas de desktop, tarefas que levavam perto de 11 minutos caíram para uns dois, com precisão parecida. Vale lembrar que esses resultados vêm da própria empresa, sem verificação independente.",
+   {
+    "h": "Quem pode usar e até quando"
+   },
+   "No começo, o recurso era exclusivo dos planos Pro, que parte de US$ 100 por mês (cerca de R$ 570), e Business Premium. Com a chegada ao Windows, assinantes do Plus, de US$ 20 mensais (perto de R$ 114), e contas com assento Standard no ChatGPT Business ganharam até uma hora de uso por semana sem pagar a mais.",
+   "A oferta vale até as 15h, horário de Brasília, de 2 de janeiro de 2027. Para assinantes do Plus, ela não inclui Reino Unido, Suíça e os países do Espaço Econômico Europeu. Terminado o prazo, só segue usando quem tiver um plano com o recurso incluído. Para achar o botão, basta atualizar o aplicativo de desktop e olhar o rodapé da barra lateral; se não aparecer, a dica é fechar e abrir o programa de novo e conferir se a conta escolhida tem direito.",
+   {
+    "h": "Privacidade e travas de segurança"
+   },
+   "Para funcionar, o Skydive pede acesso à tela e, se você quiser falar com ele, ao microfone. Dá para interromper qualquer tarefa no meio. A OpenAI diz que não guarda imagens, vídeo da tela nem áudio, mas pode manter transcrições dos pedidos, resumos em texto do que apareceu e o histórico de ações quando seus filtros detectam algo suspeito.",
+   "Há ainda uma checagem em tempo real que barra ações consideradas arriscadas, e operações sensíveis, como mandar uma mensagem ou apagar um arquivo de vez, exigem a aprovação de quem está no comando. Especialistas lembram que um agente com esse poder pode errar ou ser enganado por instruções maliciosas escondidas em páginas e arquivos.",
+   {
+    "h": "O que muda para você"
+   },
+   "Para quem usa o computador no trabalho ou nos estudos, o Skydive aponta para um futuro em que tarefas chatas e repetitivas saem das suas mãos. O período gratuito é uma boa chance de testar sem gastar, mas a regra de ouro continua valendo: revise o que a IA faz, evite deixá-la sozinha com dados sensíveis e use a pausa sempre que algo parecer estranho."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
+  "date": "2026-12-19T01:58:31.000Z",
+  "written": "2026-12-19T03:59:22.716Z"
+ },
  "xbox-em-2026-como-foi-o-ano-da-microsoft-nos-videogames": {
   "title": "Nova chefe, cortes e jogos de peso: o ano em que o Xbox se reinventou",
   "intro": "Quem acompanha games sabe que o Xbox vinha de uma fase meio perdida, com foco crescente em assinatura e nuvem e cada vez menos atenção ao console. Em 2026, ano em que a marca completou 25 anos, a Microsoft resolveu mexer em quase tudo de uma vez: trocou o comando, reorganizou estúdios, mudou preços e voltou a falar em exclusivos. Veja como foi essa virada, mês a mês.",
@@ -163,6 +197,38 @@
   "url": "https://canaltech.com.br/carros/fiat-derrete-precos-e-vende-suv-esportivo-pelo-valor-do-hyundai-i20/",
   "date": "2026-12-18T20:05:00.000Z",
   "written": "2026-12-18T21:59:34.876Z"
+ },
+ "fone-da-samsung-vai-pausar-musica-automaticamente-se-voce-cair-no-sono": {
+  "title": "Dormiu ouvindo podcast? Os Galaxy Buds4 vão desligar o som para você",
+  "intro": "Quem pega no sono com fone no ouvido conhece a cena: acorda de madrugada com o episódio ainda rolando e a bateria lá embaixo. A Samsung parece estar preparando uma solução para isso. Um recurso que pausa músicas, podcasts e audiolivros quando a pessoa adormece deve chegar aos Galaxy Buds4 e Galaxy Buds4 Pro.",
+  "body": [
+   {
+    "h": "Como a novidade foi descoberta"
+   },
+   "A pista apareceu dentro do código de uma versão recente do Galaxy Buds Manager, o aplicativo que gerencia os fones da marca. Lá existe uma referência batizada de pause_media_when_you_are_asleep, nome que praticamente descreve a função sozinho. O achado indica que a fabricante trabalha em uma detecção de sono integrada à sua linha mais nova de fones.",
+   {
+    "h": "Como deve funcionar"
+   },
+   "Pelo que se sabe até aqui, o trabalho pesado fica com o celular. Quando o sistema perceber que o usuário dormiu, o smartphone manda uma ordem para os fones pararem a reprodução. A exigência é ter um aparelho Samsung rodando One UI 9.0 ou mais recente, e não há confirmação de que celulares Android de outras marcas serão compatíveis.",
+   "O objetivo é acabar com o áudio tocando a noite inteira depois que a pessoa já apagou. Na prática, isso dispensa aquele temporizador que muita gente esquece de ligar, ou o esforço de parar a faixa manualmente quando o sono já está batendo.",
+   {
+    "h": "Não é a primeira vez"
+   },
+   "A ideia não é totalmente inédita no catálogo da Samsung. Os Galaxy Buds On, modelo que prende na orelha no estilo clip-on, já contam com algo parecido. A diferença agora é que a tecnologia passaria também para os intra-auriculares tradicionais da família Buds4, que é o formato mais popular.",
+   {
+    "h": "O que ainda está em aberto"
+   },
+   "Nada foi anunciado oficialmente. A Samsung não confirmou o recurso e não deu previsão de quando ele pode chegar. Também não está claro se outros produtos do ecossistema, como o Galaxy Watch, o Galaxy Ring ou a pulseira Galaxy Fit, vão ajudar a identificar o sono com mais precisão.",
+   "Outra pergunta é sobre os fones mais antigos. Como tudo indica que a função depende principalmente do celular, é possível que ela não precise de peças especiais nos fones e acabe chegando a gerações anteriores dos Galaxy Buds. Por enquanto, isso é só uma hipótese.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "Se você costuma dormir ouvindo alguma coisa, vale ficar de olho nesse recurso antes de escolher um fone novo. Ele pode poupar bateria, evitar que você perca o ponto do audiolivro e tornar o hábito mais confortável. Por outro lado, a dependência de um celular Samsung com sistema recente pesa na decisão de quem usa aparelho de outra marca."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/fone-de-ouvido/fone-da-samsung-vai-pausar-musica-automaticamente-se-voce-cair-no-sono/",
+  "date": "2026-12-18T20:00:34.000Z",
+  "written": "2026-12-19T03:59:22.718Z"
  },
  "xiaomi-revela-redmi-note-18-pro-max-com-bateria-tao-grande-quanto-o-no": {
   "title": "Redmi Note 18 Pro Max chega com 10.080 mAh e garantia de troca de bateria",
