@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Republica a cada 3h para tirar do ar preço com mais de 48h, mesmo sem commit novo
+  schedule:
+    - cron: "17 */3 * * *"
 permissions:
   contents: read
   pages: write
