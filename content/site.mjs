@@ -5,10 +5,20 @@ export const site = {
   tagline: "Os produtos que estão bombando, garimpados e explicados sem enrolação.",
   description:
     "Achados Virais reúne os produtos de casa, dia a dia e tecnologia que estão viralizando, com dicas honestas e links diretos para comprar no Mercado Livre.",
+  // Redes sociais: cole o endereço completo do perfil. Vazio = o link não aparece no site.
   instagram: "", // ex.: "https://instagram.com/achadosvirais"
-  tiktok: "",
+  tiktok: "", // ex.: "https://www.tiktok.com/@achadosvirais"
+  youtube: "", // ex.: "https://www.youtube.com/@achadosvirais"
+  pinterest: "", // ex.: "https://br.pinterest.com/achadosvirais"
+  // Link de convite do Canal do WhatsApp (ex.: "https://whatsapp.com/channel/0029Va...").
+  // Preenchido = botão "Ofertas no WhatsApp" no rodapé, na página de alertas e no fim dos posts.
+  whatsappCanal: "",
+  // GoatCounter (estatística sem cookies): só o código da conta, ex.: "achadosvirais"
+  // para achadosvirais.goatcounter.com. Preenchido = conta visitas e cliques em "Compre aqui".
+  goatcounter: "",
   email: "contato@achadosvirais.com.br",
   // Endereço que recebe os cadastros do alerta semanal (Formspree, Brevo, Google Apps Script...).
+  // Brevo: cole o endereço do formulário (https://xxxx.sibforms.com/serve/...), o site manda os campos no formato do Brevo.
   // Vazio = o formulário funciona só como demonstração e não guarda nada.
   signupEndpoint: "",
   // Nome do serviço de e-mail/WhatsApp que guarda os cadastros (ex.: "Brevo"). Aparece na política de privacidade.
