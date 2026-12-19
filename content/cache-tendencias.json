@@ -1,94 +1,158 @@
 {
- "updated": "2026-12-19T18:59:59.162Z",
+ "updated": "2026-12-19T21:59:50.345Z",
  "searches": [
   {
-   "term": "kelly slater",
+   "term": "paulo gonet",
    "traffic": "200+",
    "news": [
     {
-     "title": "É tetra! É tetra! Gabriel Medina ganha 4º título mundial de surfe com ida à semifinal em Pipeline",
-     "url": "https://ge.globo.com/surfe/wsl/noticia/2026/12/19/e-tetra-e-tetra-gabriel-medina-ganha-4o-titulo-mundial-de-surfe-com-ida-a-semifinal-em-pipeline.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Medina bate australiano e conquista tetracampeonato da WLS em Pipeline",
-     "url": "https://veja.abril.com.br/esporte/medina-bate-australiano-e-conquista-tetracampeonato-da-wls-em-pipeline/",
+     "title": "O malabarismo esperado de Paulo Gonet ao analisar as suspeitas contra Moraes, Kassio e Toffoli",
+     "url": "https://veja.abril.com.br/politica/o-malabarismo-esperado-de-paulo-gonet-ao-analisar-as-suspeitas-contra-moraes-kassio-e-toffoli/",
      "source": "VEJA"
-    }
-   ]
-  },
-  {
-   "term": "nicolas prattes",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Sabrina Sato se declara a Nicolas Prattes em carta emocionante a Rio",
-     "url": "https://odia.ig.com.br/diversao/celebridades/2026/12/7333183-sabrina-sato-se-declara-a-nicolas-prattes-em-carta-emocionante-a-rio.html",
-     "source": "O Dia"
     },
     {
-     "title": "Sabrina Sato afirma que filho pode nascer 'Rio de Dezembro' ou 'De Janeiro'",
-     "url": "https://www.band.com.br/entretenimento/celebridades/sabrina-sato-afirma-que-filho-pode-nascer-rio-de-dezembro-ou-de-janeiro",
-     "source": "Band"
+     "title": "Fachin pede manifestação da PGR sobre rito para decidir sobre investigação de ministros",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/17/fachin-pede-manifestacao-da-pgr-sobre-rito-para-decidir-sobre-investigacao-de-ministros.ghtml",
+     "source": "G1"
     }
    ]
   },
   {
-   "term": "alverca x gil vicente",
+   "term": "previsão do tempo cabo frio",
    "traffic": "100+",
    "news": [
     {
-     "title": "Com Vini Jr. entre investidores, clube português busca aproximação da zona europeia",
-     "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/futebol-portugues/com-vini-jr-entre-investidores-clube-portugues-busca-aproximacao-da-zona-europeia/",
-     "source": "Rádio Itatiaia"
-    }
-   ]
-  },
-  {
-   "term": "mateus fernandes",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "De Zerbi cobra mais personalidade de Mateus Fernandes no Tottenham",
-     "url": "https://esportes.r7.com/futebol/de-zerbi-cobra-mais-personalidade-de-mateus-fernandes-no-tottenham-18122026/",
-     "source": "R7 Esportes"
-    }
-   ]
-  },
-  {
-   "term": "francis amuzu",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Amuzu diz que está longe de renovar com o Grêmio e revela interesse de outros três clubes",
-     "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/19/amuzu-diz-que-esta-longe-de-renovar-com-o-gremio-e-revela-interesse-de-outros-tres-clubes.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Amuzu revela pessimismo sobre renovação com o Grêmio: \"Estamos bastante longe\"",
-     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/amuzu-revela-pessimismo-sobre-renovacao-com-o-gremio-estamos-bastante-longe-cmxuqje32020x0189pq1ln3yd.html",
-     "source": "GZH"
-    }
-   ]
-  },
-  {
-   "term": "previsão do tempo praia grande",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Previsão do tempo hoje para Praia Grande (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/santos-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-praia-grande-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+     "title": "Previsão do tempo hoje para Cabo Frio (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://g1.globo.com/rj/regiao-dos-lagos/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-cabo-frio-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
      "source": "G1"
     },
     {
-     "title": "Defesa Civil emite alerta para Praia Grande e Mongaguá com previsão de chuva forte, rajadas de vento e queda de granizo",
-     "url": "https://www.diariodolitoral.com.br/brasil/defesa-civil-emite-alerta-para-praia-grande-e-mongagua-com-previsao-de-chuva-forte-rajadas-de-vento-e-queda-de-granizo/",
-     "source": "Diário do Litoral"
+     "title": "Previsão do tempo em Cabo Frio hoje: veja como fica o clima nesta sexta-feira",
+     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-cabo-frio-hoje-veja-como-fica-o-clima-nesta-sexta-feira,7d64e030357d71dc046802ba5137f1fak6lukdvi.html",
+     "source": "Terra"
+    }
+   ]
+  },
+  {
+   "term": "sbt repórter",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Repórter do SBT é furtada ao fazer entrada ao vivo no RJ: VÍDEO",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/reporter-do-sbt-e-furtada-ao-fazer-entrada-ao-vivo-no-rj-video.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Repórter do SBT tem celular roubado durante entrada ao vivo no Rio",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/19/reporter-do-sbt-tem-celular-roubado-durante-entrada-ao-vivo-no-rio.ghtm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "eduardo corrêa fisiculturista",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Opinião - Não Tem Cabimento: Fisiculturista larga anabolizantes e aprende a 'se ver de fora'",
+     "url": "https://www1.folha.uol.com.br/blogs/nao-tem-cabimento/2026/12/fisiculturista-larga-anabolizantes-e-aprende-a-se-ver-de-fora.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Vigorexia: quando a busca por músculos distorce a realidade",
+     "url": "https://www.gazetadopovo.com.br/gpbc/viver-bem-demais/vigorexia-quando-a-busca-por-musculos-distorce-a-realidade/",
+     "source": "Gazeta do Povo"
+    }
+   ]
+  },
+  {
+   "term": "joão cancelo",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Com comemoração 'à la Neymar', Gabriel Jesus marca duas vezes e classifica Barcelona na Copa do Rei",
+     "url": "https://www.espn.com.br/futebol/barcelona/artigo/_/id/17644395/comemoracao-neymar-gabriel-jesus-marca-duas-vezes-barcelona-classifica-copa-do-rei",
+     "source": "ESPN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "brasileirao 2027",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Brasileirão 2027: CBF divulga tabela",
+     "url": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/19/brasileirao-2027-cbf-divulga-tabela.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "CBF divulga tabela do Campeonato Brasileiro Série A 2027 - Confederação Brasileira de Futebol",
+     "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/cbf-divulga-tabela-do-campeonato-brasileiro-serie-a-2027",
+     "source": "CBF"
+    }
+   ]
+  },
+  {
+   "term": "resiliência",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "O que esperar de 2027? Produções da USP analisam os desafios de um mundo em transformação",
+     "url": "https://jornal.usp.br/universidade/o-que-esperar-de-2027-producoes-da-usp-analisam-os-desafios-de-um-mundo-em-transformacao/",
+     "source": "Jornal da USP"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX",
+   "url": "https://canaltech.com.br/games/jogos-que-colocam-switch-2-nivel-ps5-xbox/",
+   "source": "Canaltech",
+   "date": "2026-12-19T21:00:00.000Z",
+   "desc": "Ainda que o Switch fosse subestimado, a Nintendo trabalhou intensamente para trazer o Switch 2 como uma opção viável para os maiores lançamentos e títulos da atual geração. Mesmo com esses avanços, há quem insista no argumento de que ele continua “para trás”. Em conjunto à sua arquitetura, a tecnologia de upscaling da…",
+   "deal": false
+  },
+  {
+   "title": "Merch de evento vira símbolo de pertencimento; Evo Brazil entra na disputa com jersey numerada",
+   "url": "https://olhardigital.com.br/2026/12/19/games-e-consoles/merch-eventos-games-bgs-ccxp-evo-brazil-jersey/",
+   "source": "Olhar Digital",
+   "date": "2026-12-19T21:00:00.000Z",
+   "desc": "Os grandes eventos de games e cultura pop do Brasil já não vendem apenas ingresso. Eventos como Brasil Game Show (BGS), CCXP, gamescom latam e Retrocon mantêm produtos oficiais próprios, de camisetas e canecas a pins, kits e credenciais colecionáveis, e boa parte deles é oferecida junto com o ingresso, semanas ou…",
+   "deal": false
+  },
+  {
+   "title": "Falha na missão BepiColombo ameaça operações em Mercúrio",
+   "url": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/falha-na-missao-bepicolombo-ameaca-operacoes-em-mercurio/",
+   "source": "Olhar Digital",
+   "date": "2026-12-19T20:04:01.000Z",
+   "desc": "Escudo solar que deveria ter sido descartado permanece preso à espaçonave BepiColombo e pode afetar a investigação de Mercúrio pela missão",
+   "deal": false
+  },
+  {
+   "title": "\"Família X\" irá muito além do Argo no Brasil; saiba o que vem por aí",
+   "url": "https://canaltech.com.br/carros/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai/",
+   "source": "Canaltech",
+   "date": "2026-12-19T20:02:00.000Z",
+   "desc": "O Fiat Argo X é apenas o primeiro passo de uma renovação que promete mudar boa parte da linha nacional da marca. O compacto estreou uma nova base e uma identidade visual que devem servir de referência para outros lançamentos nos próximos anos. A estratégia prevê a chegada de quatro novas gerações: Pulse, Strada,…",
+   "deal": false
+  },
+  {
+   "title": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso",
+   "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
+   "source": "Canaltech",
+   "date": "2026-12-19T19:30:00.000Z",
+   "desc": "O ChatGPT passou a selecionar automaticamente níveis mais avançados de raciocínio para responder a perguntas complexas após a integração entre o Chat e o Work. A mudança pode fazer com que usuários consumam parte do limite de uso da assinatura mesmo sem selecionar um modelo mais potente. A OpenAI permite desativar a…",
+   "deal": false
+  },
+  {
+   "title": "Ainda vale a pena comprar Galaxy Watch 8 Classic em 2026? Veja quanto pagar",
+   "url": "https://canaltech.com.br/smartwatch/ainda-vale-a-pena-comprar-galaxy-watch-8-classic-em-2026-veja-quanto-pagar/",
+   "source": "Canaltech",
+   "date": "2026-12-19T19:00:00.000Z",
+   "desc": "O Galaxy Watch 8 Classic é o relógio mais recente da Samsung com a tradicional coroa giratória física. Em 2026, a sul-coreana voltou a apostar na linha Ultra para seu modelo mais avançado e deixou a família Classic de fora dos lançamentos do ano. Com isso, o modelo de 2025 ainda é a principal opção para quem gosta do…",
+   "deal": true
+  },
   {
    "title": "O que é o Infinity Vision nos cinemas?",
    "url": "https://canaltech.com.br/entretenimento/o-que-e-o-infinity-vision-nos-cinemas/",
@@ -202,28 +266,12 @@
    "deal": false
   },
   {
-   "title": "Hora de renovar o setup: seleção de notebooks em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/hora-de-renovar-o-setup-selecao-de-notebooks-em-promocao-na-amazon-3/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T15:20:47.000Z",
-   "desc": "Se você está pensando em trocar o notebook ou complementar o seu setup com um acessório útil, a Amazon reúne agora uma seleção interessante de opções para diferentes perfis e necessidades. Reunimos três ofertas que valem atenção — confira abaixo. Capa para Notebook 15.6″ com Alça Reforçada e Bolso Frontal Uma opção…",
-   "deal": true
-  },
-  {
    "title": "Brasil não deveria ter pressa para implementar o 6G, diz MediaTek",
    "url": "https://canaltech.com.br/telecom/brasil-nao-deveria-ter-pressa-para-implementar-o-6g-diz-mediatek/",
    "source": "Canaltech",
    "date": "2026-12-19T15:00:00.000Z",
    "desc": "Apesar dos avanços no desenvolvimento do 6G, o Brasil não deveria ter pressa para implementar a próxima geração de redes móveis. Foi o que disse, Samir Vani, diretor de desenvolvimento de negócios da MediaTek para a América Latina, em entrevista ao Canaltech. Ele defendeu que o país aguarde os primeiros mercados para…",
    "deal": false
-  },
-  {
-   "title": "Notebooks gamer em promoção: confira uma seleção de boas opções na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/notebooks-gamer-em-promocao-confira-uma-selecao-de-boas-opcoes-na-amazon-2/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T14:55:47.000Z",
-   "desc": "Se você está de olho em um notebook gamer, a Amazon reúne agora algumas opções interessantes com bom custo-benefício. Reunimos três modelos com processadores modernos, placas de vídeo dedicadas e telas com alta taxa de atualização — do básico ao mais robusto. Dá uma olhada. Notebook Gamer ASUS TUF Gaming A15 — RTX…",
-   "deal": true
   },
   {
    "title": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
@@ -690,38 +738,6 @@
    "deal": true
   },
   {
-   "title": "Vivo cria \"horário de verão\" sem querer e bagunça relógios de celulares",
-   "url": "https://canaltech.com.br/telecom/vivo-cria-horario-de-verao-sem-querer-e-bagunca-relogios-de-celulares/",
-   "source": "Canaltech",
-   "date": "2026-12-18T13:22:25.000Z",
-   "desc": "O horário de verão não voltou, mas alguns celulares da Vivo resolveram adiantar o relógio por conta própria. Clientes da operadora em Mato Grosso do Sul (MS) foram surpreendidos na noite da última quarta-feira (16), quando os smartphones passaram a marcar uma hora a mais que o horário oficial do estado. Na prática,…",
-   "deal": false
-  },
-  {
-   "title": "Spotify agora sincroniza músicas importadas na nuvem e permite compartilhar com amigos",
-   "url": "https://canaltech.com.br/apps/spotify-agora-sincroniza-musicas-importadas-na-nuvem-e-permite-compartilhar-com-amigos/",
-   "source": "Canaltech",
-   "date": "2026-12-18T12:31:37.000Z",
-   "desc": "O Spotify atualizou o recurso Arquivos Locais para permitir o envio de músicas e outros arquivos de áudio pessoais à nuvem. Com a novidade, os conteúdos ficam sincronizados entre os dispositivos conectados à mesma conta, como celulares, computadores e TVs. A plataforma também liberou o compartilhamento dessas faixas…",
-   "deal": false
-  },
-  {
-   "title": "7 melhores episódios natalinos de séries para maratonar no fim do ano",
-   "url": "https://canaltech.com.br/entretenimento/series-melhores-episodios-natalinos-assistir-fim-do-ano/",
-   "source": "Canaltech",
-   "date": "2026-12-18T12:30:07.000Z",
-   "desc": "Tradição na indústria televisiva, os episódios temáticos de Natal de séries de TV são oportunidades perfeitas para passar o fim de ano ao lado de seus personagens favoritos de um jeito diferente. Seja na comédia ou no drama, as produções aproveitam esse período para marcar a passagem de ano com muita nostalgia, ideal…",
-   "deal": true
-  },
-  {
-   "title": "IPVA 2027: SP divulga valor venal e muda a conta dos motoristas",
-   "url": "https://canaltech.com.br/carros/ipva-2027-sp-divulga-valor-venal-e-muda-a-conta-dos-motoristas/",
-   "source": "Canaltech",
-   "date": "2026-12-18T12:02:00.000Z",
-   "desc": "O valor que o governo atribui ao seu carro é uma das informações mais importantes para descobrir quanto será necessário desembolsar com o IPVA 2027. Em São Paulo, a Secretaria da Fazenda e Planejamento liberou a consulta dos valores venais, que servem como base para calcular o imposto do próximo ano. O levantamento…",
-   "deal": false
-  },
-  {
    "title": "Como baixar o Windows 10 (arquivo ISO ou instalador no pen drive)",
    "url": "https://tecnoblog.net/responde/como-baixar-o-windows-10-de-graca/",
    "source": "Tecnoblog",
@@ -971,6 +987,10 @@
   }
  ],
  "puladas": {
+  "merch-de-evento-vira-simbolo-de-pertencimento-evo-brazil-entra-na-disp": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-19T21:59:33.002Z"
+  },
   "gta-vi-chegou-aproveite-as-melhores-ofertas-de-jogos-xbox-agora": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-19T18:59:32.813Z"
