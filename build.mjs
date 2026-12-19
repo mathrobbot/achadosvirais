@@ -65,7 +65,9 @@ if (!trends.searches.length && !trends.news.length && existsSync(cacheFile)) {
   trends = JSON.parse((await import("node:fs")).readFileSync(cacheFile, "utf8"));
   console.log("Usando cópia salva das tendências");
 } else if (trends.searches.length || trends.news.length) {
-  writeFileSync(cacheFile, JSON.stringify(trends, null, 1));
+  // mantém a lista de notícias puladas (usada pelo reescrever.mjs)
+  const puladas = existsSync(cacheFile) ? JSON.parse(readFileSync(cacheFile, "utf8")).puladas : undefined;
+  writeFileSync(cacheFile, JSON.stringify(puladas ? { ...trends, puladas } : trends, null, 1));
 }
 if (process.env.PREVIEW) { trends.news = trends.news.slice(0, 24); trends.searches = trends.searches.slice(0, 4); } // prévia mais leve
 const brTime = (iso) => new Date(iso).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });

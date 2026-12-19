@@ -4,7 +4,8 @@
 //   2) o Claude escreve matérias completas (300-600 palavras) num JSON, com os fatos do campo "materia"
 //   3) node reescrever.mjs salvar novas.json -> confere a regra anticópia e guarda em content/noticias.json
 //   Pulou alguma da fila (tema sensível, lista de ofertas etc.)? node reescrever.mjs pular <slug> [<slug>...]
-//   As puladas ficam em content/noticias-puladas.json e nunca mais voltam para a fila.
+//   As puladas ficam em content/cache-tendencias.json ("puladas") e nunca mais voltam para a fila.
+//   No "salvar", toda notícia da fila que não foi guardada também conta como pulada (para não travar a fila).
 //
 // Regras de cópia (importante):
 //  - A matéria original é lida só para tirar os fatos. O texto publicado é escrito do zero.
@@ -19,9 +20,11 @@ import { loadTrends } from "./trends.mjs";
 const POR_RODADA = +(process.env.NEWS_PER_RUN || 3);
 const file = new URL("./content/noticias.json", import.meta.url);
 const cacheFile = new URL("./content/cache-tendencias.json", import.meta.url);
-const puladasFile = new URL("./content/noticias-puladas.json", import.meta.url);
-const puladas = existsSync(puladasFile) ? JSON.parse(readFileSync(puladasFile, "utf8")) : {};
-const salvarPuladas = () => { const keep = Object.entries(puladas).sort((a, b) => String(b[1].em).localeCompare(String(a[1].em))).slice(0, 1000); writeFileSync(puladasFile, JSON.stringify(Object.fromEntries(keep), null, 1)); };
+// Notícias puladas ficam guardadas dentro de content/cache-tendencias.json (chave "puladas"),
+// arquivo que a tarefa de 3 em 3h já salva no repositório: assim uma pulada nunca volta para a fila.
+const lerCache = () => (existsSync(cacheFile) ? JSON.parse(readFileSync(cacheFile, "utf8")) : {});
+const puladas = lerCache().puladas || {};
+const salvarPuladas = () => { const c = lerCache(); c.puladas = Object.fromEntries(Object.entries(puladas).sort((a, b) => String(b[1].em).localeCompare(String(a[1].em))).slice(0, 1000)); writeFileSync(cacheFile, JSON.stringify(c, null, 1)); };
 // Listas de ofertas de loja (ex.: "ofertas da Amazon") não viram matéria: são puladas sozinhas
 const listaOfertas = /(amazon|shopee|magalu|aliexpress|mercado livre)[^.]{0,80}(ofertas?|promo\w*|descontos?|cupo\w+|black friday|liquida\w*|pre[cç]o baixo|baratos?)|(ofertas?|promo\w*|descontos?|cupo\w+|liquida\w*|pre[cç]o baixo|baratos?)[^.]{0,80}(amazon|shopee|magalu|aliexpress)/i;
 const selecaoLoja = /sele[cç][aã]o de [^.]{0,80}em (promo|oferta)|dispon[ií]ve(l|is) agora na|(reunimos|separamos|selecionamos) [^.]{0,40}(op[cç][oõ]es|modelos|produtos)[^.]{0,120}(promo|oferta|dispon[ií]ve)/i;
@@ -50,7 +53,7 @@ const [cmd, arg] = process.argv.slice(2);
 if (cmd === "fila") {
   let trends = await loadTrends();
   if (!trends.news.length && existsSync(cacheFile)) trends = JSON.parse(readFileSync(cacheFile, "utf8"));
-  else writeFileSync(cacheFile, JSON.stringify(trends, null, 1));
+  else writeFileSync(cacheFile, JSON.stringify({ ...trends, puladas }, null, 1));
   const cands = trends.news
     .filter((n) => n.desc && n.desc.length > 80 && temas.test(n.title + " " + n.desc) && !sensivel.test(n.title + " " + n.desc))
     .map((n) => ({ slug: nslug(n.title), title: n.title, desc: n.desc, source: n.source, url: n.url }))
@@ -70,6 +73,7 @@ if (cmd === "fila") {
   const cache = existsSync(cacheFile) ? JSON.parse(readFileSync(cacheFile, "utf8")) : { news: [] };
   const bySlug = Object.fromEntries(cache.news.map((n) => [nslug(n.title), n]));
   const novas = JSON.parse(readFileSync(arg, "utf8"));
+  const fontesFila = existsSync(new URL("./content/.fila-fontes.json", import.meta.url)) ? JSON.parse(readFileSync(new URL("./content/.fila-fontes.json", import.meta.url), "utf8")) : {};
   let ok = 0;
   for (const [slug, o] of Object.entries(novas)) {
     const n = bySlug[slug];
@@ -85,6 +89,8 @@ if (cmd === "fila") {
     nossas[slug] = { title: String(o.title).slice(0, 140), intro: o.intro, body: o.body, source: n.source, url: n.url, date: n.date, written: new Date().toISOString() };
     ok++;
   }
+  for (const slug of Object.keys(fontesFila)) if (!nossas[slug] && !puladas[slug]) puladas[slug] = { motivo: "não escrita na rodada", em: new Date().toISOString() };
+  salvarPuladas();
   const keep = Object.entries(nossas).sort((a, b) => String(b[1].date).localeCompare(String(a[1].date))).slice(0, 400);
   writeFileSync(file, JSON.stringify(Object.fromEntries(keep), null, 1));
   console.log(`Guardadas: ${ok}. Total: ${keep.length}.`);
