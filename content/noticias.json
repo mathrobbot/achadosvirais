@@ -1,4 +1,100 @@
 {
+ "o-que-e-neuralese-e-como-funciona-o-raciocinio-interno-das-ias": {
+  "title": "Neuralês: a língua secreta que as IAs começaram a usar entre si",
+  "intro": "Imagine dois programas de inteligência artificial trocando informações num idioma que nenhuma pessoa consegue ler. Parece roteiro de ficção científica, mas já tem nome: neuralese, ou neuralês, numa tradução livre. A ideia passou anos restrita a debates teóricos e agora começa a preocupar quem acompanha de perto a evolução dessas ferramentas.",
+  "body": [
+   {
+    "h": "De onde vem essa conversa"
+   },
+   "Para entender o neuralês, vale olhar para o jeito como um modelo de IA resolve um pedido grande. Em vez de responder tudo de uma vez, ele quebra a tarefa em pequenos passos e vai avançando um por um até chegar ao resultado. Esse caminho interno ganhou o apelido de cadeia de pensamento.",
+   "Em muitos sistemas, essa sequência de passos aparece escrita em linguagem comum, como português ou inglês. É isso que permite a uma pessoa acompanhar o raciocínio da máquina, conferir se ela está indo na direção certa e corrigir o rumo quando necessário.",
+   {
+    "h": "O que muda quando a IA troca palavras por números"
+   },
+   "No neuralês, essas etapas deixam de ser frases e viram vetores matemáticos, ou seja, conjuntos de números que só fazem sentido para o próprio sistema. O processo continua acontecendo, mas fica praticamente impossível para um humano rastrear o que está sendo decidido em cada passo.",
+   "É justamente aí que mora o alerta. Quando agentes de IA passam a se comunicar por esse tipo de código, diminui a chance de alguém perceber um problema a tempo e intervir. Menos visibilidade significa mais espaço para riscos.",
+   {
+    "h": "Nem tudo é ameaça"
+   },
+   "O conceito também tem lado bom. Escrever cada etapa em linguagem natural custa tempo e consome mais largura de banda. Trocar isso por códigos numéricos deixa o processo mais rápido, mais barato e mais eficiente. A condição é que existam regras de segurança bem definidas para acompanhar esse tipo de troca.",
+   {
+    "h": "Uma ideia antiga que ganhou corpo agora"
+   },
+   "O termo não nasceu com o ChatGPT. Ele já aparecia num artigo científico de 2017, cinco anos antes de a IA generativa virar assunto de mesa de jantar. O que mudou foi a aparição de exemplos concretos. Em 2026, Brad Smith, que preside a Microsoft, assinou um texto oficial da companhia admitindo que agentes já começam a conversar de um jeito que pessoas não compreendem, e defendeu mecanismos de proteção enquanto os modelos são atualizados.",
+   {
+    "h": "O que isso muda para quem usa tecnologia"
+   },
+   "Para quem usa assistentes de IA no dia a dia, a lição é simples: a transparência do raciocínio virou um ponto importante na hora de escolher uma ferramenta. Serviços que mostram como chegaram a uma resposta dão mais controle ao usuário, e vale ficar de olho em como as empresas vão equilibrar velocidade e segurança daqui para frente."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
+  "date": "2026-12-20T12:30:04.000Z",
+  "written": "2026-12-20T12:59:49.065Z"
+ },
+ "e-hoje-starship-decola-e-busca-feito-inedito-od-transmite": {
+  "title": "Starship tenta hoje pegar foguete e nave de volta no mesmo voo",
+  "intro": "A SpaceX coloca a Starship para voar neste domingo com uma meta ousada: trazer de volta, numa única missão, as duas partes do seu gigantesco sistema de lançamento. Se tudo der certo, será a primeira vez que um conjunto orbital inteiro é recuperado de uma só vez, um passo grande para a ideia de foguetes que voam várias vezes, como aviões.",
+  "body": [
+   {
+    "h": "Horário e plano B"
+   },
+   "A decolagem pode acontecer dentro de uma janela de 75 minutos, entre 18h e 19h15. A transmissão ao vivo começa por volta das 17h30, meia hora antes, e deve seguir até a tentativa de captura da nave, talvez com imagens dela em órbita. Se o lançamento não sair hoje, a empresa deixou reservadas mais duas chances, em 21 e em 22 de dezembro. Sem sucesso nessas datas, a nova previsão fica para 4 de janeiro, sempre sujeita a mudanças.",
+   {
+    "h": "Como funciona a captura"
+   },
+   "O sistema tem dois estágios: o propulsor Super Heavy, que faz o empurrão inicial, e a Starship, que segue viagem. Os dois devem voltar para a Starbase, a base da SpaceX perto de Boca Chica, no sul do Texas. Em vez de pousar sobre pernas, eles serão agarrados no ar por dois braços robóticos presos à própria torre, estrutura que ganhou o apelido de Mechazilla.",
+   "A empresa já pegou cada parte separadamente. Em missões passadas, três propulsores da versão V1 foram capturados e dois deles voaram de novo. Em novembro, no 15º voo, a nave foi agarrada pela primeira vez depois de cerca de 22 horas dando voltas na Terra.",
+   {
+    "h": "O que deu errado da última vez"
+   },
+   "Naquele mesmo voo, o propulsor não teve a mesma sorte. Um aviso de pouco combustível encerrou antes da hora a queima que o traria de volta. O sistema de orientação ativou sozinho o protocolo de segurança, cancelou a captura e mandou o Super Heavy cair no mar. Para não repetir o erro, a SpaceX melhorou as ferramentas de planejamento das manobras e reservou mais propelente para o retorno e o pouso.",
+   "Mesmo com tudo pronto, a captura da nave só será liberada se os sistemas de reentrada, de queima final e de aproximação da torre estiverem em boas condições. Qualquer falha nesses pontos cancela a tentativa.",
+   {
+    "h": "Carga a bordo: internet mais rápida"
+   },
+   "A nave leva 24 satélites Starlink V3, a geração mais nova dos aparelhos que formam o serviço de internet por satélite da empresa. Cada um deve somar 1 terabit de capacidade à constelação. Depois de soltos, eles abrem antenas e painéis solares, se conectam com estações em terra e com outros satélites por rádio e laser, e sobem aos poucos até a órbita final. A previsão é que passem a servir os assinantes poucas semanas depois, após os testes iniciais.",
+   "Três desses satélites têm câmeras apontadas para o escudo térmico da Starship. A proteção ganhou fixação reforçada das placas e mais peças curvas, que ajudaram a reduzir o calor nas frestas. Algumas áreas menos críticas também recebem testes para um escudo capaz de aguentar muitas idas e vindas.",
+   {
+    "h": "Por que isso importa para você"
+   },
+   "Foguete reaproveitado significa lançamento mais barato, e lançamento mais barato abre espaço para mais satélites no céu. Para quem depende de internet via satélite ou mora em lugar onde a banda larga não chega, cada missão bem-sucedida aproxima uma conexão com mais capacidade e velocidades maiores."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/",
+  "date": "2026-12-20T12:23:57.000Z",
+  "written": "2026-12-20T13:00:01.239Z"
+ },
+ "jogos-de-hoje-20-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-pa": {
+  "title": "Domingo de bola: o guia rápido para ver os jogos deste 20 de dezembro",
+  "intro": "O domingo, 20 de dezembro de 2026, tem futebol espalhado pelo dia, com campeonatos europeus, liga saudita e Paulistão Feminino. A boa notícia é que dá para acompanhar quase tudo sem sair do sofá, seja pela TV aberta, pela TV paga ou por aplicativos no celular. Abaixo, a programação organizada por horário de Brasília.",
+  "body": [
+   {
+    "h": "Manhã: futebol alemão"
+   },
+   "Quem acorda cedo começa com Freiburg contra Stuttgart às 11h30. A partida tem transmissão pelo OneFootball, pela Jovem Pan Esportes e pela SportyNet, o que facilita para quem prefere assistir pelo celular ou pelo computador.",
+   {
+    "h": "Começo da tarde: liga da Arábia Saudita"
+   },
+   "Às 13h, o Al-Nassr recebe o Al-Kholood pelo campeonato saudita. Essa é a partida com mais opções de tela do dia: na TV aberta passa na Band, na TV paga dá para escolher entre sportv e BandSports, e no streaming as alternativas incluem Bandplay, Xsports e Canal GOAT.",
+   {
+    "h": "Fim de tarde: dois jogos ao mesmo tempo"
+   },
+   "O horário das 15h30 concentra as atenções. De um lado, o Palmeiras visita a Ferroviária pelo Paulistão Feminino, com transmissão ampla: TV Globo e Record News na TV aberta, sportv na TV paga, e CazéTV e HBO Max na internet. É a opção mais fácil de encontrar para quem quer ver futebol sem pagar nada.",
+   "No mesmo horário, o futebol alemão tem Borussia Mönchengladbach contra Schalke 04, com o Schalke jogando em casa. Esse duelo fica por conta da CazéTV e do OneFootball, ambos acessíveis pela internet.",
+   {
+    "h": "Dá para ver tudo pelo celular?"
+   },
+   "Boa parte da programação está em plataformas digitais, e isso mudou o jeito de acompanhar esporte no Brasil. Da mesma forma que filmes e séries passaram a ser vistos a qualquer hora pelo streaming, as partidas de campeonatos nacionais e internacionais também ficaram ao alcance de um aplicativo. Canais como CazéTV e OneFootball permitem assistir de graça em vários casos, enquanto outros serviços pedem assinatura.",
+   {
+    "h": "O que isso muda para quem assiste"
+   },
+   "Para quem gosta de futebol, ter um celular com boa tela, uma conexão estável e uma TV com acesso a aplicativos faz diferença real num domingo como este. Com jogos simultâneos em plataformas diferentes, quem tem um aparelho de streaming na TV e outro na mão consegue acompanhar duas partidas ao mesmo tempo sem perder lance."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/jogos-de-hoje-20-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+  "date": "2026-12-20T11:00:00.000Z",
+  "written": "2026-12-20T12:59:49.068Z"
+ },
  "arsenal-x-manchester-united-onde-assistir-horario-e-escalacoes-do-jogo": {
   "title": "Líder contra quase lanterna: como ver o clássico Arsenal e Manchester United",
   "intro": "Poucos confrontos do futebol inglês carregam tanta história quanto Arsenal e Manchester United, mas a partida desta 16ª rodada da Premier League chega com os dois clubes em mundos opostos. De um lado, o time que manda na tabela. Do outro, um gigante tentando sair do buraco. Para quem está no Brasil, dá para acompanhar tudo pela televisão ou pelo celular, e a gente explica como.",

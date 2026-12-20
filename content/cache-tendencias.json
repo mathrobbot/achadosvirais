@@ -1,99 +1,184 @@
 {
- "updated": "2026-12-20T09:59:35.817Z",
+ "updated": "2026-12-20T13:00:01.323Z",
  "searches": [
   {
-   "term": "osasco voleibol clube",
-   "traffic": "200+",
+   "term": "ponte rio niteroi",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Osasco 3 X 1 Barueri | Melhores momentos | 11ª rodada | Superliga feminina de vôlei",
-     "url": "https://ge.globo.com/volei/video/osasco-3-x-1-barueri-melhores-momentos-11a-rodada-superliga-feminina-de-volei-15350214.ghtml",
-     "source": "ge"
+     "title": "Brasillinois oferece até 50 bolsas de doutorado sanduíche nos EUA",
+     "url": "https://www.gov.br/capes/pt-br/assuntos/noticias/brasillinois-oferece-ate-50-bolsas-de-doutorado-sanduiche-nos-eua",
+     "source": "Governo Federal"
     },
     {
-     "title": "Osaco vence Paulistano Barueri na Superliga Feminina: placar e estatísticas",
-     "url": "https://www.olimpiadatododia.com.br/volei/782466-onde-assistir-paulistano-x-osasco-superliga-feminina/",
-     "source": "Olimpíada Todo Dia"
+     "title": "Ministério do Esporte publica cartilha de pesquisadora da UFSC sobre integridade no esporte eletrônico",
+     "url": "https://noticias.ufsc.br/2026/12/ministerio-do-esporte-publica-cartilha-de-pesquisadora-da-ufsc-sobre-integridade-no-esporte-eletronico/",
+     "source": "Notícias da UFSC"
     }
    ]
   },
   {
-   "term": "sérvia",
+   "term": "br-116",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Batida entre carreta e dois carros deixa quatro pessoas mortas na BR-116, em Minas",
+     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/batida-entre-carreta-e-dois-carros-deixa-quatro-pessoas-mortas-na-br-116-em-minas/",
+     "source": "Rádio Itatiaia"
+    },
+    {
+     "title": "Criança de 2 anos e outras três pessoas morrem em acidente na BR-116, em Minas Gerais",
+     "url": "https://noticias.r7.com/minas-gerais/crianca-de-2-anos-e-outras-tres-pessoas-morrem-em-acidente-na-br-116-em-minas-gerais-19122026/",
+     "source": "R7"
+    }
+   ]
+  },
+  {
+   "term": "fiscalização eletrônica",
    "traffic": "100+",
    "news": [
     {
-     "title": "Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/19/inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-em-fabrica-na-servia-diz-nyt.ghtml",
+     "title": "Cidade de SC inaugura avenida de R$ 22 milhões que conecta bairros e amplia mobilidade no trânsito",
+     "url": "https://www.4oito.com.br/noticia/cidade-de-sc-inaugura-avenida-de-r-22-milhoes-que-conecta-bairros-e-amplia-mobilidade-no-transito-90564",
+     "source": "4oito"
+    },
+    {
+     "title": "Criciúma do futuro: conheça as obras que estão transformando a cidade",
+     "url": "https://engeplus.com.br/noticia/criciuma-do-futuro-conheca-as-obras-que-estao-transformando-a-cidade",
+     "source": "Portal Engeplus"
+    }
+   ]
+  },
+  {
+   "term": "rayo vallecano x málaga",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Rayo Vallecano x Malaga: lanterna visita o meio da tabela",
+     "url": "https://www.spacemoney.com.br/esportes/rayo-vallecano-x-malaga-horario-onde-assistir-e-escalacoes-19-12-2026/",
+     "source": "SpaceMoney"
+    },
+    {
+     "title": "Rayo Vallecano x Málaga CF: horário, escalações e onde assistir (Campeonato Espanhol 20/12)",
+     "url": "https://www.ogol.com.br/noticias/rayo-vallecano-x-malaga-cf-horario-escalacoes-e-onde-assistir-campeonato-espanhol-20-12/1290500",
+     "source": "ogol.com.br"
+    }
+   ]
+  },
+  {
+   "term": "20 de dezembro",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Horóscopo de hoje (20/12): o domingo pede para desacelerar e aproveitar o que realmente importa",
+     "url": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-20-12-desacelerar-aproveitar-o-que-importa/",
+     "source": "VEJA SÃO PAULO"
+    },
+    {
+     "title": "Horóscopo 2026: confira a previsão de hoje (20/12) para seu signo",
+     "url": "https://www.metropoles.com/vida-e-estilo/horoscopo/horoscopo-2026-confira-a-previsao-de-hoje-20-12-para-seu-signo",
+     "source": "Metrópoles"
+    }
+   ]
+  },
+  {
+   "term": "rússia",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/as-adolescentes-vulneraveis-recrutadas-pela-russia-para-envenenar-soldados-na-ucrania.ghtml",
      "source": "G1"
     },
     {
-     "title": "Sérvia pede ajuda após explosões que mataram 16 em fábrica de TNT",
-     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/20/servia-pede-ajuda-apos-explosoes-que-mataram-16-em-fabrica-de-tnt.ghtm",
+     "title": "Rússia é acusada de aliciar adolescentes para envenenar soldados ucranianos",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/20/russia-e-acusada-de-aliciar-adolescentes-para-envenenar-soldados.ghtm",
      "source": "UOL Notícias"
     }
    ]
   },
   {
-   "term": "brb",
-   "traffic": "1000+",
+   "term": "juros sobre capital próprio",
+   "traffic": "200+",
    "news": [
     {
-     "title": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
-     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/brb-da-expansao-ao-colapso-entenda-como-o-banco-do-df-cresceu-entrou-em-crise-e-agora-tenta-se-salvar.ghtml",
-     "source": "G1"
+     "title": "B3 (B3SA3) aprova pagamento de R$ 925 milhões em JCP; confira",
+     "url": "https://investidor10.com.br/noticias/b3-b3sa3-aprova-pagamento-de-r-925-milhoes-em-jcp-confira-124587/",
+     "source": "Investidor10"
     },
     {
-     "title": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
-     "url": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
-     "source": "Estadão"
-    }
-   ]
-  },
-  {
-   "term": "epic games jogo grátis",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Jogo grátis misterioso da Epic Games está disponível, mas por tempo limitado; resgate agora (19)",
-     "url": "https://www.estadao.com.br/tecmundo/voxel/jogo-gratis-misterioso-da-epic-games-esta-disponivel-mas-por-tempo-limitado-resgate-agora-19/",
-     "source": "Estadão"
-    },
-    {
-     "title": "Epic Games Store: todos os jogos grátis do Natal de 2026 e como resgatar",
-     "url": "https://pizzafria.ig.com.br/listas/epic-games-store-jogos-gratis-natal-2026/",
-     "source": "Pizza Fria"
-    }
-   ]
-  },
-  {
-   "term": "cuba",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Trevisan: Trump faz ameaças, mas até Rubio sabe que Cuba não é Venezuela",
-     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/19/trevisan-rubio-avisou-com-todas-as-letras-que-cuba-nao-e-a-venezuela.ghtm",
-     "source": "UOL Notícias"
-    },
-    {
-     "title": "Presidente de Cuba promete ‘inferno na terra’ em caso de invasão dos EUA",
-     "url": "https://www.estadao.com.br/internacional/presidente-de-cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-npr/",
-     "source": "Estadão"
-    }
-   ]
-  },
-  {
-   "term": "perácio grande rio",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Morre Milton Perácio, fundador da escola de samba Acadêmicos do Grande Rio",
-     "url": "https://f5.folha.uol.com.br/celebridades/2026/12/morre-milton-peracio-fundador-da-escola-de-samba-academicos-do-grande-rio.shtml",
-     "source": "UOL"
+     "title": "B3 vai pagar mais de R$ 900 milhões em juros sobre capital em janeiro",
+     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/18/b3-vai-pagar-mais-de-r900-mi-em-jcp-em-janeiro.htm",
+     "source": "UOL Economia"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "O que é neuralese e como funciona o raciocínio interno das IAs",
+   "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
+   "source": "Canaltech",
+   "date": "2026-12-20T12:30:04.000Z",
+   "desc": "Neuralese (ou neuralês, em tradução livre) é um termo usado para descrever uma forma de comunicação usada entre duas IAs e que não pode ser interpretada por humanos. Por muito tempo, esse conceito ficou apenas no campo teórico, mas já existem preocupações sobre o uso da linguagem no campo da inteligência artificial.…",
+   "deal": false
+  },
+  {
+   "title": "É HOJE! Starship decola e busca feito inédito; OD transmite",
+   "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T12:23:57.000Z",
+   "desc": "A SpaceX tenta recuperar o propulsor Super Heavy e a nave Starship na mesma missão, um marco para a reutilização do sistema de lançamento",
+   "deal": false
+  },
+  {
+   "title": "CNH: detalhe na nova regra pode surpreender motoristas mais velhos",
+   "url": "https://canaltech.com.br/carros/cnh-detalhe-na-nova-regra-pode-surpreender-motoristas-mais-velhos/",
+   "source": "Canaltech",
+   "date": "2026-12-20T12:02:00.000Z",
+   "desc": "A renovação da Carteira Nacional de Habilitação (CNH) ganhou novas regras em 2026, mas nem todos os motoristas estão sujeitos às mesmas condições. A idade continua sendo um fator importante, principalmente por causa da frequência dos exames médicos exigidos para manter o documento em dia. Com a chegada da renovação…",
+   "deal": false
+  },
+  {
+   "title": "7 jogos que ficaram presos no Nintendo Wii",
+   "url": "https://canaltech.com.br/games/jogos-ficaram-presos-nintendo-wii/",
+   "source": "Canaltech",
+   "date": "2026-12-20T11:30:04.000Z",
+   "desc": "Todas as fabricantes de consoles tiveram seus altos e baixos. A Microsoft tem tentado se recuperar até hoje do desastroso lançamento do XBOX; a Sony parece estar repetindo os tropeços de PS3; e a Nintendo quase implodiu com a chegada das gerações em 3D. Embora tenha comido poeira do PlayStation por dois ciclos…",
+   "deal": false
+  },
+  {
+   "title": "Quem é o Doutor Destino nos quadrinhos da Marvel e quais são seus poderes?",
+   "url": "https://canaltech.com.br/entretenimento/quem-e-doutor-destino-nos-quadrinhos-da-marvel/",
+   "source": "Canaltech",
+   "date": "2026-12-20T11:00:04.000Z",
+   "desc": "Victor Von Doom, também conhecido como Doutor Destino, é um dos maiores vilões das histórias em quadrinhos da Marvel. O homem é o suficiente para dar trabalho ao Quarteto Fantástico, X-Men, Vingadores, Homem-Aranha e qualquer herói que ouse cruzar o seu caminho. Porém, o antagonista das HQs vai além de ser uma simples…",
+   "deal": false
+  },
+  {
+   "title": "Jogos de hoje (20/12/26): onde assistir futebol ao vivo e horários das partidas",
+   "url": "https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/jogos-de-hoje-20-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T11:00:00.000Z",
+   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (20/12/26) do futebol do Brasil e do mundo na TV e no streaming",
+   "deal": false
+  },
+  {
+   "title": "Como a cloud está redefinindo a rentabilidade do varejo",
+   "url": "https://canaltech.com.br/mercado/como-a-cloud-esta-redefinindo-a-rentabilidade-do-varejo/",
+   "source": "Canaltech",
+   "date": "2026-12-20T10:30:00.000Z",
+   "desc": "Por Rodrigo Schiavini — Passada a Black Friday, o varejo começa a fazer as contas. Faturamento, ticket médio, margem, conversão e custo de aquisição de clientes estão entre os principais indicadores analisados pelas empresas. Mas existe uma despesa que ainda recebe pouca atenção nessas discussões: o custo da…",
+   "deal": false
+  },
+  {
+   "title": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
+   "url": "https://olhardigital.com.br/2026/12/20/colunistas/2026-em-retrospectiva-agentes-de-ia-dinheiro-em-escala-e-uma-conta-de-seguranca-que-chegou-junto/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T10:04:00.000Z",
+   "desc": "No ano que passou, os protagonistas na tecnologia foram os agentes de inteligência artificial. Há motivos para celebrar e se preocupar",
+   "deal": false
+  },
   {
    "title": "Arsenal x Manchester United: onde assistir, horário e escalações do jogo da Premier League",
    "url": "https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/arsenal-x-manchester-united-onde-assistir-horario-e-escalacoes-do-jogo-da-premier-league/",
@@ -213,30 +298,6 @@
    "date": "2026-12-19T17:30:05.000Z",
    "desc": "Após anos de espera, o Senado Federal finalmente aprovou o PL 2.331/2022, o projeto de lei que regula os serviços de streaming no Brasil. A proposta necessita de sanção presidencial e conclui uma luta do mercado audiovisual brasileiro para que essas plataformas invistam em mais produções nacionais, mas também pode…",
    "deal": false
-  },
-  {
-   "title": "Wolverine, Spider-Man e mais: seleção de jogos PS5 imperdíveis na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/wolverine-spider-man-e-mais-selecao-de-jogos-ps5-imperdiveis-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T17:25:47.000Z",
-   "desc": "O catálogo do PlayStation 5 tem opções para todos os gostos, e a Amazon reúne agora uma seleção com três títulos que valem muito a atenção: de aventuras com heróis da Marvel até o futebol mais realista do mercado. São jogos que já provaram seu valor — e estão disponíveis para garantir hoje mesmo. Marvel’s […]",
-   "deal": false
-  },
-  {
-   "title": "Chuva de meteoros Geminídeas atinge a superfície da Lua – veja imagens",
-   "url": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-a-superficie-da-lua-veja-imagens/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T17:22:48.000Z",
-   "desc": "Astrônomo amador registra três impactos de fragmentos das Geminídeas na Lua. Os choques produziram clarões na superfície lunar",
-   "deal": false
-  },
-  {
-   "title": "Tablets em promoção: veja uma seleção com ótimas opções para comprar agora",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/tablets-em-promocao-veja-uma-selecao-com-otimas-opcoes-para-comprar-agora-2/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T17:00:47.000Z",
-   "desc": "Seja para estudar, trabalhar ou entreter, um bom tablet faz toda a diferença no dia a dia. Separamos três opções em oferta na Amazon que valem a atenção — com perfis variados, do modelo compacto e acessível ao queridinho da Apple. Dá uma olhada. Samsung Galaxy Tab A11 — Compacto e funcional para o dia […]",
-   "deal": true
   },
   {
    "title": "7 presentes tech que toda criança queria ganhar no Natal dos anos 2000",
@@ -663,30 +724,6 @@
    "deal": true
   },
   {
-   "title": "ChatGPT quer desbancar Alexa com sua própria caixa de som inteligente",
-   "url": "https://canaltech.com.br/produtos/chatgpt-quer-desbancar-alexa-com-sua-propria-caixa-de-som-inteligente/",
-   "source": "Canaltech",
-   "date": "2026-12-18T14:43:07.000Z",
-   "desc": "A OpenAI prepara sua primeira caixa de som inteligente com inteligência artificial para disputar espaço com a Alexa. Deve funcionar como uma versão física do ChatGPT, com câmeras, microfones e bateria própria, mas sem tela. O lançamento estava previsto para fevereiro de 2027, mas foi adiado para abril. O dispositivo…",
-   "deal": false
-  },
-  {
-   "title": "E-goi lança calendário gratuito com datas de marketing para 2027",
-   "url": "https://canaltech.com.br/mercado/e-goi-lanca-calendario-gratuito-com-datas-de-marketing-para-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-18T14:33:26.000Z",
-   "desc": "A E-goi lançou o Calendário de Marketing 2027, ferramenta gratuita que reúne datas comerciais, comemorativas e outros eventos que podem orientar o planejamento de campanhas e conteúdos de empresas e profissionais de comunicação durante o próximo ano. O material está disponível para download e contempla oportunidades…",
-   "deal": true
-  },
-  {
-   "title": "Vídeo mostra sedan da BYD pegando fogo em carregador ultrarrápido; veja o que se sabe",
-   "url": "https://canaltech.com.br/carros/video-mostra-sedan-da-byd-pegando-fogo-em-carregador-ultrarrapido-veja-o-que-se-sabe/",
-   "source": "Canaltech",
-   "date": "2026-12-18T14:30:13.000Z",
-   "desc": "Um BYD Seal 06 pegou fogo na terça (15) durante o carregamento em uma estação de Flash Charging, de recarga ultrarrápida, em Nanning, no sul da China. Vídeos publicados na rede social chinesa Weibo mostram que o carro liberou uma fumaça branca densa, até que foi tomado pelo fogo na parte inferior enquanto ainda estava…",
-   "deal": false
-  },
-  {
    "title": "iPhone 16 Plus (256 GB) tem a maior queda de preço que já vimos",
    "url": "https://tecnoblog.net/achados/iphone-16-plus-256-gb-tem-a-maior-queda-de-preco-vista-pela-curadoria/",
    "source": "Tecnoblog",
@@ -701,22 +738,6 @@
    "date": "2026-12-18T14:05:36.000Z",
    "desc": "Mensageiro reorganiza os botões da interface de conversas para liberar mais espaço para digitação.",
    "deal": false
-  },
-  {
-   "title": "Pressionado, Google volta atrás e vai manter recurso \"Enviar como\" do Gmail",
-   "url": "https://canaltech.com.br/apps/pressionado-google-volta-atras-e-vai-manter-recurso-enviar-como-do-gmail/",
-   "source": "Canaltech",
-   "date": "2026-12-18T14:02:00.000Z",
-   "desc": "O Google voltou atrás na decisão de descontinuar o recurso “Enviar como” do Gmail. Após receber reclamações de usuários, a empresa confirmou que vai manter o suporte ao envio de mensagens por endereços de terceiros e domínios personalizados, inclusive com servidores SMTP externos. A mudança foi anunciada por Chandu…",
-   "deal": false
-  },
-  {
-   "title": "Novo top da Motorola tem maior segredo revelado dias antes do lançamento",
-   "url": "https://canaltech.com.br/smartphone/novo-top-da-motorola-tem-maior-segredo-revelado-dias-antes-do-lancamento/",
-   "source": "Canaltech",
-   "date": "2026-12-18T13:59:42.000Z",
-   "desc": "A Motorola pode ter uma surpresa de peso para o seu próximo celular premium. O Razr Flex 27, dobrável em formato de livro que a marca prepara para o início de 2027, deve estrear com uma versão ainda não anunciada do processador Snapdragon 8 Gen 5. A informação foi divulgada pelo leaker Evan Blass em uma publicação no…",
-   "deal": true
   },
   {
    "title": "iPhone Air (1 TB) tem oferta agressiva com 49% OFF no Mercado Livre",
@@ -976,6 +997,14 @@
   }
  ],
  "puladas": {
+  "o-que-e-neuralese-e-como-funciona-o-raciocinio-interno-das-ias": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T12:59:34.418Z"
+  },
+  "e-hoje-starship-decola-e-busca-feito-inedito-od-transmite": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T12:59:34.418Z"
+  },
   "eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-20T09:59:24.611Z"
