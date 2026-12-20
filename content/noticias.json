@@ -1,4 +1,66 @@
 {
+ "5-mitos-sobre-recarga-de-carros-eletricos-que-podem-custar-caro": {
+  "title": "Carro elétrico na tomada: o que é verdade e o que é exagero na hora de carregar",
+  "intro": "Quem está de olho em um carro elétrico costuma travar na mesma dúvida: como fica a recarga no dia a dia? Chuva, bateria cheia, carregador rápido, tomada de casa e carro plugado a noite inteira aparecem sempre na lista de medos. Algumas dessas preocupações fazem sentido, outras nasceram de aparelhos antigos ou de informação pela metade. Abaixo, separamos cada caso e explicamos onde mora o cuidado de verdade, lembrando que o manual de cada modelo segue sendo a palavra final.",
+  "body": [
+   {
+    "h": "A eletrônica do carro vigia a bateria o tempo todo"
+   },
+   "Os elétricos de hoje trazem um sistema chamado BMS, sigla em inglês para gerenciamento de bateria. Ele acompanha a tensão e a temperatura das células e entra em ação quando alguma coisa sai do normal, protegendo o conjunto. Só que essa vigilância não transforma qualquer hábito em hábito seguro. Um carregador de qualidade, uma rede elétrica em ordem e seguir os limites que a montadora define continuam pesando bastante no resultado.",
+   {
+    "h": "Chuva não é sinônimo de choque"
+   },
+   "Ligar o carro em dia chuvoso não coloca ninguém automaticamente em perigo. Os conectores feitos para recarga têm vedação contra água, e o carro conversa com o carregador antes de liberar energia. O problema aparece quando entram gambiarras: extensão, adaptador ou tomada danificada, principalmente em área aberta, não combinam com recarga em nenhuma condição de tempo.",
+   {
+    "h": "Bateria cheia e carregador rápido pedem moderação, não pânico"
+   },
+   "Encher até 100% não destrói a bateria de uma vez. O desgaste vem de deixá-la no topo com frequência e por muito tempo, algo que afeta mais certas químicas. Por isso, várias marcas sugerem parar perto de 80% na rotina e deixar a carga completa para a estrada. Vale a mesma lógica para os carregadores rápidos de corrente contínua, os DC. Eles salvam uma viagem, mas o calor gerado no processo pode acelerar o envelhecimento se virar costume. A orientação das fabricantes é usar a recarga comum, em corrente alternada, no cotidiano e guardar a rápida para quando o tempo apertar.",
+   {
+    "h": "Tomada de casa precisa de preparo"
+   },
+   "Dá para abastecer o carro na garagem, mas não em qualquer ponto da parede. A recarga puxa energia por horas seguidas, então a instalação precisa aguentar essa potência, ter proteções e aterramento. O caminho mais seguro é chamar um eletricista para avaliar e, se preciso, montar um circuito só para o carregador. Benjamim e extensão ficam de fora, porque esquentam e aumentam a chance de falha.",
+   {
+    "h": "Plugado a noite toda está liberado"
+   },
+   "Deixar o carro conectado até de manhã é comum e não causa sobrecarga quando o equipamento e a instalação estão corretos. O próprio sistema corta ou dosa a energia ao chegar no limite programado, e muitos modelos deixam o dono escolher horário e teto de carga. Tempo na tomada não é o mesmo que excesso de carga.",
+   "Para quem compra ou já usa um elétrico, a lição é simples: a tecnologia do carro cuida de boa parte do trabalho, mas o investimento em um carregador decente e em uma instalação bem feita é o que garante segurança e uma bateria saudável por mais anos. Antes de fechar negócio, inclua esse custo na conta e leia com calma a parte de recarga do manual."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/carros/5-mitos-sobre-recarga-de-carros-eletricos-que-podem-custar-caro/",
+  "date": "2026-12-20T20:01:00.000Z",
+  "written": "2026-12-20T21:59:41.142Z"
+ },
+ "claude-duet-vs-chatgpt-dots-qual-agente-pessoal-de-ia-e-melhor": {
+  "title": "Duet ou Dots: colocamos os assistentes pessoais de Claude e ChatGPT lado a lado",
+  "intro": "A nova briga da inteligência artificial não é mais só sobre quem responde melhor no chat. Anthropic e OpenAI agora vendem agentes que trabalham por conta própria ao longo do dia: o Duet, do Claude, e os Dots, do ChatGPT. Um prepara a manhã com o que precisa de resposta e os compromissos marcados; o outro fica de olho em temas que você escolhe e avisa quando algo muda. Veja como cada um funciona, quanto custa no Brasil e em que situação um leva vantagem sobre o outro.",
+  "body": [
+   {
+    "h": "Preço e planos no Brasil"
+   },
+   "Os dois só aparecem para quem paga. No uso individual, a porta de entrada do ChatGPT é o Plus, que libera os Dots apenas para maiores de 18 anos, por R$ 99,90 por mês na App Store brasileira. Do lado da Anthropic, o plano mais simples com o agente é o Claude Pro, que sai por R$ 129,90 na mesma loja. O Duet também vem nos planos Max, Ultra e Team, e empresas no Enterprise podem pedir entrada em um beta privado.",
+   {
+    "h": "Como cada um chegou até aqui"
+   },
+   "A estreia dos Dots foi anunciada pela OpenAI no dia 29 de setembro de 2026, de início para assinantes Pro, Business Premium e Enterprise. No dia 2 de dezembro o recurso desceu para o Plus e ganhou uma tela para acompanhar o que o agente está fazendo, e hoje também está no Business Standard e em contas elegíveis de Edu, Healthcare e Enterprise. Já o Duet começou em teste nos Estados Unidos em 21 de outubro. Em 10 de dezembro, a Anthropic acabou com a fila de espera e conectou o agente a mais produtos do Claude. Nas equipes, o administrador pode ligar antes da data prevista, 17 de dezembro, ou deixar desligado.",
+   {
+    "h": "Onde cada um mora"
+   },
+   "O Duet tem app próprio para iPhone, Android e Mac, além de versão no navegador. Tudo que o agente faz aparece em uma conversa principal; a aba Tarefas mostra o que está andando e o que espera sua decisão, e arquivos gerados, como uma apresentação, ficam na aba Criar. O Dot vive dentro do ChatGPT: no celular, o acesso é pela barra lateral do app ou por uma aba dedicada a ele; no computador, roda no navegador e no app de desktop, Windows incluído. Pelo navegador do celular, porém, ele não funciona. No Dot dá para escolher nome, visual e até um bichinho, além de definir temas, horários de aviso e o que ele pode fazer sem pedir licença, como ler e-mails sem poder enviá-los.",
+   {
+    "h": "O teste da agenda apertada"
+   },
+   "No teste, os dois agentes receberam o mesmo problema: uma entrevista das 14h às 14h20, uma reunião às 14h30 e a necessidade de 15 minutos livres entre elas para preparar anotações. Ambos notaram que só havia dez minutos e propuseram puxar a entrevista cinco minutos para trás, das 13h55 às 14h15. O Dot ainda lembrou que, se fosse para o mesmo dia, esse horário já tinha passado, e alertou que um lembrete às 14h31 chegaria com a reunião já começada. Os dois entregaram os avisos pedidos para dali a dois minutos.",
+   {
+    "h": "Pontos fortes de cada um"
+   },
+   "O Duet brilha logo cedo: segundo a Anthropic, ele varre os apps conectados, aponta prioridades, pode adiantar rascunhos de resposta e repete a checagem a cada poucas horas. O Dot se saiu melhor acompanhando assuntos, entregando novidades rápidas e com contexto, sem encher a conversa de sugestões não pedidas. Ele também começou a ganhar, em 8 de dezembro, um endereço de e-mail próprio, para você encaminhar só uma mensagem, como uma reserva de hotel, e pedir um aviso antes do prazo de cancelamento. Por enquanto, só assinantes Pro e Business têm o recurso; em contas Enterprise a liberação fica a cargo de quem administra, e o Plus segue esperando.",
+   "Para quem está decidindo onde gastar a assinatura, a escolha depende da rotina. Se o seu dia começa com uma pilha de pendências espalhadas em várias ferramentas, o Duet organiza tudo em uma lista matinal. Se o que importa é ser avisado quando um tema muda, o Dot é mais certeiro e sai mais barato. Para remarcar um compromisso e receber lembrete, qualquer um dos dois dá conta."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
+  "date": "2026-12-20T19:30:04.000Z",
+  "written": "2026-12-20T21:59:41.143Z"
+ },
  "10-jogos-que-podiam-ter-chegado-ao-nintendo-switch-2-em-2026": {
   "title": "Switch 2 ficou de fora: os grandes jogos de 2026 que esqueceram o híbrido da Nintendo",
   "intro": "Foi um ano cheio de lançamentos de peso para quem joga no PlayStation 5, no Xbox Series ou no computador. Quem tem um Nintendo Switch 2, porém, viu muita coisa boa passar longe. Vários estúdios simplesmente ignoraram o aparelho, mesmo quando nada no hardware parecia impedir uma adaptação. A seguir, um resumo de dez ausências que chamaram atenção e do que pode estar por trás delas.",
