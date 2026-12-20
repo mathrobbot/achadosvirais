@@ -1,120 +1,147 @@
 {
- "updated": "2026-12-20T13:00:01.323Z",
+ "updated": "2026-12-20T16:00:44.881Z",
  "searches": [
   {
-   "term": "ponte rio niteroi",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Brasillinois oferece até 50 bolsas de doutorado sanduíche nos EUA",
-     "url": "https://www.gov.br/capes/pt-br/assuntos/noticias/brasillinois-oferece-ate-50-bolsas-de-doutorado-sanduiche-nos-eua",
-     "source": "Governo Federal"
-    },
-    {
-     "title": "Ministério do Esporte publica cartilha de pesquisadora da UFSC sobre integridade no esporte eletrônico",
-     "url": "https://noticias.ufsc.br/2026/12/ministerio-do-esporte-publica-cartilha-de-pesquisadora-da-ufsc-sobre-integridade-no-esporte-eletronico/",
-     "source": "Notícias da UFSC"
-    }
-   ]
-  },
-  {
-   "term": "br-116",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Batida entre carreta e dois carros deixa quatro pessoas mortas na BR-116, em Minas",
-     "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/batida-entre-carreta-e-dois-carros-deixa-quatro-pessoas-mortas-na-br-116-em-minas/",
-     "source": "Rádio Itatiaia"
-    },
-    {
-     "title": "Criança de 2 anos e outras três pessoas morrem em acidente na BR-116, em Minas Gerais",
-     "url": "https://noticias.r7.com/minas-gerais/crianca-de-2-anos-e-outras-tres-pessoas-morrem-em-acidente-na-br-116-em-minas-gerais-19122026/",
-     "source": "R7"
-    }
-   ]
-  },
-  {
-   "term": "fiscalização eletrônica",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Cidade de SC inaugura avenida de R$ 22 milhões que conecta bairros e amplia mobilidade no trânsito",
-     "url": "https://www.4oito.com.br/noticia/cidade-de-sc-inaugura-avenida-de-r-22-milhoes-que-conecta-bairros-e-amplia-mobilidade-no-transito-90564",
-     "source": "4oito"
-    },
-    {
-     "title": "Criciúma do futuro: conheça as obras que estão transformando a cidade",
-     "url": "https://engeplus.com.br/noticia/criciuma-do-futuro-conheca-as-obras-que-estao-transformando-a-cidade",
-     "source": "Portal Engeplus"
-    }
-   ]
-  },
-  {
-   "term": "rayo vallecano x málaga",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Rayo Vallecano x Malaga: lanterna visita o meio da tabela",
-     "url": "https://www.spacemoney.com.br/esportes/rayo-vallecano-x-malaga-horario-onde-assistir-e-escalacoes-19-12-2026/",
-     "source": "SpaceMoney"
-    },
-    {
-     "title": "Rayo Vallecano x Málaga CF: horário, escalações e onde assistir (Campeonato Espanhol 20/12)",
-     "url": "https://www.ogol.com.br/noticias/rayo-vallecano-x-malaga-cf-horario-escalacoes-e-onde-assistir-campeonato-espanhol-20-12/1290500",
-     "source": "ogol.com.br"
-    }
-   ]
-  },
-  {
-   "term": "20 de dezembro",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Horóscopo de hoje (20/12): o domingo pede para desacelerar e aproveitar o que realmente importa",
-     "url": "https://vejasp.abril.com.br/cultura-lazer/horoscopo-20-12-desacelerar-aproveitar-o-que-importa/",
-     "source": "VEJA SÃO PAULO"
-    },
-    {
-     "title": "Horóscopo 2026: confira a previsão de hoje (20/12) para seu signo",
-     "url": "https://www.metropoles.com/vida-e-estilo/horoscopo/horoscopo-2026-confira-a-previsao-de-hoje-20-12-para-seu-signo",
-     "source": "Metrópoles"
-    }
-   ]
-  },
-  {
-   "term": "rússia",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/as-adolescentes-vulneraveis-recrutadas-pela-russia-para-envenenar-soldados-na-ucrania.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Rússia é acusada de aliciar adolescentes para envenenar soldados ucranianos",
-     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/20/russia-e-acusada-de-aliciar-adolescentes-para-envenenar-soldados.ghtm",
-     "source": "UOL Notícias"
-    }
-   ]
-  },
-  {
-   "term": "juros sobre capital próprio",
+   "term": "ponte rio niterói trânsito",
    "traffic": "200+",
    "news": [
     {
-     "title": "B3 (B3SA3) aprova pagamento de R$ 925 milhões em JCP; confira",
-     "url": "https://investidor10.com.br/noticias/b3-b3sa3-aprova-pagamento-de-r-925-milhoes-em-jcp-confira-124587/",
-     "source": "Investidor10"
+     "title": "RJ tem ventos de 112 km/h e mais de 200 ocorrências ligadas às chuvas",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/20/defesa-civil-do-rj-envia-45-alertas-severos-por-chuva-a-41-municipios.ghtm",
+     "source": "UOL Notícias"
     },
     {
-     "title": "B3 vai pagar mais de R$ 900 milhões em juros sobre capital em janeiro",
-     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/18/b3-vai-pagar-mais-de-r900-mi-em-jcp-em-janeiro.htm",
-     "source": "UOL Economia"
+     "title": "Deslizamento de terra destrói casa e deixa sete pessoas desalojadas em Barra do Piraí",
+     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/videos-rj1-tv-rio-sul/video/deslizamento-de-terra-destroi-casa-e-deixa-sete-pessoas-desalojadas-em-barra-do-pirai-15346446.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "atlético madrid",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Transmissão ao vivo de Celta x Atlético de Madri pelo Espanhol: veja onde assistir",
+     "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/20/transmissao-ao-vivo-de-celta-x-atletico-de-madri-pelo-espanhol-veja-onde-assistir.htm",
+     "source": "UOL"
+    },
+    {
+     "title": "Celta de Vigo x Atlético de Madrid: onde assistir ao vivo, horário e prováveis escalações pela La Liga",
+     "url": "https://www.lance.com.br/onde-assistir/celta-de-vigo-x-atletico-de-madrid-onde-assistir-ao-vivo-horario-e-provaveis-escalacoes-pela-la-liga.html",
+     "source": "LANCE!"
+    }
+   ]
+  },
+  {
+   "term": "torino x",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Torino x Cagliari: duelo de meio de tabela pela 16ª rodada",
+     "url": "https://www.spacemoney.com.br/esportes/torino-x-cagliari-horario-onde-assistir-e-escalacoes-19-12-2026/",
+     "source": "SpaceMoney"
+    }
+   ]
+  },
+  {
+   "term": "domingão com huck",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Luciano Huck faz balanço do Domingão em 2026 e quer Patricia Abravanel na Dança dos Famosos",
+     "url": "https://f5.folha.uol.com.br/televisao/2026/12/luciano-huck-faz-balanco-do-domingao-em-2026-e-quer-patricia-abravanel-na-danca-dos-famosos.shtml",
+     "source": "UOL"
+    },
+    {
+     "title": "Patricia Abravanel na Globo? Veja o que disse Luciano Huck",
+     "url": "https://gente.ig.com.br/tvenovela/2026-12-14/patricia-abravanel-na-globo--veja-o-que-disse-luciano-huck.html",
+     "source": "iG Gente"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Samsung Galaxy A07 e A17 em promoção: veja os destaques da linha Galaxy na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/samsung-galaxy-a07-e-a17-em-promocao-veja-os-destaques-da-linha-galaxy-na-amazon-2/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T15:36:46.000Z",
+   "desc": "A linha Galaxy da Samsung sempre figurou entre as opções mais procuradas por quem busca um smartphone confiável, com bom desempenho e câmeras de qualidade sem abrir mão de um custo-benefício interessante. Separamos três ofertas da série Galaxy A que estão disponíveis agora na Amazon e merecem atenção — seja para…",
+   "deal": true
+  },
+  {
+   "title": "Como o avanço do sarampo nas Américas acende alerta para o Brasil",
+   "url": "https://olhardigital.com.br/2026/12/20/medicina-e-saude/como-o-avanco-do-sarampo-nas-americas-acende-alerta-para-o-brasil/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T15:34:20.000Z",
+   "desc": "Os EUA chegam a 22 mortes e 9.210 casos de sarampo em 2026; 97% das infecções ocorrem em pessoas não vacinadas ou sem registro",
+   "deal": false
+  },
+  {
+   "title": "Transforme sua TV com os melhores dispositivos de streaming em promoção",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/transforme-sua-tv-com-os-melhores-dispositivos-de-streaming-em-promocao-11/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T15:11:46.000Z",
+   "desc": "Se você ainda assiste conteúdo sem um dispositivo de streaming dedicado, está perdendo praticidade e qualidade. Separamos três ótimas opções disponíveis na Amazon — do HD ao 4K — para você transformar qualquer TV em uma central de entretenimento completa. Amazon Fire TV Stick HD — Controle Remoto por Voz com Alexa O…",
+   "deal": true
+  },
+  {
+   "title": "Por que os chips da MediaTek ainda sofrem preconceito no Brasil?",
+   "url": "https://canaltech.com.br/smartphone/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil/",
+   "source": "Canaltech",
+   "date": "2026-12-20T15:00:00.000Z",
+   "desc": "Apesar de liderar o mercado de chipsets para celulares no Brasil e no mundo, ainda sinto que a MediaTek, assim como a Samsung com os chips Exynos, ainda convive com um certo \"preconceito\" por parte dos consumidores brasileiros. É normal, como quem acompanha o mercado, ver que ainda há muita preferência por smartphones…",
+   "deal": false
+  },
+  {
+   "title": "Hora de renovar a sala: veja uma seleção de Smart TVs 4K em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-renovar-a-sala-veja-uma-selecao-de-smart-tvs-4k-em-promocao-na-amazon-6/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T14:47:17.000Z",
+   "desc": "Se você está pensando em trocar a televisão da sala, este é um bom momento para pesquisar. A Amazon reúne algumas das melhores Smart TVs 4K disponíveis no mercado brasileiro, com modelos de marcas consolidadas como LG e Hisense. Separamos três opções que valem atenção — confira abaixo. Smart TV LG 43″ 4K UHD NANO […]",
+   "deal": true
+  },
+  {
+   "title": "Você já viu? Saiba o que significa o ponto azul no Google Messages",
+   "url": "https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T14:41:44.000Z",
+   "desc": "A bolinha azul no Google Mensagens identifica contatos habilitados para o RCS, protocolo que amplia os recursos das mensagens no Android",
+   "deal": false
+  },
+  {
+   "title": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
+   "url": "https://canaltech.com.br/games/gta-6-online-quando-estrear-o-que-ja-sabemos/",
+   "source": "Canaltech",
+   "date": "2026-12-20T14:30:00.000Z",
+   "desc": "GTA 6 estreou em 19 de novembro para PlayStation 5 e XBOX Series, mas nada de modo online. Por enquanto, os jogadores podem aproveitar apenas a história protagonizada por Jason e Lucia no modo single-player. É difícil acreditar, no entanto, que a Rockstar não irá trazer um modo online para o jogo, visto todo o sucesso…",
+   "deal": false
+  },
+  {
+   "title": "Vai ter Duna 4? O que esperar do futuro da franquia após estreia da Parte 3",
+   "url": "https://canaltech.com.br/entretenimento/vai-ter-duna-4-o-que-esperar-do-futuro-da-franquia/",
+   "source": "Canaltech",
+   "date": "2026-12-20T13:30:00.000Z",
+   "desc": "Duna: Parte 3 estreia ainda em 2026 nos cinemas com a promessa de entregar uma experiência épica para os fãs. Com o retorno do diretor Denis Villeneuve e um elenco renomado, o filme vem para fechar o ano com chave de ouro, sendo descrito como o grande encerramento da franquia, embora muitos torçam para que a Warner…",
+   "deal": false
+  },
+  {
+   "title": "Ataque hacker afeta abastecimento de supermercados na Austrália",
+   "url": "https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T13:01:17.000Z",
+   "desc": "Um ataque hacker à rede Woolworths deixou prateleiras vazias e afetou a distribuição de alimentos na Austrália antes do Natal",
+   "deal": false
+  },
+  {
+   "title": "6 coisas que eu nunca deixaria a Alexa fazer sozinha na minha casa",
+   "url": "https://canaltech.com.br/casa-conectada/7-coisas-que-eu-nunca-deixaria-a-alexa-fazer-sozinha-na-minha-casa/",
+   "source": "Canaltech",
+   "date": "2026-12-20T13:00:00.000Z",
+   "desc": "A Alexa pode ser uma grande aliada para quem deseja ter uma casa inteligente. Com alguns comandos de voz ou rotinas programadas, é possível controlar a iluminação e a temperatura, ligar aparelhos e até organizar tarefas do dia a dia. Mas toda essa praticidade exige alguns cuidados fundamentais. Afinal, quando uma…",
+   "deal": false
+  },
   {
    "title": "O que é neuralese e como funciona o raciocínio interno das IAs",
    "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-neuralese-como-funciona-raciocinio-interno-das-ias/",
@@ -188,30 +215,6 @@
    "deal": false
   },
   {
-   "title": "Lua hoje: confira a fase da Lua deste domingo 20/12/2026",
-   "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-domingo-20-12-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T08:08:00.000Z",
-   "desc": "Em qual fase a Lua está hoje, 20 de dezembro de 2026? Confira e veja o calendário completo do mês",
-   "deal": false
-  },
-  {
-   "title": "Resultado da Quina: veja números e ganhadores do concurso 7191 (sexta-feira, 19/12)",
-   "url": "https://olhardigital.com.br/2026/12/19/internet-e-redes-sociais/resultado-da-quina-veja-numeros-e-ganhadores-do-concurso-7191-sexta-feira-19-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T00:19:04.000Z",
-   "desc": "O sorteio do concurso 7191 da Quina acontece na noite desta sexta-feira (19), às 11h. O prêmio desta loteria está estimado em R$ 1.200.000,00. Os números sorteados da Quina 7191: 04-24-25-54-66 Resultado da Quina 7191 Confira os números sorteados da Quina de hoje e descubra se o prêmio milionário acumulou ou se teve…",
-   "deal": false
-  },
-  {
-   "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3859 (sexta-feira, 19/12)",
-   "url": "https://olhardigital.com.br/2026/12/19/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3859-sexta-feira-19-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T00:13:50.000Z",
-   "desc": "O sorteio do concurso 3859 da Lotofácil aconteceu na noite desta sexta-feira (19), às 21h. O prêmio está estimado em R$ 2 milhões",
-   "deal": false
-  },
-  {
    "title": "4 carros híbridos e elétricos usados que custam a partir de R$ 55 mil",
    "url": "https://canaltech.com.br/carros/4-carros-hibridos-e-eletricos-usados-que-custam-a-partir-de-r-55-mil/",
    "source": "Canaltech",
@@ -225,22 +228,6 @@
    "source": "Canaltech",
    "date": "2026-12-19T21:00:00.000Z",
    "desc": "Ainda que o Switch fosse subestimado, a Nintendo trabalhou intensamente para trazer o Switch 2 como uma opção viável para os maiores lançamentos e títulos da atual geração. Mesmo com esses avanços, há quem insista no argumento de que ele continua “para trás”. Em conjunto à sua arquitetura, a tecnologia de upscaling da…",
-   "deal": false
-  },
-  {
-   "title": "Merch de evento vira símbolo de pertencimento; Evo Brazil entra na disputa com jersey numerada",
-   "url": "https://olhardigital.com.br/2026/12/19/games-e-consoles/merch-eventos-games-bgs-ccxp-evo-brazil-jersey/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T21:00:00.000Z",
-   "desc": "Os grandes eventos de games e cultura pop do Brasil já não vendem apenas ingresso. Eventos como Brasil Game Show (BGS), CCXP, gamescom latam e Retrocon mantêm produtos oficiais próprios, de camisetas e canecas a pins, kits e credenciais colecionáveis, e boa parte deles é oferecida junto com o ingresso, semanas ou…",
-   "deal": false
-  },
-  {
-   "title": "Falha na missão BepiColombo ameaça operações em Mercúrio",
-   "url": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/falha-na-missao-bepicolombo-ameaca-operacoes-em-mercurio/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T20:04:01.000Z",
-   "desc": "Escudo solar que deveria ter sido descartado permanece preso à espaçonave BepiColombo e pode afetar a investigação de Mercúrio pela missão",
    "deal": false
   },
   {
@@ -282,14 +269,6 @@
    "date": "2026-12-19T18:00:00.000Z",
    "desc": "A popularização dos monitores OLED no mercado brasileiro (na medida do possível) transformou o padrão de qualidade visual tanto para jogos quanto para edição profissional, entregando pretos profundos, contraste praticamente infinito e tempos de resposta quase instantâneos. No entanto, junto com os elogios à imagem,…",
    "deal": false
-  },
-  {
-   "title": "GTA VI chegou: aproveite as melhores ofertas de jogos Xbox agora",
-   "url": "https://olhardigital.com.br/2026/12/19/reviews/gta-vi-chegou-aproveite-as-melhores-ofertas-de-jogos-xbox-agora/",
-   "source": "Olhar Digital",
-   "date": "2026-12-19T17:50:47.000Z",
-   "desc": "Se você é fã de Xbox, esta é uma boa hora para renovar a biblioteca de jogos. Reunimos três opções em destaque na Amazon — de um dos lançamentos mais aguardados dos últimos anos a um clássico que agrada toda a família. Confira cada uma delas abaixo e clique para garantir a sua. Grand Theft […]",
-   "deal": true
   },
   {
    "title": "Regulação dos streamings pode deixar Netflix, Prime Video e Disney+ mais caros?",
@@ -660,35 +639,11 @@
    "deal": false
   },
   {
-   "title": "Ford convoca recall do Territory por risco de incêndio; veja se o seu está na lista",
-   "url": "https://canaltech.com.br/carros/ford-convoca-recall-do-territory-por-risco-de-incendio-veja-se-o-seu-esta-na-lista/",
-   "source": "Canaltech",
-   "date": "2026-12-18T16:00:00.000Z",
-   "desc": "A Ford Motor Company Brasil anunciou um recall do SUV Ford Territory nos anos/modelo 2024 e 2025. A ação se deve a uma possível falha no tubo de alta pressão do sistema de combustível. No entanto, a troca do componente afetado vai começar somente no ano que vem. Segundo informações da montadora, o defeito foi…",
-   "deal": false
-  },
-  {
    "title": "Apple e Micron fecham acordo de US$ 8,5 bilhões para produzir chips nos EUA",
    "url": "https://tecnoblog.net/noticias/apple-e-micron-fecham-acordo-de-us-85-bilhoes-para-produzir-chips-nos-eua/",
    "source": "Tecnoblog",
    "date": "2026-12-18T15:59:28.000Z",
    "desc": "Componentes de memória serão usados nos modems 5G da Apple a partir de 2028.",
-   "deal": false
-  },
-  {
-   "title": "Ho Ho Ho! 007 First Light, Stranger Than Heaven e mais jogos grátis do fim de semana",
-   "url": "https://canaltech.com.br/games/jogos-gratis-fim-de-semana-007-first-light-stranger-than-heaven-e-mais/",
-   "source": "Canaltech",
-   "date": "2026-12-18T15:38:35.000Z",
-   "desc": "Faltam poucos dias para o Natal, festas para encerrar o ano e reunir todo mundo em casa. O 13º salário já se foi e o bolso está vazio, mas ainda há várias opções entre os jogos grátis de fim de semana que podem dar um sossego aos jogadores. O maior destaque entre esta sexta-feira (18) e domingo (20) é 007: First…",
-   "deal": false
-  },
-  {
-   "title": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz",
-   "url": "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
-   "source": "Canaltech",
-   "date": "2026-12-18T15:33:00.000Z",
-   "desc": "A Anthropic anunciou uma atualização para o Claude que amplia as tarefas realizadas por comando de voz. Com a novidade, o assistente de IA pode criar apresentações, redigir documentos e atualizar planilhas enquanto o usuário continua falando. A empresa também expandiu o suporte a idiomas e lançou ferramentas de ditado…",
    "deal": false
   },
   {
@@ -706,14 +661,6 @@
    "date": "2026-12-18T15:05:32.000Z",
    "desc": "Razr 60 (256 GB) traz tela flexível POLED igual à do Razr 70 e 12 GB de RAM; dobrável flip da Motorola recebe desconto de 47% no prazo",
    "deal": false
-  },
-  {
-   "title": "Xiaomi lança tablet com bateria gigante e IA que ajuda na lição de casa",
-   "url": "https://canaltech.com.br/tablet/xiaomi-lanca-tablet-com-bateria-gigante-e-ia-que-ajuda-na-licao-de-casa/",
-   "source": "Canaltech",
-   "date": "2026-12-18T15:01:16.000Z",
-   "desc": "A Xiaomi apresentou o Redmi Pad 3, novo tablet intermediário que aposta em recursos de inteligência artificial (IA) para conquistar o público estudantil. O aparelho combina uma bateria de 10.000 mAh com ferramentas que ajudam a resolver exercícios, explicar conteúdos e até corrigir tarefas escolares. O dispositivo…",
-   "deal": true
   },
   {
    "title": "Motorola Razr 70 tem promoção histórica com cupom no Magalu",
@@ -997,6 +944,30 @@
   }
  ],
  "puladas": {
+  "gta-6-online-quando-o-modo-multiplayer-vai-estrear-e-o-que-ja-sabemos": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T15:59:34.672Z"
+  },
+  "6-coisas-que-eu-nunca-deixaria-a-alexa-fazer-sozinha-na-minha-casa": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T15:59:34.672Z"
+  },
+  "por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T15:59:34.669Z"
+  },
+  "hora-de-renovar-a-sala-veja-uma-selecao-de-smart-tvs-4k-em-promocao-na": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-20T15:58:52.902Z"
+  },
+  "samsung-galaxy-a07-e-a17-em-promocao-veja-os-destaques-da-linha-galaxy": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-20T15:58:52.835Z"
+  },
+  "transforme-sua-tv-com-os-melhores-dispositivos-de-streaming-em-promoca": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-20T15:58:52.835Z"
+  },
   "o-que-e-neuralese-e-como-funciona-o-raciocinio-interno-das-ias": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-20T12:59:34.418Z"
