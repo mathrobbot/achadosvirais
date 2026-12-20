@@ -1,67 +1,240 @@
 {
- "updated": "2026-12-20T16:00:44.881Z",
+ "updated": "2026-12-20T18:59:35.466Z",
  "searches": [
   {
-   "term": "ponte rio niterói trânsito",
+   "term": "denúncia",
    "traffic": "200+",
    "news": [
     {
-     "title": "RJ tem ventos de 112 km/h e mais de 200 ocorrências ligadas às chuvas",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/20/defesa-civil-do-rj-envia-45-alertas-severos-por-chuva-a-41-municipios.ghtm",
-     "source": "UOL Notícias"
+     "title": "Polícia apreende arma e drogas em casa de shows após denúncia em Marília",
+     "url": "https://marilianoticia.com.br/policia/policia-apreende-arma-e-drogas-em-casa-de-shows-apos-denuncia-em-marilia/",
+     "source": "Marília Notícia"
     },
     {
-     "title": "Deslizamento de terra destrói casa e deixa sete pessoas desalojadas em Barra do Piraí",
-     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/videos-rj1-tv-rio-sul/video/deslizamento-de-terra-destroi-casa-e-deixa-sete-pessoas-desalojadas-em-barra-do-pirai-15346446.ghtml",
-     "source": "G1"
+     "title": "Sem os pais, adolescentes podem procurar postos para falar sobre sexo",
+     "url": "https://www.campograndenews.com.br/saude-e-bem-estar/sem-os-pais-adolescentes-podem-procurar-postos-para-falar-sobre-sexo",
+     "source": "Campo Grande News"
     }
    ]
   },
   {
-   "term": "atlético madrid",
+   "term": "ciclone",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Chuvas de até 150 mm ameaçam o Réveillon em dois estados brasileiros; previsão acende alerta para alagamentos",
+     "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-de-ate-150-mm-ameacam-o-reveillon-em-dois-estados-brasileiros-previsao-acende-alerta-para-alagamentos/",
+     "source": "Canal Rural"
+    },
+    {
+     "title": "Ciclone vai atingir o Brasil e causar tempestades severas com chuva de 300 mm em vários estados",
+     "url": "https://www.portaltemponovo.com.br/ciclone-brasil-tempestades-severas-chuva-300-mm/",
+     "source": "Portal Tempo Novo"
+    }
+   ]
+  },
+  {
+   "term": "jacy",
    "traffic": "200+",
    "news": [
     {
-     "title": "Transmissão ao vivo de Celta x Atlético de Madri pelo Espanhol: veja onde assistir",
-     "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/20/transmissao-ao-vivo-de-celta-x-atletico-de-madri-pelo-espanhol-veja-onde-assistir.htm",
-     "source": "UOL"
+     "title": "Coritiba abre conversa com Santos, que sinaliza oferta milionária para ter Jacy; veja o valor da negociação",
+     "url": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/20/coritiba-abre-conversa-com-santos-que-sinaliza-oferta-milionaria-para-ter-jacy-veja-o-valor-da-negociacao.ghtml",
+     "source": "ge"
     },
     {
-     "title": "Celta de Vigo x Atlético de Madrid: onde assistir ao vivo, horário e prováveis escalações pela La Liga",
-     "url": "https://www.lance.com.br/onde-assistir/celta-de-vigo-x-atletico-de-madrid-onde-assistir-ao-vivo-horario-e-provaveis-escalacoes-pela-la-liga.html",
-     "source": "LANCE!"
+     "title": "Neymar entra em cena, e Coritiba assusta Santos com pedida",
+     "url": "https://www.terra.com.br/esportes/futebol/neymar-entra-em-cena-e-coritiba-assusta-santos-com-pedida,81c9c679f7a682a60c1b0a6d933175e5it53mpk8.html",
+     "source": "Terra"
     }
    ]
   },
   {
-   "term": "torino x",
-   "traffic": "100+",
+   "term": "superliga brasileira de voleibol feminino - série a",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Torino x Cagliari: duelo de meio de tabela pela 16ª rodada",
-     "url": "https://www.spacemoney.com.br/esportes/torino-x-cagliari-horario-onde-assistir-e-escalacoes-19-12-2026/",
-     "source": "SpaceMoney"
+     "title": "Flamengo derrota o Brusque e segue 100% na Superliga Feminina",
+     "url": "https://ge.globo.com/sc/volei/noticia/2026/12/19/flamengo-derrota-o-brusque-e-segue-100percentna-superliga-feminina.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Sesc RJ Flamengo enfrenta o Brusque fora de casa para fechar 2026 invicto",
+     "url": "https://www.flamengo.com.br/noticias/volei/sesc-rj-flamengo-enfrenta-o-brusque-fora-de-casa-para-fechar-2026-invicto",
+     "source": "Clube de Regatas do Flamengo"
     }
    ]
   },
   {
-   "term": "domingão com huck",
-   "traffic": "100+",
+   "term": "bb seguridade",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Luciano Huck faz balanço do Domingão em 2026 e quer Patricia Abravanel na Dança dos Famosos",
-     "url": "https://f5.folha.uol.com.br/televisao/2026/12/luciano-huck-faz-balanco-do-domingao-em-2026-e-quer-patricia-abravanel-na-danca-dos-famosos.shtml",
-     "source": "UOL"
+     "title": "BB Seguridade (BBSE3) vai distribuir todo o lucro de 2026 aos acionistas",
+     "url": "https://investidor10.com.br/noticias/bb-seguridade-bbse3-vai-distribuir-todo-o-lucro-de-2026-aos-acionistas-124589/",
+     "source": "Investidor10"
     },
     {
-     "title": "Patricia Abravanel na Globo? Veja o que disse Luciano Huck",
-     "url": "https://gente.ig.com.br/tvenovela/2026-12-14/patricia-abravanel-na-globo--veja-o-que-disse-luciano-huck.html",
-     "source": "iG Gente"
+     "title": "BB Seguridade (BBSE3) decide destinar 100% do lucro de 2026 para dividendos",
+     "url": "https://www.infomoney.com.br/mercados/bb-seguridade-bbse3-decide-destinar-100-do-lucro-de-2026-para-dividendos/",
+     "source": "InfoMoney"
+    }
+   ]
+  },
+  {
+   "term": "arthur mamelodi sundowns",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Brasileiro do Mamelodi passa por cirurgia de emergência após choque de cabeça no treino",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/20/brasileiro-do-mamelodi-sundowns-e-operado-apos-choque-de-cabeca-durante-o-treino.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
+     "source": "Agência Brasil"
+    }
+   ]
+  },
+  {
+   "term": "palmeiras feminino",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Paulistão F",
+     "url": "https://www.futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33722",
+     "source": "Federação Paulista de Futebol"
+    },
+    {
+     "title": "Ferroviária x Palmeiras na final do Paulista Feminino: onde assistir ao vivo, horário e escalação",
+     "url": "https://www.estadao.com.br/esportes/futebol/ferroviaria-x-palmeiras-na-final-do-paulista-feminino-onde-assistir-ao-vivo-horario-e-escalacao/",
+     "source": "Estadão"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Fones Bluetooth com boa bateria e cancelamento de ruído em oferta na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/fones-bluetooth-com-boa-bateria-e-cancelamento-de-ruido-em-oferta-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T18:31:46.000Z",
+   "desc": "Se você está procurando um bom fone Bluetooth sem gastar muito, a Amazon reúne neste momento algumas opções interessantes com tecnologia TWS, cancelamento de ruído ativo e bateria que dura horas. Separamos três modelos que se destacam pela qualidade e pelo custo-benefício — confira abaixo. Philips TAT1109 – Fone TWS…",
+   "deal": true
+  },
+  {
+   "title": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
+   "url": "https://canaltech.com.br/games/jogos-podiam-ter-lancado-nintendo-switch-2-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-20T18:30:00.000Z",
+   "desc": "O ano de 2026 foi repleto de grandes lançamentos e experiências marcantes para quase todos os jogadores. Quando dizemos “quase”, é importante lembrar quem foi esquecido no churrasco: o Nintendo Switch 2, que não recebeu boa parte desses títulos. Alguns estúdios focaram no PlayStation 5, XBOX Series e PCs e deixaram o…",
+   "deal": false
+  },
+  {
+   "title": "Hora de dar um upgrade: selecionamos memórias RAM DDR5 em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-dar-um-upgrade-selecionamos-memorias-ram-ddr5-em-promocao-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T18:06:46.000Z",
+   "desc": "Se o seu computador anda travando ou você simplesmente quer mais desempenho nas tarefas do dia a dia e nos jogos, atualizar a memória RAM é um dos upgrades mais eficientes que você pode fazer. Separamos três opções de memórias DDR5 que estão em destaque na Amazon agora — confira cada uma delas abaixo e […]",
+   "deal": true
+  },
+  {
+   "title": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
+   "url": "https://olhardigital.com.br/2026/12/20/games-e-consoles/fas-usam-ia-para-rodar-gta-vi-no-pc-antes-do-lancamento-oficial/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T18:04:20.000Z",
+   "desc": "Fãs adaptaram uma versão de desenvolvimento vazada de GTA VI e conseguiram executar o jogo em computadores com ajuda de ferramentas de IA",
+   "deal": true
+  },
+  {
+   "title": "O que é uma \"incursão\" no Universo Marvel?",
+   "url": "https://canaltech.com.br/entretenimento/o-que-e-uma-incursao-no-universo-marvel/",
+   "source": "Canaltech",
+   "date": "2026-12-20T18:00:05.000Z",
+   "desc": "O filme Vingadores: Doutor Destino apresenta as Incursões no Universo Cinematográfico Marvel (MCU), mas o tema ainda deixa muitos fãs confusos e sem compreender como Terras colidem e causam um fenômeno de extinção entre realidades alternativas. O conceito já é antigo nas HQs e mostra uma eventualidade com a qual é…",
+   "deal": false
+  },
+  {
+   "title": "Hora de turbinar o armazenamento do seu PC com SSDs NVMe Gen4 em promoção",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-turbinar-o-armazenamento-do-seu-pc-com-ssds-nvme-gen4-em-promocao-2/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T17:41:46.000Z",
+   "desc": "Se você está pensando em dar um upgrade no armazenamento do computador, este é um bom momento para agir. Reunimos três opções de SSDs NVMe com interface PCIe Gen4 que estão em destaque na Amazon — modelos da Western Digital e Kingston que entregam velocidade de leitura de até 5.000 MB/s e cabem no formato […]",
+   "deal": true
+  },
+  {
+   "title": "Anthropic vai restringir pesquisas de IA no próximo modelo Opus",
+   "url": "https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T17:30:16.000Z",
+   "desc": "Novas regras do Claude visam conter multiplicadores de computação em LLMs, mas mantêm liberadas pesquisas em modelos fora dessa categoria",
+   "deal": false
+  },
+  {
+   "title": "Intel Core Ultra Series 4 (Nova Lake): tudo o que já sabemos sobre o lançamento",
+   "url": "https://canaltech.com.br/hardware/intel-core-ultra-series-4-nova-lake-tudo-o-que-ja-sabemos-sobre-lancamento/",
+   "source": "Canaltech",
+   "date": "2026-12-20T17:30:04.000Z",
+   "desc": "Depois de passar praticamente dois anos sem uma nova arquitetura para desktop desde os Core Ultra 200, a Intel prepara sua maior ofensiva para retomar o espaço perdido para a AMD no segmento entusiasta e gamer. Chamada de Nova Lake, a linha Core Ultra Series 4 oficialmente (ou Core Ultra 4000, segundo vazamentos) já…",
+   "deal": true
+  },
+  {
+   "title": "Hora de equipar seu home office: notebooks em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-equipar-seu-home-office-notebooks-em-promocao-na-amazon-2/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T17:16:46.000Z",
+   "desc": "Se você está em busca de um notebook novo ou de um acessório para proteger o seu, a Amazon reúne agora uma seleção interessante de produtos em promoção. Reunimos três opções que vão desde capas protetoras até ultrabooks leves para o dia a dia — confira abaixo. Capa para Notebook 15.6″ com Alça Reforçada e […]",
+   "deal": true
+  },
+  {
+   "title": "5 erros ao escolher ar-condicionado que podem sair caros na conta de luz",
+   "url": "https://canaltech.com.br/eletro/5-erros-ao-escolher-ar-condicionado-que-podem-sair-caros-na-conta-de-luz/",
+   "source": "Canaltech",
+   "date": "2026-12-20T17:00:00.000Z",
+   "desc": "Comprar um ar-condicionado exige mais atenção do que simplesmente escolher um modelo com preço atrativo e capacidade suficiente para gelar o quarto. Isso porque decisão equivocada nessa etapa pode resultar em um aparelho que não refrigera o ambiente como deveria e até mesmo consome mais energia do que o esperado. O…",
+   "deal": false
+  },
+  {
+   "title": "Hora de turbinar seu setup: notebooks gamer em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-turbinar-seu-setup-notebooks-gamer-em-promocao-na-amazon-3/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T16:51:46.000Z",
+   "desc": "Se você está pensando em dar um salto de qualidade nos seus jogos, este é um bom momento para pesquisar. Reunimos três notebooks gamer em promoção na Amazon — com telas de alta taxa de atualização, placas de vídeo dedicadas e processadores robustos — para diferentes perfis e necessidades. Confira cada um e veja qual…",
+   "deal": true
+  },
+  {
+   "title": "10 novidades que chegaram ao WhatsApp em 2026",
+   "url": "https://canaltech.com.br/apps/whatsapp-novidades-lancadas-em-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-20T16:30:05.000Z",
+   "desc": "O WhatsApp passou por uma série de mudanças importantes em 2026. A estrutura básica do app foi mantida, mas recursos como os nomes de usuários e o agendamento de mensagens tornaram o mensageiro ainda mais completo e versátil no dia a dia. As atualizações no app ao longo do ano trouxeram importantes ajustes de…",
+   "deal": false
+  },
+  {
+   "title": "Motorola em destaque: escolha o Moto G ideal para você",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/motorola-em-destaque-escolha-o-moto-g-ideal-para-voce/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T16:26:46.000Z",
+   "desc": "A Motorola segue como uma das marcas mais populares no Brasil quando o assunto é custo-benefício em smartphones. Se você está pensando em trocar de celular ou presentear alguém, reunimos três opções da linha Moto G em promoção na Amazon — do modelo de entrada ao intermediário com 5G e câmera Sony. Dá uma olhada. […]",
+   "deal": false
+  },
+  {
+   "title": "SUV médio da Volkswagen fica \"no precinho\" e sai mais barato que Renault Kardian",
+   "url": "https://canaltech.com.br/carros/suv-medio-da-volkswagen-fica-no-precinho-e-sai-mais-barato-que-renault-kardian/",
+   "source": "Canaltech",
+   "date": "2026-12-20T16:02:00.000Z",
+   "desc": "Quem procura um SUV espaçoso, mas não quer gastar o preço de um modelo zero-quilômetro, pode encontrar uma alternativa interessante no mercado de usados. O Volkswagen Taos Comfortline 2022 está no precinho, com uma redução considerável de valor ao longo deste ano. A queda na cotação fez o SUV médio da marca alemã…",
+   "deal": true
+  },
+  {
+   "title": "Hora de economizar: iPhones Apple em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-38/",
+   "source": "Olhar Digital",
+   "date": "2026-12-20T16:01:46.000Z",
+   "desc": "Se você está de olho em um iPhone novo, chegou a hora certa. Reunimos três ofertas de iPhones Apple disponíveis agora na Amazon, com modelos que vão do iPhone 15 ao mais recente iPhone 16e — opções para diferentes perfis e necessidades. Confira cada um abaixo e escolha o seu favorito. Apple iPhone 16e de […]",
+   "deal": true
+  },
   {
    "title": "Samsung Galaxy A07 e A17 em promoção: veja os destaques da linha Galaxy na Amazon",
    "url": "https://olhardigital.com.br/2026/12/20/reviews/samsung-galaxy-a07-e-a17-em-promocao-veja-os-destaques-da-linha-galaxy-na-amazon-2/",
@@ -71,43 +244,11 @@
    "deal": true
   },
   {
-   "title": "Como o avanço do sarampo nas Américas acende alerta para o Brasil",
-   "url": "https://olhardigital.com.br/2026/12/20/medicina-e-saude/como-o-avanco-do-sarampo-nas-americas-acende-alerta-para-o-brasil/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T15:34:20.000Z",
-   "desc": "Os EUA chegam a 22 mortes e 9.210 casos de sarampo em 2026; 97% das infecções ocorrem em pessoas não vacinadas ou sem registro",
-   "deal": false
-  },
-  {
-   "title": "Transforme sua TV com os melhores dispositivos de streaming em promoção",
-   "url": "https://olhardigital.com.br/2026/12/20/reviews/transforme-sua-tv-com-os-melhores-dispositivos-de-streaming-em-promocao-11/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T15:11:46.000Z",
-   "desc": "Se você ainda assiste conteúdo sem um dispositivo de streaming dedicado, está perdendo praticidade e qualidade. Separamos três ótimas opções disponíveis na Amazon — do HD ao 4K — para você transformar qualquer TV em uma central de entretenimento completa. Amazon Fire TV Stick HD — Controle Remoto por Voz com Alexa O…",
-   "deal": true
-  },
-  {
    "title": "Por que os chips da MediaTek ainda sofrem preconceito no Brasil?",
    "url": "https://canaltech.com.br/smartphone/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil/",
    "source": "Canaltech",
    "date": "2026-12-20T15:00:00.000Z",
    "desc": "Apesar de liderar o mercado de chipsets para celulares no Brasil e no mundo, ainda sinto que a MediaTek, assim como a Samsung com os chips Exynos, ainda convive com um certo \"preconceito\" por parte dos consumidores brasileiros. É normal, como quem acompanha o mercado, ver que ainda há muita preferência por smartphones…",
-   "deal": false
-  },
-  {
-   "title": "Hora de renovar a sala: veja uma seleção de Smart TVs 4K em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/20/reviews/hora-de-renovar-a-sala-veja-uma-selecao-de-smart-tvs-4k-em-promocao-na-amazon-6/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T14:47:17.000Z",
-   "desc": "Se você está pensando em trocar a televisão da sala, este é um bom momento para pesquisar. A Amazon reúne algumas das melhores Smart TVs 4K disponíveis no mercado brasileiro, com modelos de marcas consolidadas como LG e Hisense. Separamos três opções que valem atenção — confira abaixo. Smart TV LG 43″ 4K UHD NANO […]",
-   "deal": true
-  },
-  {
-   "title": "Você já viu? Saiba o que significa o ponto azul no Google Messages",
-   "url": "https://olhardigital.com.br/2026/12/20/olha-isso/voce-ja-viu-saiba-o-que-significa-o-ponto-azul-no-google-messages/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T14:41:44.000Z",
-   "desc": "A bolinha azul no Google Mensagens identifica contatos habilitados para o RCS, protocolo que amplia os recursos das mensagens no Android",
    "deal": false
   },
   {
@@ -127,14 +268,6 @@
    "deal": false
   },
   {
-   "title": "Ataque hacker afeta abastecimento de supermercados na Austrália",
-   "url": "https://olhardigital.com.br/2026/12/20/seguranca/ataque-hacker-afeta-abastecimento-de-supermercados-na-australia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T13:01:17.000Z",
-   "desc": "Um ataque hacker à rede Woolworths deixou prateleiras vazias e afetou a distribuição de alimentos na Austrália antes do Natal",
-   "deal": false
-  },
-  {
    "title": "6 coisas que eu nunca deixaria a Alexa fazer sozinha na minha casa",
    "url": "https://canaltech.com.br/casa-conectada/7-coisas-que-eu-nunca-deixaria-a-alexa-fazer-sozinha-na-minha-casa/",
    "source": "Canaltech",
@@ -148,14 +281,6 @@
    "source": "Canaltech",
    "date": "2026-12-20T12:30:04.000Z",
    "desc": "Neuralese (ou neuralês, em tradução livre) é um termo usado para descrever uma forma de comunicação usada entre duas IAs e que não pode ser interpretada por humanos. Por muito tempo, esse conceito ficou apenas no campo teórico, mas já existem preocupações sobre o uso da linguagem no campo da inteligência artificial.…",
-   "deal": false
-  },
-  {
-   "title": "É HOJE! Starship decola e busca feito inédito; OD transmite",
-   "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/e-hoje-starship-decola-e-busca-feito-inedito-od-transmite/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T12:23:57.000Z",
-   "desc": "A SpaceX tenta recuperar o propulsor Super Heavy e a nave Starship na mesma missão, um marco para a reutilização do sistema de lançamento",
    "deal": false
   },
   {
@@ -183,35 +308,11 @@
    "deal": false
   },
   {
-   "title": "Jogos de hoje (20/12/26): onde assistir futebol ao vivo e horários das partidas",
-   "url": "https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/jogos-de-hoje-20-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T11:00:00.000Z",
-   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (20/12/26) do futebol do Brasil e do mundo na TV e no streaming",
-   "deal": false
-  },
-  {
    "title": "Como a cloud está redefinindo a rentabilidade do varejo",
    "url": "https://canaltech.com.br/mercado/como-a-cloud-esta-redefinindo-a-rentabilidade-do-varejo/",
    "source": "Canaltech",
    "date": "2026-12-20T10:30:00.000Z",
    "desc": "Por Rodrigo Schiavini — Passada a Black Friday, o varejo começa a fazer as contas. Faturamento, ticket médio, margem, conversão e custo de aquisição de clientes estão entre os principais indicadores analisados pelas empresas. Mas existe uma despesa que ainda recebe pouca atenção nessas discussões: o custo da…",
-   "deal": false
-  },
-  {
-   "title": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
-   "url": "https://olhardigital.com.br/2026/12/20/colunistas/2026-em-retrospectiva-agentes-de-ia-dinheiro-em-escala-e-uma-conta-de-seguranca-que-chegou-junto/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T10:04:00.000Z",
-   "desc": "No ano que passou, os protagonistas na tecnologia foram os agentes de inteligência artificial. Há motivos para celebrar e se preocupar",
-   "deal": false
-  },
-  {
-   "title": "Arsenal x Manchester United: onde assistir, horário e escalações do jogo da Premier League",
-   "url": "https://olhardigital.com.br/2026/12/20/internet-e-redes-sociais/arsenal-x-manchester-united-onde-assistir-horario-e-escalacoes-do-jogo-da-premier-league/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T08:10:00.000Z",
-   "desc": "Confira onde assistir, horário e prováveis escalações de Arsenal e Manchester United; o duelo é válido pela 16ª rodada da Premier League",
    "deal": false
   },
   {
@@ -583,59 +684,11 @@
    "deal": false
   },
   {
-   "title": "Deepfakes e a crise da confiança digital: por que precisamos repensar a autenticação?",
-   "url": "https://canaltech.com.br/seguranca/deepfakes-e-a-crise-da-confianca-digital-por-que-precisamos-repensar-a-autenticacao/",
-   "source": "Canaltech",
-   "date": "2026-12-18T18:00:00.000Z",
-   "desc": "Durante muito tempo, uma imagem, uma gravação de voz ou uma chamada de vídeo foram consideradas evidências suficientes para reconhecer alguém no ambiente digital. Se conseguíssemos ver o rosto de uma pessoa e ouvir sua voz, havia uma tendência natural de acreditar que estávamos falando com ela. O avanço dos deepfakes,…",
-   "deal": false
-  },
-  {
-   "title": "LG é acusada de fazer TV \"trapacear\" em testes; rivais também foram citadas",
-   "url": "https://canaltech.com.br/tv/lg-e-acusada-de-fazer-tv-trapacear-em-testes-rivais-tambem-foram-citadas/",
-   "source": "Canaltech",
-   "date": "2026-12-18T17:34:44.000Z",
-   "desc": "A LG foi acusada de otimizar suas TVs para obter resultados melhores em testes padronizados de qualidade de imagem, sem necessariamente entregar o mesmo desempenho durante o uso cotidiano. A denúncia foi feita pelo site especializado RTINGS, que identificou referências aos seus próprios procedimentos de avaliação no…",
-   "deal": false
-  },
-  {
    "title": "Apple declara mais dois iPhones oficialmente obsoletos",
    "url": "https://tecnoblog.net/noticias/apple-declara-mais-dois-iphones-oficialmente-obsoletos/",
    "source": "Tecnoblog",
    "date": "2026-12-18T17:20:42.000Z",
    "desc": "iPhone 6s Plus e iPhone XS Max deixam de receber reparos nas lojas da Apple e em assistências técnicas autorizadas.",
-   "deal": false
-  },
-  {
-   "title": "Anna's Archive sai do ar e anuncia provável fim após bloqueio misterioso de servidores",
-   "url": "https://canaltech.com.br/apps/annas-archive-sai-do-ar-e-anuncia-provavel-fim-apos-bloqueio-misterioso-de-servidores/",
-   "source": "Canaltech",
-   "date": "2026-12-18T17:05:00.000Z",
-   "desc": "O Anna's Archive, conhecido como uma das maiores bibliotecas digitais abertas do mundo, saiu do ar após uma aparente ação de aplicação da lei. Em um comunicado publicado no lugar do site, a equipe afirma que perdeu o acesso aos servidores e aos dados hospedados neles, e considera improvável que a plataforma volte a…",
-   "deal": false
-  },
-  {
-   "title": "Ano novo, emprego novo? Empresas abrem 62 vagas em tecnologia e infraestrutura",
-   "url": "https://canaltech.com.br/mercado/ano-novo-emprego-novo-empresas-abrem-62-vagas-em-tecnologia-e-infraestrutura/",
-   "source": "Canaltech",
-   "date": "2026-12-18T17:02:39.000Z",
-   "desc": "Empresas dos setores de tecnologia e consultoria estão com 62 vagas de emprego abertas para profissionais interessados em ingressar ou mudar de posição no mercado de trabalho em 2027. As oportunidades abrangem diferentes níveis de experiência e contemplam os modelos remoto, híbrido e presencial, com postos em São…",
-   "deal": false
-  },
-  {
-   "title": "Ray Gunn chega à Netflix: veja mais 13 estreias para assistir no fim de semana",
-   "url": "https://canaltech.com.br/entretenimento/ray-gunn-chega-a-netflix-veja-mais-13-estreias-para-assistir-no-fim-de-semana/",
-   "source": "Canaltech",
-   "date": "2026-12-18T17:01:00.000Z",
-   "desc": "Em meio à contagem regressiva para o Natal, a Netflix encerra mais uma semana com o catálogo repleto de novidades. Entre os dias 12 e 18 de dezembro, a plataforma recebeu de tudo um pouco, misturando clássicos nostálgicos, estreias inéditas e animes. Para quem gosta de ficção científica e mistério, o principal…",
-   "deal": false
-  },
-  {
-   "title": "Usuário derrete Galaxy S26 Ultra no fogão aceso mas celular sobrevive às chamas",
-   "url": "https://canaltech.com.br/smartphone/usuario-derrete-galaxy-s26-ultra-no-fogao-aceso-mas-celular-sobrevive-as-chamas/",
-   "source": "Canaltech",
-   "date": "2026-12-18T16:26:31.000Z",
-   "desc": "Um usuário derreteu parte de um Galaxy S26 Ultra ao deixar o celular em contato com o calor de um fogão aceso por cerca de 30 segundos. Apesar de a carcaça e a capinha derreterem, o aparelho voltou a ligar normalmente durante uma avaliação em uma assistência técnica da Samsung. O relato foi publicado em uma comunidade…",
    "deal": false
   },
   {
@@ -944,6 +997,26 @@
   }
  ],
  "puladas": {
+  "fas-usam-ia-para-rodar-gta-vi-no-pc-antes-do-lancamento-oficial": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T18:59:25.422Z"
+  },
+  "hora-de-turbinar-o-armazenamento-do-seu-pc-com-ssds-nvme-gen4-em-promo": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T18:59:25.422Z"
+  },
+  "10-jogos-que-podiam-ter-chegado-ao-nintendo-switch-2-em-2026": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-20T18:59:25.419Z"
+  },
+  "hora-de-dar-um-upgrade-selecionamos-memorias-ram-ddr5-em-promocao-na-a": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-20T18:58:49.371Z"
+  },
+  "fones-bluetooth-com-boa-bateria-e-cancelamento-de-ruido-em-oferta-na-a": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-20T18:58:49.305Z"
+  },
   "gta-6-online-quando-o-modo-multiplayer-vai-estrear-e-o-que-ja-sabemos": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-20T15:59:34.672Z"
