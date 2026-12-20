@@ -63,6 +63,68 @@
   "date": "2026-12-19T20:02:00.000Z",
   "written": "2026-12-19T21:59:50.247Z"
  },
+ "chatgpt-como-desativar-a-troca-automatica-de-modelos-e-monitorar-seu-l": {
+  "title": "ChatGPT gastando sua cota sozinho? Saiba como retomar o controle",
+  "intro": "A última atualização do ChatGPT juntou as abas Chat e Work em um só lugar e trouxe um efeito colateral que muita gente ainda não percebeu: o assistente agora pode subir por conta própria o nível de raciocínio quando acha que a pergunta é difícil. Isso pode comer parte do limite da assinatura sem que você tenha escolhido um modelo mais pesado. A boa notícia é que dá para desligar esse comportamento e acompanhar de perto quanto já foi usado.",
+  "body": [
+   {
+    "h": "Uma conversa para tudo"
+   },
+   "Com a fusão, não existe mais aquela troca entre abas. Na mesma janela você pode pedir uma explicação rápida, montar slides, criar um site ou mexer em uma planilha. O seletor padrão passou a reunir vários níveis de raciocínio de dois modelos, o GPT-6.2 Sol e o GPT-6.3 Astra, em uma única barra.",
+   "Outra mudança importante vale para quem paga Plus ou Pro: o ChatGPT e o Codex agora dividem a mesma cota. O gasto é medido em tokens, que são os pedacinhos de informação que a IA processa para entender o pedido e montar a resposta.",
+   {
+    "h": "O que conta e o que não conta no limite"
+   },
+   "O modo Instantâneo segue sem limite nas conversas por texto, inclusive quando você pede uma busca na web ou faz perguntas sobre um arquivo enviado. Já gerar imagens entra na conta. Pedir ideias de logotipo, por exemplo, sai de graça; transformar uma delas em imagem desconta da franquia. O mesmo vale quando o próprio chatbot decide aumentar o esforço para dar conta de uma tarefa mais complicada. Os limites próprios para guardar e mandar arquivos seguem valendo normalmente.",
+   {
+    "h": "Como impedir a troca automática"
+   },
+   "Na versão para navegador, as configurações permitem desligar o aumento automático de raciocínio. Depois disso, o ChatGPT até pode sugerir um nível mais forte, mas quem decide é você. Na mesma área dá para escolher quais níveis aparecem no seletor e também desativar a barra combinada. Ao fixar um modelo específico, a barra mostra só os níveis daquela IA. Quem sentir falta da versão antiga usada no Work encontra o GPT-6.2 Sol Work na seção de modelos anteriores.",
+   "Vale entender a lógica: quanto maior o esforço, mais processamento a IA dedica antes de responder, o que costuma levar mais tempo e gastar mais cota. E velocidade é outra configuração. O modo rápido do Astra, marcado com um raio, consome o dobro da franquia em relação ao ritmo normal. Pela tabela da OpenAI, o Astra também usa quatro vezes mais créditos que o Sol para a mesma quantidade de tokens.",
+   {
+    "h": "Como ver quanto ainda resta"
+   },
+   "Nas configurações da conta aparece o percentual disponível e quando o limite renova. A aba de análises mostra gráficos de consumo, com recorte de uma semana ou de um mês, e quantas mensagens foram para cada modelo. Há ainda uma lista das conversas que mais pesaram no limite semanal e nos créditos comprados à parte.",
+   "No Plus existem dois limites, um de cinco horas e outro semanal, e renovar o primeiro não devolve o segundo. No Pro só vale o semanal. Quando a franquia acaba, dá para seguir no Instantâneo, esperar a renovação ou comprar créditos extras, se estiverem disponíveis. O plano gratuito usa o GPT-5.6 Luna, com texto do dia a dia sem limite.",
+   "Para quem usa IA no trabalho ou nos estudos, revisar essas configurações uma vez evita ficar sem cota no meio da semana e ajuda a decidir se o plano pago atual realmente faz sentido para o seu uso."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
+  "date": "2026-12-19T19:30:00.000Z",
+  "written": "2026-12-20T01:00:00.942Z"
+ },
+ "ainda-vale-a-pena-comprar-galaxy-watch-8-classic-em-2026-veja-quanto-p": {
+  "title": "Galaxy Watch 8 Classic ou Watch 9? O preço certo para não errar",
+  "intro": "Quem gosta de relógio com cara de relógio, com aquela coroa que gira de verdade, tem um dilema em 2026. A Samsung não lançou um novo modelo Classic neste ano e preferiu colocar suas fichas na linha Ultra como topo de linha. Assim, o Galaxy Watch 8 Classic, de 2025, continua sendo a escolha natural para esse público. Só que o Watch 9 ficou mais barato e, em algumas promoções, sai até R$ 500 abaixo do irmão mais velho. Então, quando ainda compensa levar o Classic?",
+  "body": [
+   {
+    "h": "O que o Classic tem de melhor"
+   },
+   "A construção é o primeiro trunfo. O Classic usa aço inoxidável, enquanto o Watch 9 vem em alumínio. Ele também ganha um botão físico extra que pode ser configurado para abrir o cronômetro ou começar um treino com um toque.",
+   "O espaço interno é outro ponto a favor: são 64 GB, o dobro dos 32 GB do modelo mais novo. Para quem baixa playlists no Spotify e corre sem o celular, isso faz diferença.",
+   {
+    "h": "Onde ele perde"
+   },
+   "O peso pesa, literalmente. São 63,5 gramas, enquanto o Watch 9 de 44 mm marca 34 gramas. Mesmo com caixa maior, de 46 mm, a tela do Classic tem 1,34 polegada, igual à versão menor de 40 mm do sucessor. O Watch 9 ainda traz um processador mais atual, deve receber atualizações por mais tempo e, na versão de 44 mm, chegou à mesma bateria de 445 mAh do Classic.",
+   {
+    "h": "Como estão os preços"
+   },
+   "Hoje o Classic costuma ficar perto de R$ 1.900 e chegou a uns R$ 1.400 na Black Friday. O Watch 9, fora de promoção, também anda pela casa dos R$ 1.900, mas costuma surgir em promoções que vão de R$ 1.400 até R$ 1.600, nos dois tamanhos, 40 mm e 44 mm.",
+   {
+    "h": "O detalhe da conexão móvel"
+   },
+   "Essa comparação esconde uma pegadinha. As ofertas mais chamativas do Watch 9 são da versão só com Bluetooth, enquanto o Classic vendido no Brasil já tem rede móvel. Com isso, dá para sair sem o celular e ainda atender ligações, ver mensagens e navegar pelo relógio, desde que a operadora ofereça um plano compatível. Na versão com LTE, o Watch 9 fica mais caro: cerca de R$ 1.800 no tamanho de 40 mm e perto de R$ 2.200 no de 44 mm.",
+   {
+    "h": "Quanto vale a pena pagar"
+   },
+   "A recomendação é esperar uma oferta parecida com a da Black Friday. Se o Classic cair para uma faixa de R$ 1.500 até R$ 1.600, o pacote vira um bom negócio. Acima disso, o Watch 9 tende a ser a compra mais sensata, principalmente por durar mais em atualizações. A exceção é quem vai mesmo usar a conexão móvel: nesse caso, pagar até R$ 1.700 no Classic faz sentido, já que ainda fica R$ 100 abaixo do Watch 9 de 40 mm com LTE, com acabamento mais nobre e o dobro de memória.",
+   "Para quem está de olho em um smartwatch agora, a regra é clara: decida primeiro se precisa de LTE e se prefere a coroa giratória. Com essas duas respostas, fica fácil saber se a oferta do dia vale o clique ou se é melhor esperar mais um pouco."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartwatch/ainda-vale-a-pena-comprar-galaxy-watch-8-classic-em-2026-veja-quanto-pagar/",
+  "date": "2026-12-19T19:00:00.000Z",
+  "written": "2026-12-20T01:00:00.944Z"
+ },
  "como-acontece-o-burn-in-em-monitores-oled-e-como-evita-lo": {
   "title": "Monitor OLED marcado para sempre? Entenda o burn-in e saiba como fugir dele",
   "intro": "Quem comprou ou está de olho em um monitor OLED já ouviu falar do tal burn-in, aquela sombra que fica gravada na tela e não sai mais. O medo é compreensível, mas a explicação é mais simples do que parece: não se trata de um defeito de fábrica, e sim de um efeito natural de como esse tipo de painel funciona. Com alguns cuidados básicos, dá para usar a tela por anos sem dor de cabeça.",
