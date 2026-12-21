@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-21T03:59:49.366Z",
+ "updated": "2026-12-21T06:59:28.326Z",
  "searches": [
   {
+   "term": "casamento",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "OpenAI interrompe experimento após agentes de IA organizarem casamento coletivo",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento-coletivo.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
    "term": "sbt rio",
-   "traffic": "1000+",
+   "traffic": "200+",
    "news": [
     {
      "title": "Repórter do SBT furtada durante entrada ao vivo estava na calçada do MP e OAB-RJ",
@@ -901,6 +912,22 @@
   }
  ],
  "puladas": {
+  "10-presentes-de-natal-que-todo-mundo-que-trabalha-em-home-office-vai-q": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T06:59:21.272Z"
+  },
+  "mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T06:59:21.272Z"
+  },
+  "motorola-razr-70-tem-promocao-historica-com-cupom-no-magalu": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-21T06:59:00.784Z"
+  },
+  "iphone-16-plus-256-gb-tem-a-maior-queda-de-preco-que-ja-vimos": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-21T06:59:00.784Z"
+  },
   "senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escan": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-21T03:59:30.343Z"

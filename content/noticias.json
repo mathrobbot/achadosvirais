@@ -192,6 +192,38 @@
   "date": "2026-12-20T18:30:00.000Z",
   "written": "2026-12-20T18:59:35.403Z"
  },
+ "10-novidades-que-chegaram-ao-whatsapp-em-2026": {
+  "title": "WhatsApp em 2026: o ano em que o mensageiro ficou mais esperto e mais seguro",
+  "intro": "Quem abre o WhatsApp todo dia talvez nem tenha percebido, mas o aplicativo mudou bastante ao longo de 2026. A cara continua quase a mesma, com a lista de conversas e os grupos no lugar de sempre. O que mudou foi o que existe por trás disso: ferramentas novas de proteção contra golpes, controle para famílias, organização de grupos grandes e até a possibilidade de deixar uma mensagem programada para sair depois. Algumas dessas funções ficaram tão comuns que parece que sempre estiveram ali.",
+  "body": [
+   {
+    "h": "Nome de usuário e mensagens com hora marcada"
+   },
+   "Duas das mudanças mais comentadas do ano mexem com o básico do dia a dia. A primeira é a chegada dos nomes de usuário, que dão ao mensageiro uma forma de identificação além do número de telefone. A segunda é o agendamento de mensagens: você escreve agora e escolhe quando o texto vai ser enviado. Para lembrar alguém de um compromisso, mandar parabéns na hora certa ou não esquecer um recado de trabalho, isso faz uma diferença enorme.",
+   {
+    "h": "Um alerta que freia o golpe na hora"
+   },
+   "A segurança ganhou um reforço importante. O app passou a reconhecer conversas que seguem padrões típicos de fraude, a partir de uma lista de comportamentos que costumam aparecer nesse tipo de abordagem. Quando algo assim é detectado, a conversa é pausada automaticamente e um aviso aparece na tela. A ideia é dar ao usuário alguns segundos para pensar antes de mandar dinheiro, código ou dados para quem não deveria.",
+   {
+    "h": "Grupos mais fáceis de acompanhar"
+   },
+   "Os grupos receberam um pacote de melhorias. Quem entra em uma conversa já em andamento agora pode ver as mensagens mais recentes e entender o assunto, em vez de chegar perdido. Essa opção é ligada no momento em que alguém convida o novo número.",
+   "Também ficou mais simples chamar a atenção de todo mundo de uma vez. Basta usar o comando @todos para notificar os participantes, sem precisar marcar pessoa por pessoa. Em grupos grandes, como os de condomínio, escola ou trabalho, isso economiza tempo. É um tipo de recurso que já existia em ferramentas de equipe como Slack e Google Chat e que agora chegou ao mensageiro mais popular do país.",
+   "Outra novidade são as etiquetas de membros. Cada pessoa pode escrever uma descrição sobre si mesma, que aparece no grupo. Assim, mesmo sem ter o contato salvo na agenda, dá para saber quem é quem.",
+   {
+    "h": "Controle para pais de crianças pequenas"
+   },
+   "Para as famílias, a grande mudança foram as contas gerenciadas pelos pais, pensadas para crianças de até 13 anos. Com elas, o responsável acompanha a atividade do filho no aplicativo, restringe as opções de privacidade e define com quem a criança pode trocar mensagens. Há ainda um PIN numérico reservado aos adultos, para que as configurações não sejam alteradas sem autorização.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Na prática, o WhatsApp de 2026 pede pouco esforço e entrega mais proteção e organização. Vale a pena manter o aplicativo sempre atualizado, já que várias dessas funções só aparecem nas versões mais novas, e reservar uns minutos para explorar as configurações. Para quem vai dar o primeiro celular a uma criança neste fim de ano, as contas gerenciadas pelos pais são um bom motivo para configurar o aparelho com calma antes de entregar o presente."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/apps/whatsapp-novidades-lancadas-em-2026/",
+  "date": "2026-12-20T16:30:05.000Z",
+  "written": "2026-12-21T06:59:21.272Z"
+ },
  "por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil": {
   "title": "MediaTek lidera no Brasil, mas ainda carrega fama antiga",
   "intro": "Quase metade dos celulares vendidos no país roda com processador da MediaTek, e mesmo assim a marca segue sendo vista com desconfiança por uma parte do público. A própria empresa tem uma explicação para isso, e ela começa lá atrás, quando ter dois chips de operadora no mesmo aparelho era novidade.",
