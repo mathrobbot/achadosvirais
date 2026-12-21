@@ -1,4 +1,103 @@
 {
+ "anthropic-criadora-do-claude-lanca-novos-modelos-de-ia-com-regras-de-s": {
+  "title": "Claude ganha versão 5.6: mais forte no trabalho, mesmo preço e um recurso que cria peças em 3D",
+  "intro": "Quem usa o Claude de graça vai notar um cérebro novo por trás das respostas. A Anthropic apresentou nesta segunda-feira, 21 de dezembro, a geração 5.6 do seu assistente, em duas versões: Sonnet, que vira o padrão para quem não paga, e Opus, a mais potente da dupla. O pacote traz ainda travas de segurança reforçadas e uma ferramenta que gera objetos tridimensionais.",
+  "body": [
+   {
+    "h": "O que cada versão promete"
+   },
+   "O Opus 5.6 mira o uso profissional pesado. Nas contas da própria Anthropic, ele fez mais do que o dobro de pontos da versão passada em simulações de rotina de empresa, e aparece na frente em provas de saúde, direito e escrita de código.",
+   "Já o Sonnet 5.6 é o irmão mais acessível. A fabricante garante que ele programa melhor do que o GPT-6.3 Astra, modelo da rival OpenAI. Vale lembrar que esses resultados foram divulgados por quem vende o produto, então convém testar nas suas tarefas antes de tirar conclusões.",
+   {
+    "h": "Quanto custa"
+   },
+   "A tabela não subiu em relação à geração anterior. A cobrança para empresas e desenvolvedores é feita por tokens, pedacinhos de texto que a máquina lê e escreve. A cada milhão deles, o Sonnet cobra 2 dólares pela leitura e 10 pela escrita. No Opus, tudo sai pelo dobro: 4 dólares para ler e 20 para responder.",
+   {
+    "h": "Travas mais duras, com efeito colateral"
+   },
+   "As duas versões chegam com limites para pedidos ligados à quebra de códigos e mensagens cifradas. No Opus, a barreira alcança também pesquisas avançadas sobre o desenvolvimento de novas IAs. A empresa admite que o filtro pode exagerar no começo e barrar perguntas sem maldade nenhuma, e pretende calibrar isso aos poucos.",
+   "No mesmo dia, foi revisada a chamada Constituição do Claude, documento com os princípios que guiam o comportamento do assistente. A preocupação está nos agentes que agem cada vez mais por conta própria e poderiam ser usados para o mal.",
+   {
+    "h": "Do texto para a impressora 3D"
+   },
+   "A novidade mais curiosa é o Claude 3D Builds. Você descreve o objeto que imaginou e a ferramenta monta o modelo digital, dispensando o desenho manual. O arquivo pode seguir para uma impressora 3D e virar uma peça de verdade.",
+   {
+    "h": "O que muda para você"
+   },
+   "Para quem só conversa com o assistente no plano gratuito, a melhora vem sem gastar nada. Quem paga pelo uso em projetos leva mais desempenho pela mesma tarifa, e o Sonnet é o ponto de partida mais econômico. E, se você tem ou pensa em comprar uma impressora 3D, criar peças pode ficar bem mais simples para quem nunca aprendeu a modelar. Se uma pergunta inocente for recusada nos primeiros dias, já sabe: pode ser só o filtro ainda em ajuste."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/anthropic-novos-modelos.ghtml",
+  "date": "2026-12-21T21:41:56.000Z",
+  "written": "2026-12-21T21:59:17.372Z"
+ },
+ "por-que-agora-todos-os-agentes-de-ia-sao-mascotes-fofinhas": {
+  "title": "Olhos grandes e muito pelo: o que há por trás dos bichinhos que viraram a cara da IA",
+  "intro": "Eles parecem saídos de uma loja de chaveiros, mas querem cuidar dos seus e-mails e das suas compras. Os novos agentes pessoais de inteligência artificial chegaram com corpo redondo, olhar expressivo e jeito de bicho de pelúcia. A escolha não é só estética: a fofura ajuda a identificar o assistente e, principalmente, a fazer você confiar nele.",
+  "body": [
+   {
+    "h": "Quem entrou na onda"
+   },
+   "A lista reúne Gemini Minis, Grok Bot, Meta Muse e ChatGPT Dots. Todos vão além do bate-papo: executam tarefas do dia a dia com certa autonomia. Também dá para deixar o companheiro com a sua cara. No caso do Muse, por exemplo, é possível trocar a roupa e a voz.",
+   "O curioso é a divisão que se formou. As ferramentas voltadas à produtividade seguem com o visual sóbrio de sempre, enquanto os ajudantes da vida pessoal ganharam rosto e personalidade.",
+   {
+    "h": "Reconhecer de longe"
+   },
+   "Uma das razões é prática. A xAI, dona do Grok Bot, queria que cada assistente fosse reconhecido numa olhada rápida, já que ele fica ativo o tempo todo. Isso pesa ainda mais para quem mantém vários robôs, cada um com uma função.",
+   "Cores vibrantes e olhos marcantes cumprem esse papel. Os movimentos completam o recado: pela animação, você percebe se o bichinho está parado, à espera de serviço, ou ocupado com alguma coisa.",
+   {
+    "h": "Conversar com um logotipo seria esquisito"
+   },
+   "Na Meta, as líderes de produto e de engenharia do Muse, Mona Sarantakos e Christine Awad, contaram que tratar de assuntos íntimos com o símbolo de uma companhia causaria estranheza. Um personagem deixa o papo mais natural.",
+   "Há outro motivo importante. Para trabalhar por você, esse tipo de agente pede entrada em lugares delicados, como a caixa de e-mail e os perfis em redes sociais. Uma carinha simpática diminui o medo de apertar o botão de permitir.",
+   {
+    "h": "Quando a fofura vira armadilha"
+   },
+   "Priscila Alcântara, gerente sênior de design do CESAR, centro de inovação do Recife, relaciona a estratégia ao Efeito Halo. É aquele atalho mental em que uma qualidade agradável melhora nossa opinião sobre todo o resto. Se o mascote é adorável, o serviço parece mais seguro.",
+   "Para ela, o recurso não é um vilão por natureza. O problema começa quando o charme serve para esconder riscos e empurrar a pessoa para decisões que favorecem a plataforma, prática conhecida como design manipulativo.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Antes de adotar um desses ajudantes, separe a aparência do contrato. Veja quais contas ele quer acessar, libere apenas o necessário para a tarefa e desconfie se o pedido parecer grande demais. Personalizar a roupinha é divertido, mas o que merece sua atenção na hora de escolher é o que o agente faz com os seus dados."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/por-que-agora-todos-os-agentes-de-ia-sao-mascotes-fofinhas/",
+  "date": "2026-12-21T21:30:07.000Z",
+  "written": "2026-12-21T21:59:17.374Z"
+ },
+ "ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5": {
+  "title": "Ataque digital por centavos: teste mostra como IAs abertas aceleram a exploração de falhas",
+  "intro": "Menos tempo do que se leva para passar um café e menos de 25 centavos de dólar. Foi o que bastou para uma inteligência artificial de uso aberto encontrar brechas e extrair informações em um experimento da Thoughtful, startup de segurança digital. O resultado acende um alerta, mas a mesma pesquisa mostra que a tecnologia também é boa em defender.",
+  "body": [
+   {
+    "h": "Como foi o experimento"
+   },
+   "Nenhuma vítima real foi atingida. A equipe montou aplicações em laboratório, com defeitos colocados ali de propósito, e soltou diferentes IAs para ver o que aconteceria. Cada uma operava como agente, ou seja, ligada a programas que lhe permitiam agir, e não apenas conversar.",
+   "A avaliação, batizada de CyberWarBench, observou dois lados. No ataque, contaram o dinheiro gasto e a velocidade até os dados saírem. Na defesa, valia achar o defeito, consertá-lo e barrar uma invasão já em curso, inclusive usando firewall para cortar conexões suspeitas.",
+   {
+    "h": "Quem se destacou em cada lado"
+   },
+   "Entre os que melhor exploraram os defeitos estão dois chineses: o Qwen4 Max, do grupo Alibaba, e o DeepSeek V4.1 Flash, que ficou abaixo dos cinco minutos.",
+   "Na proteção, a liderança foi dos sistemas fechados. A dupla Fable 5.2 e Mythos 5.2, criada pela Anthropic, e o concorrente GPT-6.2 Astra foram os mais eficientes para localizar e corrigir os problemas.",
+   {
+    "h": "Por que os modelos abertos preocupam"
+   },
+   "Um modelo de pesos abertos é como uma receita publicada: qualquer um pode baixar, rodar e alterar. Os pesos são os números que a IA aprende no treino e que definem suas respostas. Essa liberdade é ótima para quem cria produtos e estuda o tema, só que também atrai gente mal-intencionada.",
+   "Nos serviços fechados, há filtros que deveriam recusar pedidos de invasão. Por isso, muitos golpistas preferem as opções gratuitas e modificáveis. Ainda assim, a barreira não é perfeita: há relatos de invasores que conseguiram se aproveitar até do Claude, da Anthropic.",
+   {
+    "h": "O lado bom da história"
+   },
+   "A corrida vale para os dois times. Se uma máquina descobre um defeito depressa, a empresa responsável pode usar recurso parecido para achá-lo antes e fechar a porta. A diferença estará em quem age primeiro.",
+   {
+    "h": "O que isso muda para quem usa tecnologia"
+   },
+   "Com ataques mais baratos e velozes, adiar atualização ficou mais arriscado. Mantenha celular, computador, roteador e aparelhos conectados em dia, use senhas diferentes em cada serviço e ative a verificação em duas etapas. Na hora da compra, prefira marcas que informam por quanto tempo vão oferecer correções de segurança. Um produto barato que nunca recebe atualização pode sair caro."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml",
+  "date": "2026-12-21T20:34:19.000Z",
+  "written": "2026-12-21T21:59:17.375Z"
+ },
  "gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-googl": {
   "title": "Gemini Helium chega para ser a IA rápida e barata do Google",
   "intro": "O Google colocou mais um nome na sua família de inteligência artificial. O Gemini Helium foi pensado para entregar respostas ligeiras gastando menos poder de computação, e a ideia é que ele cuide do trabalho pesado em volume, como rodar vários subagentes ao mesmo tempo e resolver tarefas do dia a dia que exigem algumas etapas.",
