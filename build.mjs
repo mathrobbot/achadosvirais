@@ -528,7 +528,7 @@ function shortName(n) {
   const topItems = take(vitrine, 12);
   const hotItems = take(vitrine, 6);
   const tabCats = categories.map((c) => ({ c, items: takeOnly(pool.filter((p) => catOf(p) === c.slug), 12) })).filter((t) => t.items.length >= 4);
-  const ticker = tickerItems.map((p) => `<a ${prodLink("", p)}><img src="${thumb("", p.image)}" alt="" loading="lazy" width="28" height="28">${esc(p.name)}</a>`).join("");
+  const ticker = tickerItems.map((p) => `<a ${prodLink("", p)}><img src="${thumb("", p.image)}" alt="" decoding="async" width="28" height="28">${esc(p.name)}</a>`).join("");
   const body = `
 <div class="ticker" aria-label="Em alta"><b><i></i>Em alta agora</b><div class="ticker-track"><div class="ticker-move">${ticker}${ticker}</div></div></div>
 <section class="feed-hero">
