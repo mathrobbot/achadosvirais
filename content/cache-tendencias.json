@@ -1,102 +1,297 @@
 {
- "updated": "2026-12-21T15:59:51.048Z",
+ "updated": "2026-12-21T18:59:55.402Z",
  "searches": [
   {
-   "term": "preço",
+   "term": "tempestade geomagnética",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Tempestade solar vai atingir a Terra e afetar celulares, satélites e rádios nesta semana",
+     "url": "https://www.portaltemponovo.com.br/tempestade-solar-terra-celulares-satelites-radios-nesta-semana/",
+     "source": "Portal Tempo Novo"
+    },
+    {
+     "title": "Ejeção de massa coronal lenta chega à Terra e eleva chance de tempestade G1 e auroras em altas latitudes",
+     "url": "https://spacetoday.com.br/atividade-solar-auroras-altas-latitudes-dezembro-2026/",
+     "source": "Space Today"
+    }
+   ]
+  },
+  {
+   "term": "dezembro",
    "traffic": "200+",
    "news": [
     {
-     "title": "Boi gordo perde força nos negócios na reta final do ano; veja os preços pelo Brasil",
-     "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/",
-     "source": "Canal Rural"
+     "title": "Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão",
+     "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/21/balanca-comercial-3-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao.htm",
+     "source": "UOL Economia"
     },
     {
-     "title": "O Que Esperar dos Preços do Boi Gordo em 2027, Segundo o Itaú BBA",
-     "url": "https://forbes.com.br/forbes-agro/2026/12/o-que-esperar-dos-precos-do-boi-gordo-em-2027-segundo-o-itau-bba/",
-     "source": "Forbes Brasil"
+     "title": "Brasil deve fechar 2026 com superávit recorde de US$ 94 bi",
+     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/19/brasil-fecha-2026-superavit-recorde-94-bilhoes",
+     "source": "TV Sim Brasil"
     }
    ]
   },
   {
-   "term": "decisão monocrática",
-   "traffic": "1000+",
+   "term": "picape",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Gilmar Mendes vota para proibir que ministros suspendam decisões de colegas no STF",
-     "url": "https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml",
+     "title": "Chevrolet terá picape média compacta para encarar Fiat Toro em parceria com SAIC",
+     "url": "https://www.autossegredos.com.br/segredos/nova-picape-gm-producao-ceara-pace/",
+     "source": "Autos Segredos"
+    },
+    {
+     "title": "MG confirma que fica na fábrica que a GM vai comprar no Ceará",
+     "url": "https://motor1.uol.com.br/news/819452/mg-continua-producao-pace-gm/",
+     "source": "Motor1.com Brasil"
+    }
+   ]
+  },
+  {
+   "term": "graciele lacerda",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Graciele Lacerda vai a casamento em Cuiabá e planeja visitar obra de refúgio de luxo em Chapada dos Guimarães",
+     "url": "https://primeirapagina.com.br/entretenimento/graciele-lacerda-vai-a-casamento-em-cuiaba-e-planeja-visitar-obra-de-refugio-de-luxo-em-chapada-dos-guimaraes/",
+     "source": "Primeira Página"
+    }
+   ]
+  },
+  {
+   "term": "auditor fiscal",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Receita Federal publica edital de concurso público",
+     "url": "https://guaiba.com.br/receita-federal-publica-edital-de-concurso-publico/",
+     "source": "Rádio Guaíba"
+    }
+   ]
+  },
+  {
+   "term": "coronel",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Do maquiador que treinou os agentes secretos do Exército à Chacina da Lapa: as revelações do coronel",
+     "url": "https://www.estadao.com.br/politica/marcelo-godoy/do-maquiador-que-treinou-os-agentes-secretos-do-exercito-a-chacina-da-lapa-as-revelacoes-do-coronel/",
+     "source": "Estadão"
+    },
+    {
+     "title": "O Coronel Monteiro e a História da ESCA",
+     "url": "https://jornalggn.com.br/artigos/o-coronel-monteiro-e-a-historia-da-esca/",
+     "source": "Jornal GGN"
+    }
+   ]
+  },
+  {
+   "term": "caminhão",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Motociclista morre após acidente com caminhão em Porto Velho",
+     "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/21/motociclista-morre-apos-acidente-com-caminhao-em-porto-velho.ghtml",
      "source": "G1"
     },
     {
-     "title": "Mano Ferreira: STF se converteu em tribunal de patrimonialismo a céu aberto",
-     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/mano-ferreira-stf-se-converteu-em-tribunal-de-patrimonialismo-a-ceu-aberto.ghtm",
-     "source": "UOL Notícias"
+     "title": "Motociclista morre ao cair embaixo de caminhão-baú na Avenida Mamoré",
+     "url": "https://newsrondonia.com.br/policia/2026/12/21/motociclista-morre-ao-cair-embaixo-de-caminhao-bau-na-avenida-mamore/",
+     "source": "News Rondônia"
     }
    ]
   },
   {
-   "term": "bruna marquezine",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Shawn Mendes apresenta os pais a Ivete Sangalo em show de Xuxa no Maracanã",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/20/shawn-mendes-apresenta-os-pais-a-ivete-sangalo-em-show-de-xuxa-no-maracana.ghtm",
-     "source": "UOL"
-    },
-    {
-     "title": "'Bruna merecia um relacionamento assim': amada aos berros por Shawn Mendes, Bruna Marquezine ganha apelido carinhoso em português do cantor nos bastidores do show da Xuxa e web reage; veja!",
-     "url": "https://www.terra.com.br/diversao/bruna-merecia-um-relacionamento-assim-amada-aos-berros-por-shawn-mendes-bruna-marquezine-ganha-apelido-carinhoso-em-portugues-do-cantor-nos-bastidores-do-show-da-xuxa-e-web-reage-veja,030953d0d634b95b7599a71ba8ee6c54lhvvnbny.html",
-     "source": "Terra"
-    }
-   ]
-  },
-  {
-   "term": "agustín giay",
+   "term": "trabzonspor x kocaelispor",
    "traffic": "500+",
    "news": [
     {
-     "title": "Palmeiras se recusa a comprar 100% de Giay, mas vê o lateral como intocável",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/palmeiras-se-recusa-a-comprar-100-de-giay-mas-ve-o-lateral-como-intocavel.ghtm",
-     "source": "UOL"
+     "title": "Trabzonspor x Kocaelispor hoje às 14h pelo Campeonato Turco: onde assistir ao vivo, horário e escalações",
+     "url": "https://imprensa24h.com.br/trabzonspor-x-kocaelispor-campeonato-turco-hoje-14h-onde-assistir/",
+     "source": "Imprensa 24h"
     },
     {
-     "title": "Giay, do Palmeiras, é recebido com festa e como estrela na Argentina",
-     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/15/giay-do-palmeiras-e-recebido-com-festa-e-como-astro-na-argentina.ghtml",
-     "source": "ge"
-    }
-   ]
-  },
-  {
-   "term": "furosemida",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Bastidores: Palmeiras optou por suspender salários de Jefté desde teste positivo em antidoping",
-     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/bastidores-palmeiras-optou-por-suspender-salarios-de-jefte-desde-teste-positivo-em-antidoping.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Casagrande critica Jorginho e Jefté por doping: 'História para nenê dormir'",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/casagrande-critica-jorginho-e-jefte-por-doping-historia-para-dormir.ghtm",
-     "source": "UOL"
+     "title": "Santa Clara vs Vitória Guimarães: Palpites e Onde Assistir Liga Portugal 20 dez",
+     "url": "https://www.netflu.com.br/santa-clara-x-vitoria-guimaraes-palpites-liga-portugal-20-12-2026/",
+     "source": "NETFLU"
     }
    ]
   }
  ],
  "news": [
   {
+   "title": "SportyNet supera 1,5 bilhão de visualizações nas redes sociais em 2026",
+   "url": "https://canaltech.com.br/internet-e-redes-sociais/sportynet-supera-15-bilhao-de-visualizacoes-nas-redes-sociais-em-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-21T18:36:25.000Z",
+   "desc": "A SportyNet encerrou 2026 com mais de 1,5 bilhão de visualizações e impressões nas redes sociais e 3,29 milhões de inscritos no YouTube. Os resultados refletem a expansão da operação da emissora no Brasil, que ampliou o catálogo de competições esportivas, diversificou os canais de distribuição e investiu na produção…",
+   "deal": false
+  },
+  {
+   "title": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google?",
+   "url": "https://canaltech.com.br/inteligencia-artificial/gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-google/",
+   "source": "Canaltech",
+   "date": "2026-12-21T18:34:00.000Z",
+   "desc": "O Google anunciou o Gemini Helium, novo modelo de inteligência artificial desenvolvido para responder com rapidez e menor custo computacional. A novidade foi projetada para lidar com tarefas de alto volume, executar subagentes em paralelo e realizar atividades cotidianas mais complexas. O Gemini Helium está sendo…",
+   "deal": false
+  },
+  {
+   "title": "Pix bate recorde com 331,3 milhões de transferências em um dia",
+   "url": "https://olhardigital.com.br/2026/12/21/pro/pix-bate-recorde-com-3313-milhoes-de-transferencias-em-um-dia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T18:25:14.000Z",
+   "desc": "Com 188,4 milhões de usuários ao fim de novembro, o Pix também movimentou R$ 3,86 trilhões no mês, segundo dados do Banco Central",
+   "deal": false
+  },
+  {
+   "title": "Anime Friends 2027 anuncia LiSA, voz de Demon Slayer, em show inédito no Brasil",
+   "url": "https://canaltech.com.br/entretenimento/anime-friends-2027-anuncia-lisa-voz-de-demon-slayer-em-show-inedito-no-brasil/",
+   "source": "Canaltech",
+   "date": "2026-12-21T18:23:00.000Z",
+   "desc": "A organização do Anime Friends (AF) anunciou a sua primeira grande atração da edição de 2027: o show da cantora LiSA, conhecida por suas músicas que servem de abertura para animações como Demon Slayer: Kimetsu no Yaiba (2019), Solo Leveling (2024) e Sword Art Online (2012). O CEO do evento, Juliano Aniteli, indica que…",
+   "deal": false
+  },
+  {
+   "title": "Wolverine, Spider-Man e mais: seleção de jogos PS5 em oferta na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/21/reviews/wolverine-spider-man-e-mais-selecao-de-jogos-ps5-em-oferta-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T18:12:59.000Z",
+   "desc": "O catálogo do PlayStation 5 tem opções para todos os gostos, e a Amazon reúne algumas das melhores escolhas do momento em promoção. Separamos três títulos que merecem atenção: de aventura com heróis da Marvel a futebol com o simulador mais popular do mundo. Confira cada um deles abaixo. Marvel’s Spider-Man 2 PS5 Um…",
+   "deal": true
+  },
+  {
+   "title": "SpaceX fará nova tentativa de captura da Starship nesta segunda. Acompanhe no OD",
+   "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/spacex-fara-nova-tentativa-de-captura-da-starship-nesta-segunda-acompanhe-no-od/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T18:05:48.000Z",
+   "desc": "Acompanhe ao vivo pelo Olhar Digital o voo 16 do Starship, com tentativa de captura dupla, ajustes no Super Heavy e 24 satélites Starlink V3",
+   "deal": false
+  },
+  {
+   "title": "Como funciona o carro da Hyundai que rodou 1.468 km a hidrogênio - e sem parar",
+   "url": "https://canaltech.com.br/carros/como-funciona-o-carro-da-hyundai-que-rodou-1468-km-a-hidrogenio-e-sem-parar/",
+   "source": "Canaltech",
+   "date": "2026-12-21T18:00:00.000Z",
+   "desc": "O Hyundai Nexo estabeleceu um novo recorde mundial de autonomia. Alimentado por uma célula de combustível de oxigênio, o SUV elétrico estabeleceu um novo recorde mundial de autonomia ao percorrer 1.468,95 km sem precisar reabastecer. O feito ocorreu no Japão entre os dias 4 e 6 de novembro, com carros de produção em…",
+   "deal": false
+  },
+  {
+   "title": "Epic Games proíbe treinamento de IA com seus jogos",
+   "url": "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
+   "source": "Tecnoblog",
+   "date": "2026-12-21T17:56:17.000Z",
+   "desc": "Novos termos de serviço restringem o uso de códigos, imagens, músicas e conteúdos de jogos como Fortnite, Rocket League e Fall Guys.",
+   "deal": false
+  },
+  {
+   "title": "Tablets em promoção: escolha o seu agora na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/21/reviews/tablets-em-promocao-escolha-o-seu-agora-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T17:47:59.000Z",
+   "desc": "O momento é ótimo para quem quer trocar ou comprar o primeiro tablet. A Amazon está com uma seleção interessante de modelos — de entradas acessíveis da Samsung até o iPad com chip A16 —, todos disponíveis com boas condições. Separamos três opções que valem a atenção. Samsung Galaxy Tab A11 — compacto e funcional […]",
+   "deal": true
+  },
+  {
+   "title": "OpenAI libera acesso a modelos avançados pelo programa Voyager",
+   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/openai-libera-acesso-a-modelos-avancados-pelo-programa-voyager/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T17:33:01.000Z",
+   "desc": "O programa Voyager dará a parceiros selecionados acesso a modelos avançados, sob avaliações de segurança e limites definidos pela OpenAI",
+   "deal": false
+  },
+  {
+   "title": "\"iPhone Duo da Motorola\" aparece em vídeo real antes da estreia; assista",
+   "url": "https://canaltech.com.br/smartphone/iphone-duo-da-motorola-aparece-em-video-real-antes-da-estreia-assista/",
+   "source": "Canaltech",
+   "date": "2026-12-21T17:23:02.000Z",
+   "desc": "A Motorola já confirmou um lançamento para o dia 6 de janeiro de 2027 e deixou bem claro em seus teasers que a estrela da apresentação será seu novo celular dobrável de formato mais largo. Mas está ficando difícil imaginar o que a fabricante ainda conseguirá guardar de surpresa para o palco: novos vazamentos desta…",
+   "deal": false
+  },
+  {
+   "title": "Música sem fio do jeito certo: fones Bluetooth em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/21/reviews/musica-sem-fio-do-jeito-certo-fones-bluetooth-em-promocao-na-amazon-6/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T17:22:59.000Z",
+   "desc": "Se você ainda usa fones com fio ou está pensando em trocar o par atual, este é um bom momento para dar uma olhada no que a Amazon tem disponível. Reunimos três opções de fones Bluetooth sem fio que se destacam por autonomia de bateria, qualidade de microfone e praticidade no dia a dia — […]",
+   "deal": true
+  },
+  {
+   "title": "Hora de turbinar seu PC: selecionamos ótimas memórias RAM DDR5 em promoção",
+   "url": "https://olhardigital.com.br/2026/12/21/reviews/hora-de-turbinar-seu-pc-selecionamos-otimas-memorias-ram-ddr5-em-promocao/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T16:57:59.000Z",
+   "desc": "Se você está pensando em montar ou atualizar seu PC, esta é uma boa hora para ficar de olho nas memórias RAM. Reunimos três opções de módulos DDR5 disponíveis na Amazon — com chipsets confiáveis, frequências competitivas e compatibilidade tanto com plataformas Intel quanto AMD. Confira: xQuant Memória RAM Gamer DDR5…",
+   "deal": true
+  },
+  {
+   "title": "Câmara adia para 2027 votação do PL da IA após pressão de empresas",
+   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/camara-adia-para-2027-votacao-do-pl-da-ia-apos-pressao-de-empresas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T16:52:49.000Z",
+   "desc": "Com a mudança, a votação ficará para a próxima legislatura. Entenda o que prevê o projeto e por que entidades pediram mais tempo",
+   "deal": false
+  },
+  {
+   "title": "ChatGPT repete Gemini e ganha vídeo no modo Live",
+   "url": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
+   "source": "Tecnoblog",
+   "date": "2026-12-21T16:51:56.000Z",
+   "desc": "Novo modelo acompanha a câmera ou a tela do celular enquanto ouve e responde.",
+   "deal": false
+  },
+  {
+   "title": "Vingadores: Doutor Destino arrecada quase US$ 1 bilhão no fim de semana de estreia",
+   "url": "https://canaltech.com.br/entretenimento/vingadores-doutor-destino-arrecada-quase-us-1-bi-no-fim-de-semana-de-estreia/",
+   "source": "Canaltech",
+   "date": "2026-12-21T16:47:00.000Z",
+   "desc": "Correspondendo às expectativas de especialistas da indústria do entretenimento, Vingadores: Doutor Destino passou por seu final de semana da estreia quebrando recordes. O mais impressionante foi que o longa-metragem conseguiu arrecadar quase US$ 1 bilhão somente com o lançamento. De acordo com o Entertainment Weekly,…",
+   "deal": false
+  },
+  {
+   "title": "Prepare-se para ver a maior Superlua dos últimos tempos!",
+   "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/prepare-se-para-ver-a-maior-superlua-dos-ultimos-tempos/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T16:46:11.000Z",
+   "desc": "A Lua estará mais próxima da Terra esta semana, proporcionando a maior Superlua desde 2019 e a última a ser vista no Natal até 2034",
+   "deal": false
+  },
+  {
+   "title": "Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+   "url": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+   "source": "Tecnoblog",
+   "date": "2026-12-21T16:39:21.000Z",
+   "desc": "A Amazon passou a liberar a assistente com IA para mais clientes que já usam a Alexa, sem custo durante o Acesso Antecipado. Quem preferir pode voltar à versão original com um comando de voz.",
+   "deal": false
+  },
+  {
+   "title": "Hora de expandir o armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/21/reviews/hora-de-expandir-o-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T16:32:59.000Z",
+   "desc": "Se o seu PC está pedindo mais velocidade ou espaço, esta é uma boa hora para agir. A Amazon está com uma seleção de SSDs NVMe PCIe Gen4 em promoção, com modelos de marcas consolidadas como Western Digital e Kingston. São três opções com ótimo custo-benefício para quem quer dar um upgrade sem abrir mão […]",
+   "deal": true
+  },
+  {
+   "title": "Nintendo Switch OLED atinge queda de R$ 1 mil com cupom no Magazine Luiza",
+   "url": "https://tecnoblog.net/achados/nintendo-switch-oled-atinge-queda-de-r-1-mil-com-cupom-no-magazine-luiza/",
+   "source": "Tecnoblog",
+   "date": "2026-12-21T16:11:01.000Z",
+   "desc": "Switch OLED traz 3 meses da Switch Online e o game Super Mario Bros. Wonder; console da Nintendo sai 37% mais em conta no Pix com cupom apenas pelo app Magalu",
+   "deal": true
+  },
+  {
    "title": "Cadeirinha no carro: veja a certa para cada idade da criança e evite multas",
    "url": "https://canaltech.com.br/carros/cadeirinha-no-carro-veja-a-certa-para-cada-idade-da-crianca-e-evite-multas/",
    "source": "Canaltech",
    "date": "2026-12-21T15:56:00.000Z",
    "desc": "Viajar de carro com crianças exige alguns cuidados que vão além de colocar o cinto de segurança. A escolha do dispositivo de retenção infantil (cadeirinha) precisa acompanhar o crescimento dos pequenos e respeitar as regras estabelecidas pelo Conselho Nacional de Trânsito (Contran). A legislação brasileira considera…",
-   "deal": false
-  },
-  {
-   "title": "Hoje é o dia mais longo do ano – entenda o solstício de verão",
-   "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/hoje-e-o-dia-mais-longo-do-ano-entenda-o-solsticio-de-verao-2/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T15:37:23.000Z",
-   "desc": "O solstício de verão traz o dia mais longo e a noite mais curta do ano. Entenda a explicação astronômica para esse fenômeno",
    "deal": false
   },
   {
@@ -121,14 +316,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-21T15:20:20.000Z",
    "desc": "Edge 70 Fusion (256 GB) traz tela de 144 Hz e câmera Sony de 50 MP; celular da Motorola fica 38% mais barato no Pix com cupom no Magazine Luiza",
-   "deal": true
-  },
-  {
-   "title": "Moto G06 ou G86 5G? Escolha o Motorola ideal para você nessas ofertas",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/moto-g06-ou-g86-5g-escolha-o-motorola-ideal-para-voce-nessas-ofertas/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T15:17:59.000Z",
-   "desc": "A Motorola sempre figurou entre as marcas preferidas dos brasileiros quando o assunto é custo-benefício em smartphones, e desta vez reunimos três opções em promoção na Amazon para diferentes perfis de usuário. Do intermediário compacto ao top de linha com 5G e certificação IP68, há um Moto para cada necessidade.…",
    "deal": true
   },
   {
@@ -164,35 +351,11 @@
    "deal": false
   },
   {
-   "title": "Hora de economizar: iPhones Apple em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-39/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T14:52:59.000Z",
-   "desc": "Se você está pensando em trocar de celular ou presentear alguém com um iPhone, este é um bom momento para pesquisar. A Amazon reúne algumas das melhores condições para quem quer um aparelho Apple, e separamos três opções que valem atenção — do mais recente iPhone 16e ao consagrado iPhone 15, em cores diferentes.…",
-   "deal": true
-  },
-  {
-   "title": "Apple AirPods Max 2 melhora o cancelamento de ruído, mas mantém peso e preço elevados",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/airpods-max-2-melhora-o-cancelamento-de-ruido/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T14:38:36.000Z",
-   "desc": "A qualidade sonora, o acabamento e os novos recursos inteligentes justificam a posição do AirPods Max 2 entre os modelos mais sofisticados do mercado",
-   "deal": true
-  },
-  {
    "title": "Motorola Edge 60 Pro (256 GB) cai de preço em oferta por até 12x sem juros",
    "url": "https://tecnoblog.net/achados/motorola-edge-60-pro-256-gb-cai-de-preco-em-oferta-por-ate-12x-sem-juros/",
    "source": "Tecnoblog",
    "date": "2026-12-21T14:35:43.000Z",
    "desc": "Edge 60 Pro possui 12 GB de RAM e câmeras do Edge 70 Pro; celular da Motorola sai 46% mais em conta no prazo em oferta da Amazon",
-   "deal": true
-  },
-  {
-   "title": "Galaxy A07 e A17: confira uma seleção de smartphones Samsung em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/galaxy-a07-e-a17-confira-uma-selecao-de-smartphones-samsung-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T14:27:59.000Z",
-   "desc": "Se você está de olho em um smartphone novo sem abrir mão de qualidade, a Samsung tem opções interessantes disponíveis agora na Amazon. Reunimos uma seleção com modelos da linha Galaxy A — aparelhos que combinam tela grande, câmera capaz e bom desempenho para o dia a dia. Dá uma olhada. Samsung Galaxy A07 — […]",
    "deal": true
   },
   {
@@ -220,14 +383,6 @@
    "deal": true
   },
   {
-   "title": "Fire TV ou Roku? Veja qual streaming stick combina com você",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/fire-tv-ou-roku-veja-qual-streaming-stick-combina-com-voce/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T14:02:59.000Z",
-   "desc": "Transformar qualquer televisor em uma smart TV nunca foi tão simples — e as opções não faltam. Reunimos três dos melhores dispositivos de streaming disponíveis agora na Amazon para você comparar, escolher e já garantir o seu. Seja para assistir em HD ou 4K, com Alexa ou compatível com outros assistentes de voz, tem…",
-   "deal": false
-  },
-  {
    "title": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si",
    "url": "https://canaltech.com.br/inteligencia-artificial/openai-pausa-teste-apos-agentes-de-ia-organizarem-casamento-coletivo-entre-si/",
    "source": "Canaltech",
@@ -244,43 +399,11 @@
    "deal": false
   },
   {
-   "title": "Analista de Integridade: o detetive digital que ninguém vê",
-   "url": "https://olhardigital.com.br/2026/12/21/games-e-consoles/analista-integridade-games-profissao-trust-safety/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T14:00:00.000Z",
-   "desc": "Entre investigações de fraudes, combate a trapaceiros e moderação de comunidades, o analista de integridade desempenha um papel fundamental na segurança dos jogos digitais",
-   "deal": false
-  },
-  {
    "title": "Fim da indústria da multa? Câmara muda regras dos radares",
    "url": "https://canaltech.com.br/carros/fim-da-industria-da-multa-camara-muda-regras-dos-radares/",
    "source": "Canaltech",
    "date": "2026-12-21T13:57:00.000Z",
    "desc": "— A shallow focus shot of multi-angle traffic cameras on the street poleA instalação de radares de trânsito pode ficar mais restrita no Brasil. A Câmara dos Deputados aprovou uma proposta que estabelece novas exigências para a fiscalização eletrônica e busca impedir práticas consideradas abusivas na aplicação de…",
-   "deal": false
-  },
-  {
-   "title": "Ofertas do dia: 6 produtos de tecnologia com até 62% OFF",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/ofertas-dia-karcher-rcv2-aiwa-boombox-plus-teclado-orion-v2-notebook-acer-aspire-go-15-moto-edge-60-pro-lg-nano-43/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T13:39:25.000Z",
-   "desc": "Nosso ofertas do dia traz seis descontos selecionados em tecnologia: o robô aspirador Kärcher RCV 2 com queda de 62%, a caixa de som AIWA Boombox Plus de 200W, um teclado Orion V2 por menos de R$ 60, o notebook Acer Aspire Go 15 com Core i5 de 13ª geração, o Motorola Edge 60 PRO […]",
-   "deal": true
-  },
-  {
-   "title": "Hora de renovar a sala: Smart TVs 4K em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/21/reviews/hora-de-renovar-a-sala-smart-tvs-4k-em-promocao-na-amazon-105/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T13:38:30.000Z",
-   "desc": "Se você está pensando em trocar a televisão da sala ou presentear alguém especial, este é um bom momento para pesquisar. A Amazon reúne algumas opções interessantes de Smart TVs 4K com tecnologias como NanoCell, QLED e integração com Google TV — e separamos três modelos que merecem atenção. Confira a seleção abaixo.…",
-   "deal": true
-  },
-  {
-   "title": "Compra da Hugging Face pela Nvidia preocupa senadores dos EUA",
-   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/compra-da-hugging-face-pela-nvidia-preocupa-senadores-dos-eua/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T13:24:43.000Z",
-   "desc": "Acordo da Nvidia pela Hugging Face amplia análise sobre domínio em IA e antecede maior fiscalização do Senado em janeiro",
    "deal": false
   },
   {
@@ -588,54 +711,6 @@
    "deal": false
   },
   {
-   "title": "Regulação dos streamings pode deixar Netflix, Prime Video e Disney+ mais caros?",
-   "url": "https://canaltech.com.br/entretenimento/regulacao-dos-streamings-pode-deixar-netflix-prime-video-disney-mais-caros/",
-   "source": "Canaltech",
-   "date": "2026-12-19T17:30:05.000Z",
-   "desc": "Após anos de espera, o Senado Federal finalmente aprovou o PL 2.331/2022, o projeto de lei que regula os serviços de streaming no Brasil. A proposta necessita de sanção presidencial e conclui uma luta do mercado audiovisual brasileiro para que essas plataformas invistam em mais produções nacionais, mas também pode…",
-   "deal": false
-  },
-  {
-   "title": "7 presentes tech que toda criança queria ganhar no Natal dos anos 2000",
-   "url": "https://canaltech.com.br/produtos/7-presentes-tech-que-toda-crianca-queria-ganhar-no-natal-dos-anos-2000/",
-   "source": "Canaltech",
-   "date": "2026-12-19T17:00:00.000Z",
-   "desc": "Quem cresceu nos anos 2000 provavelmente se lembra de como ganhar um eletrônico podia transformar o Natal em uma ocasião ainda mais especial. Um videogame portátil, um tocador de música ou até um computador de brinquedo estavam entre aqueles itens capazes de fazer qualquer criança contar os dias para chegar o momento…",
-   "deal": true
-  },
-  {
-   "title": "Truque nativo do Gmail cria e-mails ilimitados para organizar caixa de entrada",
-   "url": "https://canaltech.com.br/internet-e-redes-sociais/gmail-truque-criar-emails-ilimitados/",
-   "source": "Canaltech",
-   "date": "2026-12-19T16:30:05.000Z",
-   "desc": "O Gmail permite usar variações do próprio endereço para organizar mensagens que chegam de empresas diferentes. Quem planeja uma viagem, por exemplo, pode reunir as confirmações de passagem e hospedagem em um único marcador, mesmo quando o nome do destino só aparece em um dos e-mails. O Google chama essas variações de…",
-   "deal": false
-  },
-  {
-   "title": "Fabricante chinesa que \"sumiu\" do Brasil prepara surpresa no mercado de elétricos",
-   "url": "https://canaltech.com.br/carros/fabricante-chinesa-que-sumiu-do-brasil-prepara-surpresa-no-mercado-de-eletricos/",
-   "source": "Canaltech",
-   "date": "2026-12-19T16:05:05.000Z",
-   "desc": "A JAC Motors está longe de viver seus melhores dias no mercado brasileiro, mas acaba de assumir um papel importante em um projeto internacional de luxo. A fabricante chinesa fechou uma parceria com a Maserati e empresas ligadas à Huawei para desenvolver novos carros elétricos da marca italiana. O acordo foi confirmado…",
-   "deal": false
-  },
-  {
-   "title": "Brasil não deveria ter pressa para implementar o 6G, diz MediaTek",
-   "url": "https://canaltech.com.br/telecom/brasil-nao-deveria-ter-pressa-para-implementar-o-6g-diz-mediatek/",
-   "source": "Canaltech",
-   "date": "2026-12-19T15:00:00.000Z",
-   "desc": "Apesar dos avanços no desenvolvimento do 6G, o Brasil não deveria ter pressa para implementar a próxima geração de redes móveis. Foi o que disse, Samir Vani, diretor de desenvolvimento de negócios da MediaTek para a América Latina, em entrevista ao Canaltech. Ele defendeu que o país aguarde os primeiros mercados para…",
-   "deal": false
-  },
-  {
-   "title": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
-   "url": "https://canaltech.com.br/games/windows-gamer-como-otimizar-sistema-operacional/",
-   "source": "Canaltech",
-   "date": "2026-12-19T14:30:00.000Z",
-   "desc": "A cultura de \"otimizar o Windows para games\" movimenta milhares de tutoriais prometendo ganhos milagrosos de FPS com alterações nos registros do sistema, scripts prontos ou a desativação de serviços essenciais. Quem joga no PC há mais tempo certamente já esbarrou em algum pacote mágico que garantia transformar uma…",
-   "deal": false
-  },
-  {
    "title": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
    "url": "https://tecnoblog.net/achados/garmin-forerunner-70-tem-32-de-desconto-em-ate-10x-na-amazon/",
    "source": "Tecnoblog",
@@ -930,41 +1005,25 @@
    "date": "2026-12-17T15:08:35.000Z",
    "desc": "Galaxy Watch 9 LTE (40 mm) com chip Snapdragon e treinador personalizado fica abaixo da metade do preço no Pix com cupom no Magazine Luiza",
    "deal": true
-  },
-  {
-   "title": "Novo bundle do Nintendo Switch 2 surge em até 12x sem juros na Amazon",
-   "url": "https://tecnoblog.net/achados/novo-bundle-do-nintendo-switch-2-surge-em-ate-12x-sem-juros-na-amazon/",
-   "source": "Tecnoblog",
-   "date": "2026-12-17T14:50:05.000Z",
-   "desc": "Switch 2 vem com o game Nintendo Switch Sports Resort e 3 meses da Switch Online; console multiuso sai 17% mais em conta no prazo para assinantes do Amazon Prime",
-   "deal": false
-  },
-  {
-   "title": "Meta Muse agora cria vídeos com múltiplas cenas",
-   "url": "https://tecnoblog.net/noticias/meta-muse-agora-cria-videos-com-multiplas-cenas/",
-   "source": "Tecnoblog",
-   "date": "2026-12-17T14:31:33.000Z",
-   "desc": "Muse Video 2 gera clipes de até 30 segundos com áudio sincronizado e permite editar cenas por comandos de texto.",
-   "deal": false
-  },
-  {
-   "title": "Motorola Edge 70 Fusion com 12 GB de RAM despenca 51% no Magalu",
-   "url": "https://tecnoblog.net/achados/motorola-edge-70-fusion-com-12-gb-de-ram-despenca-51-no-magalu/",
-   "source": "Tecnoblog",
-   "date": "2026-12-17T14:07:56.000Z",
-   "desc": "Edge 70 Fusion (256 GB) tem 12 GB de RAM e tela AMOLED de 144 Hz; celular da Motorola recebe desconto de 51% no Pix com cupom",
-   "deal": false
-  },
-  {
-   "title": "Mercado Livre aumenta preço do Meli+ em até 40%",
-   "url": "https://tecnoblog.net/noticias/mercado-livre-aumenta-preco-do-meli-em-ate-40/",
-   "source": "Tecnoblog",
-   "date": "2026-12-17T13:43:30.000Z",
-   "desc": "Assinatura fica até R$ 8 mais cara por mês. Reajuste já vale para novos clientes.",
-   "deal": true
   }
  ],
  "puladas": {
+  "gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-googl": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T18:59:34.087Z"
+  },
+  "iphone-duo-da-motorola-aparece-em-video-real-antes-da-estreia-assista": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T18:59:34.087Z"
+  },
+  "tablets-em-promocao-escolha-o-seu-agora-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-21T18:58:46.644Z"
+  },
+  "wolverine-spider-man-e-mais-selecao-de-jogos-ps5-em-oferta-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-21T18:58:46.600Z"
+  },
   "jogadores-de-ps5-querem-games-de-xbox-em-2027": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-21T15:59:30.401Z"
