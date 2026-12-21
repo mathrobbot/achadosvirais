@@ -1,4 +1,71 @@
 {
+ "apple-vai-aplicar-marca-d-agua-em-fotos-editadas-com-ia": {
+  "title": "iPhone passa a carimbar em segredo as fotos que você mexe com IA",
+  "intro": "Quem atualizou o iPhone para o iOS 27.2 talvez não tenha percebido, mas o sistema agora coloca uma marca invisível em imagens alteradas por inteligência artificial. A tecnologia se chama SynthID, foi criada pelo Google DeepMind e está descrita numa página de suporte da Apple que pouca gente costuma ler. A ideia é ajudar a separar o que é registro real do que foi produzido ou retocado por máquina.",
+  "body": [
+   {
+    "h": "Não vale só para imagens geradas do zero"
+   },
+   "O ponto que mais chama atenção é o alcance. A marcação não fica restrita a imagens inventadas por um gerador. Uma foto comum da sua galeria também ganha o identificador se passar por certas ferramentas de IA. Apagar alguém que apareceu sem querer no fundo da cena, por exemplo, já basta para o carimbo ser aplicado.",
+   "Ajustes tradicionais ficam de fora. Cortar o enquadramento ou mexer nas cores continua sem disparar nada, porque essas edições não envolvem o uso de inteligência artificial.",
+   {
+    "h": "Uma assinatura que ninguém enxerga"
+   },
+   "O SynthID é embutido digitalmente no arquivo no momento em que a imagem é criada ou modificada. Como não aparece a olho nu, você não vai notar nada ao abrir a galeria, e quem receber a foto também não. Segundo as duas empresas, a qualidade visual da imagem não é afetada.",
+   "Para descobrir se uma imagem carrega a marca, é preciso recorrer a um detector compatível. O Google disponibiliza de graça o site SynthID.com, onde dá para enviar a foto e pedir a análise. A checagem também pode ser feita pelo Gemini, pela Busca do Google e pelo navegador Chrome.",
+   {
+    "h": "Difícil de apagar"
+   },
+   "O sistema foi pensado para sobreviver ao caminho normal que uma imagem faz pela internet. Filtros, recortes e compressão com perda de qualidade não devem eliminar a marcação. Na prática, tirar um print da tela ou abrir o arquivo num editor qualquer provavelmente não resolve para quem quiser se livrar dela.",
+   "A resistência também mira truques mais sofisticados, como os ataques de regeneração, em que outro modelo de IA redesenha a imagem inteira tentando reproduzir o conteúdo sem a assinatura.",
+   {
+    "h": "Onde o sistema ainda tropeça"
+   },
+   "Há uma limitação importante. O detector não sabe dizer o tamanho da intervenção. Para ele, tirar um objeto pequeno de uma foto verdadeira e criar uma imagem inteira do nada caem na mesma categoria. Isso pode incomodar quem só fez um retoque discreto e vê a foto tratada como conteúdo artificial.",
+   {
+    "h": "O que muda para você"
+   },
+   "Se você usa as ferramentas de edição com IA do iPhone, vale saber que essas fotos agora saem identificadas, mesmo que a mudança tenha sido mínima. Para quem compartilha imagens no trabalho, em vendas ou nas redes, é bom ter isso em mente. E, do outro lado, fica mais fácil conferir se aquela foto que chegou no grupo passou por algum gerador antes de acreditar nela."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
+  "date": "2026-12-21T00:28:58.000Z",
+  "written": "2026-12-21T00:59:33.760Z"
+ },
+ "16-voo-da-starship-e-adiado-apos-problema-tecnico": {
+  "title": "Vazamento em solo segura a Starship e o 16º voo fica para depois",
+  "intro": "A SpaceX precisou cancelar a decolagem do 16º voo de teste da Starship, considerada o maior e mais potente foguete já construído. O motivo foi um vazamento numa estrutura de injeção de combustível, do lado de terra do sistema que abastece o veículo. A empresa já fala em nova tentativa nesta segunda (21) ou na terça-feira (22).",
+  "body": [
+   {
+    "h": "O que deu errado"
+   },
+   "O problema não estava no foguete em si, mas no equipamento em solo responsável por carregar o propelente. Dan Huot, porta-voz da empresa, contou na live do lançamento que, por causa do vazamento, as atividades daquele dia estavam encerradas. A decolagem estava marcada para as 18h no horário de Brasília.",
+   "Se a janela desta semana também não der certo, a próxima oportunidade prevista é só em 4 de janeiro de 2027.",
+   {
+    "h": "A meta é recuperar o foguete inteiro"
+   },
+   "O objetivo principal da missão é ambicioso: trazer de volta os dois estágios na mesma operação, tanto o propulsor Super Heavy quanto a nave Starship que vai em cima dele. Caso consiga, a SpaceX vai ser a primeira a recuperar por completo um sistema de lançamento orbital.",
+   "Reaproveitar o veículo inteiro é o que pode baratear de verdade cada ida ao espaço, porque evita jogar fora peças caras a cada voo.",
+   {
+    "h": "Satélites de internet a bordo"
+   },
+   "Além do teste de recuperação, o estágio superior vai levar 24 satélites Starlink V3, a nova geração da rede de internet via satélite da empresa. De acordo com a SpaceX, cada um deles soma 1 terabit de capacidade à constelação, o que deve ampliar a cobertura e deixar o serviço mais rápido.",
+   "Depois de soltos em órbita, os satélites abrem antenas e painéis solares e passam por uma bateria de verificações. Só algumas semanas após o lançamento é que começam a atender clientes.",
+   {
+    "h": "Câmeras de olho no escudo térmico"
+   },
+   "Três desses satélites terão câmeras para filmar o escudo térmico da Starship e mandar as imagens para a equipe em terra. As placas dessa proteção agora estão presas com mais firmeza, e o desenho ganhou um número maior de peças curvas para diminuir o aquecimento nas frestas entre elas.",
+   "A missão também vai testar regiões não críticas do escudo. É parte do esforço para chegar a uma proteção que aguente várias viagens e voltas para a Terra seguidas, sem precisar ser refeita a cada voo.",
+   {
+    "h": "O que isso muda para quem usa tecnologia"
+   },
+   "Para quem acompanha a internet via satélite, esse voo interessa mais do que parece. Os novos satélites prometem mais capacidade e velocidade para a rede, e um foguete totalmente reutilizável tende a acelerar o ritmo de lançamentos. O adiamento atrasa um pouco esse caminho, mas a nova tentativa pode acontecer ainda nesta semana."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/16o-voo-da-starship-e-adiado-apos-problema-tecnico/",
+  "date": "2026-12-20T21:02:13.000Z",
+  "written": "2026-12-21T00:59:41.961Z"
+ },
  "5-mitos-sobre-recarga-de-carros-eletricos-que-podem-custar-caro": {
   "title": "Carro elétrico na tomada: o que é verdade e o que é exagero na hora de carregar",
   "intro": "Quem está de olho em um carro elétrico costuma travar na mesma dúvida: como fica a recarga no dia a dia? Chuva, bateria cheia, carregador rápido, tomada de casa e carro plugado a noite inteira aparecem sempre na lista de medos. Algumas dessas preocupações fazem sentido, outras nasceram de aparelhos antigos ou de informação pela metade. Abaixo, separamos cada caso e explicamos onde mora o cuidado de verdade, lembrando que o manual de cada modelo segue sendo a palavra final.",
