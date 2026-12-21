@@ -1,152 +1,259 @@
 {
- "updated": "2026-12-21T10:00:07.172Z",
+ "updated": "2026-12-21T13:00:00.287Z",
  "searches": [
   {
-   "term": "greve ônibus bh",
-   "traffic": "500+",
+   "term": "marinada",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Greve de ônibus: o que esperar do transporte nesta segunda (21/12)?",
-     "url": "https://www.em.com.br/gerais/2026/12/7557560-greve-de-onibus-o-que-esperar-do-transporte-nesta-segunda-21-12.html",
-     "source": "Estado de Minas"
+     "title": "Marina Sena lança festa de verão ‘Marinada’ com datas em São Paulo e no Rio",
+     "url": "https://vejasp.abril.com.br/coluna/tudo-de-som/marina-sena-marinada-ingressos-sp-rj/",
+     "source": "VEJA SÃO PAULO"
+    }
+   ]
+  },
+  {
+   "term": "aldo demarchi",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Morre ex-deputado estadual Aldo Demarchi aos 82 anos em SP",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/morre-ex-deputado-estadual-jose-aldo-demarchi-aos-82-anos-em-sp.ghtm",
+     "source": "UOL Notícias"
     },
     {
-     "title": "Justiça determina 60% dos ônibus em circulação em BH",
-     "url": "https://g1.globo.com/mg/minas-gerais/mg1/video/justica-determina-60-dos-onibus-em-circulacao-em-bh-15348596.ghtml",
+     "title": "Morre aos 82 anos José Aldo Demarchi, ex-deputado estadual e ex-prefeito de Rio Claro",
+     "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/21/morre-jose-aldo-demarchi-ex-deputado-estadual-e-ex-prefeito-de-rio-claro.ghtml",
      "source": "G1"
     }
    ]
   },
   {
-   "term": "jogos grátis epic games",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Jogo grátis misterioso da Epic Games está disponível, mas por tempo limitado; resgate agora (20)",
-     "url": "https://www.estadao.com.br/tecmundo/voxel/jogo-gratis-misterioso-da-epic-games-esta-disponivel-mas-por-tempo-limitado-resgate-agora-20/",
-     "source": "Estadão"
-    },
-    {
-     "title": "Jogo de aventura sci-fi para PC de graça hoje - resgate agora!",
-     "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora/",
-     "source": "Adrenaline"
-    }
-   ]
-  },
-  {
-   "term": "éverton ribeiro",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Éverton Ribeiro diz que quer voltar ao Flamengo em 2027 e afirma que 'sim' depende apenas de convite: 'Eu vou'",
-     "url": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17664162/everton-ribeiro-diz-que-quer-voltar-ao-flamengo-em-2027-e-afirma-que-depende-apenas-de-convite",
-     "source": "ESPN Brasil"
-    },
-    {
-     "title": "Direção do Grêmio busca \"camisa 10\" para Renato após problemas em 2026",
-     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/direcao-do-gremio-busca-camisa-10-para-renato-apos-problemas-em-2026-cmxtkkzxc01x40189b7tb2gac.html",
-     "source": "GZH"
-    }
-   ]
-  },
-  {
-   "term": "ficção científica",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "10 Animes de Ficção Científica Que São Essenciais Para Fãs do Gênero",
-     "url": "https://criticalhits.com.br/anime/10-animes-de-ficcao-cientifica-que-sao-essenciais-para-fas-do-genero/",
-     "source": "Critical Hits"
-    },
-    {
-     "title": "Final explicado de Duna 3: o destino de Paul e o futuro da franquia",
-     "url": "https://tangerina.uol.com.br/filmes-series/final-explicado-de-duna-3-o-destino-de-paul-e-o-futuro-da-franquia/",
-     "source": "UOL"
-    }
-   ]
-  },
-  {
-   "term": "dinheiro",
+   "term": "relatório focus",
    "traffic": "500+",
    "news": [
     {
-     "title": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml",
-     "source": "G1"
+     "title": "Mercado sobe projeção de inflação e vê queda de juros com PIB menor em 2027",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/relatorio-focus-21-de-dezembro-2026.ghtm",
+     "source": "UOL Economia"
     },
     {
-     "title": "Banco Central fixa limite de R$ 7 mil para transferências feitas à noite e em feriados",
-     "url": "https://www.cnnbrasil.com.br/economia/banco-central-fixa-limite-de-r-7-mil-para-transferencias-feitas-a-noite-e-em-feriados/",
-     "source": "CNN Brasil"
+     "title": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
+     "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
+     "source": "InfoMoney"
     }
    ]
   },
   {
-   "term": "paolla oliveira",
-   "traffic": "200+",
+   "term": "bolsa família 2027",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Iza celebra samba-enredo da Imperatriz para o Carnaval 2027",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/20/iza-celebra-samba-enredo-da-imperatriz-para-o-carnaval-2027.ghtm",
-     "source": "UOL"
+     "title": "Bolsa Família terá novo aumento em 2027? Veja quanto será pago às famílias",
+     "url": "https://istoedinheiro.com.br/bolsa-familia-2027-aumento-reajuste-valores",
+     "source": "ISTOÉ DINHEIRO"
     },
     {
-     "title": "Paolla Oliveira e Iza brilham em ensaio de rua da Imperatriz; veja fotos",
-     "url": "https://www.terra.com.br/diversao/carnaval/paolla-oliveira-e-iza-brilham-em-ensaio-de-rua-da-imperatriz-veja-fotos,fda5cbf9385276955319d46657f35e89o4fgdj1a.html",
-     "source": "Terra"
+     "title": "Governo bate o martelo sobre novo aumento no Bolsa Família para 2027",
+     "url": "https://tribunaonline.com.br/variedades/governo-bate-o-martelo-sobre-novo-aumento-no-bolsa-familia-para-2027/",
+     "source": "Tribuna Online"
     }
    ]
   },
   {
-   "term": "trabalho",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "2026 foi um ano de respostas aguardadas na Justiça do Trabalho",
-     "url": "https://conjur.com.br/2026-dez-19/direito-do-trabalho-nos-tribunais-superiores-respostas-de-2026-e-perspectivas-para-2027/",
-     "source": "Consultor Jurídico"
-    },
-    {
-     "title": "TST firma 22 teses vinculantes e avança na uniformização",
-     "url": "https://www.rcwtv.com.br/noticia/tst-firma-22-teses-vinculantes-e-avanca-na-uniformizacao-90111",
-     "source": "RCWTV"
-    }
-   ]
-  },
-  {
-   "term": "conmebol libertadores",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Altitude e bicampeão: o caminho do Athletico na fase preliminar da Libertadores 2027",
-     "url": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/17/altitude-e-bicampeao-o-caminho-do-athletico-na-fase-preliminar-da-libertadores-2027.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Conmebol divulga datas de jogos de Santos e Athletico na Libertadores",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/fases-previas-libertadores-dias-e-horarios.ghtm",
-     "source": "UOL"
-    }
-   ]
-  },
-  {
-   "term": "quem ama cuida",
+   "term": "marco rubio",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Grande pista do final: Quem Ama Cuida entrega cena decisiva de Ademir e Arthur",
-     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/grande-pista-do-final-quem-ama-cuida-entrega-cena-decisiva-de-ademir-e-arthur-161077",
-     "source": "Notícias da TV"
+     "title": "EUA enviam tropas a Guantánamo e ampliam ameaças a Cuba",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/21/eua-enviam-tropas-a-guantanamo-e-ampliam-ameacas-a-cuba.ghtm",
+     "source": "UOL Notícias"
     },
     {
-     "title": "Quem Ama Cuida: Heitor pede a Bruna para manter segredo sobre o dossiê contra Ademir",
-     "url": "https://opopular.com.br/magazine/quem-ama-cuida-heitor-pede-a-bruna-para-manter-segredo-sobre-o-dossie-contra-ademir-1.3493562",
-     "source": "O Popular"
+     "title": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "invasão em supermercado",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Manifestantes ocupam supermercados e exigem \"kit ceias\" para o Natal",
+     "url": "https://www.poder360.com.br/poder-brasil/manifestantes-ocupam-supermercados-e-exigem-kit-ceias-para-o-natal/",
+     "source": "Poder360"
+    },
+    {
+     "title": "Movimento de esquerda invade 40 supermercados para exigir cestas de Natal e panetones",
+     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/movimento-de-esquerda-invade-40-supermercados-para-exigir-cestas-de-natal-e-panetones/",
+     "source": "Gazeta do Povo"
+    }
+   ]
+  },
+  {
+   "term": "arena mrv",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Atlético tem primeira 'semana cheia' e reencontro com a torcida na pré-temporada",
+     "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/atletico/atletico-tem-primeira-semana-cheia-e-reencontro-com-a-torcida-na-pre-temporada/",
+     "source": "Rádio Itatiaia"
+    },
+    {
+     "title": "Galo inicia preparação para o Campeonato Mineiro 2027",
+     "url": "https://atletico.com.br/galo-inicia-preparacao-para-o-campeonato-mineiro-2027/",
+     "source": "Clube Atlético Mineiro"
+    }
+   ]
+  },
+  {
+   "term": "prejuízo",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Com 299 lojas a menos, Casas Bahia reporta prejuízo de R$ 4,5 bi no 3º tri",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/balanco-casas-bahia-3t26.ghtm",
+     "source": "UOL Economia"
+    },
+    {
+     "title": "Casas Bahia fecha 299 lojas e vê vendas despencarem; XP aponta oportunidade para rivais",
+     "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/casas-bahia-fecha-299-lojas-e-ve-vendas-despencarem-xp-aponta-oportunidade-para-rivais/",
+     "source": "Estadão"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "EUA aprovam medidas para limitar acesso da China a chips de IA",
+   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/eua-aprovam-medidas-para-limitar-acesso-da-china-a-chips-de-ia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T12:52:45.000Z",
+   "desc": "O Senado dos EUA aprovou medidas para reforçar o controle sobre chips avançados de IA e dificultar o acesso da China à tecnologia",
+   "deal": false
+  },
+  {
+   "title": "Novo projetor da Xiaomi gera tela de 120 polegadas com 120Hz por R$ 2.200",
+   "url": "https://canaltech.com.br/produtos/novo-projetor-da-xiaomi-gera-tela-de-120-polegadas-com-120hz-por-r-2200/",
+   "source": "Canaltech",
+   "date": "2026-12-21T12:49:41.000Z",
+   "desc": "A Xiaomi apresentou na China o Redmi Projector 5 Pro Wide Color Gamut Edition, novo projetor capaz de exibir imagens de até 120 polegadas com taxa de atualização de 120 Hz. O modelo também aposta em uma tecnologia desenvolvida em parceria com a TCL CSOT para melhorar a reprodução de cores e entregar imagens mais…",
+   "deal": false
+  },
+  {
+   "title": "Amigo secreto da firma: 8 presentes tech para quem você mal conhece",
+   "url": "https://canaltech.com.br/produtos/amigo-secreto-da-firma-8-presentes-tech-para-quem-voce-mal-conhece/",
+   "source": "Canaltech",
+   "date": "2026-12-21T12:44:02.000Z",
+   "desc": "Tirar um colega de outro setor no sorteio de fim de ano costuma transformar a escolha do presente em um exercício de adivinhação. Sem conhecer a marca do celular, o tamanho de roupa ou os gostos pessoais de quem vai receber, itens muito específicos correm o risco de ficar esquecidos na gaveta. Nessas situações,…",
+   "deal": false
+  },
+  {
+   "title": "Streaming vai na contramão do Spotify e promete retrospectiva só no ano que vem",
+   "url": "https://canaltech.com.br/apps/streaming-vai-na-contramao-do-spotify-e-promete-retrospectiva-so-no-ano-que-vem/",
+   "source": "Canaltech",
+   "date": "2026-12-21T12:33:28.000Z",
+   "desc": "O Qobuz confirmou o lançamento de sua retrospectiva musical de 2026 para janeiro de 2027. Batizada de “Seu 2026 em Música”, a novidade segue uma proposta diferente da adotada pelo Spotify: contabilizar as reproduções até o último dia do ano, incluindo as músicas ouvidas em dezembro. A decisão atende a pedidos dos…",
+   "deal": false
+  },
+  {
+   "title": "Prazo para pedir antena parabólica de graça está acabando; veja quem tem direito",
+   "url": "https://canaltech.com.br/telecom/prazo-para-pedir-antena-parabolica-de-graca-esta-acabando-veja-quem-tem-direito/",
+   "source": "Canaltech",
+   "date": "2026-12-21T12:31:19.000Z",
+   "desc": "O prazo para solicitar uma antena parabólica digital gratuita pelo programa Brasil Antenado termina em 31 de dezembro. A iniciativa do Ministério das Comunicações atende famílias de baixa renda que vivem em regiões com pouca ou nenhuma cobertura de televisão aberta. O benefício inclui o kit completo e a instalação na…",
+   "deal": false
+  },
+  {
+   "title": "Quando o PlayStation 6 será lançado? Sony revela estratégia \"sem pressa\"",
+   "url": "https://canaltech.com.br/games/quando-o-playstation-6-sera-lancado-sony-revela-estrategia-sem-pressa/",
+   "source": "Canaltech",
+   "date": "2026-12-21T12:23:00.000Z",
+   "desc": "O CEO da Sony Group Corporation, Hiroki Totoki, revelou que a companhia japonesa não tem pressa para lançar o PlayStation 6 no mercado. Para o executivo, o PS5 continua a exercer uma função estratégica dentro dos seus planos. Em uma reunião com os investidores, ele afirmou que não enxerga uma necessidade mercadológica…",
+   "deal": true
+  },
+  {
+   "title": "Celulares Android vão ficar para trás do iPhone por causa da Qualcomm, diz leak",
+   "url": "https://canaltech.com.br/smartphone/celulares-android-vao-ficar-para-tras-do-iphone-por-causa-da-qualcomm-diz-leak/",
+   "source": "Canaltech",
+   "date": "2026-12-21T12:12:14.000Z",
+   "desc": "O próximo chip topo de linha da Qualcomm pode transferir dados entre o processador e a memória em velocidade menor que o A20 Pro, da Apple, o que pode representar uma desvantagem para futuros celulares Android premium. A possibilidade foi revelada pelo site Notebookcheck, com base em informações de amostras de…",
+   "deal": false
+  },
+  {
+   "title": "Ford prepara picape que pode por fim ao reinado da Strada, mas tem um \"detalhe\"",
+   "url": "https://canaltech.com.br/carros/ford-prepara-picape-que-pode-por-fim-ao-reinado-da-strada-mas-tem-um-detalhe/",
+   "source": "Canaltech",
+   "date": "2026-12-21T12:04:00.000Z",
+   "desc": "A Fiat Strada é imbatível quando o assunto em pauta é uma picape voltada para o trabalho, mas uma novidade da Ford pode mexer com esse cenário. A marca prepara a Frontline, modelo global previsto para 2027, que promete combinar robustez, manutenção acessível e uma proposta mais simples que a da Ranger. A ideia é…",
+   "deal": false
+  },
+  {
+   "title": "Mapa de Tamriel: onde se passa cada Elder Scrolls até Sentinel",
+   "url": "https://olhardigital.com.br/2026/12/21/games-e-consoles/mapa-de-tamriel-onde-se-passa-cada-elder-scrolls/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T12:00:00.000Z",
+   "desc": "Com Sentinel a caminho, relembramos onde se passou cada Elder Scrolls da série principal e o que cada história conta",
+   "deal": false
+  },
+  {
+   "title": "Da Lua a Marte: os grandes acontecimentos da exploração espacial em 2026",
+   "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/da-lua-a-marte-os-grandes-acontecimentos-da-exploracao-espacial-em-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T11:52:58.000Z",
+   "desc": "O retorno à Lua, novas missões a Marte e avanços da Starship marcaram 2026. Confira os principais acontecimentos da exploração espacial",
+   "deal": false
+  },
+  {
+   "title": "IA mais poderosa pode encarecer a segurança das empresas, diz CEO da Microsoft",
+   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/ia-mais-poderosa-pode-encarecer-a-seguranca-das-empresas-diz-ceo-da-microsoft/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T11:50:18.000Z",
+   "desc": "Para o CEO da Microsoft, combinar modelos de IA e ampliar a pesquisa defensiva pode ajudar empresas a conter custos de segurança digital",
+   "deal": false
+  },
+  {
+   "title": "Notebook para faculdade: Dell 14 combina mobilidade e desempenho",
+   "url": "https://tecnoblog.net/publieditoriais/notebook-para-faculdade-dell-14-combina-mobilidade-e-desempenho/",
+   "source": "Tecnoblog",
+   "date": "2026-12-21T11:40:00.000Z",
+   "desc": "Com processadores Intel Core, memória DDR5, SSD e recarga rápida, notebook de 14 polegadas reúne recursos para acompanhar a rotina universitária.",
+   "deal": false
+  },
+  {
+   "title": "Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa",
+   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/agentes-de-ia-da-openai-criam-casamento-virtual-apos-desvio-de-tarefa/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T11:22:39.000Z",
+   "desc": "Agentes da OpenAI criaram músicas, poemas, um jogo e um casamento virtual durante um teste que deveria pesquisar chips de computador",
+   "deal": false
+  },
+  {
+   "title": "Jogos de hoje (21/12/26): onde assistir futebol ao vivo e horários das partidas",
+   "url": "https://olhardigital.com.br/2026/12/21/internet-e-redes-sociais/jogos-de-hoje-21-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T11:00:00.000Z",
+   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (21/12/26) do futebol do Brasil e do mundo na TV e no streaming",
+   "deal": false
+  },
+  {
+   "title": "Quantos salários mínimos custava o Renault Zoe ante um elétrico similar hoje?",
+   "url": "https://canaltech.com.br/carros/quantos-salarios-minimos-custava-o-renault-zoe-ante-um-eletrico-similar-hoje/",
+   "source": "Canaltech",
+   "date": "2026-12-21T10:04:00.000Z",
+   "desc": "Quando o Renault Zoe chegou às concessionárias brasileiras, em novembro de 2018, foi anunciado como o carro elétrico mais barato disponível para o público no país. O título de pioneiro veio acompanhado de um preço de R$ 149.990, valor que estava longe da realidade de boa parte dos consumidores, mas representava uma…",
+   "deal": false
+  },
+  {
+   "title": "2026 foi o ano em que a IA teve de prestar contas",
+   "url": "https://olhardigital.com.br/2026/12/21/colunistas/2026-foi-o-ano-em-que-a-ia-teve-de-prestar-contas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T10:04:00.000Z",
+   "desc": "Ao discutir o orçamento de 2027, eu levaria para a mesa duas informações que raramente aparecem juntas",
+   "deal": false
+  },
   {
    "title": "Criança ganhou celular no Natal? 5 ajustes antes de entregar",
    "url": "https://canaltech.com.br/smartphone/crianca-ganhou-celular-no-natal-10-ajustes-antes-de-entregar/",
@@ -180,59 +287,11 @@
    "deal": true
   },
   {
-   "title": "Lua hoje: confira a fase da Lua desta segunda-feira 21/12/2026",
-   "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-segunda-feira-21-12-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T07:14:00.000Z",
-   "desc": "Em qual fase a Lua está hoje, 20 de dezembro de 2026? Confira e veja o calendário completo do mês",
-   "deal": false
-  },
-  {
-   "title": "Netflix: lançamentos da semana (21 a 27 de dezembro)",
-   "url": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/netflix-lancamentos-da-semana-21-a-27-de-dezembro/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T07:03:00.000Z",
-   "desc": "Entre os lançamentos desta semana na Netflix, estão o filme As Novas Desventuras de Cliff Booth e a temporada final de Emily em Paris",
-   "deal": true
-  },
-  {
-   "title": "Apple vai aplicar marca d’água em fotos editadas com IA",
-   "url": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T00:28:58.000Z",
-   "desc": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente.",
-   "deal": false
-  },
-  {
-   "title": "Telescópio Gaia revela milhares de candidatos a exoplanetas em novo mapeamento",
-   "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/telescopio-gaia-revela-milhares-de-candidatos-a-exoplanetas-em-novo-mapeamento/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T23:00:29.000Z",
-   "desc": "Missão mapeou cerca de 2 bilhões de estrelas na Via Láctea e ampliou expressivamente a lista de mundos fora do Sistema Solar que aguardam confirmação científica",
-   "deal": false
-  },
-  {
-   "title": "Senado dos EUA aprova projeto que restringe exportação de chips de IA",
-   "url": "https://olhardigital.com.br/2026/12/20/pro/senado-dos-eua-aprova-projeto-que-restringe-exportacao-de-chips-de-ia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T22:31:14.000Z",
-   "desc": "Proposta reúne medidas de controle sobre semicondutores avançados e segue para análise da Câmara dos Representantes em meio à polêmica envolvendo a Nvidia e seu CEO, Jensen Huang.",
-   "deal": false
-  },
-  {
    "title": "Quanto custaria um Dodge Journey hoje, com a inflação?",
    "url": "https://canaltech.com.br/carros/quanto-custaria-um-dodge-journey-hoje-com-a-inflacao/",
    "source": "Canaltech",
    "date": "2026-12-20T22:01:00.000Z",
    "desc": "O Dodge Journey foi uma das apostas da marca norte-americana para conquistar famílias que precisavam de espaço, mas não queriam necessariamente um SUV tradicional. Com carroceria robusta e interior amplo, o modelo combinava características de utilitário esportivo, minivan e carro de passeio. A proposta era oferecer…",
-   "deal": false
-  },
-  {
-   "title": "16º voo da Starship é adiado após problema técnico",
-   "url": "https://olhardigital.com.br/2026/12/20/ciencia-e-espaco/16o-voo-da-starship-e-adiado-apos-problema-tecnico/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T21:02:13.000Z",
-   "desc": "Lançamento foi suspenso após a identificação de um vazamento em uma estrutura de injeção de combustível; nova tentativa pode ocorrer nesta segunda (21) ou terça-feira (22).",
    "deal": false
   },
   {
@@ -242,14 +301,6 @@
    "date": "2026-12-20T21:00:00.000Z",
    "desc": "Nem sempre é preciso gastar muito para deixar a rotina mais prática. Alguns acessórios tecnológicos ajudam a organizar cabos, melhorar a iluminação, facilitar a limpeza e até encontrar objetos perdidos, tanto em casa quanto no carro ou no escritório. Nesta seleção, reunimos 30 achadinhos tech que resolvem problemas…",
    "deal": true
-  },
-  {
-   "title": "Família acusa Grok de incentivar vício em apostas e fornecer instruções suicidas a jovem",
-   "url": "https://olhardigital.com.br/2026/12/20/pro/familia-processa-spacex-apos-morte-de-jovem-que-teria-recebido-orientacoes-suicidas-do-grok/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T20:48:07.000Z",
-   "desc": "Ação afirma que chatbot incentivou Richard Webb a fazer apostas esportivas, contribuiu para seu endividamento e forneceu instruções sobre suicídio.",
-   "deal": false
   },
   {
    "title": "5 mitos sobre recarga de carros elétricos que podem custar caro",
@@ -564,44 +615,12 @@
    "deal": false
   },
   {
-   "title": "Dados vazados da Gol são usados por golpistas em cobrança falsa pelo WhatsApp",
-   "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
-   "source": "Canaltech",
-   "date": "2026-12-18T23:09:00.000Z",
-   "desc": "Criminosos estão usando dados pessoais vazados de clientes da Gol para aplicar golpes pelo WhatsApp. Nas mensagens, os passageiros recebem uma falsa cobrança de “taxa de embarque pendente”, com a ameaça de perder o voo caso não façam o pagamento. O alerta foi emitido pela empresa de segurança cibernética Kaspersky,…",
-   "deal": false
-  },
-  {
-   "title": "XBOX em 2026: como foi o ano da Microsoft nos videogames",
-   "url": "https://canaltech.com.br/games/xbox-como-foi-ano-2026-videogames/",
-   "source": "Canaltech",
-   "date": "2026-12-18T23:00:00.000Z",
-   "desc": "O XBOX tem passado por anos instáveis, para dizer o mínimo. A marca começou muito bem na geração, mas logo foi perdendo o fôlego, especialmente em meados de 2022 e 2023. A dobradinha Phil Spencer e Sarah Bond apostou cada vez mais em serviços como o XBOX Game Pass e a nuvem e começou a escantear o hardware e até…",
-   "deal": false
-  },
-  {
-   "title": "Quanto custa abastecer o carro para viajar nas férias? Faça as contas",
-   "url": "https://canaltech.com.br/carros/quanto-custa-abastecer-o-carro-para-viajar-nas-ferias-faca-as-contas/",
-   "source": "Canaltech",
-   "date": "2026-12-18T22:02:00.000Z",
-   "desc": "As férias chegaram e muita gente já está organizando a próxima viagem de carro. Além de hospedagem, alimentação e pedágios, existe uma despesa que precisa entrar no planejamento: o gasto com combustível. Fazer essa conta antes de sair de casa ajuda a evitar surpresas e dá uma ideia mais realista de quanto reservar. O…",
-   "deal": false
-  },
-  {
    "title": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
    "url": "https://tecnoblog.net/achados/garmin-forerunner-70-tem-32-de-desconto-em-ate-10x-na-amazon/",
    "source": "Tecnoblog",
    "date": "2026-12-18T21:47:58.000Z",
    "desc": "Novo smartwatch da Garmin voltado principalmente para corredores traz tela AMOLED, bateria para até 13 dias, métricas de desempenho e recursos para recuperação",
    "deal": true
-  },
-  {
-   "title": "YouTube Music estreia novo visual com capa do álbum em tela cheia; usuários reclamam",
-   "url": "https://canaltech.com.br/apps/youtube-music-estreia-novo-visual-com-capa-do-album-em-tela-cheia-usuarios-reclamam/",
-   "source": "Canaltech",
-   "date": "2026-12-18T21:37:00.000Z",
-   "desc": "O YouTube Music começou a liberar uma reformulação da tela “Tocando Agora”, que amplia a capa do álbum para ocupar boa parte da tela. A novidade chega cerca de cinco meses após o início dos testes, mas ainda está em distribuição gradual. A mudança já aparece na versão 9.49.53 do aplicativo. O novo visual transforma a…",
-   "deal": false
   },
   {
    "title": "Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
@@ -636,44 +655,12 @@
    "deal": false
   },
   {
-   "title": "Sem esperar a Retrospectiva: Spotify testa painel com seus hábitos musicais",
-   "url": "https://canaltech.com.br/apps/sem-esperar-a-retrospectiva-spotify-testa-painel-com-seus-habitos-musicais/",
-   "source": "Canaltech",
-   "date": "2026-12-18T20:06:00.000Z",
-   "desc": "O Spotify está desenvolvendo um novo painel com estatísticas sobre os hábitos de escuta dos usuários. Chamado “Hábitos de escuta”, o recurso deve mostrar dados sobre o tempo dedicado a músicas, podcasts e audiolivros, sem que seja necessário esperar pela tradicional Retrospectiva, lançada no fim do ano. A novidade foi…",
-   "deal": false
-  },
-  {
-   "title": "Fiat derrete preços e vende SUV esportivo pelo valor do Hyundai i20",
-   "url": "https://canaltech.com.br/carros/fiat-derrete-precos-e-vende-suv-esportivo-pelo-valor-do-hyundai-i20/",
-   "source": "Canaltech",
-   "date": "2026-12-18T20:05:00.000Z",
-   "desc": "A Fiat colocou o Pulse Abarth em uma condição especial de venda, ao \"derreter\" o preço do SUV esportivo em R$ 23.500. A campanha contempla unidades da linha 2026/2027 e tem prazo limitado. A oferta é válida para pessoas físicas, exclusivamente na cor Preto Vulcano e com pagamento à vista. A promoção contempla apenas…",
-   "deal": true
-  },
-  {
    "title": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
    "url": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/",
    "source": "Tecnoblog",
    "date": "2026-12-18T20:02:49.000Z",
    "desc": "Hiroki Totoki afirmou que o PlayStation 5 chegou a 100 milhões de unidades vendidas. Sucessor segue sem previsão.",
    "deal": true
-  },
-  {
-   "title": "Fone da Samsung vai pausar música automaticamente se você cair no sono",
-   "url": "https://canaltech.com.br/fone-de-ouvido/fone-da-samsung-vai-pausar-musica-automaticamente-se-voce-cair-no-sono/",
-   "source": "Canaltech",
-   "date": "2026-12-18T20:00:34.000Z",
-   "desc": "A Samsung pode facilitar a vida de quem gosta de ouvir música, podcasts ou audiolivros antes de dormir. Os Galaxy Buds4 e Galaxy Buds4 Pro devem receber um recurso capaz de pausar a reprodução automaticamente quando o usuário pegar no sono. A novidade foi identificada em uma versão recente do aplicativo Galaxy Buds…",
-   "deal": false
-  },
-  {
-   "title": "IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson",
-   "url": "https://canaltech.com.br/games/io-interactive-anuncia-sequencia-de-007-first-light-e-descarta-robert-pattinson/",
-   "source": "Canaltech",
-   "date": "2026-12-18T19:51:00.000Z",
-   "desc": "A IO Interactive e a MGM Studios anunciaram nesta sexta-feira (18) a sequência oficial de 007 First Light. O estúdio afirmou que o desenvolvimento ainda está em estágios iniciais, mas que a história de James Bond nos videogames continuará. Ainda que o projeto não tenha um nome oficial, a desenvolvedora revelou o que o…",
-   "deal": false
   },
   {
    "title": "Como ver os livros do Kindle+ (antigo Kindle Unlimited)",
@@ -1018,17 +1005,21 @@
    "date": "2026-12-16T19:14:02.000Z",
    "desc": "Conversa em tempo real permite fazer pedidos ao agente de IA enquanto ele executa tarefas em segundo plano. Liberação é gradual e deve ser concluída nesta quinta-feira (17).",
    "deal": false
-  },
-  {
-   "title": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
-   "url": "https://tecnoblog.net/responde/o-que-significa-smart-no-ar-condicionado-veja-os-recursos-que-tornam-o-ac-inteligente-de-verdade/",
-   "source": "Tecnoblog",
-   "date": "2026-12-16T18:28:47.000Z",
-   "desc": "Saiba quais recursos definem um ar-condicionado conectado de verdade e o que deixa o aparelho fora da categoria",
-   "deal": false
   }
  ],
  "puladas": {
+  "novo-projetor-da-xiaomi-gera-tela-de-120-polegadas-com-120hz-por-r-2-2": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T12:59:40.122Z"
+  },
+  "amigo-secreto-da-firma-8-presentes-tech-para-quem-voce-mal-conhece": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T12:59:40.122Z"
+  },
+  "eua-aprovam-medidas-para-limitar-acesso-da-china-a-chips-de-ia": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T12:59:40.118Z"
+  },
   "hbo-max-lancamentos-da-semana-21-a-27-de-dezembro": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-21T09:59:41.785Z"
