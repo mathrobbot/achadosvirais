@@ -1,35 +1,200 @@
 {
- "updated": "2026-12-21T06:59:28.326Z",
+ "updated": "2026-12-21T10:00:07.172Z",
  "searches": [
   {
-   "term": "casamento",
-   "traffic": "100+",
+   "term": "greve ônibus bh",
+   "traffic": "500+",
    "news": [
     {
-     "title": "OpenAI interrompe experimento após agentes de IA organizarem casamento coletivo",
-     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento-coletivo.ghtml",
+     "title": "Greve de ônibus: o que esperar do transporte nesta segunda (21/12)?",
+     "url": "https://www.em.com.br/gerais/2026/12/7557560-greve-de-onibus-o-que-esperar-do-transporte-nesta-segunda-21-12.html",
+     "source": "Estado de Minas"
+    },
+    {
+     "title": "Justiça determina 60% dos ônibus em circulação em BH",
+     "url": "https://g1.globo.com/mg/minas-gerais/mg1/video/justica-determina-60-dos-onibus-em-circulacao-em-bh-15348596.ghtml",
      "source": "G1"
     }
    ]
   },
   {
-   "term": "sbt rio",
-   "traffic": "200+",
+   "term": "jogos grátis epic games",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Repórter do SBT furtada durante entrada ao vivo estava na calçada do MP e OAB-RJ",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/reporter-do-sbt-furtada-durante-entrada-ao-vivo-perto-mp-e-oab-rj.ghtml",
+     "title": "Jogo grátis misterioso da Epic Games está disponível, mas por tempo limitado; resgate agora (20)",
+     "url": "https://www.estadao.com.br/tecmundo/voxel/jogo-gratis-misterioso-da-epic-games-esta-disponivel-mas-por-tempo-limitado-resgate-agora-20/",
+     "source": "Estadão"
+    },
+    {
+     "title": "Jogo de aventura sci-fi para PC de graça hoje - resgate agora!",
+     "url": "https://www.adrenaline.com.br/games/pc-games/jogo-de-aventura-sci-fi-para-pc-de-graca-hoje-resgate-agora/",
+     "source": "Adrenaline"
+    }
+   ]
+  },
+  {
+   "term": "éverton ribeiro",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Éverton Ribeiro diz que quer voltar ao Flamengo em 2027 e afirma que 'sim' depende apenas de convite: 'Eu vou'",
+     "url": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17664162/everton-ribeiro-diz-que-quer-voltar-ao-flamengo-em-2027-e-afirma-que-depende-apenas-de-convite",
+     "source": "ESPN Brasil"
+    },
+    {
+     "title": "Direção do Grêmio busca \"camisa 10\" para Renato após problemas em 2026",
+     "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/12/direcao-do-gremio-busca-camisa-10-para-renato-apos-problemas-em-2026-cmxtkkzxc01x40189b7tb2gac.html",
+     "source": "GZH"
+    }
+   ]
+  },
+  {
+   "term": "ficção científica",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "10 Animes de Ficção Científica Que São Essenciais Para Fãs do Gênero",
+     "url": "https://criticalhits.com.br/anime/10-animes-de-ficcao-cientifica-que-sao-essenciais-para-fas-do-genero/",
+     "source": "Critical Hits"
+    },
+    {
+     "title": "Final explicado de Duna 3: o destino de Paul e o futuro da franquia",
+     "url": "https://tangerina.uol.com.br/filmes-series/final-explicado-de-duna-3-o-destino-de-paul-e-o-futuro-da-franquia/",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "dinheiro",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml",
      "source": "G1"
     },
     {
-     "title": "Polícia identifica adolescente suspeito de roubar celular de repórter do SBT ao vivo no RJ",
-     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-identifica-adolescente-suspeito-de-roubar-celular-de-reporter-do-sbt-ao-vivo-no-rj.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "Banco Central fixa limite de R$ 7 mil para transferências feitas à noite e em feriados",
+     "url": "https://www.cnnbrasil.com.br/economia/banco-central-fixa-limite-de-r-7-mil-para-transferencias-feitas-a-noite-e-em-feriados/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "paolla oliveira",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Iza celebra samba-enredo da Imperatriz para o Carnaval 2027",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/20/iza-celebra-samba-enredo-da-imperatriz-para-o-carnaval-2027.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Paolla Oliveira e Iza brilham em ensaio de rua da Imperatriz; veja fotos",
+     "url": "https://www.terra.com.br/diversao/carnaval/paolla-oliveira-e-iza-brilham-em-ensaio-de-rua-da-imperatriz-veja-fotos,fda5cbf9385276955319d46657f35e89o4fgdj1a.html",
+     "source": "Terra"
+    }
+   ]
+  },
+  {
+   "term": "trabalho",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "2026 foi um ano de respostas aguardadas na Justiça do Trabalho",
+     "url": "https://conjur.com.br/2026-dez-19/direito-do-trabalho-nos-tribunais-superiores-respostas-de-2026-e-perspectivas-para-2027/",
+     "source": "Consultor Jurídico"
+    },
+    {
+     "title": "TST firma 22 teses vinculantes e avança na uniformização",
+     "url": "https://www.rcwtv.com.br/noticia/tst-firma-22-teses-vinculantes-e-avanca-na-uniformizacao-90111",
+     "source": "RCWTV"
+    }
+   ]
+  },
+  {
+   "term": "conmebol libertadores",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Altitude e bicampeão: o caminho do Athletico na fase preliminar da Libertadores 2027",
+     "url": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/17/altitude-e-bicampeao-o-caminho-do-athletico-na-fase-preliminar-da-libertadores-2027.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Conmebol divulga datas de jogos de Santos e Athletico na Libertadores",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/fases-previas-libertadores-dias-e-horarios.ghtm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "quem ama cuida",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Grande pista do final: Quem Ama Cuida entrega cena decisiva de Ademir e Arthur",
+     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/grande-pista-do-final-quem-ama-cuida-entrega-cena-decisiva-de-ademir-e-arthur-161077",
+     "source": "Notícias da TV"
+    },
+    {
+     "title": "Quem Ama Cuida: Heitor pede a Bruna para manter segredo sobre o dossiê contra Ademir",
+     "url": "https://opopular.com.br/magazine/quem-ama-cuida-heitor-pede-a-bruna-para-manter-segredo-sobre-o-dossie-contra-ademir-1.3493562",
+     "source": "O Popular"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Criança ganhou celular no Natal? 5 ajustes antes de entregar",
+   "url": "https://canaltech.com.br/smartphone/crianca-ganhou-celular-no-natal-10-ajustes-antes-de-entregar/",
+   "source": "Canaltech",
+   "date": "2026-12-21T09:30:04.000Z",
+   "desc": "Ganhar o primeiro celular no Natal é um momento especial para muitas crianças, mas entregar o aparelho pronto para uso exige alguns cuidados. Antes de liberar o smartphone, os responsáveis podem configurar ferramentas de supervisão familiar, limitar compras, revisar aplicativos e estabelecer regras de utilização.…",
+   "deal": true
+  },
+  {
+   "title": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
+   "url": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T08:40:00.000Z",
+   "desc": "Nova série da HBO Max adapta o primeiro livro da saga Harry Potter e acompanha a chegada do jovem bruxo a Hogwarts",
+   "deal": true
+  },
+  {
+   "title": "Amazon Prime Video: lançamentos da semana (21 a 27 de dezembro)",
+   "url": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/amazon-prime-video-lancamentos-da-semana-21-a-27-de-dezembro/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T08:03:00.000Z",
+   "desc": "Entre os lançamentos desta semana no Prime Video, estão Amigas Sem Filtro e dois episódios da terceira temporada do reality Beast Games",
+   "deal": true
+  },
+  {
+   "title": "Disney+: lançamentos da semana (21 a 27 de dezembro)",
+   "url": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/disney-lancamentos-da-semana-21-a-27-de-dezembro/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T07:40:00.000Z",
+   "desc": "Tony Ramos e Gloria Pires retornam em Se Eu Fosse Você 3, enquanto Disney Twisted-Wonderland apresenta novos episódios",
+   "deal": true
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta segunda-feira 21/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-segunda-feira-21-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T07:14:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 20 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Netflix: lançamentos da semana (21 a 27 de dezembro)",
+   "url": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/netflix-lancamentos-da-semana-21-a-27-de-dezembro/",
+   "source": "Olhar Digital",
+   "date": "2026-12-21T07:03:00.000Z",
+   "desc": "Entre os lançamentos desta semana na Netflix, estão o filme As Novas Desventuras de Cliff Booth e a temporada final de Emily em Paris",
+   "deal": true
+  },
   {
    "title": "Apple vai aplicar marca d’água em fotos editadas com IA",
    "url": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
@@ -95,22 +260,6 @@
    "deal": false
   },
   {
-   "title": "IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática",
-   "url": "https://olhardigital.com.br/2026/12/20/pro/ia-da-openai-pode-ter-resolvido-mais-um-problema-do-premio-do-milenio-na-matematica/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T19:57:03.000Z",
-   "desc": "A conjectura de Birch e Swinnerton-Dyer está em aberto há cerca de 60 anos, mas a suposta solução ainda precisa passar por verificação independente.",
-   "deal": false
-  },
-  {
-   "title": "GTA VI chegou ao Xbox: confira uma seleção de jogos em oferta na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/20/reviews/gta-vi-chegou-ao-xbox-confira-uma-selecao-de-jogos-em-oferta-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T19:46:46.000Z",
-   "desc": "O catálogo de jogos para Xbox nunca esteve tão movimentado. Entre lançamentos aguardados e clássicos que resistem ao tempo, a Amazon reúne uma seleção com ótimas opções para diferentes perfis de jogador. Separamos três títulos que merecem atenção — de aventuras em mundo aberto até diversão para toda a família. Grand…",
-   "deal": true
-  },
-  {
    "title": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor?",
    "url": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
    "source": "Canaltech",
@@ -119,36 +268,12 @@
    "deal": false
   },
   {
-   "title": "Os jogos de PS5 que você precisa ter estão em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/20/reviews/os-jogos-de-ps5-que-voce-precisa-ter-estao-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T19:21:46.000Z",
-   "desc": "Se você tem um PlayStation 5 e quer aproveitar boas ofertas para expandir sua biblioteca, a Amazon reuniu algumas das melhores opções do momento. São três títulos que vão do mundo dos heróis Marvel até o futebol mais popular do planeta — tem opção para todos os estilos de jogo. Marvel’s Spider-Man 2 PS5 Lançado […]",
-   "deal": true
-  },
-  {
    "title": "7 tecnologias que podem fazer você descobrir uma nova paixão ou hobby em 2027",
    "url": "https://canaltech.com.br/produtos/tecnologias-que-podem-fazer-voce-descobrir-uma-nova-paixaohobby-em-2027/",
    "source": "Canaltech",
    "date": "2026-12-20T19:00:04.000Z",
    "desc": "Começar um novo ano costuma trazer aquela vontade de experimentar atividades diferentes, aprender uma nova habilidade ou encontrar um hobby para chamar de seu e sair um pouco da rotina. Para quem já entrou nesse mood mas ainda não sabe por onde começar, algumas tecnologias podem servir como ponto de partida para…",
    "deal": false
-  },
-  {
-   "title": "Tablets em promoção: veja uma seleção com ótimas opções na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/20/reviews/tablets-em-promocao-veja-uma-selecao-com-otimas-opcoes-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T18:56:46.000Z",
-   "desc": "Se você está pensando em trocar ou comprar um tablet, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que cobrem diferentes perfis de uso — do usuário casual ao mais exigente. Dá uma olhada nas especificações e escolha o que faz mais sentido pra você. Samsung Galaxy Tab A11 […]",
-   "deal": true
-  },
-  {
-   "title": "Fones Bluetooth com boa bateria e cancelamento de ruído em oferta na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/20/reviews/fones-bluetooth-com-boa-bateria-e-cancelamento-de-ruido-em-oferta-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-20T18:31:46.000Z",
-   "desc": "Se você está procurando um bom fone Bluetooth sem gastar muito, a Amazon reúne neste momento algumas opções interessantes com tecnologia TWS, cancelamento de ruído ativo e bateria que dura horas. Separamos três modelos que se destacam pela qualidade e pelo custo-benefício — confira abaixo. Philips TAT1109 – Fone TWS…",
-   "deal": true
   },
   {
    "title": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
@@ -567,14 +692,6 @@
    "deal": false
   },
   {
-   "title": "10 presentes de Natal que todo mundo que trabalha em home office vai querer",
-   "url": "https://canaltech.com.br/produtos/10-presentes-de-natal-que-todo-mundo-que-trabalha-em-home-office-vai-querer/",
-   "source": "Canaltech",
-   "date": "2026-12-18T19:18:59.000Z",
-   "desc": "Quem trabalha em home office sabe que alguns acessórios fazem muita diferença na rotina, e o Natal é uma boa oportunidade para presentear quem passa boa parte do dia trabalhando em casa. Para facilitar essa missão, montamos uma lista de presentes. Um bom fone ajuda a manter a concentração, uma iluminação adequada…",
-   "deal": true
-  },
-  {
    "title": "Microsoft volta atrás e adia fim do Outlook clássico",
    "url": "https://tecnoblog.net/noticias/microsoft-volta-atras-e-adia-fim-do-outlook-classico/",
    "source": "Tecnoblog",
@@ -912,6 +1029,14 @@
   }
  ],
  "puladas": {
+  "hbo-max-lancamentos-da-semana-21-a-27-de-dezembro": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T09:59:41.785Z"
+  },
+  "amazon-prime-video-lancamentos-da-semana-21-a-27-de-dezembro": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T09:59:41.785Z"
+  },
   "10-presentes-de-natal-que-todo-mundo-que-trabalha-em-home-office-vai-q": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-21T06:59:21.272Z"
