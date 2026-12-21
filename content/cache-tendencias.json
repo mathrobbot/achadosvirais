@@ -1,110 +1,19 @@
 {
- "updated": "2026-12-21T00:59:42.046Z",
+ "updated": "2026-12-21T03:59:49.366Z",
  "searches": [
   {
-   "term": "primeiro-ministro de israel",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "‘Lutaremos nas ruas e em todos os lugares’, diz Netanyahu a manifestantes",
-     "url": "https://veja.abril.com.br/mundo/lutaremos-nas-ruas-e-em-todos-os-lugares-diz-netanyahu-a-manifestantes/",
-     "source": "VEJA"
-    }
-   ]
-  },
-  {
-   "term": "tele sena",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Tele Sena: confira o resultado deste domingo (20/12)",
-     "url": "https://diariodonordeste.verdesmares.com.br/loterias/tele-sena-confira-o-resultado-deste-domingo-2012-1.3812906",
-     "source": "Diário do Nordeste"
-    },
-    {
-     "title": "Resultado da Tele Sena de Natal 2026: números e prêmios do 4º sorteio",
-     "url": "https://www.opovo.com.br/noticias/economia/loteria/2026/12/20/resultado-da-tele-sena-de-natal-2026-numeros-e-premios-do-4-sorteio.html",
-     "source": "O POVO"
-    }
-   ]
-  },
-  {
-   "term": "quem ganhou o the voice brasil 2026",
+   "term": "sbt rio",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Amadeu Brutus vence o ‘The Voice Brasil 2026′; veja vídeos e músicas",
-     "url": "https://www.estadao.com.br/cultura/musica/amadeu-brutus-vence-o-the-voice-brasil-2026-veja-videos-e-musicas/",
-     "source": "Estadão"
-    },
-    {
-     "title": "Amadeu Brutus vence o The Voice Brasil 2026",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/amadeu-brutus-vence-o-the-voice-brasil-2026",
-     "source": "SBT News"
-    }
-   ]
-  },
-  {
-   "term": "obituário",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Empresário Joreslau Storer Marques morre aos 72 anos em PG; veja o Obituário desta sexta",
-     "url": "https://dcmais.com.br/ponta-grossa/empresario-joreslau-storer-marques-morre-aos-72-anos-em-pg-veja-o-obituario-desta-sexta/",
-     "source": "Diário dos Campos"
-    },
-    {
-     "title": "Deaths registered in Ponta Grossa and region on Saturday (July 19)",
-     "url": "https://bntonline.com.br/en/deaths-registered-in-ponta-grossa-and-region-on-saturday-july-19-700455/",
-     "source": "bntonline.com.br"
-    }
-   ]
-  },
-  {
-   "term": "caio dantas",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Náutico anuncia contratação do atacante Caio Dantas",
-     "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/18/nautico-anuncia-contratacao-do-atacante-caio-dantas.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Campeão olímpico em 2016 ao lado de Douglas Santos, Zeca comenta relação com lateral ex-Náutico",
-     "url": "https://www.folhape.com.br/esportes/campeao-olimpico-em-2016-ao-lado-de-douglas-santos-zeca-comenta/530483/",
-     "source": "Folha PE"
-    }
-   ]
-  },
-  {
-   "term": "celtics x pistons",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Boston Celtics x Detroit Pistons: horário e onde assistir ao vivo pela NBA",
-     "url": "https://www.itatiaia.com.br/esportes/basquete/nba/boston-celtics-x-detroit-pistons-horario-e-onde-assistir-ao-vivo-pela-nba/",
-     "source": "Rádio Itatiaia"
-    }
-   ]
-  },
-  {
-   "term": "serra de são vicente",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Serra de São Vicente tem interdição para retirada de gás de caminhão que pegou fogo na BR-364",
-     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/20/serra-de-sao-vicente-tem-interdicao-para-retirada-de-gas-de-caminhao-que-pegou-fogo-na-br-364.ghtml",
+     "title": "Repórter do SBT furtada durante entrada ao vivo estava na calçada do MP e OAB-RJ",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/reporter-do-sbt-furtada-durante-entrada-ao-vivo-perto-mp-e-oab-rj.ghtml",
      "source": "G1"
     },
     {
-     "title": "Após vazamento de gás e incêndio, Serra de São Vicente terá tráfego restrito",
-     "url": "https://www.vgnoticias.com.br/cidades/apos-vazamento-de-gas-e-incendio-serra-de-sao-vicente-tera-trafego-restrito/156755",
-     "source": "VG Notícias"
+     "title": "Polícia identifica adolescente suspeito de roubar celular de repórter do SBT ao vivo no RJ",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-identifica-adolescente-suspeito-de-roubar-celular-de-reporter-do-sbt-ao-vivo-no-rj.shtml",
+     "source": "Folha de S.Paulo"
     }
    ]
   }
@@ -992,6 +901,26 @@
   }
  ],
  "puladas": {
+  "senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escan": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T03:59:30.343Z"
+  },
+  "intel-core-ultra-series-4-nova-lake-tudo-o-que-ja-sabemos-sobre-o-lanc": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T03:59:30.343Z"
+  },
+  "openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-21T03:59:30.339Z"
+  },
+  "tablets-em-promocao-veja-uma-selecao-com-otimas-opcoes-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-21T03:58:54.702Z"
+  },
+  "os-jogos-de-ps5-que-voce-precisa-ter-estao-em-promocao-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-21T03:58:54.474Z"
+  },
   "senado-dos-eua-aprova-projeto-que-restringe-exportacao-de-chips-de-ia": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-21T00:59:33.766Z"
