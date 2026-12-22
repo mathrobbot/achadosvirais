@@ -1,4 +1,107 @@
 {
+ "como-clonar-a-voz-com-o-gemini": {
+  "title": "Sua voz em versão digital: o que a IA do Google faz com poucos segundos de áudio",
+  "intro": "Gravar um trecho curto de fala já basta para o Google criar uma cópia digital de uma voz. A novidade está no Gemini 3.8 Flash TTS, modelo que transforma texto em áudio e que pode ser usado dentro do Google AI Studio. Ele aprende o timbre e o tom de uma pessoa e depois lê qualquer roteiro como se fosse ela, mas há regras para usar.",
+  "body": [
+   {
+    "h": "O que você precisa ter em mãos"
+   },
+   "O primeiro requisito é uma API paga, ou seja, a clonagem não entra no pacote gratuito. O segundo é o acesso ao Google AI Studio, ambiente em que dá para testar os modelos da empresa, ajustar vozes e gerar os áudios direto no navegador, pelo endereço aistudio.google.com.",
+   "Depois vem a gravação de referência. A tecnologia trabalha com amostras a partir de 10 segundos, mas o recomendável é chegar perto dos 30, para que o sistema tenha mais material sobre o jeito de falar do locutor.",
+   {
+    "h": "Sem autorização, nada feito"
+   },
+   "Além da amostra, o Google pede um segundo áudio: nele, o dono da voz precisa dizer que concorda com a cópia. É uma barreira de segurança pensada para dificultar que alguém seja imitado sem saber.",
+   "Outra proteção aparece no resultado. Tudo o que o modelo produz sai com o SynthID, uma marca que o ouvido não percebe, e com credenciais no padrão C2PA. As duas servem para que se possa verificar mais tarde que aquele som foi feito por inteligência artificial.",
+   {
+    "h": "Dá para dirigir a voz como um ator"
+   },
+   "Com a voz pronta, o usuário escreve o texto e também orienta a interpretação. As instruções valem para cada frase: uma pode ser sussurrada, a seguinte pode vir com risada, e outra pode terminar em suspiro ou ganhar uma interjeição.",
+   "O mesmo roteiro aceita ainda duas vozes se revezando. Isso facilita montar diálogos, entrevistas fictícias ou histórias com mais de um personagem sem precisar juntar arquivos separados.",
+   {
+    "h": "Também é possível inventar uma voz"
+   },
+   "Quem não quer copiar ninguém pode partir do zero. Basta descrever a persona desejada, com detalhes como o papel que ela representa e o sotaque, e o modelo monta uma voz inédita com essas características.",
+   "O Google mira principalmente quem cria conteúdo falado: personagens de games, programas em podcast e livros narrados. Nesses formatos longos, o desafio é manter a mesma voz expressiva do começo ao fim, e esse é um dos focos do modelo.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "Para criadores, a promessa é narrar um projeto inteiro sem regravar cada correção no microfone. Antes de se animar, vale colocar na conta o custo da API paga e lembrar que a permissão do dono da voz é obrigatória. Para todo mundo, fica um cuidado novo: se poucos segundos de fala já permitem uma cópia, um áudio de voz conhecida deixa de ser prova suficiente de quem está falando. Na dúvida, confirme por outro canal."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/como-clonar-a-voz-com-o-gemini/",
+  "date": "2026-12-22T21:00:02.000Z",
+  "written": "2026-12-22T21:59:13.017Z"
+ },
+ "feito-pipa-estreia-na-netflix-em-janeiro-de-2027-saiba-quando-assistir": {
+  "title": "Premiado em Berlim, filme com Lázaro Ramos chega à Netflix logo no começo de 2027",
+  "intro": "O ano novo vai começar com cinema brasileiro no sofá de casa. Feito Pipa, dirigido por Allan Deberton e com Lázaro Ramos no elenco, entra na Netflix em 4 de janeiro de 2027, uma segunda-feira. Depois de passar pelas salas do país e de ganhar destaque fora dele, o longa será exclusivo da plataforma no streaming.",
+  "body": [
+   {
+    "h": "Um menino, uma avó e uma casa cheia de afeto"
+   },
+   "O centro da história é Gugu, personagem de Yuri Gomes. Aos 12 anos, ele divide seu entusiasmo entre o futebol, a maquiagem e a cultura pop, sem ver contradição nenhuma nisso. Quem cuida dele é Dilma, vivida por Teca Pereira, uma avó carinhosa que deu aulas até se aposentar e que assumiu sozinha a criação do neto.",
+   "A rotina dos dois é tranquila até que a saúde dela começa a dar sinais de fraqueza. A partir daí, o garoto se vê diante de uma pergunta difícil: onde vai morar se a avó não puder mais cuidar dele?",
+   {
+    "h": "O papel de Lázaro Ramos"
+   },
+   "A resposta mais provável é Batista, o pai do menino, interpretado por Lázaro Ramos. O problema é que os dois mal têm intimidade. A ausência dele pesa, e assuntos mal resolvidos que envolvem a mãe de Gugu tornam a aproximação ainda mais delicada.",
+   "É desse encontro forçado que o filme tira boa parte da sua emoção: de um lado, um garoto que teme perder o lar que sempre conheceu; do outro, um homem com quem ele tem uma relação complicada.",
+   {
+    "h": "Dois prêmios na Alemanha e uma tentativa no Oscar"
+   },
+   "A carreira internacional do longa foi forte. No Festival de Berlim, ele saiu com dois prêmios. Em casa, a Academia Brasileira de Cinema o escolheu como candidato do Brasil a uma vaga no Oscar 2027.",
+   "A caminhada rumo à estatueta, porém, parou antes do anúncio dos indicados. O título não apareceu na shortlist, a seleção prévia que reduz o número de concorrentes. Havia expectativa, já que o país vinha de uma boa fase com O Agente Secreto, de 2025, e com Ainda Estou Aqui, lançado um ano antes.",
+   {
+    "h": "Para quem vale a sessão"
+   },
+   "A trama deve agradar a quem gosta de dramas familiares, histórias de amadurecimento e personagens que fogem do molde. Também é uma chance para quem perdeu a passagem pelos cinemas e quer conhecer uma das produções nacionais mais comentadas da temporada.",
+   {
+    "h": "O que muda para quem assiste em casa"
+   },
+   "Na prática, quem já assina a Netflix só precisa marcar a data, porque o filme entra no catálogo do serviço. Quem usa apenas outras plataformas não vai encontrá-lo nelas, pois a estreia é exclusiva. Se a ideia é reunir a família na sala, aproveite os dias anteriores para conferir se o aplicativo da TV ou do aparelho de streaming está atualizado e se a internet dá conta do recado. Assim, a primeira semana cheia do ano já começa com programa definido."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/entretenimento/feito-pipa-estreia-na-netflix-em-janeiro-de-2027-saiba-quando-assistir/",
+  "date": "2026-12-22T20:02:00.000Z",
+  "written": "2026-12-22T21:59:13.019Z"
+ },
+ "renault-derruba-precos-e-vende-boreal-mais-barato-que-duster": {
+  "title": "SUV maior por menos: promoção deixa o Renault Boreal abaixo do preço de tabela do Duster",
+  "intro": "Levar um SUV médio pagando menos do que a tabela pede por um modelo de categoria inferior parece erro de digitação, mas é o que a Renault está oferecendo neste fim de ano. O Boreal Evolution, versão de entrada da linha, pode sair por R$ 149.990. O valor chama a atenção, só que depende de condições bem específicas.",
+  "body": [
+   {
+    "h": "De onde vem o desconto"
+   },
+   "Na tabela, o carro custa R$ 182.990. A montadora corta R$ 8 mil desse valor para qualquer interessado na campanha, o que leva a conta para R$ 174.990. Até aqui, não é preciso entregar nada em troca.",
+   "O restante só aparece para quem coloca um usado no negócio. Nesse caso entram o bônus Trade-in Conquista, de R$ 15 mil, e outros R$ 10 mil pela troca em si. Somando tudo, a redução chega a R$ 33 mil.",
+   {
+    "h": "Poucas unidades e uma cor só"
+   },
+   "A oferta vale para apenas 50 carros, todos de ano e modelo 2026 e pintados de Preto Nacré. O prazo termina em 31 de dezembro de 2026, mas pode acabar antes, caso o lote se esgote.",
+   {
+    "h": "E o Duster nessa história?"
+   },
+   "A comparação curiosa é com o Duster Iconic Plus 1.3 turbo, que aparece na tabela por R$ 171.990. São cerca de R$ 22 mil a mais que o Boreal promocional, embora o irmão pertença a um segmento abaixo. Vale a ressalva: o Duster também tem descontos próprios, então a distância real na concessionária pode ser menor.",
+   {
+    "h": "O que o Boreal de entrada entrega"
+   },
+   "Ser o mais simples da linha não significa vir pelado. O motor turbo flex 1.3 rende 163 cv, com torque de 27,5 kgf/m, e trabalha com um câmbio de dupla embreagem e seis marchas. Pelos dados da fabricante, a máxima é de 180 km/h, e a arrancada até os 100 km/h leva 9,5 segundos.",
+   "Por dentro, há carregador sem fio para o celular, ar-condicionado automático com duas zonas de temperatura, quadro de instrumentos em tela de 7 polegadas e multimídia de 10. As rodas têm aro 18. Em proteção, o conjunto reúne 13 recursos de assistência ao motorista e seis airbags.",
+   {
+    "h": "Atenção ao financiamento"
+   },
+   "A campanha anuncia taxa nominal zero em 24 parcelas, desde que o cliente dê R$ 91.362 de entrada e aceite contratar seguro e revisões. Esses serviços são opcionais, mas quem os recusa volta para os juros normais. Mesmo na condição especial, o custo efetivo fica em 2,66% anuais, portanto o parcelamento não sai totalmente de graça.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "Para quem já pretendia trocar de carro e gosta de tecnologia a bordo, a promoção coloca telas, carregamento sem fio e assistentes de condução em uma faixa de preço menor. O ponto decisivo é a avaliação do usado: se a loja pagar pouco por ele, parte do bônus some. Peça a proposta por escrito, compare com o que conseguiria vendendo por conta própria e só então decida."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/carros/renault-derruba-precos-e-vende-boreal-mais-barato-que-duster/",
+  "date": "2026-12-22T20:01:00.000Z",
+  "written": "2026-12-22T21:59:13.019Z"
+ },
  "proton-lanca-tradutor-com-foco-em-privacidade": {
   "title": "Traduzir sem deixar rastro: Proton estreia rival gratuito do Google Tradutor",
   "intro": "Quem já colou um contrato, um exame ou uma conversa pessoal em um tradutor online provavelmente não pensou para onde aquele texto foi. A Proton quer que você pense, e por isso colocou no ar o Proton Translate. É um tradutor com inteligência artificial que funciona de graça pelo navegador, entende 75 idiomas e nem pede cadastro para começar.",
