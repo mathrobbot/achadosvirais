@@ -1,4 +1,101 @@
 {
+ "proton-lanca-tradutor-com-foco-em-privacidade": {
+  "title": "Traduzir sem deixar rastro: Proton estreia rival gratuito do Google Tradutor",
+  "intro": "Quem já colou um contrato, um exame ou uma conversa pessoal em um tradutor online provavelmente não pensou para onde aquele texto foi. A Proton quer que você pense, e por isso colocou no ar o Proton Translate. É um tradutor com inteligência artificial que funciona de graça pelo navegador, entende 75 idiomas e nem pede cadastro para começar.",
+  "body": [
+   {
+    "h": "O que acontece com o seu texto"
+   },
+   "A privacidade é o argumento central. Tudo o que você digita sai do navegador já embaralhado por criptografia. O servidor da empresa abre o conteúdo só para fazer a tradução e o protege outra vez antes de devolver o resultado.",
+   "A Proton afirma que não guarda histórico dos pedidos nem cópia dos arquivos, e que nada do que passa por ali serve para ensinar modelos de IA. Vale a ressalva: o texto precisa ser lido no servidor para ser traduzido, então ainda existe uma dose de confiança na promessa da empresa.",
+   {
+    "h": "Vai além de copiar e colar"
+   },
+   "O motor por trás do serviço é o Lumo, o assistente de IA da casa. Além de texto digitado, ele aceita fala: você dita na sua língua, e o sistema escreve e traduz. Se não souber qual é o idioma original, pode deixar a detecção por conta da ferramenta.",
+   "Também dá para enviar imagens, apresentações de PowerPoint, documentos do Word e PDFs. O resultado aparece ao lado do original, com os elementos da página no lugar. Em textos longos, a IA repara nas palavras que se repetem e tenta traduzi-las sempre do mesmo jeito. Essa montagem visual ocorre no próprio navegador, sem salvar nada no seu aparelho.",
+   {
+    "h": "É melhor que o do Google?"
+   },
+   "A Proton diz que sim, mas o teste é dela. Foram 187 comparações às cegas, cobrindo 13 combinações de línguas, com notas de 1 a 5. Pelos números da empresa, os avaliadores escolheram o Proton Translate com mais que o dobro da frequência do concorrente. Antes de trocar de vez, compare os dois com textos do seu dia a dia.",
+   {
+    "h": "Limites e uso por programadores"
+   },
+   "Gratuito não quer dizer infinito. Há um teto de uso que muda de acordo com a conta, e quem traduz muito precisará se cadastrar ou assinar um plano. Desenvolvedores ganham uma API que conversa com sistemas já preparados para DeepL e Google Translate. Nela, a conta estimada é de 5 dólares para cada milhão de caracteres.",
+   {
+    "h": "O que muda para você"
+   },
+   "Para quem usa tecnologia no trabalho ou nos estudos, surge uma opção sem custo para lidar com material delicado, sem instalar programa nenhum. No celular, por enquanto, o caminho é abrir o site: um aplicativo próprio só deve sair do papel se muita gente pedir. Se você traduz manuais de produtos importados ou conversa com vendedores de fora, já vale deixar nos favoritos."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/apps/proton-lanca-tradutor-com-foco-em-privacidade/",
+  "date": "2026-12-22T18:38:10.000Z",
+  "written": "2026-12-22T18:59:21.599Z"
+ },
+ "super-mario-galaxy-2-ganha-port-nativo-para-pc-com-path-tracing-e-ultr": {
+  "title": "Fã leva Super Mario Galaxy 2 ao PC com luz realista e tela superlarga",
+  "intro": "Um dos jogos mais queridos do Wii acaba de ganhar uma vida nova, e não foi pelas mãos da Nintendo. Um modder conhecido como tangerineturtle1 criou uma versão de Super Mario Galaxy 2 que roda direto no computador, com visual turbinado e quadros por segundo liberados. O projeto se chama Faceship, uma brincadeira com a nave em forma de cabeça do Mario que aparece na aventura.",
+  "body": [
+   {
+    "h": "Um jogo de 2010 com cara de atual"
+   },
+   "A mudança que mais salta aos olhos está na iluminação. O projeto adota path tracing, técnica que calcula o caminho da luz enquanto você joga e deixa reflexos e sombras bem mais naturais. Quem tem placa da NVIDIA ainda pode ligar o Ray Reconstruction, recurso do DLSS que limpa a imagem nesse tipo de cena.",
+   "As texturas também foram trocadas por outras mais detalhadas. Com a luz nova batendo nelas, metal parece metal e madeira parece madeira, algo que o console original não tinha como mostrar. O efeito geral lembra o de uma remasterização em alta definição.",
+   {
+    "h": "Feito para monitores grandes"
+   },
+   "Quem investiu em monitor ultrawide vai gostar: a imagem se adapta aos formatos 21:9 e 32:9. Há ainda suporte a HDR e às três principais tecnologias que aumentam a resolução sem pesar tanto na placa de vídeo, XeSS, FSR e DLSS.",
+   {
+    "h": "Adeus, controle de movimento"
+   },
+   "No Wii, só dava para jogar com o Wii Remote Plus. Agora valem mouse e teclado ou os controles de Switch, PlayStation e Xbox. Para muita gente, essa pode ser a diferença mais importante no dia a dia, já que nem todo mundo tinha paciência para balançar o braço no meio de um salto.",
+   {
+    "h": "Precisava mesmo?"
+   },
+   "Projetos assim costumam ser defendidos como forma de salvar jogos esquecidos em aparelhos velhos. Aqui o argumento perde força, porque a Nintendo relançou o título para o Switch em 2025. Ou seja, existe um jeito oficial e simples de jogar hoje.",
+   "Mesmo assim, a cena de fãs não para. Castlevania: Symphony of the Night, Silent Hill e a versão refeita de Ocarina of Time, da série Zelda, também passaram por adaptações recentes para o computador.",
+   {
+    "h": "O que muda para quem joga"
+   },
+   "Se você só quer curtir a aventura, a edição de Switch segue como o caminho mais tranquilo, com o respaldo da fabricante. O Faceship não é oficial, então não conte com suporte nem com garantia de que continuará disponível. Já para quem pensa em montar ou trocar o PC, a novidade serve de lembrete: recursos como HDR, tela ultrawide e upscaling fazem diferença até em jogo antigo, e merecem entrar na lista na hora de escolher monitor e placa de vídeo."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/super-mario-galaxy-2-ganha-port-nativo-para-pc-com-path-tracing-e-ultrawide/",
+  "date": "2026-12-22T18:21:00.000Z",
+  "written": "2026-12-22T18:59:21.605Z"
+ },
+ "volkswagen-lanca-sedan-eletrico-no-precinho-e-com-autonomia-gigante": {
+  "title": "Elétrico da Volkswagen parte de R$ 93 mil na China e promete rodar 580 km",
+  "intro": "Imagine um sedã elétrico de quase cinco metros, com marca conhecida e preço de carro compacto brasileiro. Ele existe, se chama ID. AURA L5 e acaba de chegar às lojas chinesas. A má notícia vem logo: a Volkswagen não tem planos anunciados de vender o modelo por aqui.",
+  "body": [
+   {
+    "h": "Quanto custa"
+   },
+   "São três versões. A de entrada sai por 109.900 yuans, a do meio por 119.900 e a mais completa por 129.900. Convertendo sem impostos nem frete, a faixa vai de cerca de R$ 93 mil até perto de R$ 110 mil. São valores de promoção de lançamento, então podem mudar.",
+   "O preço tem relação com a origem. O carro nasceu da união da marca alemã com a FAW, montadora chinesa que cuida da fabricação, e foi pensado para brigar no concorrido mercado local de elétricos.",
+   {
+    "h": "Bateria e motor"
+   },
+   "A bateria é do tipo LFP e guarda 58,5 kWh. Ela alimenta um motor de 211 cv, com torque de 26 kgf/m, que move as rodas da frente. A autonomia anunciada chega a 580 km, mas foi medida pelo CLTC, o padrão usado na China. Trate o número como referência, e não como promessa para a sua rotina.",
+   "Uma opção mais forte, com um segundo motor e tração nas quatro rodas, já foi confirmada pela empresa. Só não dá para comprar ainda.",
+   {
+    "h": "Espaço de sobra"
+   },
+   "O porta-malas leva 683 litros e, com o banco de trás deitado, alcança 1.650. A tampa abre por comando elétrico. Por fora, o desenho segue a linha fastback, com teto que desce suave até a traseira, e as portas dispensam a moldura em volta dos vidros. A distância entre os eixos é de 2,82 metros, em um carro que mede 4,88 metros no total.",
+   {
+    "h": "Muita tela e direção assistida"
+   },
+   "Na cabine, a tela central tem 15,6 polegadas, e o quadro de instrumentos, também digital, fica com 10,25. Um projetor ainda mostra informações no campo de visão, com realidade aumentada.",
+   "A versão mais cara soma um LiDAR, sensor que usa laser para enxergar o entorno, com 192 canais. Quem processa tudo é um chip da Horizon Robotics, de 420 TOPS. O conjunto ajuda a dirigir na cidade e na estrada e também consegue estacionar de forma automatizada.",
+   {
+    "h": "O que muda para quem compra aqui"
+   },
+   "Na prática, nada de imediato: o AURA L5 não está a caminho das concessionárias brasileiras. Ainda assim, a Volkswagen estuda reforçar a oferta de elétricos no país para encarar GWM e BYD, e mais concorrência costuma ser boa para o consumidor. Se você está pesquisando um elétrico agora, use este lançamento como régua. Compare tamanho da bateria, espaço e tecnologia, e confira sempre qual padrão de medição está por trás da autonomia divulgada."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/carros/volkswagen-lanca-sedan-eletrico-no-precinho-e-com-autonomia-gigante/",
+  "date": "2026-12-22T18:13:00.000Z",
+  "written": "2026-12-22T18:59:27.671Z"
+ },
  "chuva-e-neblina-usar-pisca-alerta-com-carro-em-movimento-da-multa": {
   "title": "Pisca-alerta ligado na chuva: o costume que rende pontos na carteira",
   "intro": "Basta o céu desabar para a estrada virar um festival de luzes laranja piscando. Muita gente acredita que está ajudando quem vem atrás, mas a lei de trânsito enxerga a cena de outro jeito: rodar com o pisca-alerta aceso só porque está chovendo ou há neblina pode acabar em multa.",
