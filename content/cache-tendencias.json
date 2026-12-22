@@ -1,131 +1,64 @@
 {
- "updated": "2026-12-22T00:59:28.338Z",
+ "updated": "2026-12-22T03:59:30.217Z",
  "searches": [
   {
-   "term": "governo",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Lula fecha acordo com MDB e convida Jader Filho, Renan Filho e Isnaldo Bulhões para ministérios",
-     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Lula decide entregar liderança do governo no Congresso ao MDB",
-     "url": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-indica-que-dara-lideranca-do-governo-no-congresso-ao-mdb/",
-     "source": "CNN Brasil"
-    }
-   ]
-  },
-  {
-   "term": "lotomania 3014",
+   "term": "alexandre portela",
    "traffic": "200+",
    "news": [
     {
-     "title": "Lotomania hoje: resultado do concurso 3014 e números sorteados",
-     "url": "https://g1.globo.com/loterias/lotomania/noticia/2026/12/21/lotomania-hoje-resultado-do-concurso-3014-e-numeros-sorteados.ghtml",
+     "title": "Família de empresário morto por UTV em Boa Vista cobra ação da Polícia Civil contra suspeito",
+     "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/21/familia-de-empresario-morto-por-utv-em-boa-vista-cobra-acao-da-policia-civil-contra-suspeito.ghtml",
      "source": "G1"
     },
     {
-     "title": "Lotomania 3013 acumula em R$ 5,8 milhões após sorteio sem ganhador na faixa principal",
-     "url": "https://istoedinheiro.com.br/resultado-lotomania-3013",
-     "source": "ISTOÉ DINHEIRO"
+     "title": "Suspeito de atropelar empresário com UTV se apresenta na delegacia",
+     "url": "https://www.folhabv.com.br/policia/suspeito-de-atropelar-e-matar-empresario-com-utv-se-apresenta-na-delegacia/",
+     "source": "Folha BV"
     }
    ]
   },
   {
-   "term": "vamo3",
-   "traffic": "200+",
+   "term": "servidor público",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Vamos (VAMO3) aprova pagamento de R$ 240 milhões em JCP; veja quem tem direito",
-     "url": "https://www.moneytimes.com.br/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito/",
-     "source": "Money Times"
-    },
-    {
-     "title": "Vamos (VAMO3) aprova JCP de R$ 0,1964 por ação; data com em 28/12",
-     "url": "https://visnoinvest.com.br/news/17298/vamos-vamo3-aprova-jcp-de-r-01964-por-acao-data-com-em-28-12",
-     "source": "Visno Invest"
-    }
-   ]
-  },
-  {
-   "term": "foguete elon musk starship",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "Foguete da SpaceX é visto no céu de estados do Nordeste durante missão para lançar satélites; veja VÍDEOS",
-     "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/21/foguete-da-spacex-e-visto-de-cidades-da-paraiba-apos-missao-para-colocar-satelites-em-orbita-video.ghtml",
+     "title": "Servidor público morto no meio da rua no Paraná foi alvo de 40 tiros; polícia suspeita que motivo foi namoro com ex de criminoso",
+     "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/21/servidor-publico-morto-tiros-reserva-parana.ghtml",
      "source": "G1"
     },
     {
-     "title": "Saiba o que é o objeto voador luminoso avistado no céu do Ceará",
-     "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/21/objeto-luminoso-voador-avistado-fortaleza.html",
-     "source": "O POVO"
+     "title": "Homem é morto a tiros no Centro de Reserva; câmeras registraram o crime",
+     "url": "https://paiquerefm.com.br/homem-e-morto-a-tiros-no-centro-de-reserva-cameras-registraram-o-crime/",
+     "source": "Rádio Paiquerê FM 98.9"
     }
    ]
   },
   {
-   "term": "spurs x bucks",
-   "traffic": "500+",
+   "term": "ratinho",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Bulls vencem Spurs fora de casa e encerram série de San Antonio",
-     "url": "https://ofluminense.com.br/bulls-vencem-spurs-norman-powell/",
-     "source": "O Fluminense"
-    }
-   ]
-  },
-  {
-   "term": "quina 7192",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Com prêmio acumulado de R$ 2,1 milhões, veja números sorteados da Quina",
-     "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/21/quina-concurso-7192-sorteio-21-de-dezembro.htm",
-     "source": "UOL Notícias"
+     "title": "Final de Reis supera Ratinho, mas Record perde vice-liderança com Quilos Mortais",
+     "url": "https://noticiasdatv.uol.com.br/noticia/audiencias/final-de-reis-supera-ratinho-mas-record-perde-vice-lideranca-com-quilos-mortais-161220",
+     "source": "Notícias da TV"
     },
     {
-     "title": "Quina 7191: veja resultado e prêmio acumulado de R$ 2,2 mi",
-     "url": "https://istoedinheiro.com.br/quina-7191-resultado-numeros-sorteados-premio",
-     "source": "ISTOÉ DINHEIRO"
-    }
-   ]
-  },
-  {
-   "term": "g3x",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Gaules: \"A comunidade brasileira precisa do melhor Academy que já existiu\"",
-     "url": "https://www.dust2.com.br/noticias/81264/gaules-a-comunidade-brasileira-precisa-do-melhor-academy-que-ja-existiu",
-     "source": "Dust2"
-    },
-    {
-     "title": "Gaules anuncia retorno do G3X como Academy",
-     "url": "https://www.dust2.com.br/noticias/81260/gaules-anuncia-retorno-do-g3x-como-academy",
-     "source": "Dust2"
-    }
-   ]
-  },
-  {
-   "term": "foguete espacial",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "SpaceX repete pouso de propulsor do Starship e busca marca inédita nesta terça",
-     "url": "https://www1.folha.uol.com.br/ciencia/2026/12/spacex-tentara-novamente-recuperacao-completa-do-foguete-starship.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Vídeo: SpaceX captura propulsor da Starship pela primeira vez no 16º voo de teste",
-     "url": "https://www.cnnbrasil.com.br/ciencia/ao-vivo-spacex-tenta-lancar-starship-apos-problema-que-adiou-missao-acompanhe/",
-     "source": "CNN Brasil"
+     "title": "‘Reis - A Esperança’ encerra temporada na vice-liderança absoluta em São Paulo",
+     "url": "https://entretenimento.r7.com/audiencias/reis-a-esperanca-encerra-temporada-na-vice-lideranca-absoluta-com-quase-5-pontos-em-sao-paulo-21122026/",
+     "source": "R7 Entretenimento"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Foguete da SpaceX é visto nos céus do Brasil durante missão da Starship; veja as imagens",
+   "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/foguete-da-spacex-e-visto-nos-ceus-do-brasil-durante-missao-da-starship-veja-as-imagens/",
+   "source": "Olhar Digital",
+   "date": "2026-12-22T01:03:23.000Z",
+   "desc": "Moradores de diferentes estados registraram a passagem do foguete da SpaceX na noite desta segunda-feira (21), durante o 16º voo de teste da Starship",
+   "deal": false
+  },
   {
    "title": "Disney+, HBO Max, Netflix e Prime Video: veja os lançamentos da semana (21 a 27 de dezembro)",
    "url": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/disney-hbo-max-netflix-e-prime-video-veja-os-lancamentos-da-semana-21-a-27-de-dezembro/",
@@ -300,14 +233,6 @@
    "source": "Canaltech",
    "date": "2026-12-21T19:21:12.000Z",
    "desc": "Quem está pensando em comprar uma lava-louças encontrou uma oportunidade interessante no Magazine Luiza. A Brastemp BLF08BB de 8 serviços apareceu por apenas R$ 1.391,01 à vista no Pix, após a aplicação de um cupom de desconto que reduz ainda mais o preço do eletrodoméstico. A oferta chama atenção porque o produto é…",
-   "deal": false
-  },
-  {
-   "title": "Amazon libera recomendações por IA, mas compras ficam na Alexa",
-   "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/amazon-libera-recomendacoes-por-ia-mas-compras-ficam-na-alexa/",
-   "source": "Olhar Digital",
-   "date": "2026-12-21T18:55:50.000Z",
-   "desc": "A Amazon anunciou parceria com o assistente de IA Instinct nos EUA para recomendações do Alexa for Shopping em abertura rara a terceiros",
    "deal": false
   },
   {
@@ -1008,6 +933,10 @@
   }
  ],
  "puladas": {
+  "anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-22T03:59:15.742Z"
+  },
   "openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-22T00:59:21.269Z"

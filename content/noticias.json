@@ -100,6 +100,39 @@
   "date": "2026-12-21T23:29:43.000Z",
   "written": "2026-12-22T00:59:21.269Z"
  },
+ "congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-em-meio-a-te": {
+  "title": "Chips na coleira: EUA querem saber onde cada processador de IA vai parar",
+  "intro": "Os chips que fazem a inteligência artificial funcionar podem ganhar um rastreador de fábrica por força de lei. Deputados e senadores americanos deram sinal verde a um pacote que aperta o controle sobre a venda desses componentes para fora do país, com a China como alvo principal. O texto passou no Senado no domingo, dia 20, e na segunda-feira recebeu 331 votos favoráveis na Câmara, sem nenhum contra. Falta agora a decisão de Donald Trump.",
+  "body": [
+   {
+    "h": "O que o pacote muda na prática"
+   },
+   "São três propostas reunidas em uma. A primeira, batizada de CHIP Security Act, trata do caminho que o produto faz depois de vendido: quem exporta precisaria ter como conferir a localização dos semicondutores e avisar as autoridades quando desconfiar que a carga foi parar em outro lugar. A ideia é dificultar o contrabando.",
+   "A segunda, chamada AI Overwatch Act, mexe com a fiscalização dentro do próprio governo. Hoje, liberar ou barrar essas vendas é tarefa do Departamento de Comércio. Com a mudança, os parlamentares teriam mais poder para acompanhar e questionar essas escolhas.",
+   {
+    "h": "A parte que incomoda os aliados"
+   },
+   "A terceira peça é a Lei MATCH, e ela atravessa fronteiras. O plano é fazer com que países parceiros adotem limites parecidos nas vendas à China, inclusive das máquinas usadas para fabricar chips. Quem não acompanhar corre o risco de ter mais dificuldade para comprar componentes americanos.",
+   "A resistência vem principalmente da Europa. Os Países Baixos estão entre os mais contrariados, e o motivo tem nome: ASML, empresa holandesa que ocupa um lugar central na cadeia mundial de semicondutores e pode sentir o efeito das regras. O premiê Rob Jetten já havia avisado que levaria a Trump um pedido para barrar essa proposta.",
+   {
+    "h": "Por que tanta pressa"
+   },
+   "Quem defende o pacote diz que a liderança dos Estados Unidos em tecnologia está em jogo. O argumento ganhou força com as acusações de que organizações chinesas teriam conseguido chips da Nvidia apesar das barreiras que já existem. Os parlamentares favoráveis também citam o risco de uso militar desses componentes.",
+   "Do outro lado, há receio de que Pequim responda e a briga comercial volte a esquentar. O governo chinês reagiu pedindo que Washington não transforme comércio em ferramenta política.",
+   {
+    "h": "Trump ainda é uma incógnita"
+   },
+   "A votação folgada não garante o final da história. O presidente já demonstrou ressalvas ao projeto e saiu em defesa da Nvidia em outras ocasiões, posição oposta à do grupo de republicanos e democratas que apoiou as medidas. Até a divulgação do resultado, a Casa Branca não havia comentado o assunto.",
+   {
+    "h": "E para quem compra tecnologia?"
+   },
+   "Nada muda na loja de um dia para o outro: as regras ainda dependem de sanção e miram a exportação de chips, não o celular ou o notebook que você usa. Mesmo assim, vale acompanhar. Os semicondutores estão por trás dos serviços de inteligência artificial e de boa parte dos eletrônicos, e uma nova rodada de disputa entre as duas potências pode mexer com essa cadeia. Por enquanto, não há motivo para correr e antecipar uma compra só por causa dessa notícia."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
+  "date": "2026-12-21T22:13:53.000Z",
+  "written": "2026-12-22T03:59:15.733Z"
+ },
  "anthropic-criadora-do-claude-lanca-novos-modelos-de-ia-com-regras-de-s": {
   "title": "Claude ganha versão 5.6: mais forte no trabalho, mesmo preço e um recurso que cria peças em 3D",
   "intro": "Quem usa o Claude de graça vai notar um cérebro novo por trás das respostas. A Anthropic apresentou nesta segunda-feira, 21 de dezembro, a geração 5.6 do seu assistente, em duas versões: Sonnet, que vira o padrão para quem não paga, e Opus, a mais potente da dupla. O pacote traz ainda travas de segurança reforçadas e uma ferramenta que gera objetos tridimensionais.",
@@ -198,6 +231,71 @@
   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml",
   "date": "2026-12-21T20:34:19.000Z",
   "written": "2026-12-21T21:59:17.375Z"
+ },
+ "anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d": {
+  "title": "Descreveu, imprimiu: novo Claude transforma texto em objeto 3D",
+  "intro": "Imagine contar para uma inteligência artificial qual objeto você quer e receber um modelo pronto para a impressora 3D. Essa é a novidade mais curiosa da nova geração do Claude, o assistente da Anthropic. A empresa apresentou a linha 5.6, formada por Opus e Sonnet, que substitui as versões de setembro e promete ir melhor em programação, leitura de documentos e noção de espaço.",
+  "body": [
+   {
+    "h": "Do texto para a peça na mão"
+   },
+   "O recurso se chama Claude 3D Builds. A pessoa escreve o que deseja, ajusta o resultado e depois pode compartilhar ou exportar o arquivo para fabricar a peça. Dá para ir além de formas simples e criar mecanismos: a demonstração da empresa foi um unicórnio com asas que anda e se mexe só com engrenagens, sem motor, pensado para caber em uma impressora caseira.",
+   "Quem testou antes foi a Unity, conhecida pelas ferramentas para jogos. Ela usou uma versão inicial do Opus para recriar em 3D o escritório que mantém em Montreal.",
+   {
+    "h": "Qual é a diferença entre os dois"
+   },
+   "O Opus é o modelo para trabalho pesado, como código complicado e tarefas das áreas de saúde e direito. O Sonnet cuida da rotina: conferir planilhas, analisar arquivos, arrumar a caixa de e-mail. É ele também que passa a atender, por padrão, quem usa o Claude de graça.",
+   {
+    "h": "Os números que a empresa mostrou"
+   },
+   "Os resultados abaixo são da própria Anthropic, então convém ler com esse filtro. Em uma auditoria simulada de 540 páginas, o novo Sonnet achou 94% das falhas plantadas no material, contra 65% do anterior. Já o Opus montou um quebra-cabeça com mouse e teclado em todas as cinco tentativas, sem ver a imagem final. A versão passada falhou em todas.",
+   {
+    "h": "Mais travas, e mais reclamação"
+   },
+   "O lançamento também trouxe limites. O Opus 5.6 não ajuda em certas pesquisas ligadas à fase inicial de treinamento de outros grandes modelos de linguagem. A Anthropic calcula que isso atinja menos de 0,1% das sessões e justifica a medida pelo risco de acelerar sistemas sem proteção equivalente. Elon Musk e Clément Delangue, da Hugging Face, estão entre os críticos.",
+   "Há ainda filtros para temas como biologia, criptografia e segurança digital. Quando um deles é acionado, o pedido pode ser encaminhado a um modelo mais antigo. A companhia admite que usos legítimos podem acabar barrados e diz que vai calibrar o sistema aos poucos.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Se você usa a versão gratuita, o modelo novo já é o padrão, sem custo. Assinantes de planos pagos elegíveis têm limites de uso até duas vezes maiores até 3 de janeiro, um bom período para experimentar. Para desenvolvedores, a tabela da API continua igual: no Opus, US$ 4 na entrada e US$ 20 na saída por milhão de tokens; no Sonnet, metade disso. E para quem tem ou pensa em ter uma impressora 3D, criar peças próprias pode ficar menos dependente de saber usar programas de modelagem."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/",
+  "date": "2026-12-21T20:31:11.000Z",
+  "written": "2026-12-22T03:59:30.128Z"
+ },
+ "google-lanca-app-de-rival-do-claude-code-para-celulares": {
+  "title": "Programar do sofá: Google leva o Antigravity para o celular",
+  "intro": "Deixar a inteligência artificial escrevendo código e acompanhar tudo pelo telefone, longe da mesa de trabalho, ficou mais fácil. O Google colocou nas lojas o aplicativo do Antigravity, sua plataforma de agentes de IA para desenvolvedores, com versões para Android, iPhone e iPad. A proposta não é digitar programas inteiros na telinha, e sim comandar quem está fazendo o serviço.",
+  "body": [
+   {
+    "h": "Dois jeitos de trabalhar"
+   },
+   "No primeiro, os agentes rodam em ambientes isolados cuidados pelo próprio Google. O computador pode ficar desligado, e o usuário ainda vê no telefone uma prévia do aplicativo que está sendo construído.",
+   "No segundo, o celular vira um controle remoto da máquina de casa ou do escritório. A ligação é criptografada e funciona com Windows, Linux e macOS, desde que o Antigravity esteja em execução por lá, seja no programa de desktop, seja na versão de linha de comando. Trocar de um modo para o outro exige só um toque.",
+   {
+    "h": "Uma tela para saber o que está pendente"
+   },
+   "A página inicial reúne as conversas e separa o que ainda está rodando, o que já terminou e o que parou à espera de resposta. Um filtro mostra apenas as tarefas que dependem de você.",
+   "Dali mesmo é possível tirar uma dúvida do agente, retomar um trabalho pausado ou mudar as instruções no meio do caminho. Os botões foram pensados para uso com uma mão. Se surgir uma decisão importante, chega um aviso até com a tela bloqueada, e tocar nele abre direto a conversa certa.",
+   {
+    "h": "Conversa com outros serviços"
+   },
+   "O app tem uma loja de plugins que liga os agentes a ferramentas conhecidas, entre elas Planilhas, Gmail e Google Docs. Outro complemento, voltado a planos pessoais elegíveis, ajuda a publicar e administrar projetos no Google Cloud. Em tablets e aparelhos dobráveis, o visual aproveita o espaço extra e coloca painéis lado a lado.",
+   {
+    "h": "Quem pode baixar"
+   },
+   "Basta entrar com uma conta pessoal do Gmail. Entre as contas de trabalho, a situação varia: alguns planos do Workspace e o Gemini Team já são aceitos no Android, enquanto no sistema da Apple esse suporte fica para depois. Clientes do Gemini Enterprise estão de fora.",
+   "O aplicativo acompanha as regiões em que a plataforma já funciona, mas não chega, por ora, ao Reino Unido, à Suíça nem ao Espaço Econômico Europeu.",
+   {
+    "h": "O que isso muda no seu dia"
+   },
+   "Para quem programa, o ganho é de tempo: uma tarefa demorada não precisa mais prender ninguém na frente do monitor. Como os agentes remotos rodam na estrutura do Google, o notebook também deixa de ser obrigatório em toda etapa. E quem tem um tablet ou um dobrável parado ganha um bom motivo para usá-lo no trabalho. Se você não desenvolve software, o lançamento não muda sua rotina, mas mostra para onde os assistentes de IA caminham: menos conversa e mais tarefas feitas em segundo plano, com o celular servindo para aprovar cada passo."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/",
+  "date": "2026-12-21T20:06:00.000Z",
+  "written": "2026-12-22T03:59:30.129Z"
  },
  "gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-googl": {
   "title": "Gemini Helium chega para ser a IA rápida e barata do Google",
