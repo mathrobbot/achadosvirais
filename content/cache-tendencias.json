@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-22T03:59:44.423Z",
+ "updated": "2026-12-22T06:59:40.895Z",
  "searches": [
   {
-   "term": "alexandre portela",
+   "term": "foguete starship spacex",
+   "traffic": "20000+",
+   "news": [
+    {
+     "title": "Foguete da SpaceX é visto no céu de estados do Nordeste durante missão para lançar satélites; veja VÍDEOS",
+     "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/21/foguete-da-spacex-e-visto-de-cidades-da-paraiba-apos-missao-para-colocar-satelites-em-orbita-video.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Objeto misterioso e brilhante surge no céu do Nordeste e assusta moradores, mas é o foguete da Starship lançado de uma base nos EUA",
+     "url": "https://www.cnnbrasil.com.br/ciencia/objeto-misterioso-e-brilhante-surge-no-ceu-do-nordeste-e-assusta-moradores-mas-e-o-foguete-da-starship-lancado-de-uma-base-nos-eua/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "vida útil",
    "traffic": "200+",
+   "news": [
+    {
+     "title": "Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Câmara aprova projeto que facilita conserto fora da rede autorizada",
+     "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/21/camara-aprova-projeto-que-pune-obsolescencia-programada-e-reforca-direito-ao-reparo.ghtm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "alexandre portela",
+   "traffic": "1000+",
    "news": [
     {
      "title": "Família de empresário morto por UTV em Boa Vista cobra ação da Polícia Civil contra suspeito",
@@ -14,38 +46,6 @@
      "title": "Suspeito de atropelar empresário com UTV se apresenta na delegacia",
      "url": "https://www.folhabv.com.br/policia/suspeito-de-atropelar-e-matar-empresario-com-utv-se-apresenta-na-delegacia/",
      "source": "Folha BV"
-    }
-   ]
-  },
-  {
-   "term": "servidor público",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Servidor público morto no meio da rua no Paraná foi alvo de 40 tiros; polícia suspeita que motivo foi namoro com ex de criminoso",
-     "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/21/servidor-publico-morto-tiros-reserva-parana.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Homem é morto a tiros no Centro de Reserva; câmeras registraram o crime",
-     "url": "https://paiquerefm.com.br/homem-e-morto-a-tiros-no-centro-de-reserva-cameras-registraram-o-crime/",
-     "source": "Rádio Paiquerê FM 98.9"
-    }
-   ]
-  },
-  {
-   "term": "ratinho",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Final de Reis supera Ratinho, mas Record perde vice-liderança com Quilos Mortais",
-     "url": "https://noticiasdatv.uol.com.br/noticia/audiencias/final-de-reis-supera-ratinho-mas-record-perde-vice-lideranca-com-quilos-mortais-161220",
-     "source": "Notícias da TV"
-    },
-    {
-     "title": "‘Reis - A Esperança’ encerra temporada na vice-liderança absoluta em São Paulo",
-     "url": "https://entretenimento.r7.com/audiencias/reis-a-esperanca-encerra-temporada-na-vice-lideranca-absoluta-com-quase-5-pontos-em-sao-paulo-21122026/",
-     "source": "R7 Entretenimento"
     }
    ]
   }

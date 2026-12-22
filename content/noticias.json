@@ -1,4 +1,36 @@
 {
+ "vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roub": {
+  "title": "Celular sumiu na viagem? O cadastro gratuito que ajuda a travar linha e contas",
+  "intro": "Mala pronta, passagem comprada e o celular no bolso com banco, conversas e documentos dentro. Se ele desaparecer no meio do passeio, cada minuto conta. É para essa hora que existe o Celular Seguro, serviço federal que avisa de uma vez só a operadora, os bancos e outros parceiros de que o aparelho não está mais com você.",
+  "body": [
+   {
+    "h": "Cinco minutos antes de sair de casa"
+   },
+   "Dá para usar pelo navegador ou instalar o app, que tem versão para iPhone e para Android. No cadastro, você informa a marca do telefone, o número e a operadora. Quem usa uma linha registrada no nome de um parente, por exemplo, depende do aval dessa pessoa: o titular recebe um aviso na plataforma e decide se libera ou não.",
+   "Também vale nomear um contato de confiança, que poderá disparar o alerta por você. A opção fica logo na tela inicial. Quem não fez nada disso ainda consegue se registrar depois do susto, mas o Ministério da Justiça aconselha resolver antes, porque o pedido de bloqueio anda mais rápido.",
+   {
+    "h": "O que fazer quando o aparelho some"
+   },
+   "Pegue emprestado qualquer computador, tablet ou telefone, entre com a conta gov.br e escolha o aparelho perdido. O sistema pergunta o que aconteceu, onde e quando. Em seguida vem a decisão mais importante, porque ela não pode ser trocada depois.",
+   {
+    "h": "Dois caminhos de bloqueio"
+   },
+   "O primeiro é o Modo Recuperação, criado em dezembro de 2024. Ele deixa o telefone funcionar com outro chip, e é justamente isso que entrega o paradeiro: ao entrar na rede, o aparelho é reconhecido como restrito. Quem estiver com ele é notificado e, se não devolver, o caso segue para a Polícia Civil.",
+   "O segundo é o Bloqueio Total, que fecha a porta para qualquer linha nova naquele telefone. É mais radical e reduz a chance de reaver o aparelho. Nos dois casos, você pode pedir a suspensão da linha e das contas nas empresas participantes. E atenção: nada disso dispensa o boletim de ocorrência.",
+   {
+    "h": "Os números da fase atual"
+   },
+   "A etapa mais recente do programa começou em junho de 2026. Em 150 dias, mais de 29 mil telefones voltaram a ser localizados, e os pedidos de bloqueio passaram de 60 mil. As pesquisas sobre a situação de aparelhos superaram 1,6 milhão.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "Essa última função é ouro para quem está de olho em um usado. Antes de pagar, peça ao vendedor o IMEI, a identidade de 15 dígitos do telefone, que aparece ao digitar *#06# no discador ou nas configurações. Depois, procure a área de celulares com restrição no aplicativo e faça a consulta, que não custa nada. Se houver registro de roubo, furto ou perda, desista do negócio. Para quem já tem o telefone na mão, a lição é simples: cadastre hoje e viaje mais tranquilo."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular.ghtml",
+  "date": "2026-12-22T06:00:00.000Z",
+  "written": "2026-12-22T06:59:28.883Z"
+ },
  "disney-hbo-max-netflix-e-prime-video-veja-os-lancamentos-da-semana-21": {
   "title": "Natal no sofá: novo Harry Potter, adeus de Emily em Paris e o que mais chega ao streaming",
   "intro": "A semana do Natal chegou cheia para quem pretende passar o feriado em frente à TV. Entre 21 e 27 de dezembro, as quatro grandes plataformas de streaming têm novidade, e duas delas guardaram suas maiores apostas do período: uma nova versão de Harry Potter e a despedida de Emily em Paris.",
@@ -296,6 +328,69 @@
   "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/",
   "date": "2026-12-21T20:06:00.000Z",
   "written": "2026-12-22T03:59:30.129Z"
+ },
+ "deepfakes-voce-ainda-consegue-identificar-um-video-feito-por-ia": {
+  "title": "Nem a mãe percebeu: a voz clonada por IA que mostra até onde os deepfakes chegaram",
+  "intro": "Imagine clonar a própria voz com inteligência artificial e descobrir que nem a sua mãe nota a diferença. Foi o que contou o publicitário e professor Paulo Aguiar, criador de conteúdo que ficou conhecido por um vídeo de alerta em que aparecia com o rosto de gente famosa. A gravação passou de 30 milhões de visualizações, e o detalhe mais incômodo vem agora: segundo ele, a técnica usada ali já ficou velha.",
+  "body": [
+   {
+    "h": "O olho já não basta"
+   },
+   "Por um bom tempo, a dica para flagrar um vídeo falso era procurar defeitos na imagem. Aguiar explica que essas pistas estão sumindo à medida que as ferramentas melhoram. Confiar só na própria percepção, portanto, virou uma aposta arriscada. Os programas que prometem detectar conteúdo sintético também entram na discussão, e a eficácia deles é um dos pontos que o especialista avalia.",
+   {
+    "h": "O golpe que chega com voz de parente"
+   },
+   "O áudio talvez seja a parte mais delicada dessa história. Um vídeo estranho de uma celebridade costuma levantar suspeita, mas um recado com o timbre e o ritmo de um familiar baixa a guarda de qualquer um. Se a mensagem pede dinheiro, o cenário para o golpe está montado.",
+   "Aqui vai a nossa recomendação, que vale para qualquer família: não resolva nada pelo mesmo canal em que o pedido chegou. Desligue, ligue para o número que você já tem salvo e confirme. Combinar uma palavra secreta entre os parentes mais próximos também ajuda. E desconfie da pressa, porque a urgência é o que impede a pessoa de pensar.",
+   {
+    "h": "Influenciadores que não existem"
+   },
+   "O assunto não para nas fraudes. Já há personagens inteiramente gerados por computador que juntam seguidores, vendem produtos e pesam na escolha de consumidores de carne e osso. Nem sempre fica evidente para o público que não existe ninguém do outro lado da tela.",
+   {
+    "h": "Onde entra a criatividade humana"
+   },
+   "Mesmo trabalhando com essas ferramentas, Aguiar não entrega a elas o processo inteiro. Ele mantém algumas etapas nas próprias mãos e levanta um debate interessante: quando qualquer um consegue gerar texto, foto e vídeo em poucos cliques, a ideia original de uma pessoa pode acabar valendo mais, e não menos.",
+   {
+    "h": "O que muda para quem compra e usa tecnologia"
+   },
+   "Na prática, o vídeo deixou de ser prova. Se um rosto conhecido aparece recomendando um produto milagroso ou uma promoção boa demais, procure a mesma oferta no perfil oficial da pessoa e no site da marca antes de pagar. Olhe a reputação do vendedor, leia avaliações de compradores e prefira meios de pagamento com proteção. Trinta segundos de checagem custam bem menos do que uma compra que nunca vai chegar."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/deepfakes-voce-ainda-consegue-identificar-um-video-feito-por-ia/",
+  "date": "2026-12-21T20:05:36.000Z",
+  "written": "2026-12-22T06:59:40.771Z"
+ },
+ "gwm-joga-precos-da-linha-haval-h6-no-chao-em-dezembro-veja-condicoes": {
+  "title": "Haval H6 com até R$ 32,6 mil de desconto: a oferta é real, mas tem uma pegadinha",
+  "intro": "O SUV híbrido da GWM entrou em dezembro de 2026 com cortes generosos na tabela, e a versão de topo ficou mais de trinta mil reais abaixo do preço normal. Antes de correr até a concessionária, porém, respire: o desconto não foi pensado para o motorista comum.",
+  "body": [
+   {
+    "h": "Quem consegue comprar por esse valor"
+   },
+   "A campanha vale para venda direta a empresas, e ter um CNPJ sozinho não resolve. O pedido precisa reunir pelo menos dois carros e no máximo cinco. Na prática, a condição serve a quem está montando ou renovando uma pequena frota, e deixa de fora o microempreendedor que quer só um veículo para o dia a dia.",
+   {
+    "h": "Quanto cai em cada versão"
+   },
+   "Na porta de entrada está a HEV2, que baixa de R$ 225 mil para R$ 202.500. Um degrau acima, a PHEV19 sai por R$ 225 mil no lugar dos R$ 250 mil cobrados do público, o que dá R$ 25 mil a menos.",
+   "Quem mira mais desempenho encontra a PHEV35 por R$ 261 mil, uma redução de R$ 29 mil sobre a tabela de R$ 290 mil. No alto da linha, a GT recua de R$ 326 mil para R$ 293.400. Fazendo a conta, o abatimento é de 10% em todas elas. O que muda é o tamanho da economia em reais, maior nos modelos mais caros.",
+   {
+    "h": "O que há debaixo do capô"
+   },
+   "O ponto em comum é o motor turbo 1.5 a combustão, de 150 cv. A diferença está na ajuda elétrica que cada carro recebe. A HEV2 tem um único motor elétrico, instalado na frente, e soma 248 cv. A PHEV19 ganha uma bateria de 19 kWh e pula para 326 cv.",
+   "Já a PHEV35 e a GT dividem a mesma receita: bateria maior, de 35 kWh, dois motores elétricos e força nas quatro rodas. O resultado são 393 cv. Como a mecânica é igual, a escolha entre as duas não passa por potência, e a PHEV35 custa R$ 32.400 a menos na condição para empresas.",
+   {
+    "h": "Antes de fechar negócio"
+   },
+   "Os preços são os consultados neste mês e podem variar, então confirme tudo com a concessionária. Peça a proposta por escrito, com a versão exata e a quantidade mínima de unidades.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "Para empresas que já precisavam de mais de um carro, a conta fica interessante: duas unidades da GT, por exemplo, representam R$ 65.200 de economia. Para a pessoa física, o preço cheio continua valendo, mas a informação serve como argumento na negociação. Saber que a marca aceita vender por menos a frotistas é um bom motivo para pedir uma condição melhor, sem garantia de que ela venha."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/carros/gwm-joga-precos-da-linha-haval-h6-no-chao-em-dezembro-veja-condicoes/",
+  "date": "2026-12-21T20:02:00.000Z",
+  "written": "2026-12-22T06:59:40.773Z"
  },
  "gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-googl": {
   "title": "Gemini Helium chega para ser a IA rápida e barata do Google",
