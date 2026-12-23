@@ -1,4 +1,38 @@
 {
+ "nvidia-cria-equipe-para-assumir-comando-em-caso-de-emergencia-com-jens": {
+  "title": "Quem manda na Nvidia se Jensen Huang faltar? Agora existe um plano",
+  "intro": "A empresa por trás dos chips que movem a inteligência artificial resolveu uma pendência antiga: definir quem segura o leme se o chefe sair de cena de repente. Jensen Huang contou no podcast No Priors, em episódio que saiu nesta terça-feira (22), que já existe um time interino escalado para isso.",
+  "body": [
+   {
+    "h": "Um time, e não um substituto único"
+   },
+   "Em vez de apontar um herdeiro, a companhia montou um grupo. Fazem parte dele quem cuida das vendas, quem administra o fornecimento de chips e sistemas e também o diretor financeiro. A missão é manter a máquina girando: fábricas abastecidas, clientes atendidos e balanços de cada trimestre entregues no prazo, com ou sem o presidente na sala.",
+   "O próprio Huang admitiu que faltava um arranjo desse tipo. Segundo ele, o assunto ganhou peso há pouco tempo, e o jeito antigo de lidar com a questão precisava melhorar.",
+   {
+    "h": "A sucessão foi para o papel"
+   },
+   "O time de emergência cuida do imprevisto. Para a troca definitiva, há outro documento, já entregue ao conselho e a parte da liderança, que será atualizado de tempos em tempos. A ideia é preparar mais gente de dentro da casa para funções de comando, embora um nome de fora continue sendo uma opção.",
+   "Quando chegar a hora de se despedir, o executivo quer avisar com cerca de um ano de folga, para que a escolha seja feita com calma.",
+   {
+    "h": "Por que isso acontece agora"
+   },
+   "O fim de ano foi turbulento. A saída de Huang chegou a ser anunciada em 12 de novembro, por causa de uma questão pessoal que envolvia uma ex-executiva da Megaspeed, empresa de Singapura citada em investigações sobre exportação de chips. Onze dias depois, o conselho o colocou de volta no posto. Na segunda-feira (21), ele escreveu aos funcionários, pediu desculpas e prometeu uma supervisão mais firme.",
+   "Neste mês, o executivo também reconheceu a parlamentares, em sessão fechada, que houve desvio de produtos da marca para o mercado chinês, algo que as regras americanas proíbem.",
+   {
+    "h": "Controle mais apertado sobre os chips"
+   },
+   "A resposta passa por reforçar a fiscalização interna. A Nvidia quer trazer profissionais que já trabalharam na inteligência americana e criar uma chefia dedicada a fazer as regras serem cumpridas. Quem ocupar essa cadeira prestará contas ao presidente e ao conselho ao mesmo tempo, desenho que já rendeu dúvidas entre quem acompanha governança.",
+   "Outra hipótese em estudo é trocar a venda de alguns modelos de IA pelo aluguel. Como o equipamento continuaria sendo da fabricante, ficaria mais difícil ele parar onde não deveria.",
+   {
+    "h": "O que muda para quem compra tecnologia"
+   },
+   "No curto prazo, nada muda para quem está de olho em uma placa de vídeo ou em um notebook com chip da marca: as medidas tratam de gestão e de componentes de inteligência artificial, não de produtos para o consumidor. O efeito é indireto. Uma empresa desse tamanho com um plano de continuidade tem menos chance de tropeçar em uma troca às pressas, e isso ajuda a dar previsibilidade a quem depende dos seus chips, do computador de casa aos serviços de IA que usamos no celular."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/22/pro/nvidia-cria-equipe-para-assumir-comando-em-caso-de-emergencia-com-jensen-huang/",
+  "date": "2026-12-22T23:57:20.000Z",
+  "written": "2026-12-23T00:59:27.887Z"
+ },
  "como-clonar-a-voz-com-o-gemini": {
   "title": "Sua voz em versão digital: o que a IA do Google faz com poucos segundos de áudio",
   "intro": "Gravar um trecho curto de fala já basta para o Google criar uma cópia digital de uma voz. A novidade está no Gemini 3.8 Flash TTS, modelo que transforma texto em áudio e que pode ser usado dentro do Google AI Studio. Ele aprende o timbre e o tom de uma pessoa e depois lê qualquer roteiro como se fosse ela, mas há regras para usar.",
@@ -102,6 +136,39 @@
   "date": "2026-12-22T20:01:00.000Z",
   "written": "2026-12-22T21:59:13.019Z"
  },
+ "inedito-spacex-captura-os-dois-estagios-do-megafoguete-starship-pela-p": {
+  "title": "Starship volta inteira para casa: torre da SpaceX agarra foguete e nave na mesma missão",
+  "intro": "A SpaceX conseguiu o que perseguia desde os primeiros testes do Starship: lançar o maior projeto da empresa e receber de volta as duas partes dele, agarradas no ar pela torre. O feito veio no 16º voo de teste, que começou na noite de segunda-feira (21) e só terminou quase um dia depois.",
+  "body": [
+   {
+    "h": "Duas capturas, um dia de diferença"
+   },
+   "O conjunto é formado por um propulsor, o Super Heavy, e pela nave que segue viagem, a Starship. A decolagem foi às 18h13, na base que a companhia mantém no sul do Texas. O propulsor fez seu trabalho, separou-se, religou os motores e deu meia-volta. Antes de completar sete minutos de missão, já estava preso nos braços mecânicos, apelidados de hashis.",
+   "A nave ficou com a parte longa do roteiro. Entrou em órbita, passou por volta de 22 horas e meia voando e desceu na mesma torre que havia recebido o companheiro.",
+   {
+    "h": "O sinal verde antes da descida"
+   },
+   "Trazer uma nave desse porte de volta à base exige certeza. Por isso, os técnicos fizeram uma checagem geral antes de autorizar o retorno. Se algo estivesse fora do lugar, o plano B era encerrar tudo mais cedo, com descida em um trecho do Pacífico reservado para isso. Não foi preciso: a análise acabou antes do previsto e todos os times deram o aval.",
+   "Faltando aproximadamente uma hora para o fim, um único motor Raptor ficou aceso por uns dez segundos. Foi o suficiente para frear a nave e fazê-la deixar a órbita.",
+   {
+    "h": "Um caminho cheio de explosões"
+   },
+   "O sucesso fica maior quando se olha para trás. No voo de estreia, o veículo explodiu com as duas partes ainda unidas. Outros testes terminaram com naves perdidas, giros sem controle e contato interrompido.",
+   "Os avanços vieram aos poucos. A torre pegou o propulsor pela primeira vez na quinta tentativa. No nono teste, um Super Heavy usado voltou a voar. A órbita só foi alcançada na 14ª missão, que também entregou 26 satélites Starlink. No voo seguinte, a nave enfim foi capturada, mas o propulsor ficou sem combustível suficiente para voltar e se perdeu no mar. Faltava juntar os dois acertos, e foi isso que aconteceu agora.",
+   {
+    "h": "Por que pegar o foguete no ar"
+   },
+   "A meta é reaproveitar o veículo completo, sem descartar nenhuma das partes. Ao voltar direto para a torre, cada estágio chega ao mesmo lugar de onde partiu, sem precisar ser resgatado do oceano. É a base para um dia voar, revisar e voar de novo.",
+   {
+    "h": "O que isso muda para quem usa tecnologia"
+   },
+   "Para o consumidor, a ligação mais direta é a internet via satélite. O Starship já leva ao espaço os Starlink de terceira geração, e um foguete que volta inteiro pode facilitar lançamentos mais frequentes. Isso não significa mudança imediata na mensalidade ou na velocidade de quem já assina, e a empresa ainda está em fase de testes. Mas é um passo que vale acompanhar, principalmente para quem mora longe das redes de fibra."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/inedito-spacex-captura-os-dois-estagios-do-megafoguete-starship-pela-primeira-vez-na-historia/",
+  "date": "2026-12-22T19:49:56.000Z",
+  "written": "2026-12-23T00:59:27.891Z"
+ },
  "proton-lanca-tradutor-com-foco-em-privacidade": {
   "title": "Traduzir sem deixar rastro: Proton estreia rival gratuito do Google Tradutor",
   "intro": "Quem já colou um contrato, um exame ou uma conversa pessoal em um tradutor online provavelmente não pensou para onde aquele texto foi. A Proton quer que você pense, e por isso colocou no ar o Proton Translate. É um tradutor com inteligência artificial que funciona de graça pelo navegador, entende 75 idiomas e nem pede cadastro para começar.",
@@ -198,6 +265,39 @@
   "url": "https://canaltech.com.br/carros/volkswagen-lanca-sedan-eletrico-no-precinho-e-com-autonomia-gigante/",
   "date": "2026-12-22T18:13:00.000Z",
   "written": "2026-12-22T18:59:27.671Z"
+ },
+ "xbox-sofre-apagao-global-derruba-game-pass-e-barra-gta-6": {
+  "title": "Xbox fora do ar em plena semana de Natal: o que se sabe sobre a pane",
+  "intro": "Quem ligou o Xbox nesta terça-feira (22) para aproveitar a folga de fim de ano pode ter dado de cara com uma tela de erro. A rede da Microsoft para jogos entrou em pane pela manhã, perto das 7h em Brasília, e deixou gente do mundo todo sem jogar, inclusive quem queria passar o dia em GTA 6.",
+  "body": [
+   {
+    "h": "O que parou de funcionar"
+   },
+   "O problema não ficou restrito ao videogame da sala. Quem joga pelo computador também foi atingido. Nas primeiras horas, a dificuldade começava logo na entrada: a conta não conectava, os jogos não abriam e o catálogo do Game Pass ficava inacessível.",
+   "No Downdetector, site em que o público avisa quando um serviço cai, os relatos passaram de 3.500. O número mostra só quem parou para reclamar, então a quantidade real de afetados tende a ser maior.",
+   {
+    "h": "A explicação da Microsoft"
+   },
+   "A empresa confirmou a falha nas redes sociais e atribuiu tudo a servidores que perderam a sincronia entre si. Depois, informou que boa parte do público já conseguia entrar na conta outra vez, com novos ajustes sendo liberados aos poucos.",
+   "Faltou o principal para quem estava esperando: uma hora para tudo voltar ao normal. A promessa foi apenas de publicar novidades nos perfis oficiais conforme o trabalho avançasse.",
+   {
+    "h": "Não foi um caso isolado"
+   },
+   "A pane chega depois de um período complicado para a companhia. Em novembro, uma queda de mais de 18 horas atingiu ferramentas de trabalho em 74 países. Teams, Outlook e Copilot estavam na lista, ao lado de soluções usadas por empresas, como Intune e SharePoint.",
+   "Dias atrás, o Microsoft 365 voltou a apresentar instabilidade, no mesmo momento em que Yahoo e Facebook também tinham problemas. Por enquanto, não há uma explicação oficial para tantos tropeços em sequência.",
+   {
+    "h": "Como agir se o seu ainda não voltou"
+   },
+   "Quando a falha está nos servidores, não adianta restaurar o console nem apagar jogos, e isso ainda pode custar horas de download depois. O mais sensato é conferir os canais oficiais do Xbox, esperar um pouco e tentar entrar de novo mais tarde.",
+   {
+    "h": "O que muda para quem compra ou usa"
+   },
+   "O episódio lembra que uma assinatura como o Game Pass depende de a rede estar de pé. Ela segue prática para quem gosta de variar de jogo, mas vale ter um plano reserva para as férias. Se você vai dar ou ganhar um console neste Natal, faça a configuração inicial com antecedência, já que ela costuma pedir internet e conta conectada. Assim, uma eventual queda não estraga a surpresa."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/xbox-sofre-apagao-global-derruba-game-pass-e-barra-gta-6/",
+  "date": "2026-12-22T17:13:55.000Z",
+  "written": "2026-12-23T00:59:27.893Z"
  },
  "chuva-e-neblina-usar-pisca-alerta-com-carro-em-movimento-da-multa": {
   "title": "Pisca-alerta ligado na chuva: o costume que rende pontos na carteira",
