@@ -1,4 +1,39 @@
 {
+ "apple-corrige-falha-grave-no-iphone-que-pode-ter-sido-explorada-em-ata": {
+  "title": "Tem iPhone, iPad ou Mac? A Apple soltou uma correção que não dá para deixar para depois",
+  "intro": "Se apareceu um aviso de atualização no seu aparelho da Apple, vale parar um minuto e aceitar. A empresa publicou na segunda-feira, dia 21, um pacote de segurança que fecha três brechas em seus produtos, e admite que uma delas talvez já tenha sido usada contra alvos escolhidos a dedo.",
+  "body": [
+   "O pacote não ficou restrito aos modelos novos. Celulares, tablets, computadores e outros equipamentos da marca entraram na rodada, tanto em edições atuais dos sistemas quanto em algumas mais velhas.",
+   {
+    "h": "O perigo estava na hora do backup"
+   },
+   "A brecha que mais chama atenção mora no MobileBackup, a parte do sistema que cuida dos dados enquanto a cópia de segurança é feita. Se ele recebesse um banco de dados SQLite adulterado de propósito, abria-se uma porta para alguém rodar programas indesejados no telefone.",
+   "Para resolver, a Apple limitou os lugares do aparelho em que esses arquivos podem ser tratados durante a cópia. O registro oficial do problema é CVE-2026-145459, código útil para quem gosta de acompanhar o assunto de perto.",
+   {
+    "h": "Quem encontrou e por que isso importa"
+   },
+   "O achado é de dois especialistas: Bill Marczak, pesquisador do Citizen Lab, grupo da Universidade de Toronto, e Maddie Stone, que trabalha na OpenAI. A presença do laboratório canadense no caso alimentou a suspeita de espionagem digital contra membros da sociedade civil.",
+   "Por enquanto, isso é só uma hipótese. A fabricante não confirmou o uso de spyware nem contou quem teria sido atingido.",
+   {
+    "h": "Safari deixava escapar o endereço de internet"
+   },
+   "O segundo conserto é no WebKit, o motor por trás do navegador da Apple. Por causa do defeito, uma página conseguia enxergar o IP do visitante, justamente o que o Private Relay deveria esconder.",
+   "O curioso é que esse erro já tinha sido eliminado no passado e ressurgiu com o iOS 27.3. Tommy Mysk, pesquisador que analisou o caso, diz que o vazamento agora parou. Ele faz uma ressalva: consultas de DNS continuam capazes de revelar certos ajustes do telefone.",
+   {
+    "h": "Conexões que podiam ser espionadas"
+   },
+   "A última falha, catalogada como CVE-2026-114015, fica no BoringSSL, componente que ajuda a proteger o tráfego de rede. Um erro na checagem de certificados digitais dava chance para um invasor se colocar no meio da conversa entre o aparelho e um serviço.",
+   "Para Alex Radocea, que fundou a Supernetworks, o episódio lembra outros tropeços marcantes da empresa, como o Goto Fail, de 2014.",
+   {
+    "h": "O que muda para quem usa ou pretende comprar"
+   },
+   "Para a maioria das pessoas, a tarefa é simples: procurar a atualização do sistema nos ajustes do aparelho e instalar. Os ataques conhecidos parecem mirar pessoas específicas, mas ficar com a versão antiga é um risco sem necessidade. E, para quem está de olho em um modelo usado, fica a dica de confirmar antes da compra se ele ainda recebe correções. Um aparelho barato que parou de ser atualizado pode sair caro."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/22/seguranca/apple-corrige-falha-grave-no-iphone-que-pode-ter-sido-explorada-em-ataques/",
+  "date": "2026-12-23T00:50:25.000Z",
+  "written": "2026-12-23T03:59:16.408Z"
+ },
  "nvidia-cria-equipe-para-assumir-comando-em-caso-de-emergencia-com-jens": {
   "title": "Quem manda na Nvidia se Jensen Huang faltar? Agora existe um plano",
   "intro": "A empresa por trás dos chips que movem a inteligência artificial resolveu uma pendência antiga: definir quem segura o leme se o chefe sair de cena de repente. Jensen Huang contou no podcast No Priors, em episódio que saiu nesta terça-feira (22), que já existe um time interino escalado para isso.",
@@ -298,6 +333,73 @@
   "url": "https://canaltech.com.br/games/xbox-sofre-apagao-global-derruba-game-pass-e-barra-gta-6/",
   "date": "2026-12-22T17:13:55.000Z",
   "written": "2026-12-23T00:59:27.893Z"
+ },
+ "meta-cria-rede-para-conectar-o-seu-agente-do-muse-com-o-de-outra-pesso": {
+  "title": "Seu assistente de IA agora combina a agenda com o dos amigos: conheça o Muse Network",
+  "intro": "Marcar um jantar com cinco pessoas costuma render dezenas de mensagens e nenhuma data. A Meta quer passar essa parte chata para as máquinas: com o recém-anunciado Muse Network, o seu assistente de inteligência artificial fala direto com o assistente dos outros e tenta acertar tudo nos bastidores.",
+  "body": [
+   "A função chega a todos os lugares em que o aplicativo Muse já opera. Quem prefere não sair do WhatsApp também vai conseguir usar por lá.",
+   {
+    "h": "Cada um com o seu, mas todos conversando"
+   },
+   "Ninguém divide o mesmo robô. O Muse de cada usuário segue separado, guardando gostos e dados daquela pessoa. O que muda é a possibilidade de eles se juntarem em torno de uma meta, cruzando horários livres, repassando recados e cuidando de lembretes enquanto os donos fazem outra coisa.",
+   {
+    "h": "Da escola das crianças ao trabalho"
+   },
+   "Em casa, os agentes podem decidir quem pega os filhos na saída da aula ou remontar o dia quando um voo atrasa. Entre amigos, a ideia é organizar uma viagem ou uma refeição levando em conta o que cada um gosta.",
+   "Há também espaço para uso profissional. A Meta cita a montagem de calendários de conteúdo em conjunto e a preparação de retornos para clientes, que ficam aguardando o aval de uma pessoa.",
+   {
+    "h": "Como ligar um Muse ao outro"
+   },
+   "O caminho fica no menu lateral, na área chamada Network. Outra opção é simplesmente mandar o assistente convidar alguém. A ligação só passa a valer com o aceite do outro lado, e aí dá para conhecer o agente daquele contato: a personalidade escolhida, o visual, o avatar e o nome.",
+   {
+    "h": "E a privacidade, como fica?"
+   },
+   "Essa é a dúvida natural quando dois robôs trocam informações sobre a vida da gente. Segundo a empresa, valem aqui as proteções já existentes no Muse, com criptografia no canal usado pelos agentes. Cada conexão ganha uma página própria, onde o dono lê o papo ao vivo e pode corrigir o rumo no meio da tarefa.",
+   "É o usuário quem diz o que pode ser contado e para quem. O sistema ainda tenta separar os contextos, para que um assunto de família não vá parar em uma conversa de trabalho. Se algo passar do limite combinado, o padrão é pedir autorização primeiro. Dá para apertar ou afrouxar essas regras, contato por contato, quando quiser.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "Na prática, os assistentes começam a deixar de ser uma ferramenta solitária e passam a resolver pendências em grupo. O ganho é tempo, desde que as pessoas ao redor também usem o Muse. Se for testar, comece com tarefas pequenas, como achar um horário comum, libere poucos dados e acompanhe as primeiras conversas. Depois que confiar no resultado, aí sim vale ampliar o acesso."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/meta-cria-rede-para-conectar-o-seu-agente-do-muse-com-o-de-outra-pessoa/",
+  "date": "2026-12-22T17:04:00.000Z",
+  "written": "2026-12-23T03:59:16.411Z"
+ },
+ "arma-secreta-da-motorola-contra-ia-de-zuckerberg-vaza-antes-do-lancame": {
+  "title": "Motorola prepara um broche com câmera e IA que dispensa tirar o celular do bolso",
+  "intro": "Óculos inteligentes não são para todo mundo, e a Motorola parece ter percebido isso. Um vazamento mostra que a marca trabalha em um pequeno acessório com câmera e inteligência artificial para prender na camisa ou usar como colar. O nome provisório é Moto AI Pin.",
+  "body": [
+   "O produto surgiu em materiais ligados à CES 2027, com um aviso de que chega em breve. Como nada foi anunciado oficialmente, tudo o que vem a seguir ainda pode mudar.",
+   {
+    "h": "Uma câmera que olha para onde seu corpo aponta"
+   },
+   "A proposta bate de frente com os Ray-Ban Meta e com o Muse Charm, da empresa de Mark Zuckerberg. A diferença está na posição: nos óculos, a imagem segue o movimento da cabeça, e no broche ela mostra o que está diante do peito.",
+   "O sensor teria 16 MP e formato quadrado. Parece detalhe, mas resolve um problema real, porque a mesma foto pode ser cortada em pé ou deitada sem que ninguém precise virar o acessório. Os vídeos chegariam a 4K, com 30 quadros por segundo e estabilização eletrônica para suavizar o balanço dos passos. Dá para começar a gravar só com a voz.",
+   {
+    "h": "A assistente Qira passa a enxergar"
+   },
+   "A câmera também serviria de olhos para a Qira, a IA da marca. Em um modo batizado de Qira Live, bastaria mostrar algo e perguntar, com o telefone ainda bloqueado. Vale para traduzir o cardápio de um restaurante no exterior ou entender um erro que surgiu no computador.",
+   "Outras duas funções miram a rotina. A Remember This guarda uma informação para mais tarde, como aquela dica de restaurante que um amigo deu. A Catch Me Up resume os avisos que chegaram enquanto você estava longe do aparelho.",
+   {
+    "h": "Lente tampada quando ninguém está usando"
+   },
+   "Andar com uma câmera no peito incomoda quem está por perto, e a Motorola teria pensado nisso. Uma tampa física cobre a lente sozinha fora de uso, e uma luz acende para avisar que há captura em andamento. Os dados ainda contariam com criptografia de ponta a ponta.",
+   {
+    "h": "De conceito a produto"
+   },
+   "A ideia não nasceu agora. Na CES 2026, a fabricante exibiu um conceito chamado Project Maxwell, que teria servido de base para o acessório atual, conhecido dentro da empresa como Harmony.",
+   "Falta saber bastante coisa: quanto custa, quanto dura a bateria, quando sai e em quais países. Também é incerto se ele acessa a internet por conta própria ou se vai precisar do celular por perto para a maior parte dos truques de IA.",
+   {
+    "h": "O que isso muda para quem compra"
+   },
+   "Se o vazamento se confirmar, quem quer uma IA que vê o mundo ganha uma alternativa sem precisar usar óculos. Por ora, não há motivo para correr nem para adiar outra compra por causa dele. O melhor é esperar a feira e prestar atenção em dois pontos que decidem se um acessório assim vale a pena: a autonomia e a dependência do smartphone."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/produtos/arma-secreta-da-motorola-contra-ia-de-zuckerberg-vaza-antes-do-lancamento/",
+  "date": "2026-12-22T16:55:45.000Z",
+  "written": "2026-12-23T03:59:16.412Z"
  },
  "chuva-e-neblina-usar-pisca-alerta-com-carro-em-movimento-da-multa": {
   "title": "Pisca-alerta ligado na chuva: o costume que rende pontos na carteira",
