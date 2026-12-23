@@ -67,6 +67,43 @@
   "date": "2026-12-23T17:57:00.000Z",
   "written": "2026-12-23T19:11:16.240Z"
  },
+ "o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia": {
+  "title": "Antigravity no celular: como o Google quer que você comande robôs programadores do sofá",
+  "intro": "Imagine pedir um aplicativo para uma equipe de assistentes virtuais, desligar o notebook e receber um aviso no telefone quando o serviço ficar pronto. Essa é a ideia por trás do Antigravity, a plataforma do Google em que agentes de inteligência artificial escrevem código e tocam tarefas longas quase sozinhos. A novidade é que ela ganhou versão para iPhone e Android, e quem programa por conta própria pode usar de graça. Empresas têm planos à parte.",
+  "body": [
+   {
+    "h": "Um chefe para vários ajudantes"
+   },
+   "A diferença em relação a um chatbot comum está na autonomia. Em vez de responder a uma pergunta por vez, os agentes recebem um objetivo, dividem o trabalho em partes e seguem em frente. Por trás deles há modelos de IA avançados, entre eles os da linha Gemini.",
+   "O produto se divide em peças para públicos diferentes. Quem prefere uma tela organizada usa o programa principal, que coordena diversos agentes ao mesmo tempo e permite agendar pedidos repetidos. Para quem vive no terminal, existe uma versão em linha de comando. Completam o pacote um editor de código com IA embutida e um kit em Python para montar agentes sob medida.",
+   {
+    "h": "O que dá para fazer pelo telefone"
+   },
+   "O app móvel é uma espécie de painel de controle. Ele mostra o que já acabou, o que segue rodando e o que travou à espera de uma resposta sua, com um filtro só para esses casos pendentes. Dá para mandar novas orientações no meio do caminho, sem esperar o agente terminar.",
+   "O desenho da tela também se adapta ao aparelho. No smartphone, tudo foi pensado para o polegar. Já em um dobrável ou tablet, sobra área para ver a conversa de um lado e o código modificado do outro.",
+   {
+    "h": "Na nuvem ou no seu computador"
+   },
+   "Existem dois jeitos de colocar a turma para trabalhar. No primeiro, os agentes ficam em servidores do Google, isolados, e continuam ativos ainda que a sua máquina esteja desligada. Eles podem inclusive partir de um projeto que você já guarda no GitHub.",
+   "No segundo, o esforço pesado fica com o seu próprio computador, seja ele Linux, Windows ou Mac, e o telefone vira um controle remoto. Há ainda extensões que ligam a plataforma a ferramentas conhecidas, como as planilhas, os documentos e o e-mail do Google, além de um plugin para colocar aplicativos no ar pelo Google Cloud.",
+   {
+    "h": "A palavra final continua sendo sua"
+   },
+   "Deixar uma IA mexer em código sozinha dá um certo frio na barriga, e a plataforma tenta responder a isso com pontos de checagem. Você confere cada linha alterada, olha o resultado dos testes e decide se um comando pode ou não ser executado. Também é possível comentar trechos de um plano antes que ele saia do papel.",
+   {
+    "h": "Não é só para programador"
+   },
+   "O foco é software, da criação de apps completos à reforma de sistemas antigos e à caça de falhas. Mas o Google mira também times de marketing, vendas e finanças, gente que lida com dados e até cientistas, que podem usar os agentes em simulações ligadas a proteínas. Curiosos que criam programas apenas conversando com a IA, prática apelidada de vibe coding, entram na lista.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "Para quem sempre quis tirar uma ideia de app da gaveta, a barreira ficou menor: o acesso individual é gratuito e, com os agentes na nuvem, o computador nem precisa ficar ligado. Quem está pensando em comprar um tablet ou um dobrável ganha mais um uso prático para a tela grande. Só vale manter um hábito: revise o que a IA fez antes de aprovar, porque a responsabilidade pelo resultado continua com você."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
+  "date": "2026-12-23T17:00:00.000Z",
+  "written": "2026-12-23T19:13:58.139Z"
+ },
  "geladeira-da-hisense-tem-tv-ao-vivo-toca-musica-e-ate-ensina-a-fazer-d": {
   "title": "Hisense põe tela de 21 polegadas na geladeira e quer levar a festa para a cozinha",
   "intro": "A porta da geladeira já serviu para ímã, bilhete e lista de compras. A Hisense quer dar a ela outra função: passar televisão. A marca mostrou em Dubai a PureSmart Duo, um modelo de quatro portas com tela embutida que exibe canais ao vivo, toca música e ainda dá uma mão na hora de preparar bebidas.",

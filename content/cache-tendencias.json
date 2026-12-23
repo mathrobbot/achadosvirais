@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:11:16.329Z",
+ "updated": "2026-12-23T19:13:58.200Z",
  "searches": [
   {
    "term": "yago pikachu",
@@ -116,6 +116,14 @@
  ],
  "news": [
   {
+   "title": "Som imersivo na ponta dos ouvidos: os melhores headsets 7.1 surround em promoção",
+   "url": "https://olhardigital.com.br/2026/12/23/reviews/som-imersivo-na-ponta-dos-ouvidos-os-melhores-headsets-7-1-surround-em-promocao/",
+   "source": "Olhar Digital",
+   "date": "2026-12-23T18:52:15.000Z",
+   "desc": "Se você busca uma experiência sonora mais imersiva nos games, os headsets com som surround 7.1 são um dos melhores investimentos que dá para fazer. A tecnologia posiciona os sons ao redor do jogador, o que faz diferença real em shooters, RPGs e qualquer jogo que dependa de localização de áudio. Separamos três opções…",
+   "deal": true
+  },
+  {
    "title": "Nuuvem passa a oferecer aluguel de PC gamer por hora com até 16 GB de GPU",
    "url": "https://canaltech.com.br/games/nuuvem-passa-a-oferecer-aluguel-de-pc-gamer-por-hora-com-ate-16-gb-de-gpu/",
    "source": "Canaltech",
@@ -138,6 +146,14 @@
    "date": "2026-12-23T18:33:00.000Z",
    "desc": "O produtor da Marvel Studios, Kevin Feige, revelou que o retorno de Robert Downey Jr. (Oppenheimer e Sherlock Holmes) em Vingadores: Doutor Destino será explicado no próximo crossover, Vingadores: Guerras Secretas — que está previsto para estrear em 2027. No HUGE* podcast, o executivo indica que esse detalhe terá um…",
    "deal": false
+  },
+  {
+   "title": "Sua casa mais segura: câmeras de segurança com Wi-Fi, visão noturna e muito mais em promoção",
+   "url": "https://olhardigital.com.br/2026/12/23/reviews/sua-casa-mais-segura-cameras-de-seguranca-com-wi-fi-visao-noturna-e-muito-mais-em-promocao/",
+   "source": "Olhar Digital",
+   "date": "2026-12-23T18:32:15.000Z",
+   "desc": "Monitorar sua casa ou empresa ficou muito mais fácil — e acessível. Reunimos cinco câmeras de segurança em promoção na Amazon que valem a atenção: modelos com Wi-Fi, visão noturna, áudio bidirecional, rotação completa e resolução Full HD ou superior. Confira as opções e escolha a que melhor se encaixa na sua…",
+   "deal": true
   },
   {
    "title": "Ataque hacker contra hospital afeta sessões de radioterapia no interior de SP",
@@ -276,28 +292,12 @@
    "deal": false
   },
   {
-   "title": "Memória RAM em promoção: veja uma seleção com ótimas opções DDR4 e DDR5",
-   "url": "https://olhardigital.com.br/2026/12/23/reviews/memoria-ram-em-promocao-veja-uma-selecao-com-otimas-opcoes-ddr4-e-ddr5/",
-   "source": "Olhar Digital",
-   "date": "2026-12-23T16:32:15.000Z",
-   "desc": "Se você está pensando em montar ou atualizar seu computador, o momento é oportuno: separamos cinco opções de memória RAM em oferta na Amazon, com modelos que vão de DDR4 a DDR5, para desktop e notebook. Confira a seleção e encontre a que melhor se encaixa no seu setup. xQuant Memória RAM Gamer DDR5 8GB […]",
-   "deal": true
-  },
-  {
    "title": "Em até 10x: iPad Pro 13” com chip M4 tem 41% OFF no Mercado Livre",
    "url": "https://tecnoblog.net/achados/em-ate-10x-ipad-pro-13-com-chip-m4-tem-41-off-no-mercado-livre/",
    "source": "Tecnoblog",
    "date": "2026-12-23T16:16:32.000Z",
    "desc": "iPad Pro M4 Wi-Fi (256 GB) tem tela OLED de 13\" com ProMotion e GPU com suporte a ray tracing; tablet da Apple sai 41% abaixo do preço original no prazo",
    "deal": false
-  },
-  {
-   "title": "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/23/reviews/hora-de-dar-um-upgrade-no-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon-23/",
-   "source": "Olhar Digital",
-   "date": "2026-12-23T16:12:15.000Z",
-   "desc": "Se você estava esperando o momento certo para turbinar o armazenamento do seu PC ou notebook, chegou a hora. Reunimos cinco opções de SSDs NVMe PCIe Gen4 em promoção na Amazon — entre eles modelos das linhas WD Green SN3000 e Kingston NV3, com velocidades de leitura que chegam a 6.000 MB/s. Confira cada um […]",
-   "deal": true
   },
   {
    "title": "Esses foram os 10 carros mais roubados de 2026 em São Paulo",
@@ -1293,6 +1293,26 @@
   }
  ],
  "puladas": {
+  "som-imersivo-na-ponta-dos-ouvidos-os-melhores-headsets-7-1-surround-em": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-23T19:13:58.139Z"
+  },
+  "caixas-de-som-bluetooth-em-promocao-escolha-a-sua-e-leve-o-som-para-qu": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-23T19:13:58.139Z"
+  },
+  "hora-de-equipar-seu-setup-selecionamos-os-melhores-headsets-gamer-em-p": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-23T19:13:42.510Z"
+  },
+  "som-de-cinema-em-casa-selecionamos-soundbars-em-promocao-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-23T19:13:42.470Z"
+  },
+  "sua-casa-mais-segura-cameras-de-seguranca-com-wi-fi-visao-noturna-e-mu": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-23T19:13:42.399Z"
+  },
   "casa-inteligente-comeca-com-um-bom-smart-speaker-veja-as-melhores-opco": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-23T19:11:12.216Z"
