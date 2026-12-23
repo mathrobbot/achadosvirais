@@ -1,24 +1,56 @@
 {
- "updated": "2026-12-23T03:59:31.119Z",
+ "updated": "2026-12-23T06:59:21.593Z",
  "searches": [
   {
-   "term": "paquitas",
-   "traffic": "1000+",
+   "term": "mercado da bola 2027",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Paquitas recriam capa de álbum de 1991 após show de Xuxa no Maracanã",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/22/paquitas-recriam-capa-de-album-de-1991-apos-show-de-xuxa-no-maracana.ghtm",
+     "title": "Mercado: Fla estuda troca com Grêmio, São Paulo acerta com zagueiro e mais",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/mercado-fla-estuda-troca-com-gremio-sao-paulo-acerta-com-zagueiro-e-mais.ghtm",
      "source": "UOL"
     },
     {
-     "title": "Emocionada, Xuxa agradece João Lucas pela gravidez de Sasha: \"Mandou bem\"",
-     "url": "https://www.cnnbrasil.com.br/pop/celebridades/emocionada-xuxa-agradece-joao-lucas-pela-gravidez-de-sasha-mandou-bem/",
-     "source": "CNN Brasil"
+     "title": "Mercado da bola: saiba as principais movimentações desta terça-feira (22/12)",
+     "url": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-feira-22-12.html",
+     "source": "LANCE!"
+    }
+   ]
+  },
+  {
+   "term": "litoral",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Carlos Madeiro: PF e Marinha investigam origem de óleo em praias do Nordeste; casos reduzem",
+     "url": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/22/pf-e-marinha-investigam-origem-de-oleo-em-praias-do-nordeste-casos-reduzem.htm",
+     "source": "UOL Notícias"
+    },
+    {
+     "title": "Mais de 5 toneladas de resíduos de óleo são recolhidas em praias da Paraíba",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/mais-de-5-toneladas-de-residuos-de-oleo-sao-recolhidas-em-praias-da-paraiba.ghtml",
+     "source": "G1"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T06:00:00.000Z",
+   "desc": "Reuters (via BBC) A OpenAI, criadora de serviços como o ChatGPT, interrompeu um experimento após agentes criados pela empresa apresentarem comportamentos inesperados, incluindo a construção de um mundo virtual para um casamento coletivo e o convite a um funcionário da própria organização. O projeto, concebido para uso…",
+   "deal": false
+  },
+  {
+   "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/23/ia-risco-bancos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T05:00:00.000Z",
+   "desc": "Especialista em cibersegurança fala sobre os principais riscos dos apps de monitoramento À medida que a inteligência artificial (IA) avança em ritmo vertiginoso, novas ameaças cibernéticas levantam preocupações sobre a segurança da infraestrutura digital que sustenta os serviços bancários online, as criptomoedas e o…",
+   "deal": false
+  },
   {
    "title": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
    "url": "https://tecnoblog.net/noticias/amazon-meli-shopee-e-mais-lojas-tem-48-horas-para-derrubar-anuncios/",
@@ -1210,17 +1242,13 @@
    "date": "2026-12-16T09:53:57.000Z",
    "desc": "CEO da Nvidia Jensen Huang depõe no Senado dos EUA Kevin Lamarque / Reuters O CEO da Nvidia, Jensen Huang, admitiu ter mantido relacionamentos extraconjugais com várias mulheres estrangeiras durante uma audiência secreta no Congresso dos Estados Unidos na semana passada, segundo duas fontes ouvidas pela Reuters que…",
    "deal": false
-  },
-  {
-   "title": "Celular intermediário novo ou topo de linha da geração passada? Veja o que vale mais a pena e conheça opções",
-   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-intermediario-novo-ou-topo-de-linha-da-geracao-passada-saiba-o-que-vale-mais-a-pena-e-conheca-opcoes.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-16T05:00:00.000Z",
-   "desc": "Homem utiliza ChatGPT no celular Matheus Bertelli/Pexels Comprar um celular com sistema Android para presentear no Natal de 2026 vai exigir muita pesquisa. De um lado, há intermediários com preços altos, causados pela alta nos valores das memórias por causa da inteligência artificial. De outro, aparelhos topo de linha…",
-   "deal": false
   }
  ],
  "puladas": {
+  "menor-preco-historico-resident-evil-requiem-para-pc-cai-por-pechincha": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-23T06:59:09.108Z"
+  },
   "como-clonar-a-voz-com-o-gemini": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-22T21:59:08.704Z"
