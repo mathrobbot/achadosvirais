@@ -1,73 +1,67 @@
 {
- "updated": "2026-12-24T00:59:34.018Z",
+ "updated": "2026-12-24T03:59:20.626Z",
  "searches": [
   {
-   "term": "marco aurélio de carvalho",
-   "traffic": "500+",
+   "term": "nba hoje",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Marco Aurélio de Carvalho será ministro da Justiça de Lula, dizem aliados",
-     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/marco-aurelio-de-carvalho-sera-ministro-da-justica-de-lula-dizem-aliados.ghtm",
-     "source": "UOL Notícias"
+     "title": "Herdeira do Walmart terá time da NBA em Las Vegas por US$ 13 bilhões",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/herdeira-do-walmart-tera-time-da-nba-em-las-vegas-por-us-13-bilhoes.ghtm",
+     "source": "UOL Economia"
     },
     {
-     "title": "Lula escolhe advogado de Lulinha para comandar Ministério da Justiça",
-     "url": "https://www.gazetadopovo.com.br/republica/lula-escolhe-advogado-de-lulinha-para-comandar-ministerio-da-justica/",
-     "source": "Gazeta do Povo"
+     "title": "Herdeira bilionária do Walmart, Nancy Walton, garante franquia da NBA em Las Vegas por R$ 73 bilhões",
+     "url": "https://forbes.com.br/forbes-money/2026/12/nba-aprova-franquia-las-vegas/",
+     "source": "Forbes Brasil"
     }
    ]
   },
   {
-   "term": "ministério da saúde",
+   "term": "mc donalds",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Mcdonalds inicia parcelamento de lanches em 3x em lojas selecionadas para \"testes\"",
+     "url": "https://www.cnnbrasil.com.br/economia/mcdonalds-inicia-parcelamento-de-lanches-em-3x-em-lojas-selecionadas-para-testes/",
+     "source": "CNN Brasil"
+    },
+    {
+     "title": "O que há de verdade na história do McDonald’s parcelado",
+     "url": "https://veja.abril.com.br/economia/mcdonalds-testa-parcelamento-em-ate-3-vezes-em-restaurantes-selecionados/",
+     "source": "VEJA"
+    }
+   ]
+  },
+  {
+   "term": "palmeiras futebol",
    "traffic": "1000+",
    "news": [
     {
-     "title": "SUS fecha acordo para oferecer remédio contra cinco tipos de câncer",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/sus-oferecer-remedio-r-15-mil-5-tipos-cancer.ghtm",
-     "source": "UOL Notícias"
+     "title": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
+     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+     "source": "ge"
     },
     {
-     "title": "Negociação do Ministério da Saúde reduz preço do pembrolizumabe para tratamento de câncer no SUS",
-     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus",
-     "source": "Governo Federal"
+     "title": "Quem é a nova aposta de Abel que vai ganhar minutos no Pameiras no Paulista",
+     "url": "https://www.dgabc.com.br/Noticia/4375863/quem-e-a-nova-aposta-de-abel-que-vai-ganhar-minutos-no-pameiras-no-paulista",
+     "source": "Diário do Grande ABC"
     }
    ]
   },
   {
-   "term": "serie harry potter",
+   "term": "dedé santana",
    "traffic": "100+",
    "news": [
     {
-     "title": "Feitiço 'monjauros!' e macarrão de cabelo de troll: conheça três lugares em SP que emulam 'Harry Potter'",
-     "url": "https://www1.folha.uol.com.br/folhinha/2026/12/feitico-monjauros-e-macarrao-de-cabelo-de-troll-conheca-tres-lugares-em-sp-que-emulam-harry-potter.shtml",
-     "source": "Folha de S.Paulo"
-    }
-   ]
-  },
-  {
-   "term": "quina 7194",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Resultado da Quina 7194: confira as dezenas sorteadas nesta quarta-feira (23)",
-     "url": "https://www.estadao.com.br/einvestidor/loterias/resultado-da-quina-7194-confira-as-dezenas-sorteadas-nesta-quarta-feira-23/",
-     "source": "Estadão"
+     "title": "Aos 90, Dedé Santana mostra antes e depois de procedimento estético",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/23/aos-90-anos-humorista-mostra-antes-e-depois-de-nova-harmonizacao.ghtm",
+     "source": "UOL"
     },
     {
-     "title": "Quina hoje, concurso 7194: confira o resultado sorteado nesta 4º feira (23)",
-     "url": "https://www.infomoney.com.br/mercados/quina-concurso-7194/",
-     "source": "InfoMoney"
-    }
-   ]
-  },
-  {
-   "term": "letícia spiller",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Paquitas recriam capa de álbum de 1991 após show de Xuxa no Maracanã",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/22/paquitas-recriam-capa-de-album-de-1991-apos-show-de-xuxa-no-maracana.ghtm",
-     "source": "UOL"
+     "title": "Antes e depois: Dedé Santana, aos 90 anos, inicia tratamento estético",
+     "url": "https://www.maisnovela.com.br/famosos/antes-e-depois-dede-santana-aos-90-anos-inicia-tratamento-estetico.phtml",
+     "source": "Mais Novela"
     }
    ]
   }
@@ -955,6 +949,18 @@
   }
  ],
  "puladas": {
+  "amazon-derruba-preco-do-mouse-gamer-logitech-g305-lightspeed-no-pix": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-24T03:58:48.527Z"
+  },
+  "em-ate-10x-ipad-pro-13-com-chip-m4-tem-41-off-no-mercado-livre": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-24T03:58:47.993Z"
+  },
+  "hora-de-economizar-impressoras-em-promocao-na-amazon-para-voce-aprovei": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-24T03:58:47.701Z"
+  },
   "gta-vi-chegou-e-tem-mais-as-melhores-ofertas-de-jogos-xbox-que-voce-na": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-23T21:59:02.095Z"

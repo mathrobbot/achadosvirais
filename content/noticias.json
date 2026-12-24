@@ -162,6 +162,38 @@
   "date": "2026-12-23T20:02:51.000Z",
   "written": "2026-12-24T00:59:19.329Z"
  },
+ "quais-carros-a-renault-vai-lancar-no-brasil-em-2027": {
+  "title": "Renault 2027: SUVs híbridos, picape Niagara e o que já é certo para o Brasil",
+  "intro": "Quem pensa em trocar de carro no ano que vem tem um bom motivo para ficar de olho na Renault. A marca francesa prepara uma leva de novidades para o mercado brasileiro em 2027, com foco em modelos eletrificados e em categorias onde ainda não tem tanta força. Só que é preciso separar o que a empresa já anunciou do que, por enquanto, circula apenas na imprensa automotiva.",
+  "body": [
+   {
+    "h": "Dois SUVs híbridos feitos no Paraná"
+   },
+   "A promessa de maior peso é uma dupla de utilitários esportivos com motorização híbrida. Os dois foram anunciados pela própria Renault para 2027 e terão produção nacional, na fábrica de São José dos Pinhais.",
+   "O que ainda falta é a identidade completa deles. A aposta mais forte para o primeiro é uma nova geração do Arkana, montada sobre a base GEA, que pertence à chinesa Geely. Já o segundo segue sem nome divulgado. O Boreal é um dos cotados para estrear o conjunto híbrido com tração nas quatro rodas, mas isso ainda não está fechado.",
+   {
+    "h": "Por que a Geely aparece nessa história"
+   },
+   "A chegada desses carros depende bastante da aliança entre as duas fabricantes. Com a parceria, o dinheiro reservado para a operação brasileira subiu e deve somar R$ 5,8 bilhões até o fim de 2027. Na prática, a Renault ganha acesso a uma plataforma pronta e a tecnologia híbrida, e usa a estrutura que já tem no Paraná para colocar os carros na rua.",
+   {
+    "h": "Niagara em duas versões"
+   },
+   "Outra frente é a das picapes intermediárias, um espaço que a marca quer ocupar de vez. A Niagara deve aparecer primeiro com motorização convencional e tração 4x4, com previsão para março. Depois vem a opção híbrida, que a Renault já confirmou para o mesmo ano, embora sem um mês conhecido.",
+   "Para quem usa picape no trabalho e na estrada, vale comparar as duas com calma. A primeira tende a chegar antes, enquanto a segunda pode interessar mais a quem se preocupa com o consumo.",
+   {
+    "h": "O que ainda é só expectativa"
+   },
+   "Também se fala em uma Master renovada, o que mexeria com empresas e autônomos que dependem de furgão. Essa informação, porém, vem de publicações do setor e não de um comunicado da montadora. O mesmo cuidado vale para nomes e datas de parte dos outros lançamentos, que ainda podem mudar.",
+   {
+    "h": "O que muda para quem vai comprar"
+   },
+   "Se a ideia é ter um SUV híbrido ou uma picape média, esperar um pouco pode render mais opções na hora de negociar. Como preços e versões não foram revelados, o melhor é não fechar planos com base em rumores. Vale anotar o que você precisa de verdade, como espaço, tração e gasto com combustível, e comparar quando as fichas técnicas saírem. Quem tem pressa pode seguir com os modelos atuais, já sabendo que a linha deve mudar ao longo do ano."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/carros/quais-carros-a-renault-vai-lancar-no-brasil-em-2027/",
+  "date": "2026-12-23T20:02:00.000Z",
+  "written": "2026-12-24T03:59:20.521Z"
+ },
  "nuuvem-passa-a-oferecer-aluguel-de-pc-gamer-por-hora-com-ate-16-gb-de": {
   "title": "PC gamer alugado por hora: Nuuvem começa a vender acesso a máquinas na nuvem",
   "intro": "Quer jogar um lançamento pesado, mas o computador de casa não aguenta? A Nuuvem, conhecida pela venda de jogos digitais, agora também vende horas de uso de um PC gamer. A novidade chegou em meados de dezembro de 2026 e se chama Arlequim Gamer, um serviço criado pela brasileira Arlequim Technologies.",
@@ -266,6 +298,73 @@
   "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
   "date": "2026-12-23T17:00:00.000Z",
   "written": "2026-12-23T19:13:58.139Z"
+ },
+ "chatgpt-prepara-atalho-para-abrir-os-dots-com-um-so-botao-no-android": {
+  "title": "Segurar o botão de energia pode virar o jeito mais rápido de chamar o Dot no Android",
+  "intro": "Falar com a inteligência artificial do ChatGPT pode ficar bem mais simples para quem usa Android. A OpenAI trabalha em uma função que chama o Dot, seu assistente pessoal, com um toque longo no botão que liga e desliga o aparelho. Nada disso está disponível ainda, mas as pistas já aparecem dentro do aplicativo.",
+  "body": [
+   {
+    "h": "Como o atalho deve funcionar"
+   },
+   "A ideia é cortar etapas. Hoje, quem quer conversar com o Dot precisa abrir o app e procurar o assistente ali dentro. Com a novidade, bastaria manter o botão apertado por um instante, não importa o que estivesse aberto no momento.",
+   "Há uma condição. O usuário terá de entrar nas configurações do sistema e escolher o ChatGPT como assistente principal do celular. Sem essa troca, o comando não vai chamar o Dot.",
+   {
+    "h": "De onde veio a descoberta"
+   },
+   "A informação não saiu de um anúncio. Ela foi encontrada pelo Android Authority, que examinou o código da versão 1.2026.356 do aplicativo. Essa técnica é conhecida como APK teardown e consiste em abrir o arquivo do programa para procurar recursos que ainda estão sendo construídos.",
+   "É um método útil para saber o que vem por aí, mas não garante nada. Uma função achada desse jeito pode mudar bastante ou simplesmente sumir antes do lançamento. A OpenAI não deu prazo e tampouco confirmou que o atalho será mesmo lançado.",
+   {
+    "h": "O Dot quer sair de dentro do aplicativo"
+   },
+   "O botão é só uma parte de um movimento maior. Os Dots estão sendo liberados no mundo todo para quem assina o plano Plus e, ao mesmo tempo, a empresa experimenta outros caminhos até eles. Um dos testes permite conversar com o assistente por mensagem de texto, usando o Google Messages.",
+   "Outro envolve a voz: a companhia confirmou que alguns usuários, em número reduzido, já experimentam ligações telefônicas com o Dot.",
+   {
+    "h": "Mais poderes dentro do celular"
+   },
+   "Uma análise anterior do código, feita no mês passado, já sugeria planos mais ambiciosos. Havia sinais de que o ChatGPT poderia entender o que está na tela, mandar SMS e ligar para contatos. Também surgiram menções ao Dot no papel de assistente padrão, o que combina com o atalho encontrado agora. Somando as peças, a impressão é de que a OpenAI quer disputar o lugar de ajudante principal do telefone.",
+   {
+    "h": "O que muda para quem usa Android"
+   },
+   "Por enquanto, nada muda no seu aparelho, e não há motivo para trocar de celular ou assinar um plano só por causa disso. Se o recurso chegar, a decisão será qual assistente merece o botão mais acessível do telefone. Antes de fazer a troca, pense no que você pede com mais frequência e confira as permissões solicitadas, principalmente se o assistente passar a ler a tela ou fazer chamadas. Manter o aplicativo atualizado é o caminho mais simples para receber a função caso ela seja liberada."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-prepara-atalho-para-abrir-os-dots-com-um-so-botao-no-android/",
+  "date": "2026-12-23T14:04:00.000Z",
+  "written": "2026-12-24T03:59:20.530Z"
+ },
+ "hollow-knight-silksong-tem-nova-expansao-gratuita-anunciada": {
+  "title": "Hornet volta à luta: Silksong vai ganhar a expansão Steelslayer de graça em 2027",
+  "intro": "Quem já terminou Hollow Knight: Silksong e ficou com vontade de mais tem um novo motivo para guardar o save. A Team Cherry revelou na quarta-feira, 23 de dezembro, que o jogo receberá outro pacote de conteúdo sem custo. Ele se chama Steelslayer e está previsto para 2027, embora o estúdio ainda não tenha dito em que dia ou mês.",
+  "body": [
+   {
+    "h": "O que vem no pacote"
+   },
+   "O estúdio adiantou o cardápio em linhas gerais. Os jogadores podem esperar chefes inéditos e perigosos, além de ferramentas extras para variar o jeito de lutar. A trilha também cresce, com faixas novas assinadas por Chris Larkin, o mesmo compositor do jogo.",
+   "Imagens detalhadas, duração e lista completa de novidades ficaram para depois. A tendência é que essas informações apareçam quando a estreia estiver mais perto.",
+   {
+    "h": "Um inimigo que nasceu de um fã"
+   },
+   "A parte mais curiosa é a origem de um dos adversários. Ele foi imaginado por um apoiador que colaborou com o financiamento coletivo do projeto, e agora ganha vida dentro do jogo. Pelo que foi mostrado, a protagonista Hornet terá bastante trabalho para vencer esse rival.",
+   "É um jeito simpático de reconhecer quem acreditou na ideia lá atrás, e ainda dá à expansão uma história própria para contar.",
+   {
+    "h": "Pharloom continua sendo o palco"
+   },
+   "Steelslayer é o segundo complemento gratuito do game. O outro, batizado de Sea of Sorrow, leva a aventura para uma região costeira, a Baía de Pharloom. Seguindo essa lógica, a nova expansão também deve abrir uma área que ninguém explorou, mas isso ainda é uma expectativa e não uma promessa detalhada.",
+   "Já quem sonha em rever Hallownest, o reino do título original, deve segurar a ansiedade. Até aqui não existe sinal de um retorno àquele mapa.",
+   {
+    "h": "Menos silêncio entre um lançamento e outro"
+   },
+   "A Team Cherry carregou por muito tempo a fama de demorar. Foram oito anos separando o primeiro Hollow Knight da continuação, e a espera rendeu muitas críticas. Oferecer conteúdo extra com alguma regularidade ajuda a manter a comunidade por perto enquanto o próximo projeto não aparece.",
+   "O estúdio não contou o que pretende fazer com a série a longo prazo. Novos complementos depois de Steelslayer são possíveis, só que por ora não passam de palpite.",
+   {
+    "h": "O que muda para quem joga"
+   },
+   "Para quem já tem Silksong, a conta é ótima: mais jogo sem gastar nada. Para quem ainda não comprou, a notícia deixa o pacote mais atraente, já que o valor pago hoje inclui novidades futuras. Como falta a data exata, dá para começar com calma, aprender os golpes e chegar preparado aos novos chefes. E se a dificuldade assusta, um controle confortável e com botões precisos costuma fazer diferença em jogos que cobram reflexo rápido."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/hollow-knight-silksong-tem-nova-expansao-gratuita-anunciada/",
+  "date": "2026-12-23T13:44:00.000Z",
+  "written": "2026-12-24T03:59:20.532Z"
  },
  "geladeira-da-hisense-tem-tv-ao-vivo-toca-musica-e-ate-ensina-a-fazer-d": {
   "title": "Hisense põe tela de 21 polegadas na geladeira e quer levar a festa para a cozinha",
