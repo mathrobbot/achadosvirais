@@ -1,35 +1,187 @@
 {
- "updated": "2026-12-24T07:00:07.580Z",
+ "updated": "2026-12-24T09:59:18.271Z",
  "searches": [
   {
-   "term": "previsão do tempo pelotas",
-   "traffic": "200+",
+   "term": "o dia",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Previsão do tempo em Pelotas hoje: veja como fica o clima nesta quarta-feira",
-     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-pelotas-hoje-veja-como-fica-o-clima-nesta-quarta-feira,0852e13c0ffe1df1a87f8574738d6c74v6adkdac.html",
-     "source": "Terra"
+     "title": "O que você precisa saber para começar o dia",
+     "url": "https://www.metro1.com.br/noticias/brasil/193309,o-que-voce-precisa-saber-para-comecar-o-dia",
+     "source": "Rádio Metrópole"
+    },
+    {
+     "title": "Advogada fala sobre vale alimentação e transporte após mudança para a escala 5x2",
+     "url": "https://g1.globo.com/to/tocantins/videos-bom-dia-tocantins/video/advogada-fala-sobre-vale-alimentacao-e-transporte-apos-mudanca-para-a-escala-5x2-15358623.ghtml",
+     "source": "G1"
     }
    ]
   },
   {
-   "term": "metacritic",
-   "traffic": "100+",
+   "term": "paulo teixeira",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Qual é o pior jogo de 2026? Metacritic revela top 10 das piores pontuações do ano",
-     "url": "https://www.adrenaline.com.br/games/qual-e-o-pior-jogo-de-2026-metacritic-revela-top-10-das-piores-pontuacoes-do-ano/",
-     "source": "Adrenaline"
+     "title": "Petista propõe fim das notas de R$ 50, R$ 100 e R$ 200",
+     "url": "https://www.poder360.com.br/brasil/petista-propoe-fim-das-notas-de-r-50-r-100-e-r-200/",
+     "source": "Poder360"
     },
     {
-     "title": "Os 10 piores jogos de 2026 segundo o Metacritic; veja a lista completa",
-     "url": "https://canaltech.com.br/games/os-10-piores-jogos-de-2026-segundo-o-metacritic-veja-a-lista-completa/",
-     "source": "Canaltech"
+     "title": "Deputado do PT quer extinguir cédulas que concentram 93% do valor do papel-moeda no Brasil",
+     "url": "https://www.reportermt.com.br/noticias/ex-ministro-de-lula-quer-extinguir-cedulas-que-concentram-93-do-valor-do-papel-moeda-no-brasil",
+     "source": "Repórter MT"
+    }
+   ]
+  },
+  {
+   "term": "herança",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Análise: Como Clint Eastwood desafiou mito do grande homem americano",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/como-clint-eastwood-desafiou-mito-do-grande-homem-americano.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Morte de Clint Eastwood, aos 96 anos, provoca comoção em Hollywood",
+     "url": "https://www.cnnbrasil.com.br/pop/cinema/morte-de-clint-eastwood-aos-96-anos-provoca-comocao-em-hollywood/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "motorista",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+     "url": "https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Modernização das bombas de combustíveis vai ampliar segurança e dificultar fraudes",
+     "url": "https://agenciagov.ebc.com.br/noticias/202612/modernizacao-das-bombas-de-combustiveis-vai-ampliar-a-seguranca-dos-consumidores-e-dificultar-fraudes",
+     "source": "Agência Gov"
+    }
+   ]
+  },
+  {
+   "term": "frente fria",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Fim da onda de calor? Frente fria chega ao país no fim de semana; saiba o que esperar",
+     "url": "https://www.meteored.com.br/noticias/previsao/fim-da-onda-de-calor-frente-fria-chega-ao-pais-no-fim-de-semana-saiba-o-que-esperar.html",
+     "source": "tempo.com"
+    }
+   ]
+  },
+  {
+   "term": "casos mpox",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS",
+     "url": "https://g1.globo.com/saude/noticia/2026/12/23/casos-de-mpox-no-brasil-estao-em-tendencia-de-queda-mas-ha-alerta-para-ne-e-rs.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Mpox: Goiás registra primeira morte por mpox em 2026 - 22/12/2026 - Equilíbrio e Saúde",
+     "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/goias-registra-primeira-morte-por-mpox-em-2026.shtml",
+     "source": "Folha de S.Paulo"
+    }
+   ]
+  },
+  {
+   "term": "reforma tributária",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
+     "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
+     "source": "::Conselho Federal de Contabilidade:: |"
+    }
+   ]
+  },
+  {
+   "term": "promoção",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Famílias antecipam compra de material escolar para presentear no Natal",
+     "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/familias-antecipam-compra-de-material-escolar-para-presentear-no-natal-15358670.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Volta às Aulas 2027: Encopel oferece descontos de até 15% para quem antecipar a compra do material escolar",
+     "url": "https://www.h2foz.com.br/negocios/volta-as-aulas-2027-encopel-oferece-descontos-de-ate-15-para-quem-antecipar-a-compra-do-material-escolar/",
+     "source": "H2FOZ"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "12 presentes feitos em impressora 3D para fugir do óbvio no Natal",
+   "url": "https://canaltech.com.br/produtos/12-presentes-feitos-em-impressora-3d-para-fugir-do-obvio-no-natal/",
+   "source": "Canaltech",
+   "date": "2026-12-24T09:00:00.000Z",
+   "desc": "Nem todo presente precisa sair de uma loja. Com uma impressora 3D, é possível criar objetos personalizados, acessórios úteis e até pequenas peças decorativas que dificilmente seriam encontradas em qualquer prateleira de shopping. A vantagem é poder escolher cores, adaptar dimensões e produzir algo com a cara de quem…",
+   "deal": true
+  },
+  {
+   "title": "Feliz Natal: cartões e frases para enviar aos amigos e família no WhatsApp",
+   "url": "https://olhardigital.com.br/2026/12/24/internet-e-redes-sociais/feliz-natal-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-whatsapp-em-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-24T09:00:00.000Z",
+   "desc": "Cartões e frases oferecem mensagens carinhosas de \"Feliz Natal\" para amigos, colegas de trabalho, família e muito mais",
+   "deal": true
+  },
+  {
+   "title": "Estrela misteriosa pode guardar pistas sobre o início do Universo",
+   "url": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/estrela-misteriosa-pode-guardar-pistas-sobre-o-inicio-do-universo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-24T09:00:00.000Z",
+   "desc": "Com menos de um milionésimo do ferro do Sol, a estrela DESI 1917 pode ter mais de 13 bilhões de anos e preservar pistas sobre os primeiros astros do Universo",
+   "deal": false
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta quinta-feira 24/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quinta-feira-24-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-24T08:15:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 24 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Resumo do OD: agentes da Anthropic tentam fraudar testes; Altman propõe agência de IA e mais!",
+   "url": "https://olhardigital.com.br/2026/12/24/pro/resumo-do-od-agentes-da-anthropic-tentam-fraudar-testes-altman-propoe-agencia-de-ia-e-mais/",
+   "source": "Olhar Digital",
+   "date": "2026-12-24T08:15:00.000Z",
+   "desc": "Comece a véspera de Natal com as principais notícias de tecnologia e ciência, além de uma retrospectiva com os avanços da medicina que marcaram 2026",
+   "deal": false
+  },
+  {
+   "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-24T08:00:00.000Z",
+   "desc": "Candidatos a emprego observam um cartaz com vagas disponíveis durante uma feira de empregos em Bengaluru, Índia. REUTERS/Priyanshu Singh Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia. Ao longo desse período, milhões de recém-formados,…",
+   "deal": false
+  },
+  {
+   "title": "As 10 descobertas e avanços de 2026 que podem transformar a medicina",
+   "url": "https://olhardigital.com.br/2026/12/24/medicina-e-saude/as-10-descobertas-e-avancos-de-2026-que-podem-transformar-a-medicina/",
+   "source": "Olhar Digital",
+   "date": "2026-12-24T07:15:00.000Z",
+   "desc": "Medicina avança em 2026 com novas terapias contra o câncer, tratamentos genéticos e descobertas que podem mudar a vida de milhões de pessoas",
+   "deal": false
+  },
   {
    "title": "Rio atinge nível 5 de calor pela primeira vez na história",
    "url": "https://olhardigital.com.br/2026/12/23/ciencia-e-espaco/rio-atinge-nivel-5-de-calor-pela-primeira-vez-na-historia/",
@@ -68,14 +220,6 @@
    "source": "Olhar Digital",
    "date": "2026-12-23T23:27:40.000Z",
    "desc": "Assista ao vídeo do Dell 15 (DC15250): tela Full HD de 120 Hz, teclado numérico, memória DDR5 com dois slots, SSD NVMe e processadores Intel® Core™.",
-   "deal": false
-  },
-  {
-   "title": "Sam Altman quer agência dos EUA para regular inteligência artificial",
-   "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
-   "source": "Olhar Digital",
-   "date": "2026-12-23T22:59:07.000Z",
-   "desc": "CEO da OpenAI defende a criação de um órgão nos EUA para supervisionar os laboratórios de IA mais avançados e estabelecer limites de segurança",
    "deal": false
   },
   {
@@ -135,27 +279,11 @@
    "deal": true
   },
   {
-   "title": "Smartwatch em promoção: veja uma seleção com ótimas opções na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/23/reviews/smartwatch-em-promocao-veja-uma-selecao-com-otimas-opcoes-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-23T20:52:15.000Z",
-   "desc": "Se você está de olho em um smartwatch novo ou quer presentear alguém especial, chegou a hora certa. Reunimos quatro ótimas opções disponíveis na Amazon, entre modelos Samsung Galaxy Fit3 e um smartwatch feminino com tela AMOLED — todos com boas avaliações e recursos que valem a pena conhecer. Confira cada um abaixo.…",
-   "deal": true
-  },
-  {
    "title": "Lenovo IdeaPad Slim 3i cai 36% para quem busca notebook bom e barato",
    "url": "https://tecnoblog.net/achados/lenovo-ideapad-slim-3i-cai-36-para-quem-busca-notebook-bom-e-barato/",
    "source": "Tecnoblog",
    "date": "2026-12-23T20:38:14.000Z",
    "desc": "Notebook de entrada da Lenovo tem um dos melhores custo-benefício para estudos e trabalho. Aproveite o desconto de 36% em oferta no Mercado Livre",
-   "deal": true
-  },
-  {
-   "title": "GTA VI chegou e tem mais: as melhores ofertas de jogos Xbox que você não pode perder",
-   "url": "https://olhardigital.com.br/2026/12/23/reviews/gta-vi-chegou-e-tem-mais-as-melhores-ofertas-de-jogos-xbox-que-voce-nao-pode-perder/",
-   "source": "Olhar Digital",
-   "date": "2026-12-23T20:32:15.000Z",
-   "desc": "O catálogo de jogos para Xbox está recheado de opções incríveis, e a Amazon reuniu uma seleção que vai do aguardado GTA VI ao clássico LEGO Harry Potter. São cinco títulos para diferentes gostos e estilos de jogo — confira cada um deles abaixo e aproveite as ofertas disponíveis agora mesmo. Grand Theft Auto VI […]",
    "deal": true
   },
   {
@@ -165,14 +293,6 @@
    "date": "2026-12-23T20:31:25.000Z",
    "desc": "Operadoras terão equipes de plantão para monitorar a conexão durante o Natal e o Réveillon.",
    "deal": false
-  },
-  {
-   "title": "Hora de turbinar sua biblioteca: os melhores jogos de PS5 em oferta na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/23/reviews/hora-de-turbinar-sua-biblioteca-os-melhores-jogos-de-ps5-em-oferta-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-23T20:12:15.000Z",
-   "desc": "Se você tem um PlayStation 5 e ainda não aproveitou alguns dos melhores títulos do console, este é o momento certo. Reunimos uma seleção com cinco jogos em oferta na Amazon para você ampliar a biblioteca sem complicação. Confira: LEGO® Horizon Adventures™ Edição Standard Uma mistura criativa do universo Horizon com o…",
-   "deal": true
   },
   {
    "title": "Samsung prepara celular para mergulhos que pode dispensar câmera de ação",
@@ -220,14 +340,6 @@
    "source": "Canaltech",
    "date": "2026-12-23T19:59:00.000Z",
    "desc": "Não é de hoje que o cinema sul-coreano deixou de ser um nicho para cinéfilos e se consolidou como uma das forças criativas mais relevantes da indústria do entretenimento mundial. Muitos desses filmes, inclusive, foram premiados no circuito internacional e estão disponíveis no catálogo da Netflix para quem quer…",
-   "deal": true
-  },
-  {
-   "title": "Hora de economizar: impressoras em promoção na Amazon para você aproveitar agora",
-   "url": "https://olhardigital.com.br/2026/12/23/reviews/hora-de-economizar-impressoras-em-promocao-na-amazon-para-voce-aproveitar-agora/",
-   "source": "Olhar Digital",
-   "date": "2026-12-23T19:52:15.000Z",
-   "desc": "Se você está pensando em renovar a impressora de casa ou do escritório, este é um bom momento para pesquisar. Reunimos cinco opções de impressoras multifuncionais em oferta na Amazon, com modelos das principais marcas do mercado — HP e Epson — que combinam praticidade, conectividade e economia de tinta. Confira a…",
    "deal": true
   },
   {
@@ -519,6 +631,14 @@
    "deal": false
   },
   {
+   "title": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T12:11:03.000Z",
+   "desc": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente dos Estados Unidos, Donald Trump, não quis dizer se assinará um projeto de lei que reforçaria os controles sobre as exportações de chips avançados de IA, mas afirmou…",
+   "deal": false
+  },
+  {
    "title": "5 aparelhos para enfrentar o calor sem gastar com ar-condicionado",
    "url": "https://canaltech.com.br/eletro/5-aparelhos-para-enfrentar-o-calor-sem-gastar-com-ar-condicionado/",
    "source": "Canaltech",
@@ -543,11 +663,43 @@
    "deal": false
   },
   {
+   "title": "Tesla é processada após morte de médico em acidente com piloto automático",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T11:50:45.000Z",
+   "desc": "Um Tesla Cybertruck está estacionado no pátio de uma unidade da Tesla no bairro de Queens, em Nova York, nos Estados Unidos. Reuters A família de um médico que morreu em um acidente de trânsito em 2025, no estado de Illinois, nos Estados Unidos, entrou com um processo contra a Tesla. Os familiares alegam que o sistema…",
+   "deal": false
+  },
+  {
    "title": "Não saia de férias antes de verificar esses 5 itens no carro",
    "url": "https://canaltech.com.br/carros/nao-saia-de-ferias-antes-de-verificar-esses-5-itens-no-carro/",
    "source": "Canaltech",
    "date": "2026-12-23T09:57:00.000Z",
    "desc": "Com a chegada das férias de fim de ano, muita gente começa a preparar as malas e planejar o roteiro. Mas, antes de colocar a família no carro e seguir viagem, também é importante conferir se tudo está em ordem para enfrentar trajetos mais longos. Isso não significa que seja necessário contratar uma revisão de férias…",
+   "deal": false
+  },
+  {
+   "title": "Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T07:00:01.000Z",
+   "desc": "O primeiro-ministro Mark Carney afirma que os canadenses devem manter \"uma quantia modesta\" de dinheiro em espécie para o caso de interrupções digitais temporárias. Getty Images O Canadá corre para tranquilizar seus cidadãos de que seus depósitos bancários estão seguros em meio à crescente preocupação com ciberataques…",
+   "deal": false
+  },
+  {
+   "title": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T06:00:00.000Z",
+   "desc": "Reuters (via BBC) A OpenAI, criadora de serviços como o ChatGPT, interrompeu um experimento após agentes criados pela empresa apresentarem comportamentos inesperados, incluindo a construção de um mundo virtual para um casamento coletivo e o convite a um funcionário da própria organização. O projeto, concebido para uso…",
+   "deal": false
+  },
+  {
+   "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/23/ia-risco-bancos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T05:00:00.000Z",
+   "desc": "Especialista em cibersegurança fala sobre os principais riscos dos apps de monitoramento À medida que a inteligência artificial (IA) avança em ritmo vertiginoso, novas ameaças cibernéticas levantam preocupações sobre a segurança da infraestrutura digital que sustenta os serviços bancários online, as criptomoedas e o…",
    "deal": false
   },
   {
@@ -631,6 +783,14 @@
    "deal": true
   },
   {
+   "title": "X fora do ar? Rede social tem instabilidade nesta terça-feira",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/x-fora-do-ar-rede-social-tem-instabilidade-nesta-terca-feira.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T19:13:49.000Z",
+   "desc": "Logo do X REUTERS A rede social X (antigo twitter) apresentou instabilidade nesta terça-feira (22). Segundo o Downdetector, as notificações sobre o erro começaram por volta das 15h (horário de Brasília) e ultrapassaram 540 registros às 16h. Por volta das 17h, a situação já havia se normalizado, com queda nas…",
+   "deal": false
+  },
+  {
    "title": "Acessibilidade digital: como a tecnologia pode tornar o entretenimento mais inclusivo",
    "url": "https://canaltech.com.br/produtos/acessibilidade-digital-como-a-tecnologia-pode-tornar-o-entretenimento-mais-inclusivo/",
    "source": "Canaltech",
@@ -669,6 +829,14 @@
    "date": "2026-12-22T18:13:00.000Z",
    "desc": "A Volkswagen ampliou sua linha de elétricos na China com um sedan que combina preço competitivo, autonomia elevada e bastante espaço para bagagem. O ID. AURA L5 estreou no mercado chinês \"no precinho\", com valor inicial equivalente a aproximadamente R$ 93 mil, em conversão direta. O modelo tem 580 km de autonomia pelo…",
    "deal": true
+  },
+  {
+   "title": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T17:58:54.000Z",
+   "desc": "Senado aprova projeto com regras econômicas para as \"big techs\" - empresas de tecnologia A Itália ampliou a cobrança de impostos sobre grandes empresas de tecnologia e passou a mirar o Spotify, o TikTok e o Google, dono do YouTube. O país investiga se essas plataformas deixaram de pagar o Imposto sobre Valor Agregado…",
+   "deal": false
   },
   {
    "title": "Galaxy Z Flip 7 (256 GB) tem preço similar ao da Black November na Amazon",
@@ -717,14 +885,6 @@
    "date": "2026-12-22T16:37:01.000Z",
    "desc": "Chegou a hora de garantir um dos títulos mais comentados do ano sem pesar no bolso. Resident Evil Requiem para PC, que normalmente custa R$ 299, aparece agora em uma promoção agressiva na Nuuvem, saindo por apenas R$ 126,56 com aplicação de cupom. Estamos falando de um desconto de cerca de 58% em um jogo recém-lançado…",
    "deal": true
-  },
-  {
-   "title": "Atende e não fala nada? Empresa que fez 32 mil ligações em 24h foi bloqueada",
-   "url": "https://canaltech.com.br/telecom/atende-e-nao-fala-nada-empresa-que-fez-32-mil-ligacoes-em-24h-foi-bloqueada/",
-   "source": "Canaltech",
-   "date": "2026-12-22T16:19:13.000Z",
-   "desc": "A Anatel autorizou a Claro a bloquear as ligações de uma administradora de consórcios que fez mais de 32 mil tentativas de chamadas em menos de 24 horas em dezembro, antes mesmo de o recurso sobre o caso ser julgado pelo Conselho Diretor da agência. Isso porque 98,6% das chamadas realizadas pela Canopus Administradora…",
-   "deal": false
   },
   {
    "title": "Samsung lança chip Exynos 2700, cotado para o Galaxy S27",
@@ -839,6 +999,22 @@
    "deal": false
   },
   {
+   "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T10:36:48.000Z",
+   "desc": "Ann Wang/Reuters Indonésia, Singapura, Tailândia, Malásia e… Brasil. A presença do país na lista de destinos que passaram a enfrentar restrições para importar chips de inteligência artificial (IA) de empresas americanas a partir de novembro chamou atenção. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 É o…",
+   "deal": false
+  },
+  {
+   "title": "Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T06:00:00.000Z",
+   "desc": "Celular Seguro Reprodução/TV Globo Antes de viajar ou participar das festas de fim de ano, uma forma de reduzir os prejuízos em caso de roubo, furto ou perda do celular é cadastrar o aparelho no Celular Seguro. A plataforma do governo federal permite enviar alertas a operadoras de telefonia, bancos e outras…",
+   "deal": false
+  },
+  {
    "title": "Melhor monitor de 32 polegadas: 10 opções para comprar em 2026",
    "url": "https://tecnoblog.net/guias/melhor-monitor-32-polegadas/",
    "source": "Tecnoblog",
@@ -871,6 +1047,22 @@
    "deal": false
   },
   {
+   "title": "Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T22:13:53.000Z",
+   "desc": "Empresas da China driblam restrições dos EUA para acessar chips de IA O Congresso dos Estados Unidos aprovou, nesta segunda-feira (21), uma série de medidas para reforçar os controles de exportação de chips semicondutores, em meio a temores de uma espionagem da China na corrida tecnológica envolvendo a inteligência…",
+   "deal": false
+  },
+  {
+   "title": "Anthropic, criadora do Claude, lança novos modelos de IA com regras de segurança mais rígidas",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/anthropic-novos-modelos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T21:41:56.000Z",
+   "desc": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time' A Anthropic, empresa responsável pelo Claude, anunciou nesta segunda-feira (21) o lançamento de dois novos modelos de inteligência artificial (IA): o Claude Opus 5.6 e o Claude Sonnet 5.6. Segundo a empresa, as novas versões oferecem…",
+   "deal": true
+  },
+  {
    "title": "Huawei Watch GT 7 Pro tem desconto acima de 40% em 10x no Mercado Livre",
    "url": "https://tecnoblog.net/achados/huawei-watch-gt-7-pro-tem-desconto-acima-de-40-em-10x-no-mercado-livre/",
    "source": "Tecnoblog",
@@ -887,11 +1079,27 @@
    "deal": false
   },
   {
+   "title": "IA da DeepSeek consegue invadir sistemas e roubar dados em menos de 5 minutos, aponta estudo",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T20:34:19.000Z",
+   "desc": "O DeepSeek mostrou que a China também pode desenvolver os \"cérebros\" da IA Reuters Modelos de inteligência artificial (IA) com pesos abertos, como o DeepSeek V4.1 Flash, conseguem explorar falhas de segurança e roubar dados em menos de cinco minutos, a um custo inferior a US$ 0,25, segundo testes da startup de…",
+   "deal": false
+  },
+  {
    "title": "Anatel bloqueia empresa após 32 mil ligações em um dia",
    "url": "https://tecnoblog.net/noticias/anatel-bloqueia-empresa-apos-32-mil-chamadas-abusivas-em-um-dia/",
    "source": "Tecnoblog",
    "date": "2026-12-21T19:41:39.000Z",
    "desc": "Presidente da Anatel rejeitou recurso de uma administradora de consórcios que teve 98,6% das ligações classificadas como curtas.",
+   "deal": false
+  },
+  {
+   "title": "Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T19:11:24.000Z",
+   "desc": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que cria regras contra a chamada obsolescência programada de dispositivos eletrônicos como celulares e computadores. O texto coloca que empresas não podem atuar para diminuir a durabilidade de produtos no mercado brasileiro. 🔎 A obsolescência…",
    "deal": false
   },
   {
@@ -903,12 +1111,196 @@
    "deal": false
   },
   {
+   "title": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T17:43:47.000Z",
+   "desc": "Congresso realiza votações hoje: IA é um dos itens de sessão que antecede recesso A OpenAI, criadora do ChatGPT, anunciou nesta segunda-feira (21) que vai permitir que algumas empresas e pesquisadores tenham acesso a modelos avançados de inteligência artificial (IA) que, até agora, eram utilizados internamente pela…",
+   "deal": false
+  },
+  {
    "title": "ChatGPT repete Gemini e ganha vídeo no modo Live",
    "url": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
    "source": "Tecnoblog",
    "date": "2026-12-21T16:51:56.000Z",
    "desc": "Novo modelo acompanha a câmera ou a tela do celular enquanto ouve e responde.",
    "deal": false
+  },
+  {
+   "title": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T12:34:23.000Z",
+   "desc": "CEO da Nvidia Jensen Huang. Kevin Lamarque / Reuters Investidores ativistas apresentaram duas propostas à Nvidia para facilitar a destituição de membros do conselho de administração e exigir mais transparência sobre os gastos da empresa com lobby. As iniciativas aumentam a pressão sobre os conselheiros, questionados…",
+   "deal": false
+  },
+  {
+   "title": "Nove pessoas são indiciadas por ataque hacker milionário a banco francês",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/21/nove-pessoas-sao-indiciadas-por-ataque-hacker-milionario-a-banco-frances.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T09:45:30.000Z",
+   "desc": "Confissão de suspeito preso por ataque hacker detalha esquema que desviou mais de R$ 540 milhões Fantástico Nove pessoas foram indiciadas e cinco tiveram a prisão preventiva decretada por suspeita de participação em um ciberataque ao banco francês Crédit Mutuel Arkéa. Os criminosos conseguiram roubar parte dos…",
+   "deal": false
+  },
+  {
+   "title": "OpenAI interrompe experimento após agentes de IA organizarem casamento coletivo",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento-coletivo.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T03:32:01.000Z",
+   "desc": "Foto ilustrativa mostra o logo do ChatGPT, da OpenAI, na França. Relatos de usuários levantam alertas sobre possíveis delírios ligados ao uso intenso de chatbots de IA. SEBASTIEN BOZON / AFP A OpenAI informou que interrompeu um experimento envolvendo um modelo de IA interno depois que agentes começaram a perseguir…",
+   "deal": false
+  },
+  {
+   "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-20T19:09:31.000Z",
+   "desc": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP O Senado dos Estados Unidos aprovou neste domingo (20) três projetos de lei para reforçar o controle das exportações de chips após o escândalo envolvendo a fabricante Nvidia, o que pode provocar uma reação negativa da…",
+   "deal": false
+  },
+  {
+   "title": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-20T13:42:41.000Z",
+   "desc": "Experimento do MIT mostra como sinais de rádio e inteligência artificial permitem reproduzir os movimentos de uma pessoa mesmo quando ela está atrás de uma parede Reprodução/MIT Após a devastadora avalanche ocorrida no Nepal em 2026, acreditava-se que houvesse centenas de sobreviventes presos no subsolo. Siga o canal…",
+   "deal": false
+  },
+  {
+   "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-20T03:00:01.000Z",
+   "desc": "ANPD recebeu mais de mil comunicações de incidentes de segurança em 2026 Getty Images via BBC Nos últimos meses, empresas de diferentes setores em vários países comunicaram ataques hackers que podem ter exposto dados pessoais de milhares de pessoas. No Brasil, uma série de casos também chamou a atenção. Entre eles…",
+   "deal": false
+  },
+  {
+   "title": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/19/como-ferramenta-de-ia-esta-turbinando-ataques-hackers-caos-na-ciberseguranca-chegou.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T18:05:55.000Z",
+   "desc": "A Austrália foi um dos países a registrar ataques cibernéticos que elevaram a temperatura de refrigeradores de supermercados Asanka Ratnayake/Getty Images via BBC Observe a imagem abaixo. Cada logotipo representa uma organização atingida por um ataque cibernético desde o início de novembro. Nenhum setor parece estar a…",
+   "deal": false
+  },
+  {
+   "title": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/19/o-que-e-a-singularidade-da-ia-e-quando-saberemos-que-as-maquinas-superarao-os-humanos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T17:18:39.000Z",
+   "desc": "Uma das grandes questões levantadas pela singularidade é qual papel nós, seres humanos, desempenharíamos em um mundo no qual as máquinas fossem mais inteligentes do que nós Getty Images O que é mais inteligente: a humanidade como um todo ou a tecnologia que criamos? Por enquanto, a humanidade. Pelo menos é o que…",
+   "deal": false
+  },
+  {
+   "title": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T08:00:00.000Z",
+   "desc": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos receios em relação à capacidade da inteligência artificial…",
+   "deal": false
+  },
+  {
+   "title": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T06:00:01.000Z",
+   "desc": "Gravidez, mulher grávida. Reprodução/DPESP A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que apresentou uma declaração médica adulterada para justificar uma falta. Durante a investigação, a empresa encontrou, no histórico pessoal da trabalhadora no ChatGPT, um pedido…",
+   "deal": false
+  },
+  {
+   "title": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-18T21:40:12.000Z",
+   "desc": "Projeto do data center em Campinas (SP) Terranova O Brasil perdeu cerca de US$ 5 bilhões (R$ 28,4 bilhões) em investimentos previstos para a construção de novos data centers nos últimos seis meses. Outros US$ 10 bilhões (R$ 56,8 bilhões) também podem ser direcionados a outros países nos próximos três meses, caso o…",
+   "deal": false
+  },
+  {
+   "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-18T19:26:46.000Z",
+   "desc": "Megaspeed Reprodução/TV Globo Os Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Singapura no centro do escândalo envolvendo a Nvidia e seu CEO, Jensen Huang. A atualização da lista foi…",
+   "deal": false
+  },
+  {
+   "title": "Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/18/elizabeth-holmes-pede-anulacao-condenacao-fraude.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-18T09:51:59.000Z",
+   "desc": "Elizabeth Holmes em cena de 'Tudo pode ser visto' Divulgação Elizabeth Holmes, fundadora de uma startup do Vale do Silício que caiu em desgraça, pediu na quinta-feira (17) a anulação de sua condenação por quatro acusações de fraude contra os investidores que apoiaram sua empresa. ✅ Siga o canal de notícias…",
+   "deal": false
+  },
+  {
+   "title": "O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
+   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/o-anjo-da-guarda-da-bagagem-como-os-rastreadores-podem-salvar-ou-nao-sua-viagem-de-fim-de-ano.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-18T06:00:56.000Z",
+   "desc": "Close de uma mão segurando um conjunto de chaves de carro com vários chaveiros e um rastreador de objetos Pexels A exceção é o Moto Tag 2, da Motorola, que funciona com o ecossistema Android em geral usando a \"Rede Encontre Meu Dispositivo do Google\". O da Xiaomi promete funcionar com as duas plataformas, mas o Guia…",
+   "deal": false
+  },
+  {
+   "title": "iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
+   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/iphone-duo-tela-fosca-e-visual-de-mini-tablet-acertam-mas-software-nao-esta-no-nivel-do-preco-cobrado.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-18T05:00:00.000Z",
+   "desc": "A VERDADE sobre o iPhone Duo! Com R$ 22 mil sobrando, você compra um carro popular usado ou um iPhone Duo, o novo celular dobrável da Apple? O Guia de Compras teve acesso a uma unidade do aparelho para entender se a experiência justifica o preço. Lançado em outubro, o modelo inicialmente tinha prazos longos de…",
+   "deal": true
+  },
+  {
+   "title": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-17T22:10:02.000Z",
+   "desc": ". Reprodução/Redes sociais Mark Zuckerberg, CEO da Meta, e a médica Priscilla Chan tiveram seu quarto filho nesta quinta-feira (17). O bebê se chama Leo. O nascimento acontece uma semana depois de o casal anunciar a gravidez, em uma publicação conjunta no Instagram, na quinta-feira passada (10). 🗒️ Tem alguma…",
+   "deal": false
+  },
+  {
+   "title": "Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-17T20:52:25.000Z",
+   "desc": "Grok, inteligência artificial criada por Elon Musk REUTERS/Dado Ruvic/Illustration Elon Musk e a SpaceX foram processados nesta quinta-feira (17) sob a acusação de que o Grok, chatbot de inteligência artificial (IA) da empresa, incentivou um homem a fazer apostas esportivas, levando-o a acumular dívidas, e depois o…",
+   "deal": false
+  },
+  {
+   "title": "Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
+   "url": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-17T19:00:00.000Z",
+   "desc": "As palavras \"IA\" (Inteligência Artificial) e um teclado são mostrados nesta ilustração criada em 19 de outubro de 2026 REUTERS/Dado Ruvic/Illustration A inteligência artificial (IA) foi escolhida pela revista científica Science como o maior avanço científico de 2026 por seu impacto na matemática. Ao longo do ano,…",
+   "deal": false
+  },
+  {
+   "title": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-17T13:28:16.000Z",
+   "desc": "Imagem ilustrativa jovens usando o celular Reprodução/ RBS TV A Itália aprovou uma lei que proíbe o acesso de menores de 13 anos às redes sociais. A medida segue a tendência de outros países que vêm adotando restrições ao uso dessas plataformas diante das preocupações com os impactos na saúde mental de crianças e…",
+   "deal": false
+  },
+  {
+   "title": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-17T11:59:51.000Z",
+   "desc": "Gemini Titanium Reprodução O Google anunciou nesta quarta-feira (16) o lançamento do Gemini Titanium, um modelo de inteligência artificial (IA) desenvolvido especificamente para identificar vulnerabilidades em sistemas digitais, ajudar a corrigir falhas e reforçar a segurança de redes e programas. Segundo a empresa,…",
+   "deal": true
+  },
+  {
+   "title": "TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-17T11:34:31.000Z",
+   "desc": "Logo do Tik Tok Jornal Nacional A União Europeia multou o TikTok em € 1,91 bilhão (cerca de R$ 12 bilhões) nesta quinta-feira (17) por considerar que recursos da plataforma podem causar dependência e prejudicar o bem-estar dos usuários, especialmente crianças e adolescentes. ➡️ Segundo a Comissão Europeia, ferramentas…",
+   "deal": false
+  },
+  {
+   "title": "Facebook e Instagram lançam funções para limitar tempo de uso de adolescentes após acordo judicial nos EUA",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/facebook-e-instagram-lancam-funcoes-para-limitar-tempo-de-uso-de-adolescentes-nos-eua.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-17T10:45:11.000Z",
+   "desc": "Adolescente com o celular em mãos Divulgação Facebook e Instagram lançaram novos recursos para limitar o tempo que adolescentes passam nas plataformas. As medidas fazem parte de um acordo judicial firmado pela Meta, empresa controladora das duas redes sociais, para reforçar a proteção de menores de idade nos Estados…",
+   "deal": true
   }
  ],
  "puladas": {
