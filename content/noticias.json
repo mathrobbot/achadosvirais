@@ -1,4 +1,70 @@
 {
+ "dell-15-em-video-notebook-com-tela-de-120-hz-para-estudo-e-home-office": {
+  "title": "Sucessor do Inspiron, Dell 15 aposta em tela fluida e em peças que dá para trocar",
+  "intro": "Quem procurava um Inspiron 15 nas lojas agora encontra outro nome na tampa. A Dell reorganizou a sua família de notebooks, e o posto do modelo popular de tela grande ficou com o Dell 15. A ideia de custo-benefício continua, mas o conjunto foi atualizado, e dois pontos chamam atenção: a tela de 120 Hz e a possibilidade de fazer upgrade depois da compra.",
+  "body": [
+   {
+    "h": "Tela rápida em um notebook de rotina"
+   },
+   "O painel tem 15,6 polegadas e resolução Full HD. O diferencial está na taxa de 120 Hz, que atualiza a imagem mais vezes por segundo e deixa mais suave o movimento ao descer uma página ou percorrer uma planilha comprida. Esse recurso ainda não é regra entre notebooks da mesma categoria.",
+   "O acabamento reduz reflexos, o que ajuda em ambientes muito claros, e a tecnologia WVA preserva a imagem para quem olha de lado. Se faltar espaço, é possível ligar um monitor pelo HDMI.",
+   {
+    "h": "Três opções de processador"
+   },
+   "No Brasil, a versão de entrada usa o Core 3 100U, de seis núcleos, voltado a tarefas como navegar, assistir a aulas e editar documentos. No meio da linha está o Core i5-1334U, com dez núcleos, mais adequado para quem deixa muitos programas e chamadas de vídeo abertos juntos. O topo fica com o Core i7-1355U, para softwares mais pesados.",
+   "A memória pode ser de 8 GB ou 16 GB, sempre DDR5, e o armazenamento é de 512 GB em SSD em qualquer versão. Os gráficos são integrados: servem para jogos leves, não para títulos exigentes.",
+   {
+    "h": "Upgrade sem trocar de máquina"
+   },
+   "São dois encaixes de memória acessíveis, então dá para começar com menos RAM e aumentar mais tarde. Bateria, SSD, ventoinha e placa de Wi-Fi também aceitam substituição, algo que pode adiar bastante a compra de um computador novo.",
+   {
+    "h": "Teclado, portas e bateria"
+   },
+   "O teclado segue o padrão ABNT2 e inclui a parte numérica separada, boa notícia para quem lida com contas o dia todo. Entre as conexões há duas portas USB comuns, uma USB-C, leitor de cartão SD e entrada para fone. Sem fio, ele oferece Bluetooth e Wi-Fi 6. A webcam é HD.",
+   "O peso chega a 1,90 kg, aceitável para a mochila, mas longe de ser o mais leve. Para quem vive em movimento, a própria marca tem o Dell 14, menor. Já a bateria varia conforme a configuração, com 41 Wh ou 54 Wh, detalhe que merece ser conferido antes de fechar o pedido.",
+   {
+    "h": "O que muda para quem vai comprar"
+   },
+   "O Dell 15 faz mais sentido para quem usa o notebook quase sempre na mesa e quer tela grande com teclado completo. Vale comparar as versões com calma: a combinação de i5 com 16 GB é a mais equilibrada para estudo e trabalho em casa. Quem não faz questão do Windows pode economizar escolhendo a opção com Ubuntu, e a garantia é de 12 meses."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/23/lounge-dell/dell-15-em-video/",
+  "date": "2026-12-23T23:27:40.000Z",
+  "written": "2026-12-24T00:59:19.324Z"
+ },
+ "sam-altman-quer-agencia-dos-eua-para-regular-inteligencia-artificial": {
+  "title": "Chefe da OpenAI pede fiscal para a IA: entenda a proposta de Sam Altman",
+  "intro": "Não é todo dia que o chefe de uma empresa pede para ser fiscalizado. Sam Altman, que comanda a OpenAI, defendeu que o governo dos Estados Unidos crie uma agência só para acompanhar a inteligência artificial mais poderosa. Na visão dele, a tecnologia chegou a um ponto em que já supera as pessoas em algumas tarefas importantes, e isso pede atenção imediata do poder público.",
+  "body": [
+   {
+    "h": "Uma agência com duas missões"
+   },
+   "O órgão imaginado por Altman teria um papel duplo. De um lado, evitar que a IA cause estragos sérios à população. De outro, cuidar para que os ganhos da tecnologia cheguem a todo mundo, e não a um grupo pequeno.",
+   "Ele prefere uma agência a uma lei fechada porque a área muda depressa demais. Regras escritas hoje poderiam ficar velhas em pouco tempo, enquanto um órgão técnico conseguiria se adaptar. Mesmo assim, o executivo admite que outros formatos também poderiam dar certo.",
+   {
+    "h": "Só os gigantes entrariam na mira"
+   },
+   "A fiscalização não valeria para qualquer empresa que usa IA. O foco seriam os poucos laboratórios que estão na dianteira e, dentro deles, apenas os sistemas com potencial de causar uma catástrofe. Um aplicativo comum que usa IA, portanto, não seria o alvo.",
+   {
+    "h": "Limites para avançar"
+   },
+   "O plano inclui tetos de capacidade iguais para todos os grandes modelos. Para passar de um teto, a empresa teria de demonstrar antes que o sistema é seguro. Entrariam nessa conta a inteligência geral do modelo, habilidades específicas, a confiança de que ele segue o que foi pretendido e a proteção dos data centers. Inspeções durante o desenvolvimento também estão previstas.",
+   "Mais adiante, a agência poderia até restringir o quanto uma máquina pode ser mais inteligente que nós, para que as decisões sobre o futuro sigam em mãos humanas. Esse limite subiria aos poucos. Como medir tudo isso na prática ainda é uma pergunta sem resposta detalhada.",
+   {
+    "h": "O que falta para sair do papel"
+   },
+   "Altman quer uma regra nacional em vez de uma para cada estado americano, mas diz que seguirá conversando com governos locais, como o da Califórnia, enquanto ela não existe. No futuro, a agência ajudaria a puxar padrões internacionais.",
+   "Ele afirma ainda que a OpenAI já reduziu por conta própria a velocidade de evolução dos seus modelos para cuidar da segurança. Elon Musk e Dario Amodei, da Anthropic, também concordam que é preciso ir mais devagar. O problema é a coordenação: um freio desses só funciona se empresas concorrentes e vários países toparem juntos, e o tamanho da participação dos governos deve gerar debate.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Por enquanto, nada muda em quem usa assistentes de IA no celular ou no computador, já que se trata de uma proposta. Se ela avançar, o efeito mais provável é que os modelos mais potentes demorem um pouco mais para chegar ao público, depois de passar por mais testes. Para quem compra tecnologia, fica a dica de escolher aparelhos e assinaturas pelo que já entregam hoje, e não por promessas de recursos futuros."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
+  "date": "2026-12-23T22:59:07.000Z",
+  "written": "2026-12-24T00:59:19.327Z"
+ },
  "10-jogos-antigos-que-continuam-mais-bonitos-que-os-atuais": {
   "title": "Por que estes 10 clássicos ainda dão aula de visual aos games modernos",
   "intro": "Resolução alta e taxa de quadros estável não garantem um jogo bonito. Dez títulos lançados entre 1994 e 2004 mostram que uma boa direção de arte envelhece muito melhor do que a força bruta do hardware, e vários deles seguem de cair o queixo quando aparecem na tela.",
@@ -62,6 +128,39 @@
   "url": "https://canaltech.com.br/smartphone/samsung-prepara-celular-para-mergulhos-que-pode-dispensar-camera-de-acao/",
   "date": "2026-12-23T20:09:31.000Z",
   "written": "2026-12-23T21:59:20.018Z"
+ },
+ "novo-iphone-duo-tera-mudanca-no-design-diz-leaker-veja-o-que-deve-muda": {
+  "title": "iPhone Duo 2: rumor aponta traseira redesenhada no próximo dobrável da Apple",
+  "intro": "O segundo celular dobrável da Apple pode chegar com outra cara. Um informante chinês conhecido como Fixed Focus Digital contou no Weibo que a empresa testa um protótipo do iPhone Duo 2 com um bloco de câmeras bem maior, parecido com o que aparece no iPhone 18 Pro. A Apple não confirma nada, então o assunto ainda deve ser tratado como rumor.",
+  "body": [
+   {
+    "h": "O que mudaria na traseira"
+   },
+   "No modelo à venda hoje, as câmeras são duas, ambas de 48 MP, dispostas uma ao lado da outra. Uma faz as fotos do dia a dia e a outra captura cenas mais abertas. Já a linha Pro usa três lentes em formato de triângulo, porque inclui uma dedicada ao zoom.",
+   "Adotar um bloco no estilo Pro mudaria bastante o visual do dobrável, que passaria a ter uma estrutura mais larga no alto da parte de trás.",
+   {
+    "h": "Terceira câmera ainda é dúvida"
+   },
+   "Bloco maior não significa, por si só, uma lente a mais. O próprio informante não garante a terceira câmera nem o sensor LiDAR. O espaço extra pode servir apenas para receber sensores maiores ou outras peças internas.",
+   "Mark Gurman, jornalista da Bloomberg, já relatou que a Apple estuda levar o zoom óptico dedicado para a família Duo. Em setembro, porém, ele sinalizou que isso talvez só aconteça na terceira geração.",
+   {
+    "h": "Acessórios magnéticos podem sofrer"
+   },
+   "Há um possível efeito colateral. No Duo atual, o acessório magnético até gruda na traseira, mas fica torto em relação ao corpo e sobra para fora na parte de baixo. Se as câmeras ocuparem uma área maior, restará menos lugar ainda para o encaixe.",
+   {
+    "h": "Dobradiça também estaria em revisão"
+   },
+   "O vazamento cita ainda alterações na dobradiça, uma das partes mais importantes de qualquer celular que dobra. Faltam detalhes: não se sabe se a mudança mira a resistência, a espessura ou outro aspecto do mecanismo.",
+   "Também é cedo para cravar o desenho final. O aparelho estaria em uma etapa de testes chamada P2, e a Apple pode rever suas escolhas até o início da fabricação. A previsão é de lançamento na segunda metade de 2027, época do ano em que a marca costuma renovar seus celulares.",
+   {
+    "h": "O que isso muda para quem pensa em comprar"
+   },
+   "Quem está de olho em um dobrável da Apple não precisa tomar decisões com base nesse vazamento, já que a próxima geração ainda está longe e pode mudar. Se o zoom é prioridade nas suas fotos, o iPhone 18 Pro já traz uma lente própria para isso. E, para quem tem o Duo atual, vale conferir o encaixe de carregadores e suportes magnéticos antes de gastar com novos acessórios."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartphone/novo-iphone-duo-tera-mudanca-no-design-diz-leaker-veja-o-que-deve-mudar/",
+  "date": "2026-12-23T20:02:51.000Z",
+  "written": "2026-12-24T00:59:19.329Z"
  },
  "nuuvem-passa-a-oferecer-aluguel-de-pc-gamer-por-hora-com-ate-16-gb-de": {
   "title": "PC gamer alugado por hora: Nuuvem começa a vender acesso a máquinas na nuvem",
