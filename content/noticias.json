@@ -95,6 +95,75 @@
   "date": "2026-12-24T19:32:19.000Z",
   "written": "2026-12-24T21:02:20.391Z"
  },
+ "10-melhores-jogos-brasileiros-lancados-em-2026": {
+  "title": "Feito no Brasil: dez games nacionais de 2026 que merecem um lugar na sua biblioteca",
+  "intro": "Tem truco em mesa de boteco, detetive preso no mesmo dia e até um monstro faminto esperando o jantar. A safra de 2026 dos estúdios brasileiros foi variada, e muita gente jogou algum desses títulos sem desconfiar de onde ele veio. Se você quer aproveitar a folga de fim de ano para conhecer a produção daqui, separamos dez opções por estilo.",
+  "body": [
+   {
+    "h": "Para quem gosta de estratégia"
+   },
+   "O nome mais elogiado da turma é 9 Kings, do estúdio Sad Rocket. Você ergue um reino em ritmo acelerado, combina vantagens e tenta derrubar os outros reis. No Steam, 92% das mais de 26 mil avaliações são positivas, um resultado que muito jogo grande gostaria de ter.",
+   "Já Outlive 25 é um reencontro. O original saiu em 2001 e agora volta remasterizado, com inteligência artificial melhorada, campanha e um editor para criar mapas e dividir com a galera. As partidas online aceitam até 16 jogadores.",
+   {
+    "h": "Mistério, cozinha e carteado"
+   },
+   "A Investigação Póstuma, da Mother Gaia Studio, pega emprestado o Brás Cubas de Machado de Assis e transforma sua morte em um caso policial. A trama se passa no Rio dos anos 1930, com clima noir, e o investigador revive a mesma data sem parar.",
+   "Em Don't Let it Starve, criação de Eduardo Scarpato, o jogador cozinha em um porão para uma criatura nada paciente. Quanto melhores os pratos, maior a chance de fugir. Quem prefere sossego pode abrir Capote: Truco e Boteco. O jogo da Luski recria o bar da esquina com baralho, sinuca e as inconfundíveis cadeiras de plástico.",
+   {
+    "h": "Ação do começo ao fim"
+   },
+   "Aviãozinho do Tráfico Pré 4, do desenvolvedor Joeveno, é um jogo de tiro à moda antiga, feito na ID Tech 2, em que demônios invadem cidades como Salvador, São Paulo e Rio. Ele funciona sozinho, sem exigir o capítulo anterior.",
+   "Ghetto Zombies: Graffiti Squad, da Fogo Games, mistura grafite e zumbis com câmera vista de cima e humor que remete à era dos 16 bits. Poly Fighter, por sua vez, leva a pancadaria dos fliperamas noventistas para o 3D. O diferencial é que o lutador aprende golpes dos rivais que enfrenta, e cada tentativa pode trazer bônus diferentes.",
+   {
+    "h": "Exploração e parkour"
+   },
+   "Infinitevania aposta no visual retrô e conversa com os fãs de Castlevania: você derrota chefes, herda seus poderes e abre caminho até o centro de um mundo enigmático, resolvendo quebra-cabeças pelo trajeto. Motorslice troca os castelos por uma construção gigantesca em ruínas, onde a protagonista P corre, escala inimigos enormes e desvia de armadilhas enquanto sua história vem à tona.",
+   {
+    "h": "Um mercado que já é gente grande"
+   },
+   "A variedade tem explicação. Um levantamento da Abragames com a Go Gamers conta cerca de 1,7 mil estúdios no país e uma receita de R$ 495 milhões com criação de jogos. E a lista poderia ser maior: Raider Kid and the Ruby Chest, Otherside Tapes: Favela e Deep Dish Dungeon também valem uma espiada.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Para quem joga, a boa notícia é ter opções nacionais em quase todo gênero, do carteado ao tiro. Antes de comprar, confira na página de cada jogo em quais plataformas ele está disponível e o que o seu computador precisa ter. Colocar esses títulos na lista de desejos também é um jeito simples de acompanhar o preço e apoiar quem cria games por aqui."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/melhores-jogos-brasileiros-lancados-2026/",
+  "date": "2026-12-24T19:00:00.000Z",
+  "written": "2026-12-24T21:05:04.964Z"
+ },
+ "4-otimos-processadores-para-fazer-overclock-no-pc-gamer": {
+  "title": "Quer turbinar o PC gamer? Veja quais processadores aceitam overclock sem drama",
+  "intro": "Overclock é fazer uma peça trabalhar acima da velocidade definida pela fábrica. No processador, isso pode render mais desempenho sem trocar o computador inteiro, mas só funciona bem quando o chip é desbloqueado e o resto da máquina acompanha. Entre AMD e Intel, há boas escolhas para quem está começando e para quem também trabalha no PC.",
+  "body": [
+   {
+    "h": "Ryzen 5 9600X: a porta de entrada"
+   },
+   "Na plataforma AM5, da AMD, este é um dos caminhos mais em conta. São 6 núcleos e 12 threads da geração Zen 5, com pico de 5,4 GHz já de fábrica. O consumo padrão de 65 W é o grande trunfo: como o chip esquenta pouco, sobra espaço para acelerar.",
+   {
+    "h": "Ryzen 7 9700X: mais fôlego, mesma economia"
+   },
+   "O irmão maior mantém os 65 W, mas sobe para 8 núcleos, 16 threads e até 5,5 GHz. Ele se beneficia bastante quando o limite de energia é ampliado pelo PBO, a ferramenta de ajuste da própria AMD. Com isso, fica mais estável em partidas competitivas e com vários programas abertos, chegando perto de opções bem mais caras.",
+   {
+    "h": "Core Ultra 5: a letra K faz diferença"
+   },
+   "Na Intel, procure o K no nome, sinal de que o multiplicador está liberado. O Core Ultra 5 245K tem 14 núcleos e alcança 5,2 GHz. Seu sucessor, o 250K Plus, passa para 18 núcleos e 5,3 GHz. Os dois usam soquete LGA-1851 e pedem placas-mãe da linha 800.",
+   "Aqui vale um truque: nem todo ganho vem de acelerar os núcleos. Aumentar a velocidade da memória DDR5 e da comunicação interna do chip reduz a latência, e isso aparece nos jogos. Os ajustes podem ser feitos na BIOS ou pelo programa XTU, da Intel.",
+   {
+    "h": "Core Ultra 7: para jogar, transmitir e editar"
+   },
+   "Quem faz live, edita vídeo ou renderiza projetos pode olhar para o 265K, de 20 núcleos, ou para o 270K Plus, de 24. Ambos chegam a 5,5 GHz. O preço dessa força é o calor: o 270K Plus parte de 125 W e pode bater em 250 W no modo turbo, então o ideal é um water cooler de 360 mm. Também dá para seguir o caminho inverso e usar os ajustes para gastar menos energia mantendo o PC estável.",
+   "Modelos ainda mais potentes, como Ryzen 9 9950X, Ryzen 9 9900X e Core Ultra 9 285K, também existem, só que custam bem mais e são difíceis de achar.",
+   {
+    "h": "O que isso muda para quem vai comprar"
+   },
+   "Não gaste tudo no processador. Subir a frequência exige mais tensão, e mais tensão significa mais calor, por isso a placa-mãe e a refrigeração pesam tanto quanto o chip no resultado final. Para um PC só de jogos, os modelos de 65 W da AMD são o começo mais tranquilo. Se a máquina também for de trabalho, os Core Ultra 7 fazem mais sentido, desde que o orçamento inclua um bom sistema de resfriamento. E, se você não pretende mexer em nada disso, lembre que todos já entregam velocidades altas do jeito que saem da caixa."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/hardware/otimos-processadores-para-fazer-overclock-pc-gamer/",
+  "date": "2026-12-24T18:00:00.000Z",
+  "written": "2026-12-24T21:05:04.966Z"
+ },
  "feliz-natal-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-whats": {
   "title": "Mensagem de Natal no WhatsApp: ideias prontas e como mandar para cada pessoa",
   "intro": "Chegou a hora de abrir o WhatsApp e lembrar de todo mundo: a família, a turma do trabalho, aquele amigo de sempre e o amor da sua vida. Se faltou inspiração, dá para resolver em poucos minutos com um cartão bonito ou uma frase curta. Reunimos sugestões escritas por nós e o caminho para enviar sem complicação.",
