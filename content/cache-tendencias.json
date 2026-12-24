@@ -1,67 +1,30 @@
 {
- "updated": "2026-12-24T03:59:20.626Z",
+ "updated": "2026-12-24T07:00:07.580Z",
  "searches": [
   {
-   "term": "nba hoje",
+   "term": "previsão do tempo pelotas",
    "traffic": "200+",
    "news": [
     {
-     "title": "Herdeira do Walmart terá time da NBA em Las Vegas por US$ 13 bilhões",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/23/herdeira-do-walmart-tera-time-da-nba-em-las-vegas-por-us-13-bilhoes.ghtm",
-     "source": "UOL Economia"
-    },
-    {
-     "title": "Herdeira bilionária do Walmart, Nancy Walton, garante franquia da NBA em Las Vegas por R$ 73 bilhões",
-     "url": "https://forbes.com.br/forbes-money/2026/12/nba-aprova-franquia-las-vegas/",
-     "source": "Forbes Brasil"
+     "title": "Previsão do tempo em Pelotas hoje: veja como fica o clima nesta quarta-feira",
+     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-pelotas-hoje-veja-como-fica-o-clima-nesta-quarta-feira,0852e13c0ffe1df1a87f8574738d6c74v6adkdac.html",
+     "source": "Terra"
     }
    ]
   },
   {
-   "term": "mc donalds",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Mcdonalds inicia parcelamento de lanches em 3x em lojas selecionadas para \"testes\"",
-     "url": "https://www.cnnbrasil.com.br/economia/mcdonalds-inicia-parcelamento-de-lanches-em-3x-em-lojas-selecionadas-para-testes/",
-     "source": "CNN Brasil"
-    },
-    {
-     "title": "O que há de verdade na história do McDonald’s parcelado",
-     "url": "https://veja.abril.com.br/economia/mcdonalds-testa-parcelamento-em-ate-3-vezes-em-restaurantes-selecionados/",
-     "source": "VEJA"
-    }
-   ]
-  },
-  {
-   "term": "palmeiras futebol",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
-     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Quem é a nova aposta de Abel que vai ganhar minutos no Pameiras no Paulista",
-     "url": "https://www.dgabc.com.br/Noticia/4375863/quem-e-a-nova-aposta-de-abel-que-vai-ganhar-minutos-no-pameiras-no-paulista",
-     "source": "Diário do Grande ABC"
-    }
-   ]
-  },
-  {
-   "term": "dedé santana",
+   "term": "metacritic",
    "traffic": "100+",
    "news": [
     {
-     "title": "Aos 90, Dedé Santana mostra antes e depois de procedimento estético",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/23/aos-90-anos-humorista-mostra-antes-e-depois-de-nova-harmonizacao.ghtm",
-     "source": "UOL"
+     "title": "Qual é o pior jogo de 2026? Metacritic revela top 10 das piores pontuações do ano",
+     "url": "https://www.adrenaline.com.br/games/qual-e-o-pior-jogo-de-2026-metacritic-revela-top-10-das-piores-pontuacoes-do-ano/",
+     "source": "Adrenaline"
     },
     {
-     "title": "Antes e depois: Dedé Santana, aos 90 anos, inicia tratamento estético",
-     "url": "https://www.maisnovela.com.br/famosos/antes-e-depois-dede-santana-aos-90-anos-inicia-tratamento-estetico.phtml",
-     "source": "Mais Novela"
+     "title": "Os 10 piores jogos de 2026 segundo o Metacritic; veja a lista completa",
+     "url": "https://canaltech.com.br/games/os-10-piores-jogos-de-2026-segundo-o-metacritic-veja-a-lista-completa/",
+     "source": "Canaltech"
     }
    ]
   }
@@ -949,6 +912,10 @@
   }
  ],
  "puladas": {
+  "labubu-robotica-com-ia-da-asus-percebe-sua-presenca-e-fala-com-voce": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-24T06:59:54.723Z"
+  },
   "amazon-derruba-preco-do-mouse-gamer-logitech-g305-lightspeed-no-pix": {
    "motivo": "lista de ofertas",
    "em": "2026-12-24T03:58:48.527Z"
