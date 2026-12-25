@@ -1,147 +1,163 @@
 {
- "updated": "2026-12-24T21:59:05.956Z",
+ "updated": "2026-12-25T00:59:59.830Z",
  "searches": [
   {
-   "term": "hbomax",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Outro Canal: Após fusão com Paramount, HBO Max vai exibir 41 jogos da Libertadores por ano até 2030",
-     "url": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/apos-fusao-com-paramount-hbo-max-vai-exibir-41-jogos-da-libertadores-por-ano-ate-2030.shtml",
-     "source": "UOL"
-    },
-    {
-     "title": "HBO Max vai transmitir 41 jogos da Libertadores para o Brasil em 2027",
-     "url": "https://www.estadao.com.br/esportes/futebol/hbo-max-vai-transmitir-41-jogos-da-libertadores-para-o-brasil-em-2027/",
-     "source": "Estadão"
-    }
-   ]
-  },
-  {
-   "term": "sacerdote",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Padre Júlio Lancellotti e mulher discutem após missa em igreja de SP e registram boletins de ocorrência",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/padre-julio-lancellotti-e-mulher-discutem-apos-missa-em-igreja-de-sp-e-registram-boletins-de-ocorrencia.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Fiel que discutiu com padre Júlio Lancellotti é investigada por perseguição",
-     "url": "https://www.metropoles.com/sao-paulo/fiel-que-discutiu-com-padre-julio-lancellotti-e-investigada-por-perseguicao",
-     "source": "Metrópoles"
-    }
-   ]
-  },
-  {
-   "term": "granizo",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Defesa Civil emite alerta severo para chuva forte e risco de granizo após SP bater recorde de calor pelo 3º dia seguido",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/defesa-civil-emite-alerta-severo-para-chuva-forte-e-risco-de-granizo-apos-sp-bater-recorde-de-calor-pelo-3o-dia-seguido.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "4 regiões de SP entram em estado de atenção; 87 mil imóveis sem luz",
-     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/chuva-sao-paulo-vespera-de-natal-2026.ghtm",
-     "source": "UOL Notícias"
-    }
-   ]
-  },
-  {
-   "term": "índice de calor",
-   "traffic": "10000+",
-   "news": [
-    {
-     "title": "Rio registra máxima de 39,4ºC na véspera de Natal",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/rio-registra-maxima-de-394oc-na-vespera-de-natal.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Sensação térmica no Rio pode chegar a 44°C no Natal e SP deve registrar novo recorde de calor",
-     "url": "https://www.estadao.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-no-natal-e-sp-deve-registrar-novo-recorde-de-calor-npr/",
-     "source": "Estadão"
-    }
-   ]
-  },
-  {
-   "term": "donald trump",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/24/por-que-as-tensoes-entre-eua-e-cuba-estao-crescendo-agora.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
-     "url": "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/",
-     "source": "CNN Brasil"
-    }
-   ]
-  },
-  {
-   "term": "dona do pedaço",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Resumo de A Dona do Pedaço: Próximo capítulo da novela, sexta, 25 de dezembro",
-     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/resumo-de-a-dona-do-pedaco-proximo-capitulo-da-novela-sexta-25-de-dezembro-161013",
-     "source": "Notícias da TV"
-    },
-    {
-     "title": "Régis se endivida no jogo, Gladys flagra furto e Jô arma plano contra Maria da Paz em A Dona do Pedaço nesta terça (23 de dezembro)",
-     "url": "https://www.correio24horas.com.br/em-alta/regis-se-endivida-no-jogo-gladys-flagra-furto-e-jo-arma-plano-contra-maria-da-paz-em-a-dona-do-pedaco-nesta-terca-23-de-dezembro-1226",
-     "source": "Jornal Correio"
-    }
-   ]
-  },
-  {
-   "term": "previsão do tempo uberlandia",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Uberlândia pode registrar temperaturas de até 39°C durante o fim de semana de Natal",
-     "url": "https://g1.globo.com/mg/triangulo-mineiro/mg2-uberlandia/video/uberlandia-pode-registrar-temperaturas-de-ate-39c-durante-o-fim-de-semana-de-natal-15360281.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Previsão do tempo hoje para Uberlândia (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/mg/triangulo-mineiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-uberlandia-mg-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "jogador",
+   "term": "sorteio",
    "traffic": "500+",
    "news": [
     {
-     "title": "Jornal inglês elege os 100 melhores jogadores do ano sem nenhum brasileiro no Top 10",
-     "url": "https://www.estadao.com.br/esportes/futebol/jornal-ingles-elege-os-100-melhores-jogadores-do-ano-sem-nenhum-brasileiro-no-top-10/",
-     "source": "Estadão"
+     "title": "Quina hoje, concurso 7195: confira o resultado sorteado nesta 5ª feira (24)",
+     "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7195-confira-o-resultado-sorteado-nesta-5a-feira-24/",
+     "source": "InfoMoney"
     },
     {
-     "title": "Jornal elege 100 melhores do mundo com sete brasileiros, mas nenhum no top 10",
-     "url": "https://www.espn.com.br/futebol/artigo/_/id/17674102/jornal-elege-100-melhores-mundo-sete-brasileiros-nenhum-top-10",
-     "source": "ESPN Brasil"
+     "title": "Confira os números sorteados nas loterias de quarta-feira | Diário do Grande ABC - Notícias e informações",
+     "url": "https://www.dgabc.com.br/Noticia/4376137/confira-os-numeros-sorteados-nas-loterias-de-quarta-feira",
+     "source": "Diário do Grande ABC"
     }
    ]
   },
   {
-   "term": "toguro",
+   "term": "jogo jogo",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Novo jogo grátis misterioso da Epic Games já está disponível; resgate agora (23)",
+     "url": "https://www.estadao.com.br/tecmundo/voxel/novo-jogo-gratis-misterioso-da-epic-games-ja-esta-disponivel-resgate-agora-23/",
+     "source": "Estadão"
+    },
+    {
+     "title": "Jogo Sea of Stars para PC de graça neste Natal - resgate agora!",
+     "url": "https://www.adrenaline.com.br/games/pc-games/jogo-sea-of-stars-para-pc-de-graca-neste-natal-resgate-agora/",
+     "source": "Adrenaline"
+    }
+   ]
+  },
+  {
+   "term": "programação globo hoje",
    "traffic": "100+",
    "news": [
     {
-     "title": "Toguro impressiona ao mostrar evolução física em menos de 50 dias",
-     "url": "https://gente.ig.com.br/colunas/burburinho/2026-12-23/toguro-impressiona-ao-mostrar-evolucao-fisica-em-menos-de-50-dias.html",
-     "source": "iG Gente"
+     "title": "Sessão da Tarde hoje: Qual filme a Globo exibe nesta quinta-feira (24/12/2026)",
+     "url": "https://capricho.abril.com.br/entretenimento/sessao-da-tarde-hoje-qual-filme-a-globo-exibe-nesta-quinta-feira-24-12-2026/",
+     "source": "Capricho"
+    }
+   ]
+  },
+  {
+   "term": "nuvem prateleira",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "VÍDEO mostra nuvem prateleira que espanta banhistas de praia do RS: 'Parece que o mundo vai acabar hoje'",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/24/video-nuvem-prateleira-espanta-banhistas-de-praia-do-rs.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Not��cias - Nuvem shelf cloud impressiona moradores e toma conta das redes em Crissiumal e região",
+     "url": "https://guiacrissiumal.com.br/noticias/22-12-2026-Nuvem_shelf_cloud_impressiona_moradores_e_toma_conta_das_redes_em_Crissiumal_e_regiao",
+     "source": "Guia Crissiumal"
+    }
+   ]
+  },
+  {
+   "term": "jogos",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Tabela detalhada da Taça Guanabara 2027",
+     "url": "https://www.fferj.com.br/noticias/tabela-detalhada-da-taca-guanabara-2027",
+     "source": "FERJ"
+    },
+    {
+     "title": "Fluminense estreia no Carioca dia 13 de janeiro; confira a tabela detalhada",
+     "url": "https://www.fluminense.com.br/noticia/fluminense-estreia-no-carioca-dia-13-de-janeiro-confira-a-tabela-detalhada",
+     "source": "Fluminense Football Club"
+    }
+   ]
+  },
+  {
+   "term": "brasileirão série b",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Anresf analisa pedido de oito clubes da Série B sobre gastos do Remo; vice da CBF explica fiscalização",
+     "url": "https://ge.globo.com/pa/futebol/brasileirao-serie-b/noticia/2026/12/23/anresf-analisa-movimento-de-oito-clubes-da-serie-b-sobre-gastos-do-remo-vice-da-cbf-explica-fiscalizacao.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Pagamentos no Remo avançam com quitação de salários e imagem",
+     "url": "https://dol.com.br/esporte/remo/971776/pagamentos-no-remo-avancam-com-quitacao-de-salarios-e-imagem",
+     "source": "DOL"
+    }
+   ]
+  },
+  {
+   "term": "flamengo x palmeiras",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Flamengo terá jogo do Campeonato Carioca no dia seguinte à Supercopa",
+     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/flamengo-tera-jogo-do-campeonato-carioca-no-dia-seguinte-a-supercopa.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Rodrigo Mattos: Rivalidade e apelo levam CBF a optar por Flamengo x Palmeiras em Brasília",
+     "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/24/rivalidade-e-apelo-levam-cbf-a-optar-por-flamengo-x-palmeiras-em-brasilia.htm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "linha 12-safira",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Vento derruba galpão sobre trilhos e paralisa trens para aeroporto de Guarulhos e zona leste de São Paulo",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/vento-derruba-galpao-sobre-trilhos-e-paralisa-trens-para-aeroporto-de-guarulhos-e-zona-leste-de-sao-paulo.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/na-vespera-de-natal-queda-de-estrutura-metalica-interrompe-linha-de-trem-que-liga-sp-ao-aeroporto-de-guarulhos.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "serra do corvo branco",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Com show nacional e grande público, governador Jorginho Mello inaugura pavimentação histórica da Serra do Corvo Branco",
+     "url": "https://noticias.sc.gov.br/com-show-nacional-e-grande-publico-governador-jorginho-mello-inaugura-pavimentacao-historica-da-serra-do-corvo-branco/",
+     "source": "Santa Catarina"
+    },
+    {
+     "title": "Com curvas de 180 graus, Serra do Corvo Branco reabre em SC com três restrições permanentes para veículos",
+     "url": "https://www.nsctotal.com.br/transito/com-curvas-de-180-graus-serra-do-corvo-branco-reabre-em-sc-com-tres-restricoes-permanentes-para-veiculos",
+     "source": "NSC Total"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "12 gadgets de até R$ 30 que servem como lembrancinha de Natal",
+   "url": "https://canaltech.com.br/produtos/12-gadgets-de-ate-r-30-que-servem-como-lembrancinha-de-natal/",
+   "source": "Canaltech",
+   "date": "2026-12-24T23:00:06.000Z",
+   "desc": "Fim de ano quase nunca se resume a um único presente. Entre colegas de trabalho, familiares, vizinhos e amigos próximos, a lista cresce rápido, e apostar em \"mimos\" de até R$ 30 é uma boa alternativa para fugir da tradicional caixa de chocolates sem pesar no orçamento. Mesmo nessa faixa de preço mais enxuta, existem…",
+   "deal": true
+  },
+  {
+   "title": "6 filmes não tão óbvios para assistir no Natal",
+   "url": "https://canaltech.com.br/entretenimento/filmes-nao-tao-obvios-para-assistir-no-natal/",
+   "source": "Canaltech",
+   "date": "2026-12-24T22:00:05.000Z",
+   "desc": "Quando pensamos em filmes natalinos, títulos como Esqueceram de Mim (1990) e O Grinch (2000) aparecem como figurinhas carimbadas em toda maratona temática de fim de ano. Mas existem alguns filmes que, embora não sejam explicitamente sobre o Natal, podem ser assistidos nessa época do ano para fugir do óbvio. Quem gosta…",
+   "deal": true
+  },
   {
    "title": "O que é Vision AI Companion?",
    "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
@@ -839,22 +855,6 @@
    "deal": false
   },
   {
-   "title": "Clint Eastwood morre aos 96 anos; relembre principais obras do ícone do cinema",
-   "url": "https://canaltech.com.br/entretenimento/clint-eastwood-morre-aos-96-anos-relembre-principais-obras-do-icone-do-cinema/",
-   "source": "Canaltech",
-   "date": "2026-12-23T12:01:29.000Z",
-   "desc": "Ícone absoluto do cinema, Clint Eastwood faleceu na tarde de terça-feira (22) aos 96 anos de idade. A morte do ator foi confirmada por um porta-voz da família ao The New York Times, que afirmou que Eastwood morreu em seu rancho na Califórnia, nos Estados Unidos, por causas naturais. Em comunicado oficial a respeito do…",
-   "deal": false
-  },
-  {
-   "title": "Não saia de férias antes de verificar esses 5 itens no carro",
-   "url": "https://canaltech.com.br/carros/nao-saia-de-ferias-antes-de-verificar-esses-5-itens-no-carro/",
-   "source": "Canaltech",
-   "date": "2026-12-23T09:57:00.000Z",
-   "desc": "Com a chegada das férias de fim de ano, muita gente começa a preparar as malas e planejar o roteiro. Mas, antes de colocar a família no carro e seguir viagem, também é importante conferir se tudo está em ordem para enfrentar trajetos mais longos. Isso não significa que seja necessário contratar uma revisão de férias…",
-   "deal": false
-  },
-  {
    "title": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
    "url": "https://tecnoblog.net/noticias/amazon-meli-shopee-e-mais-lojas-tem-48-horas-para-derrubar-anuncios/",
    "source": "Tecnoblog",
@@ -1024,6 +1024,18 @@
   }
  ],
  "puladas": {
+  "8-achadinhos-tech-da-xiaomi-para-dar-de-presente-no-natal": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-25T00:59:19.481Z"
+  },
+  "barato-do-dia-galaxy-watch-8-40-mm-custa-menos-de-r-900-no-magalu": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-25T00:58:51.050Z"
+  },
+  "samsung-galaxy-buds-core-ja-eram-baratos-mas-estao-ainda-mais-com-cupo": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-25T00:58:47.459Z"
+  },
   "5-relogios-inteligentes-para-comprar-de-ultima-hora-no-natal": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-24T21:59:05.866Z"
