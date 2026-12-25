@@ -2109,6 +2109,38 @@
   "date": "2026-12-21T20:02:00.000Z",
   "written": "2026-12-22T06:59:40.773Z"
  },
+ "camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-ap": {
+  "title": "Celular feito para durar pouco pode virar problema para o fabricante: entenda o projeto que falta só a sanção",
+  "intro": "Sabe aquele celular que ainda está inteiro, mas de repente fica limitado ou deixa de funcionar com o que você precisa? Um projeto de lei quer impedir que isso seja planejado pela marca. O texto passou pela Câmara no dia 21 de dezembro e agora só depende da assinatura do presidente Lula para virar lei.",
+  "body": [
+   {
+    "h": "O que é obsolescência programada"
+   },
+   "O nome é complicado, mas a ideia é simples: a empresa encurta de propósito a vida do aparelho para empurrar o consumidor até a próxima novidade da loja. Isso pode acontecer quando recursos são cortados ou quando o produto perde a compatibilidade com tecnologias de que precisa para trabalhar direito. Celulares, tablets e computadores estão entre os alvos mais conhecidos.",
+   {
+    "h": "O que as marcas não vão poder fazer"
+   },
+   "Pelas novas regras, fica vetado projetar um produto, ou uma peça dele, para se desgastar antes da hora. Também entram na lista os bloqueios de função e os avisos de falha ou incompatibilidade que atrapalhem quem só quer usar o aparelho normalmente.",
+   "Outra mudança mexe com quem já levou o telefone na assistência do bairro. Um conserto feito fora da rede oficial deixa de ser motivo para a marca negar atendimento depois. E o dono do aparelho ganha direito de acesso às ferramentas necessárias para o reparo.",
+   {
+    "h": "Peças por cinco anos e informação na internet"
+   },
+   "Quem fabrica terá de garantir ferramentas e componentes de reposição durante pelo menos cinco anos, contados da chegada do produto às lojas. Além disso, cada empresa precisará manter um canal digital que explique como consertar e onde entram as peças e ferramentas de cada caso.",
+   {
+    "h": "O que ficou de fora"
+   },
+   "A proposta nasceu no Senado e os deputados não acrescentaram nada, apenas cortaram trechos. Um dos cortes derrubou a exigência mais longa para peças, que chegava a 20 anos. Outro diminuiu bastante o peso no bolso das empresas: a punição por negar o direito ao reparo, antes prevista em R$ 50 milhões, caiu para uma faixa que começa em R$ 10 mil e não passa de R$ 50 mil.",
+   "Saiu ainda a proibição de amarrar componentes a um número de série. A justificativa dos deputados foi proteger o Celular Seguro, programa que depende dessa identificação para impedir que telefones levados por ladrões voltem a ser usados.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "Por enquanto, nada muda na prática: depois de sancionada, a lei ainda leva seis meses para começar a valer. Quando isso acontecer, consertar deve se tornar uma opção mais realista antes de partir para um aparelho novo, já que haverá peça, ferramenta e orientação disponíveis por mais tempo. Até lá, vale incluir a facilidade de reparo na sua lista de critérios na hora de escolher o próximo celular ou notebook, e guardar a nota fiscal, que ajuda a comprovar a compra."
+  ],
+  "source": "g1 Tecnologia",
+  "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml",
+  "date": "2026-12-21T19:11:24.000Z",
+  "written": "2026-12-25T03:58:59.900Z"
+ },
  "gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-googl": {
   "title": "Gemini Helium chega para ser a IA rápida e barata do Google",
   "intro": "O Google colocou mais um nome na sua família de inteligência artificial. O Gemini Helium foi pensado para entregar respostas ligeiras gastando menos poder de computação, e a ideia é que ele cuide do trabalho pesado em volume, como rodar vários subagentes ao mesmo tempo e resolver tarefas do dia a dia que exigem algumas etapas.",
