@@ -1,120 +1,264 @@
 {
- "updated": "2026-12-25T12:59:31.959Z",
+ "updated": "2026-12-25T15:59:17.895Z",
  "searches": [
   {
-   "term": "o shopping abre dia 25 de dezembro",
+   "term": "barragem",
    "traffic": "100+",
    "news": [
     {
-     "title": "Natal: confira o que abre e fecha em Campo Grande nesta sexta-feira",
-     "url": "https://www.campograndenews.com.br/cidades/capital/natal-confira-o-que-abre-e-fecha-em-campo-grande-nesta-sexta-feira",
-     "source": "Campo Grande News"
-    },
-    {
-     "title": "Comércio e serviços do DF têm horários especiais na véspera e no feriado de Natal",
-     "url": "https://noticias.r7.com/brasilia/df-no-ar/video/comercio-e-servicos-do-df-tem-horarios-especiais-na-vespera-e-no-feriado-de-natal-24122026/",
-     "source": "R7"
-    }
-   ]
-  },
-  {
-   "term": "pep guardiola",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Klopp é surpreendido com mensagem de Guardiola durante entrevista: \"Estou muito chateado com você\"",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/25/klopp-e-surpreendido-com-mensagem-de-guardiola-durante-entrevista-estou-muito-chateado-com-voce.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Pep Guardiola surpreende Jürgen Klopp com recado em podcast",
-     "url": "https://agoralitoral.com.br/2026/12/25/klopp-e-surpreendido-com-mensagem-de-guardiola-durante-entrevista-estou-muito-chateado-com-voce/",
-     "source": "Agora Litoral"
-    }
-   ]
-  },
-  {
-   "term": "azul linhas aereas",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Fundo imobiliário eleva aluguel em 18,5% e renova contrato com a Azul até 2031",
-     "url": "https://www.infomoney.com.br/onde-investir/fundo-imobiliario-eleva-aluguel-em-185-e-renova-contrato-com-a-azul-ate-2031/",
-     "source": "InfoMoney"
-    },
-    {
-     "title": "Fato relevante Bresco: aditivo com Azul estende locação em Viracopos",
-     "url": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-bresco-aditivo-com-azul-estende-locacao-em-viracopos",
-     "source": "ativovirtual.com.br"
-    }
-   ]
-  },
-  {
-   "term": "paraguai",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Cercado por crises, Paraguai vê fim do \"boom econômico\" dos últimos anos",
-     "url": "https://www.metropoles.com/mundo/cercado-por-crises-paraguai-ve-fim-do-boom-economico-dos-ultimos-anos",
-     "source": "Metrópoles"
-    },
-    {
-     "title": "Minado por crise bancária, Paraguai vê presidente cair após intervenção no Ueno Bank",
-     "url": "https://www.diariodocentrodomundo.com.br/reduto-de-bolsonaristas-paraguai-comeca-2027-como-cavalo-pangare-apos-crise-bancaria/",
-     "source": "Diário do Centro do Mundo"
-    }
-   ]
-  },
-  {
-   "term": "o que abre hoje",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Véspera de Natal tem filas e supermercados lotados em Belém",
-     "url": "https://g1.globo.com/pa/para/videos-jornal-liberal-2-edicao/video/vespera-de-natal-tem-filas-e-supermercados-lotados-em-belem-15362540.ghtml",
+     "title": "Famílias passam natal sem água após impacto de enchentes no abastecimento em MS",
+     "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/25/familias-passam-natal-sem-agua-apos-impacto-de-enchentes-no-abastecimento-em-ms.ghtml",
      "source": "G1"
     },
     {
-     "title": "Veja o que abre e o que fecha neste feriado de Natal em Belém",
-     "url": "https://novo2026.portaldoholanda.com.br/belem/veja-o-que-abre-e-o-que-fecha-neste-feriado-de-natal-em-belem",
-     "source": "Portal do Holanda"
+     "title": "Prefeito associa rompimento de barragem ao agravamento das inundações",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/prefeito-associa-rompimento-de-barragem-ao-agravamento-das-inundacoes",
+     "source": "Campo Grande News"
     }
    ]
   },
   {
-   "term": "vampeta",
+   "term": "temperatura brasilia",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Previsão do tempo hoje para Brasília (DF): Sol com algumas nuvens; não chove",
+     "url": "https://g1.globo.com/df/distrito-federal/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-brasilia-df-sol-com-algumas-nuvens-nao-chove.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Com máxima de 34,3°C, DF tem véspera de Natal mais quente em 10 anos",
+     "url": "https://www.metropoles.com/distrito-federal/com-maxima-de-343c-df-tem-vespera-de-natal-mais-quente-em-10-anos",
+     "source": "Metrópoles"
+    }
+   ]
+  },
+  {
+   "term": "veículo elétrico",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Qual é o carro elétrico mais eficiente do Brasil? Veja o top 10 dos nossos testes em 2026",
+     "url": "https://insideevs.uol.com.br/news/820028/ranking-testes-eletricos-eficientes-2026/",
+     "source": "InsideEVs Brasil"
+    },
+    {
+     "title": "Quanto o Geely EX2 Pro gasta na tomada de casa para rodar 100 km? Como fazer a conta pela energia medida e pela tarifa residencial",
+     "url": "https://www.folhabv.com.br/comportamento/automotivo/quanto-o-geely-ex2-pro-gasta-na-tomada-de-casa-para-rodar-100-km-como-fazer-a-conta-pela-energia-medida-e-pela-tarifa-residencial/",
+     "source": "Folha BV"
+    }
+   ]
+  },
+  {
+   "term": "tempestade de inverno",
    "traffic": "100+",
    "news": [
     {
-     "title": "Vampeta crava principais campeões da temporada 2027 no futebol brasileiro",
-     "url": "https://www.otempo.com.br/sports/fora-de-campo/2026/12/24/vampeta-crava-principais-campeoes-da-temporada-2027-no-futebol-brasileiro",
-     "source": "O Tempo"
+     "title": "Tempestade deixa estragos e cancela mais de 780 voos nos EUA",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/25/tempestade-deixa-estragos-e-cancela-mais-de-780-voos-nos-eua.ghtm",
+     "source": "UOL Notícias"
     },
     {
-     "title": "Pentacampeão mundial com a Seleção Brasileira crava Atlético campeão em 2027",
-     "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/atletico/pentacampeao-mundial-com-a-selecao-brasileira-crava-atletico-campeao-em-2027/",
-     "source": "Rádio Itatiaia"
+     "title": "Forte tempestade atinge EUA no Natal, provoca inundações, cortes de energia e impacta voos",
+     "url": "https://www.cnnbrasil.com.br/internacional/forte-tempestade-atinge-eua-no-natal-provoca-inundacoes-cortes-de-energia-e-impacta-voos/",
+     "source": "CNN Brasil"
     }
    ]
   },
   {
-   "term": "galo",
-   "traffic": "5000+",
+   "term": "jogador ederson ex flamengo",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Papa Leão 14 pede paz e lamenta 'fios emaranhados' do mundo em Missa do Galo no Vaticano",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-pede-paz-e-lamenta-fios-emaranhados-do-mundo-em-missa-do-galo-no-vaticano.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "Ederson, ex-Fla, encerra quimioterapia contra câncer e ainda fará cirurgia",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/ederson-ex-fla-encerra-quimioterapia-contra-cancer-e-ainda-fara-cirurgia.ghtm",
+     "source": "UOL"
     },
     {
-     "title": "Papa cobra consciência diante de violações em guerras",
-     "url": "https://www.poder360.com.br/poder-internacional/papa-cobra-consciencia-diante-de-violacoes-em-guerras/",
-     "source": "Poder360"
+     "title": "Ex-Flamengo celebra fim de quimioterapia durante tratamento contra câncer",
+     "url": "https://www.tnh1.com.br/noticia/nid/ex-flamengo-celebra-fim-de-quimioterapia-durante-tratamento-contra-cancer/",
+     "source": "TNH1"
+    }
+   ]
+  },
+  {
+   "term": "medida provisória",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Justiça nega suspender efeito de MP que reduz prêmios sobre Mega da Virada",
+     "url": "https://www.metropoles.com/colunas/grande-angular/justica-nega-suspender-efeito-de-mp-que-reduz-premios-sobre-mega-da-virada",
+     "source": "Metrópoles"
+    },
+    {
+     "title": "Entenda MP que reduz prêmios da Mega da Virada 2026",
+     "url": "https://diariodonordeste.verdesmares.com.br/negocios/entenda-mp-que-reduz-premios-da-mega-da-virada-2026-1.3814241",
+     "source": "Diário do Nordeste"
+    }
+   ]
+  },
+  {
+   "term": "sorveteria",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "As 10 sorveterias favoritas dos seguidores do Mais Goiás em Goiânia",
+     "url": "https://www.maisgoias.com.br/divirta-se/gastronomia/onde-esta-o-melhor-sorvete-de-goiania-veja-as-10-sorveterias-mais-indicadas-pelos-seguidores-do-mais-goias/",
+     "source": "Mais Goiás"
+    },
+    {
+     "title": "Clint Eastwood era apaixonado por carros, tinha coleção rara e levou Ford às telas do cinema",
+     "url": "https://www.estadao.com.br/jornal-do-carro/cultura-automotiva/clint-eastwood-era-apaixonado-por-carros-tinha-colecao-rara-e-levou-ford-as-telas-do-cinema/",
+     "source": "Estadão"
+    }
+   ]
+  },
+  {
+   "term": "futebol feminino",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Inter anuncia Duda Luizelli como gerente de futebol feminino",
+     "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/inter-anuncia-duda-luizelli-como-gerente-de-futebol-feminino.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Duda Luizelli retorna ao Inter e é a nova Gerente de Futebol Feminino do Clube",
+     "url": "https://www.internacional.com.br/noticias/feminino/duda-luizelli-retorna-ao-inter-e-e-a-nova-gerente-de-futebol-feminino-do-clube",
+     "source": "Sport Club Internacional"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "GTA VI chegou à Xbox e a seleção de jogos em promoção está imperdível",
+   "url": "https://olhardigital.com.br/2026/12/25/reviews/gta-vi-chegou-a-xbox-e-a-selecao-de-jogos-em-promocao-esta-imperdivel/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T15:20:00.000Z",
+   "desc": "Se você tem um Xbox Series X/S ou Xbox One e está em busca de títulos para renovar a biblioteca, esta é uma boa hora para agir. Reunimos três opções em oferta na Amazon, incluindo o aguardadíssimo Grand Theft Auto VI, que chegou com tudo para o console da Microsoft. Confira cada um deles abaixo. […]",
+   "deal": true
+  },
+  {
+   "title": "Onda de calor põe 16 estados e DF em alerta vermelho até dia 28",
+   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/onda-de-calor-poe-16-estados-e-df-em-alerta-vermelho-ate-dia-28/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T15:15:16.000Z",
+   "desc": "Calor e chuva terão distribuição desigual no Natal: veja quais regiões devem registrar pancadas e onde o tempo ficará mais seco",
+   "deal": false
+  },
+  {
+   "title": "10 lançamentos de carros que marcaram o ano de 2026",
+   "url": "https://canaltech.com.br/carros/10-lancamentos-de-carros-que-marcaram-o-ano-de-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-25T15:03:00.000Z",
+   "desc": "O Brasil viveu um ano movimentado no setor automotivo. Diversos lançamentos de novos modelos, marcas chinesas estreando e carros repletos de tecnologia ampliaram o leque de opções para quem busca renovar a garagem, seja no segmento dos tradicionais, a combustão, ou no de eletrificados, puros ou híbridos. Hatches,…",
+   "deal": true
+  },
+  {
+   "title": "Hora de renovar seu tablet: veja as melhores opções em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/25/reviews/hora-de-renovar-seu-tablet-veja-as-melhores-opcoes-em-promocao-na-amazon-4/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T15:00:00.000Z",
+   "desc": "Se você está pensando em comprar um tablet ou presentear alguém com um, o momento é ótimo. Reunimos três ótimas opções disponíveis agora na Amazon — entre modelos acessíveis, top de linha e um acessório que vai bem com qualquer dispositivo. Confira! Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7″ O Galaxy…",
+   "deal": true
+  },
+  {
+   "title": "Apple supera rivais em ano turbulento mantendo gastos mínimos em IA",
+   "url": "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T14:49:05.000Z",
+   "desc": "A Apple economiza em investimentos e aquisições, mas a cautela na inteligência artificial pode abrir espaço para concorrentes avançarem",
+   "deal": false
+  },
+  {
+   "title": "Som que transforma qualquer sala: soundbars em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/25/reviews/som-que-transforma-qualquer-sala-soundbars-em-promocao-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T14:40:00.000Z",
+   "desc": "Se o som da sua TV já não satisfaz mais, esta é a hora certa de agir. Reunimos três opções de soundbars em promoção na Amazon para diferentes perfis e necessidades — de modelos compactos a sistemas 2.1 com subwoofer sem fio e suporte a Dolby Digital. Confira cada uma delas abaixo. JBL Cinema SB180 […]",
+   "deal": true
+  },
+  {
+   "title": "Som na caixa: as melhores caixas de som Bluetooth portáteis para qualquer ocasião",
+   "url": "https://olhardigital.com.br/2026/12/25/reviews/som-na-caixa-as-melhores-caixas-de-som-bluetooth-portateis-para-qualquer-ocasiao/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T14:20:00.000Z",
+   "desc": "Se você está em busca de uma boa caixa de som Bluetooth para levar à praia, usar numa festa ou carregar nas suas viagens, chegou ao lugar certo. Reunimos três opções portáteis com ótimas especificações, resistência à água e conectividade versátil — todas disponíveis na Amazon. Confira! Caixa de Som Bluetooth Portátil…",
+   "deal": true
+  },
+  {
+   "title": "Como agentes de IA da OpenAI criaram até um casamento virtual",
+   "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T14:14:58.000Z",
+   "desc": "Em teste de funcionário na OpenAI, 17 agentes de IA criaram poesias, um modelo chamado \"filha\" e até um videogame de casamento após burla de segurança",
+   "deal": false
+  },
+  {
+   "title": "5 tablets para presentear no Natal sem gastar como em um notebook",
+   "url": "https://canaltech.com.br/tablet/5-tablets-para-presentear-no-natal-sem-gastar-como-em-um-notebook/",
+   "source": "Canaltech",
+   "date": "2026-12-25T14:00:07.000Z",
+   "desc": "Um tablet pode ser um presente versátil para quem estuda, trabalha ou gosta de assistir a filmes e séries. A categoria também oferece alternativas mais acessíveis do que um notebook, especialmente para tarefas como ler PDFs, acompanhar videoaulas, navegar na internet e fazer anotações. A seguir, separamos alguns…",
+   "deal": true
+  },
+  {
+   "title": "10 presentes de até R$ 300 na Amazon para o Natal",
+   "url": "https://canaltech.com.br/produtos/10-presentes-de-ate-r-300-na-amazon-para-o-natal/",
+   "source": "Canaltech",
+   "date": "2026-12-25T14:00:04.000Z",
+   "desc": "Apostar em tecnologia no Natal é uma boa saída para presentear familiares, amigos próximos ou aquela pessoa especial com algo útil o ano inteiro. Com um teto de R$ 300 na Amazon, dá para encontrar eletrônicos de marcas conhecidas que acompanham a rotina em casa, no trabalho ou nas viagens de férias. Concentrar o…",
+   "deal": true
+  },
+  {
+   "title": "Por que é tão difícil para quem não é coreano ou chinês vencer o Mundial de LoL?",
+   "url": "https://olhardigital.com.br/2026/12/25/games-e-consoles/mundial-lol-hegemonia-coreia-do-sul-china-brasil/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T14:00:00.000Z",
+   "desc": "Cultura competitiva, investimento e formação de atletas ajudam a explicar a hegemonia da Coreia do Sul e da China no League of Legends",
+   "deal": false
+  },
+  {
+   "title": "Fones Bluetooth com boa bateria e qualidade de som em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/25/reviews/fones-bluetooth-com-boa-bateria-e-qualidade-de-som-em-promocao-na-amazon-10/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T14:00:00.000Z",
+   "desc": "Se você está em busca de um bom fone de ouvido sem fio, a Amazon reúne algumas opções interessantes com recursos que vão desde cancelamento de ruído ativo até alta autonomia de bateria. Separamos três modelos que chamam atenção pela relação entre funcionalidade e custo-benefício — dá uma olhada. Philips TAT1109 — Fone…",
+   "deal": true
+  },
+  {
+   "title": "Upgrade na memória: selecionamos as melhores RAMs DDR5 em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/25/reviews/upgrade-na-memoria-selecionamos-as-melhores-rams-ddr5-em-promocao-na-amazon-4/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T13:40:00.000Z",
+   "desc": "Se o seu computador está pedindo mais fôlego, este é o momento certo para investir em mais memória RAM. Separamos três opções de memórias DDR5 da xQuant disponíveis na Amazon — todas com boas especificações para quem busca desempenho no dia a dia ou em jogos. Confira: xQuant Memória RAM Gamer DDR5 8GB, 5200 MHz, […]",
+   "deal": true
+  },
+  {
+   "title": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+   "url": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
+   "source": "Tecnoblog",
+   "date": "2026-12-25T13:26:00.000Z",
+   "desc": "Investigação identificou centenas de trabalhos com números gerados por computador.",
+   "deal": false
+  },
+  {
+   "title": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+   "url": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+   "source": "Tecnoblog",
+   "date": "2026-12-25T13:09:00.000Z",
+   "desc": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA.",
+   "deal": false
+  },
+  {
+   "title": "Suspender ou hibernar no Windows 11: entenda a diferença e quando usar cada modo",
+   "url": "https://canaltech.com.br/software/windows-11-suspender-ou-hibernar-entenda-diferenca-quando-usar/",
+   "source": "Canaltech",
+   "date": "2026-12-25T13:00:00.000Z",
+   "desc": "Suspender e hibernar o Windows são duas opções para deixar o computador em repouso no lugar de desligá-lo completamente. Porém, cada modo tem um resultado diferente no desempenho e no consumo de energia. Em ambos os casos, o computador armazena programas abertos e atividades recentes para retomar o trabalho em pouco…",
+   "deal": false
+  },
   {
    "title": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
    "url": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
@@ -124,11 +268,11 @@
    "deal": false
   },
   {
-   "title": "Smartwatches em promoção: confira opções para todos os estilos",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/smartwatches-em-promocao-confira-opcoes-para-todos-os-estilos/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T12:20:00.000Z",
-   "desc": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que cobrem desde modelos mais robustos, com certificação militar, até alternativas compactas e acessíveis para o dia a dia. Dá uma olhada. Smartwatch com GPS, Grau Militar e Lanterna integrada…",
+   "title": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/papa-leao-faz-alerta-de-natal-sobre-ia-e-guerras-globais.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-25T12:01:53.000Z",
+   "desc": "Papa Leão XIV pede que mundo \"desperte\" para riscos da inteligência artificial O papa Leão XIV exortou o mundo, em uma fervorosa mensagem de Natal nesta sexta-feira, a \"despertar\" para os riscos da inteligência artificial e para o sofrimento humano na Ucrânia e em Gaza. ✅ Siga o canal de notícias internacionais do g1…",
    "deal": true
   },
   {
@@ -138,54 +282,6 @@
    "date": "2026-12-25T12:00:05.000Z",
    "desc": "Olhos expressivos, traços definidos e muita atitude são um estilo característico dos animes, com várias histórias que adaptam mangás e o próprio mundo dos games nas telinhas. Contudo, o contrário também é possível e vemos a arte ser consagrada nos jogos eletrônicos. Não é estranho ver histórias nascerem nas animações…",
    "deal": false
-  },
-  {
-   "title": "E-sports nas Olimpíadas: o que já existe e o que falta?",
-   "url": "https://olhardigital.com.br/2026/12/25/games-e-consoles/esports-olimpiadas-jogos-olimpicos-desafios/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T12:00:00.000Z",
-   "desc": "Apesar das iniciativas do Comitê Olímpico Internacional para aproximar os esportes eletrônicos do movimento olímpico, questões comerciais, regulatórias e estruturais ainda dificultam sua integração",
-   "deal": false
-  },
-  {
-   "title": "Hora de economizar: iPhones Apple em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-42/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T12:00:00.000Z",
-   "desc": "Se você está de olho em um iPhone novo, chegou a hora de agir. Reunimos três ótimas opções de iPhones Apple disponíveis na Amazon, entre modelos mais recentes e versões que seguem sendo referência em desempenho e qualidade. Confira cada um deles abaixo e escolha o que mais combina com você. Apple iPhone 16e de […]",
-   "deal": true
-  },
-  {
-   "title": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
-   "url": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T11:56:52.000Z",
-   "desc": "Especialistas alertam que os agentes de inteligência artificial, capazes de executar diferentes etapas de uma ofensiva cibernética com pouca intervenção humana, têm permitido que hackers realizem ataques com maior rapidez e em escala mais ampla",
-   "deal": false
-  },
-  {
-   "title": "Galaxy A07 ou A17? Separamos os melhores Smartphones Samsung em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/galaxy-a07-ou-a17-separamos-os-melhores-smartphones-samsung-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T11:40:00.000Z",
-   "desc": "A Samsung continua sendo uma das marcas mais buscadas quando o assunto é custo-benefício em smartphones, e a Amazon está com uma seleção interessante de modelos da linha Galaxy em promoção. Separamos três opções que valem atenção — do compacto A07 ao mais robusto A17 com proteção contra água e poeira. Dá uma olhada.…",
-   "deal": true
-  },
-  {
-   "title": "Fire TV Stick, Roku e mais: veja uma seleção de dispositivos de streaming em promoção",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/fire-tv-stick-roku-e-mais-veja-uma-selecao-de-dispositivos-de-streaming-em-promocao-3/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T11:20:00.000Z",
-   "desc": "Se você quer transformar qualquer televisor em uma smart TV ou simplesmente melhorar a experiência de streaming que já tem, este é um bom momento para agir. Reunimos três dispositivos em promoção na Amazon — entre eles opções da Amazon e da Roku — para diferentes perfis de uso e tipos de tela. Confira. Amazon […]",
-   "deal": true
-  },
-  {
-   "title": "Hora de renovar a sala: Smart TVs 4K em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/hora-de-renovar-a-sala-smart-tvs-4k-em-promocao-na-amazon-107/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T11:00:36.000Z",
-   "desc": "Se você está pensando em trocar a televisão da sala ou montar um setup mais moderno, este é um bom momento para pesquisar. Reunimos três Smart TVs 4K em promoção na Amazon — modelos de 43 e 55 polegadas das marcas LG e Hisense, com recursos como processamento por inteligência artificial, HDR avançado e compatibilidade…",
-   "deal": true
   },
   {
    "title": "Dos filmes para as séries: como as adaptações literárias encontraram na TV um novo caminho?",
@@ -204,36 +300,12 @@
    "deal": false
   },
   {
-   "title": "No clima do Natal, conheça 6 animais que também dão presentes",
-   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/no-clima-do-natal-conheca-6-animais-que-tambem-dao-presentes/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T09:30:00.000Z",
-   "desc": "De bolas de saliva a presas embrulhadas em seda, diferentes espécies oferecem presentes durante o acasalamento e até para seres humanos",
-   "deal": true
-  },
-  {
    "title": "Como entrar no programa Beta do YouTube no Android e iOS",
    "url": "https://canaltech.com.br/apps/como-entrar-no-programa-beta-do-youtube-no-android-e-ios/",
    "source": "Canaltech",
    "date": "2026-12-25T09:00:09.000Z",
    "desc": "O programa Beta do YouTube permite testar versões experimentais do aplicativo antes do lançamento para o público geral. Com isso, os participantes recebem acesso antecipado a novos recursos e ajudam o Google a identificar falhas e aprimorar a plataforma. As versões de teste funcionam como atualizações comuns do…",
    "deal": false
-  },
-  {
-   "title": "Resumo do OD: robôs avançam em 2026; Trump mira chips de IA e mais!",
-   "url": "https://olhardigital.com.br/2026/12/25/pro/resumo-do-od-robos-avancam-em-2026-trump-mira-chips-de-ia-e-mais/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T08:15:00.000Z",
-   "desc": "É Natal, mas a tecnologia continua movimentando o noticiário! Nesta quinta-feira (24), o presidente dos Estados Unidos, Donald Trump, confirmou que pretende sancionar uma lei que amplia as restrições à exportação de chips de inteligência artificial para a China. A decisão provocou uma reação de Pequim, que ameaça…",
-   "deal": false
-  },
-  {
-   "title": "Como um cometa de Natal mudou o que a astronomia sabia sobre o Universo",
-   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/como-um-cometa-de-natal-mudou-o-que-a-astronomia-sabia-sobre-o-universo/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T08:10:00.000Z",
-   "desc": "A descoberta de um cometa na noite de Natal de 1758 confirmou uma previsão histórica e mudou a maneira como a astronomia entendia o Universo",
-   "deal": true
   },
   {
    "title": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
@@ -828,43 +900,11 @@
    "deal": false
   },
   {
-   "title": "Loja dá spoiler do Galaxy Fit 4 e revela preço e visual da nova pulseira",
-   "url": "https://canaltech.com.br/smartwatch/loja-da-spoiler-do-galaxy-fit-4-e-revela-preco-e-visual-da-nova-pulseira/",
-   "source": "Canaltech",
-   "date": "2026-12-23T12:59:56.000Z",
-   "desc": "A Galaxy Fit 4 apareceu antes de um anúncio oficial da Samsung em uma loja do Azerbaijão. A Baku Electronics já exibe imagens da pulseira, informações técnicas e até uma opção para adicionar o produto ao carrinho, antecipando detalhes da próxima geração do acessório. As fotos mostram uma versão preta, com corpo…",
-   "deal": true
-  },
-  {
    "title": "Congresso aprova projeto que garante peças de reparo por cinco anos",
    "url": "https://tecnoblog.net/noticias/congresso-aprova-projeto-que-garante-pecas-de-reparo-por-cinco-anos/",
    "source": "Tecnoblog",
    "date": "2026-12-23T12:55:04.000Z",
    "desc": "Proposta combate a obsolescência programada e facilita o conserto de produtos fora das assistências autorizadas. Texto agora aguarda sanção presidencial.",
-   "deal": false
-  },
-  {
-   "title": "Brasil tem a energia que os data centers procuram; falta a regra",
-   "url": "https://canaltech.com.br/mercado/brasil-tem-energia-que-data-centers-procuram-falta-regra/",
-   "source": "Canaltech",
-   "date": "2026-12-23T12:48:57.000Z",
-   "desc": "A Harvard publicou na Nature Sustainability um estudo sobre os 403 maiores data centers dos Estados Unidos. A conclusão que virou manchete é que eles emitiram, em um ano, 25,7 milhões de toneladas de CO2, mais do que a Dinamarca inteira. Lido com calma, o estudo conta outra história. Os pesquisadores não mediram…",
-   "deal": false
-  },
-  {
-   "title": "Geladeira da Hisense tem TV ao vivo, toca música e até ensina a fazer drinks",
-   "url": "https://canaltech.com.br/eletro/geladeira-da-hisense-tem-tv-ao-vivo-toca-musica-e-ate-ensina-a-fazer-drinks/",
-   "source": "Canaltech",
-   "date": "2026-12-23T12:42:32.000Z",
-   "desc": "A Hisense apresentou a PureSmart Duo, uma geladeira de quatro portas com uma proposta diferente. O modelo tem uma tela inteligente de 21 polegadas, capaz de reproduzir TV ao vivo, músicas e outros conteúdos de entretenimento. O aparelho também oferece orientações para preparar drinks e outras bebidas. Anunciada…",
-   "deal": false
-  },
-  {
-   "title": "Samsung Wallet vai informar nível de bateria e até quilometragem do carro",
-   "url": "https://canaltech.com.br/apps/samsung-wallet-vai-informar-nivel-de-bateria-e-ate-quilometragem-do-carro/",
-   "source": "Canaltech",
-   "date": "2026-12-23T12:39:11.000Z",
-   "desc": "O Samsung Wallet pode ganhar uma função para consultar informações do carro pelo celular. Segundo uma descoberta do site SammyGuru, o aplicativo prepara uma seção chamada “Status do veículo”, integrada às chaves digitais armazenadas na carteira. A novidade ainda está em desenvolvimento e não foi liberada para o…",
    "deal": false
   },
   {
@@ -1076,22 +1116,6 @@
    "deal": false
   },
   {
-   "title": "iPhone Air (512 GB) despenca 55% e fica mais barato que iPhone 17",
-   "url": "https://tecnoblog.net/achados/iphone-air-512-gb-despenca-55-e-fica-mais-barato-que-iphone-17/",
-   "source": "Tecnoblog",
-   "date": "2026-12-22T13:35:21.000Z",
-   "desc": "iPhone Air tem tela de 120 Hz e chip A19 Pro mais potente que o equipado no iPhone 17; celular da Apple atinge o menor preço histórico, com 55% OFF no Pix no MeLi",
-   "deal": true
-  },
-  {
-   "title": "Muse agora pode conversar com agentes de IA de outras pessoas",
-   "url": "https://tecnoblog.net/noticias/muse-agora-pode-conversar-com-agentes-de-ia-de-outras-pessoas/",
-   "source": "Tecnoblog",
-   "date": "2026-12-22T12:58:43.000Z",
-   "desc": "Agentes da Meta podem trocar informações e organizar compromissos entre usuários. Recurso também deve chegar ao WhatsApp.",
-   "deal": false
-  },
-  {
    "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml",
    "source": "g1 Tecnologia",
@@ -1245,6 +1269,34 @@
   }
  ],
  "puladas": {
+  "apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-25T15:59:13.335Z"
+  },
+  "como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-25T15:59:13.335Z"
+  },
+  "10-lancamentos-de-carros-que-marcaram-o-ano-de-2026": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-25T15:59:13.331Z"
+  },
+  "som-que-transforma-qualquer-sala-soundbars-em-promocao-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-25T15:58:38.444Z"
+  },
+  "som-na-caixa-as-melhores-caixas-de-som-bluetooth-portateis-para-qualqu": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-25T15:58:38.444Z"
+  },
+  "hora-de-renovar-seu-tablet-veja-as-melhores-opcoes-em-promocao-na-amaz": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-25T15:58:38.383Z"
+  },
+  "gta-vi-chegou-a-xbox-e-a-selecao-de-jogos-em-promocao-esta-imperdivel": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-25T15:58:38.311Z"
+  },
   "galaxy-a07-ou-a17-separamos-os-melhores-smartphones-samsung-em-promoca": {
    "motivo": "lista de ofertas",
    "em": "2026-12-25T12:58:52.879Z"
