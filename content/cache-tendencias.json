@@ -1,120 +1,184 @@
 {
- "updated": "2026-12-25T18:59:38.333Z",
+ "updated": "2026-12-25T21:59:15.316Z",
  "searches": [
   {
-   "term": "samuel xavier",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Botafogo tem interesse na contratação de Samuel Xavier, do Fluminense",
-     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/botafogo-tem-interesse-na-contratacao-de-samuel-xavier-do-fluminense.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Multicampeão pelo Flu manifesta desejo de deixar o clube",
-     "url": "https://odia.ig.com.br/esporte/fluminense/2026/12/7334513-multicampeao-pelo-flu-manifesta-desejo-de-deixar-o-clube.html",
-     "source": "O Dia"
-    }
-   ]
-  },
-  {
-   "term": "mc donalds",
+   "term": "mcdonald's",
    "traffic": "200+",
    "news": [
     {
-     "title": "Antes brasileiro financiava casa própria, carro e geladeira, mas agora parcela fast-food",
-     "url": "https://entretenimento.r7.com/prisma/melhor-nao-ler/antes-brasileiro-financiava-casa-propria-carro-e-geladeira-mas-agora-parcela-fast-food-24122026/",
-     "source": "R7 Entretenimento"
+     "title": "TST condena McDonald’s a indenizar gestante mesmo sem certidão de nascimento da criança",
+     "url": "https://www.migalhas.com.br/quentes/470443/tst-condena-mcdonald-s-a-indenizar-gestante-sem-certidao-da-crianca",
+     "source": "Migalhas"
     },
     {
-     "title": "McDonald's testa parcelamento em até 3 vezes para gastos a partir de R$ 85",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/nova-forma-de-pagamento-mcdonalds-testa-parcelamento-em-3x-e-viraliza.ghtm",
-     "source": "UOL Economia"
+     "title": "Litoral do Paraná ganha supermercado com espaço kids e sobremesas famosas",
+     "url": "https://www.tribunapr.com.br/noticias/parana/litoral-do-parana-ganha-supermercado-com-espaco-kids-e-sobremesas-famosas/",
+     "source": "Tribuna do Paraná"
     }
    ]
   },
   {
-   "term": "sóstenes cavalcante",
-   "traffic": "100+",
+   "term": "previsão do tempo campinas",
+   "traffic": "200+",
    "news": [
     {
-     "title": "PF deflagra operação para investigar lavagem de dinheiro envolvendo plataformas de apostas esportivas",
-     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-para-investigar-lavagem-de-dinheiro-envolvendo-plataformas-de-apostas-esportivas",
-     "source": "Governo Federal"
-    },
-    {
-     "title": "Irmão de Cleitinho diz que silêncio da direita sobre Flávio o assusta",
-     "url": "https://www.metropoles.com/minas-gerais/irmao-de-cleitinho-diz-que-silencio-da-direita-sobre-flavio-o-assusta",
-     "source": "Metrópoles"
-    }
-   ]
-  },
-  {
-   "term": "onda de calor",
-   "traffic": "50000+",
-   "news": [
-    {
-     "title": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país",
-     "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/onda-de-calor-extremo-poe-mais-de-100-milhoes-de-pessoas-sob-alerta-de-grande-perigo-no-pais.ghtml",
+     "title": "Previsão do tempo hoje para Campinas (SP): Muitas nuvens o dia todo, com aberturas de sol",
+     "url": "https://g1.globo.com/sp/campinas-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-campinas-sp-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
      "source": "G1"
     },
     {
-     "title": "Termômetros chegam a 40,5°C, e ao menos 21 cidades de SP registram recorde de calor na véspera de Natal",
-     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/ate-405c-ao-menos-21-cidades-de-sp-registram-recorde-de-calor-na-vespera-de-natal.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "Sensação térmica de 40ºC: calor e temporais marcam o final de semana na RMC",
+     "url": "https://www.band.com.br/nacional/sp/sensacao-termica-de-40oc-calor-e-temporais-marcam-o-final-de-semana-na-rmc",
+     "source": "Band"
     }
    ]
   },
   {
-   "term": "climatempo",
+   "term": "grêmio amuzu",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Previsão Fim de Semana (26 e 27/12): calor de 41°C e temporais no último fim de semana do ano",
-     "url": "https://www.climatempo.com.br/noticia/fim-de-semana/previsao-fim-de-semana-26-e-27-12-calor-de-41c-e-temporais-no-ultimo-fim-de-semana-do-ano",
-     "source": "Climatempo"
+     "title": "Valores complicam renovação de Amuzu com o Grêmio; saiba mais",
+     "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/valores-complicam-renovacao-de-amuzu-com-o-gremio-saiba-mais.ghtml",
+     "source": "ge"
     },
     {
-     "title": "Calorão de até 44 °C tem data para castigar 3 estados, e em só um deles os 40 °C continuam no domingo",
-     "url": "https://www.otempo.com.br/tempo/2026/12/24/calorao-de-ate-44-c-tem-data-para-castigar-3-estados-e-em-so-um-deles-os-40-c-continuam",
-     "source": "O Tempo"
+     "title": "Amuzu não deve renovar contrato com o Grêmio",
+     "url": "https://www.correiodopovo.com.br/esportes/gr%C3%AAmio/amuzu-nao-deve-renovar-contrato-com-o-gremio-1.1775403",
+     "source": "Correio do Povo"
     }
    ]
   },
   {
-   "term": "kei nishikori",
+   "term": "rússia finlândia",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Otan diz que reforçará defesas após Finlândia abater suposto míssil russo",
+     "url": "https://www.cnnbrasil.com.br/internacional/otan-diz-que-reforcara-defesas-apos-finlandia-abater-suposto-missil-russo/",
+     "source": "CNN Brasil"
+    },
+    {
+     "title": "Papai Noel interceptado? Finlândia abate objeto voador misterioso e gera piadas",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/finlandia-abate-objeto-vindo-da-russia-e-gera-piadas-sobre-papai-noel.ghtm",
+     "source": "UOL Notícias"
+    }
+   ]
+  },
+  {
+   "term": "capotamento",
    "traffic": "200+",
    "news": [
     {
-     "title": "Nishikori analisa Big 4: \"Só Federer tinha um ponto fraco\"",
-     "url": "https://tenisbrasil.uol.com.br/nishikori-analisa-big-4-so-federer-tinha-um-ponto-fraco.html",
-     "source": "TenisBrasil"
+     "title": "Vídeo registra capotamento de viatura da Polícia Penal após manobra para evitar atropelamento em rodovia do RN",
+     "url": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/24/video-registra-capotamento-de-viatura-da-policia-penal-apos-manobra-para-evitar-atropelamento-em-rodovia-do-rn.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Nishikori diz que Federer era o único do Big 4 com uma fraqueza acentuada",
-     "url": "https://www.tenisnews.com.br/nishikori-diz-que-federer-unico-big-4-fraqueza/",
-     "source": "Tenis News"
+     "title": "Policial penal capota viatura após tentar desviar de pedestre no interior do RN",
+     "url": "https://tribunadonorte.com.br/policia/policial-penal-capota-viatura-apos-tentar-desviar-de-pedestre-no-interior-do-rn/",
+     "source": "Tribuna do Norte"
     }
    ]
   },
   {
-   "term": "jorge sampaoli",
+   "term": "aline gotschalg",
    "traffic": "100+",
    "news": [
     {
-     "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-     "url": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-     "source": "ESPN Brasil"
+     "title": "Ex-BBB Aline Gotschalg passa por cirurgia de emergência",
+     "url": "https://odia.ig.com.br/diversao/celebridades/2026/12/7334749-ex-bbb-aline-gotschalg-passa-por-cirurgia-de-emergencia.html",
+     "source": "O Dia"
     },
     {
-     "title": "Sampaoli se irritou com jeito de técnico de Filipe Luis no Flamengo, diz Landim",
-     "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/25/sampaoli-se-irritou-com-jeito-de-tecnico-de-filipe-luis-no-flamengo-diz-landim.htm",
-     "source": "UOL"
+     "title": "Internada às pressas, Aline Gotschalg desabafa sobre cirurgia de emergência no Natal",
+     "url": "https://tvprime.correiobraziliense.com.br/noticia/419958/celebridades/internada-as-pressas-aline-gotschalg-desabafa-sobre-cirurgia-de-emergencia-no-natal-25122026",
+     "source": "Correio Braziliense"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Robôs de IA sobrecarregam sites e dificultam acesso a acervos",
+   "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T21:07:26.000Z",
+   "desc": "Coletas automatizadas pressionam servidores e podem tirar acervos do ar, dificultando o trabalho de pesquisadores e o acesso do público",
+   "deal": false
+  },
+  {
+   "title": "O que é friendslop, o \"gênero\" que atraiu milhões de jogadores em 2026?",
+   "url": "https://canaltech.com.br/games/o-que-e-friendslop-genero-jogo/",
+   "source": "Canaltech",
+   "date": "2026-12-25T21:00:00.000Z",
+   "desc": "A pandemia mudou totalmente os rumos da indústria dos games, e não estamos falando somente da recessão com a qual o mercado passou a lidar após 2022. Neste período, os jogos eletrônicos viveram o seu auge, e não seria diferente. Pessoas de todo o mundo adotaram o \"fique em casa\", o que permitiu um número maior de…",
+   "deal": false
+  },
+  {
+   "title": "São Paulo, 40 graus? Cidade tem Natal mais quente desde o início das medições históricas",
+   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/sao-paulo-40-graus-cidade-tem-natal-mais-quente-desde-o-inicio-das-medicoes-historicas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T20:47:18.000Z",
+   "desc": "Capital registrou 36,6°C neste Natal. Na véspera, os termômetros chegaram a 36,9°C, a maior temperatura registrada na cidade em 2026.",
+   "deal": true
+  },
+  {
+   "title": "Quais carros a Ford vai lançar no Brasil em 2027?",
+   "url": "https://canaltech.com.br/carros/quais-carros-a-ford-vai-lancar-no-brasil-em-2027/",
+   "source": "Canaltech",
+   "date": "2026-12-25T20:01:00.000Z",
+   "desc": "A Ford confirmou uma agenda cheia para o Brasil em 2027, com novidades em diferentes segmentos. A fabricante vai ampliar a família Territory, lançar novas configurações da Ranger e trazer uma versão eletrificada do Bronco. A lista reúne oito novidades entre modelos e versões. A estratégia tem forte presença da…",
+   "deal": true
+  },
+  {
+   "title": "Rei Charles III alerta para que inteligência artificial não ofusque qualidades humanas",
+   "url": "https://olhardigital.com.br/2026/12/25/carros-e-tecnologia/rei-charles-iii-alerta-para-que-inteligencia-artificial-nao-ofusque-qualidades-humanas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T19:59:46.000Z",
+   "desc": "Em sua tradicional mensagem de Natal, monarca britânico destacou o potencial das novas tecnologias",
+   "deal": false
+  },
+  {
+   "title": "X libera artigos longos para contas gratuitas e faz atualizações no app para iOS",
+   "url": "https://olhardigital.com.br/2026/12/25/internet-e-redes-sociais/x-libera-artigos-longos-para-contas-gratuitas-e-faz-atualizacoes-no-app-para-ios/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T19:55:34.000Z",
+   "desc": "X libera artigos longos para contas grátis; oficialmente são até 25 mil caracteres, mas teste no lançamento atingiu 100 mil",
+   "deal": false
+  },
+  {
+   "title": "Volkswagen em crise: por que montadoras chinesas e carros elétricos ameaçam a gigante alemã",
+   "url": "https://olhardigital.com.br/2026/12/25/pro/volkswagen-em-crise-por-que-montadoras-chinesas-e-carros-eletricos-ameacam-a-gigante-alema/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T19:18:24.000Z",
+   "desc": "Prejuízo bilionário, dificuldades no desenvolvimento de softwares e perda de espaço na China pressionam a montadora alemã a reformular seus negócios.",
+   "deal": false
+  },
+  {
+   "title": "12 arquivos para imprimir em 3D e deixar seu setup mais organizado",
+   "url": "https://canaltech.com.br/produtos/12-arquivos-para-imprimir-em-3d-e-deixar-seu-setup-mais-organizado/",
+   "source": "Canaltech",
+   "date": "2026-12-25T19:00:00.000Z",
+   "desc": "Um setup organizado não depende apenas de móveis e acessórios caros. Com uma impressora 3D, dá para criar suportes sob medida, esconder cabos, guardar periféricos e aproveitar melhor cada espaço da mesa. Melhor ainda: muitos projetos são gratuitos e permitem personalizar cores e dimensões. Selecionamos 12 modelos…",
+   "deal": false
+  },
+  {
+   "title": "O que mais gostamos de assistir em 2026",
+   "url": "https://olhardigital.com.br/2026/12/25/cinema-e-streaming/o-que-mais-gostamos-de-assistir-em-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T19:00:00.000Z",
+   "desc": "Dez filmes e séries que marcaram nosso 2026, além das estreias da semana nos cinemas e streamings",
+   "deal": false
+  },
+  {
+   "title": "Como a tecnologia ajuda a identificar sinais de surtos de doenças no Brasil",
+   "url": "https://olhardigital.com.br/2026/12/25/medicina-e-saude/como-a-tecnologia-ajuda-a-identificar-sinais-de-surtos-de-doencas-no-brasil/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T18:39:10.000Z",
+   "desc": "A inteligência epidemiológica cruza dados de atendimentos, exames e atenção primária. Ampliar seu uso exige estrutura, equipes e formação",
+   "deal": false
+  },
   {
    "title": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria",
    "url": "https://canaltech.com.br/smartphone/celular-gamer-aguenta-quantas-horas-de-jogatina-testamos-a-bateria/",
@@ -138,6 +202,14 @@
    "date": "2026-12-25T17:30:00.000Z",
    "desc": "Deixar as compras de Natal para os últimos dias antes da ceia costuma significar shoppings cheios e poucas opções de preço intermediário nas lojas físicas. Para resolver a escolha sem sair de casa e gastando até R$ 200, o Mercado Livre é uma boa alternativa, e reúne desde periféricos e caixas de som até utilitários…",
    "deal": true
+  },
+  {
+   "title": "Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-25T17:15:24.000Z",
+   "desc": "Papa Leão XIV faz alerta sobre IA e guerras globais O rei Charles III fez um apelo nesta sexta-feira (25) para que os avanços tecnológicos não \"ofusquem\" a humanidade das pessoas em sua tradicional mensagem de Natal, na qual mencionou as mudanças provocadas pela inteligência artificial (IA) e as preocupações geradas…",
+   "deal": false
   },
   {
    "title": "Ataque cibernético expõe dados de 860 mil viajantes na Coreia do Sul",
@@ -180,68 +252,12 @@
    "deal": true
   },
   {
-   "title": "GTA VI chegou à Xbox e a seleção de jogos em promoção está imperdível",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/gta-vi-chegou-a-xbox-e-a-selecao-de-jogos-em-promocao-esta-imperdivel/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T15:20:00.000Z",
-   "desc": "Se você tem um Xbox Series X/S ou Xbox One e está em busca de títulos para renovar a biblioteca, esta é uma boa hora para agir. Reunimos três opções em oferta na Amazon, incluindo o aguardadíssimo Grand Theft Auto VI, que chegou com tudo para o console da Microsoft. Confira cada um deles abaixo. […]",
-   "deal": true
-  },
-  {
-   "title": "Onda de calor põe 16 estados e DF em alerta vermelho até dia 28",
-   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/onda-de-calor-poe-16-estados-e-df-em-alerta-vermelho-ate-dia-28/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T15:15:16.000Z",
-   "desc": "Calor e chuva terão distribuição desigual no Natal: veja quais regiões devem registrar pancadas e onde o tempo ficará mais seco",
-   "deal": false
-  },
-  {
    "title": "10 lançamentos de carros que marcaram o ano de 2026",
    "url": "https://canaltech.com.br/carros/10-lancamentos-de-carros-que-marcaram-o-ano-de-2026/",
    "source": "Canaltech",
    "date": "2026-12-25T15:03:00.000Z",
    "desc": "O Brasil viveu um ano movimentado no setor automotivo. Diversos lançamentos de novos modelos, marcas chinesas estreando e carros repletos de tecnologia ampliaram o leque de opções para quem busca renovar a garagem, seja no segmento dos tradicionais, a combustão, ou no de eletrificados, puros ou híbridos. Hatches,…",
    "deal": true
-  },
-  {
-   "title": "Hora de renovar seu tablet: veja as melhores opções em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/hora-de-renovar-seu-tablet-veja-as-melhores-opcoes-em-promocao-na-amazon-4/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T15:00:00.000Z",
-   "desc": "Se você está pensando em comprar um tablet ou presentear alguém com um, o momento é ótimo. Reunimos três ótimas opções disponíveis agora na Amazon — entre modelos acessíveis, top de linha e um acessório que vai bem com qualquer dispositivo. Confira! Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7″ O Galaxy…",
-   "deal": true
-  },
-  {
-   "title": "Apple supera rivais em ano turbulento mantendo gastos mínimos em IA",
-   "url": "https://olhardigital.com.br/2026/12/25/pro/apple-supera-rivais-em-ano-turbulento-mantendo-gastos-minimos-em-ia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T14:49:05.000Z",
-   "desc": "A Apple economiza em investimentos e aquisições, mas a cautela na inteligência artificial pode abrir espaço para concorrentes avançarem",
-   "deal": false
-  },
-  {
-   "title": "Som que transforma qualquer sala: soundbars em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/som-que-transforma-qualquer-sala-soundbars-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T14:40:00.000Z",
-   "desc": "Se o som da sua TV já não satisfaz mais, esta é a hora certa de agir. Reunimos três opções de soundbars em promoção na Amazon para diferentes perfis e necessidades — de modelos compactos a sistemas 2.1 com subwoofer sem fio e suporte a Dolby Digital. Confira cada uma delas abaixo. JBL Cinema SB180 […]",
-   "deal": true
-  },
-  {
-   "title": "Som na caixa: as melhores caixas de som Bluetooth portáteis para qualquer ocasião",
-   "url": "https://olhardigital.com.br/2026/12/25/reviews/som-na-caixa-as-melhores-caixas-de-som-bluetooth-portateis-para-qualquer-ocasiao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T14:20:00.000Z",
-   "desc": "Se você está em busca de uma boa caixa de som Bluetooth para levar à praia, usar numa festa ou carregar nas suas viagens, chegou ao lugar certo. Reunimos três opções portáteis com ótimas especificações, resistência à água e conectividade versátil — todas disponíveis na Amazon. Confira! Caixa de Som Bluetooth Portátil…",
-   "deal": true
-  },
-  {
-   "title": "Como agentes de IA da OpenAI criaram até um casamento virtual",
-   "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual/",
-   "source": "Olhar Digital",
-   "date": "2026-12-25T14:14:58.000Z",
-   "desc": "Em teste de funcionário na OpenAI, 17 agentes de IA criaram poesias, um modelo chamado \"filha\" e até um videogame de casamento após burla de segurança",
-   "deal": false
   },
   {
    "title": "5 tablets para presentear no Natal sem gastar como em um notebook",
@@ -292,6 +308,14 @@
    "deal": false
   },
   {
+   "title": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/papa-leao-faz-alerta-de-natal-sobre-ia-e-guerras-globais.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-25T12:01:53.000Z",
+   "desc": "Papa Leão XIV pede que mundo \"desperte\" para riscos da inteligência artificial O papa Leão XIV exortou o mundo, em uma fervorosa mensagem de Natal nesta sexta-feira, a \"despertar\" para os riscos da inteligência artificial e para o sofrimento humano na Ucrânia e em Gaza. ✅ Siga o canal de notícias internacionais do g1…",
+   "deal": true
+  },
+  {
    "title": "10 jogos inspirados em anime que brilharam em 2026",
    "url": "https://canaltech.com.br/games/melhores-jogos-inspirados-em-anime-lancados-2026/",
    "source": "Canaltech",
@@ -321,6 +345,14 @@
    "source": "Canaltech",
    "date": "2026-12-25T09:00:09.000Z",
    "desc": "O programa Beta do YouTube permite testar versões experimentais do aplicativo antes do lançamento para o público geral. Com isso, os participantes recebem acesso antecipado a novos recursos e ajudam o Google a identificar falhas e aprimorar a plataforma. As versões de teste funcionam como atualizações comuns do…",
+   "deal": false
+  },
+  {
+   "title": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-25T06:30:41.000Z",
+   "desc": "Cybercrime; hacker; crimes digitais; crimes virtuais Kevin Horvart/Unplash A agência alfandegária da Coreia do Sul informou nesta sexta-feira (25) que um ataque cibernético, supostamente realizado por inteligência artificial, comprometeu seu sistema de declaração online para viajantes, expondo os dados pessoais de…",
    "deal": false
   },
   {
@@ -362,6 +394,14 @@
    "date": "2026-12-24T19:00:00.000Z",
    "desc": "O Brasil não é um palco apenas para jogadores, com uma infinidade de desenvolvedores que produzem games em território nacional. Todos conhecem sucessos como A.I.L.A., Horizon Chase Turbo e outras sagas, mas só em 2026 saíram muitos títulos impressionantes do nosso país. Não é mistério para ninguém que o nosso mercado…",
    "deal": true
+  },
+  {
+   "title": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-24T18:51:47.000Z",
+   "desc": "Congresso americano restringe exportações de chips O presidente dos Estados Unidos, Donald Trump, disse nesta quinta-feira (24) que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de IA americanos, apesar do risco de retaliação chinesa. Siga o canal do g1 no WhatsApp Em entrevista à…",
+   "deal": false
   },
   {
    "title": "4 ótimos processadores para fazer overclock no PC gamer",
@@ -476,6 +516,22 @@
    "deal": false
   },
   {
+   "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-24T13:25:57.000Z",
+   "desc": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que…",
+   "deal": false
+  },
+  {
+   "title": "Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/24/justica-da-holanda-manda-meta-suspender-vendas-de-oculos-inteligentes-por-risco-a-privacidade.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-24T13:03:03.000Z",
+   "desc": "CEO da Meta, Mark Zuckerberg, experimenta os óculos inteligentes da Meta. Carlos Barria/Reuters A Justiça da Holanda determinou nesta quinta-feira (24) que a Meta suspenda imediatamente as vendas de seus óculos inteligentes no país. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 O tribunal entendeu que os…",
+   "deal": false
+  },
+  {
    "title": "O que é plus addressing? Entenda como funcionam e aprenda a usar os apelidos do Gmail",
    "url": "https://canaltech.com.br/internet-e-redes-sociais/gmail-o-que-e-plus-addressing-como-funciona/",
    "source": "Canaltech",
@@ -530,6 +586,14 @@
    "date": "2026-12-24T09:00:00.000Z",
    "desc": "Nem todo presente precisa sair de uma loja. Com uma impressora 3D, é possível criar objetos personalizados, acessórios úteis e até pequenas peças decorativas que dificilmente seriam encontradas em qualquer prateleira de shopping. A vantagem é poder escolher cores, adaptar dimensões e produzir algo com a cara de quem…",
    "deal": true
+  },
+  {
+   "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-24T08:00:00.000Z",
+   "desc": "Candidatos a emprego observam um cartaz com vagas disponíveis durante uma feira de empregos em Bengaluru, Índia. REUTERS/Priyanshu Singh Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia. Ao longo desse período, milhões de recém-formados,…",
+   "deal": false
   },
   {
    "title": "Por que Vingadores: Guerras Secretas é a oportunidade ideal para reiniciar o MCU?",
@@ -764,30 +828,6 @@
    "deal": false
   },
   {
-   "title": "Esses foram os 10 carros mais roubados de 2026 em São Paulo",
-   "url": "https://canaltech.com.br/carros/esses-foram-os-10-carros-mais-roubados-de-2026-em-sao-paulo/",
-   "source": "Canaltech",
-   "date": "2026-12-23T15:54:00.000Z",
-   "desc": "Um levantamento da Ituran Brasil, baseado em dados da Secretaria da Segurança Pública de São Paulo (SSP-SP), revelou quais foram os carros mais roubados e furtados na Grande São Paulo em 2026. O estudo considera as ocorrências registradas entre janeiro e outubro. O Hyundai HB20 ficou na primeira posição, seguido por…",
-   "deal": false
-  },
-  {
-   "title": "Google admite que IA reduz acessos a sites e depois apaga post",
-   "url": "https://canaltech.com.br/internet-e-redes-sociais/google-admite-que-ia-reduz-acessos-a-sites-e-depois-apaga-post/",
-   "source": "Canaltech",
-   "date": "2026-12-23T15:40:00.000Z",
-   "desc": "O Google reconheceu que a IA integrada à busca reduz cliques e acessos aos sites que produziram o conteúdo original. O reconhecimento veio em post no blog do Google Cloud, mas o material foi tirado do ar dias depois. De acordo com o site Search Engine Land, que teve acesso à publicação original,",
-   "deal": false
-  },
-  {
-   "title": "Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\"",
-   "url": "https://canaltech.com.br/entretenimento/daniel-radcliffe-descarta-voltar-como-harry-potter-nao-tenho-vontade/",
-   "source": "Canaltech",
-   "date": "2026-12-23T15:24:00.000Z",
-   "desc": "O ator Daniel Radcliffe (Truque de Mestre: 2º Ato e Weird: The Al Yankovic Story) afirmou que não deseja voltar ao papel de Harry Potter na peça teatral Harry Potter e a Criança Amaldiçoada — que funciona como sequência oficial dos livros e filmes. Após o retorno de Rupert Grint (Batem à Porta e Ebenezer e os…",
-   "deal": false
-  },
-  {
    "title": "Smart TV Samsung OLED 55” de 120 Hz registra 32% OFF no Magazine Luiza",
    "url": "https://tecnoblog.net/achados/smart-tv-samsung-oled-55-de-120-hz-registra-32-off-no-magazine-luiza/",
    "source": "Tecnoblog",
@@ -852,6 +892,46 @@
    "deal": false
   },
   {
+   "title": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T12:11:03.000Z",
+   "desc": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente dos Estados Unidos, Donald Trump, não quis dizer se assinará um projeto de lei que reforçaria os controles sobre as exportações de chips avançados de IA, mas afirmou…",
+   "deal": false
+  },
+  {
+   "title": "Tesla é processada após morte de médico em acidente com piloto automático",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T11:50:45.000Z",
+   "desc": "Um Tesla Cybertruck está estacionado no pátio de uma unidade da Tesla no bairro de Queens, em Nova York, nos Estados Unidos. Reuters A família de um médico que morreu em um acidente de trânsito em 2025, no estado de Illinois, nos Estados Unidos, entrou com um processo contra a Tesla. Os familiares alegam que o sistema…",
+   "deal": false
+  },
+  {
+   "title": "Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T07:00:01.000Z",
+   "desc": "O primeiro-ministro Mark Carney afirma que os canadenses devem manter \"uma quantia modesta\" de dinheiro em espécie para o caso de interrupções digitais temporárias. Getty Images O Canadá corre para tranquilizar seus cidadãos de que seus depósitos bancários estão seguros em meio à crescente preocupação com ciberataques…",
+   "deal": false
+  },
+  {
+   "title": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T06:00:00.000Z",
+   "desc": "Reuters (via BBC) A OpenAI, criadora de serviços como o ChatGPT, interrompeu um experimento após agentes criados pela empresa apresentarem comportamentos inesperados, incluindo a construção de um mundo virtual para um casamento coletivo e o convite a um funcionário da própria organização. O projeto, concebido para uso…",
+   "deal": false
+  },
+  {
+   "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/23/ia-risco-bancos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-23T05:00:00.000Z",
+   "desc": "Especialista em cibersegurança fala sobre os principais riscos dos apps de monitoramento À medida que a inteligência artificial (IA) avança em ritmo vertiginoso, novas ameaças cibernéticas levantam preocupações sobre a segurança da infraestrutura digital que sustenta os serviços bancários online, as criptomoedas e o…",
+   "deal": false
+  },
+  {
    "title": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
    "url": "https://tecnoblog.net/noticias/amazon-meli-shopee-e-mais-lojas-tem-48-horas-para-derrubar-anuncios/",
    "source": "Tecnoblog",
@@ -900,11 +980,27 @@
    "deal": false
   },
   {
+   "title": "X fora do ar? Rede social tem instabilidade nesta terça-feira",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/x-fora-do-ar-rede-social-tem-instabilidade-nesta-terca-feira.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T19:13:49.000Z",
+   "desc": "Logo do X REUTERS A rede social X (antigo twitter) apresentou instabilidade nesta terça-feira (22). Segundo o Downdetector, as notificações sobre o erro começaram por volta das 15h (horário de Brasília) e ultrapassaram 540 registros às 16h. Por volta das 17h, a situação já havia se normalizado, com queda nas…",
+   "deal": false
+  },
+  {
    "title": "Google corrige 16 falhas de segurança no Chrome",
    "url": "https://tecnoblog.net/noticias/google-corrige-16-falhas-de-seguranca-no-chrome/",
    "source": "Tecnoblog",
    "date": "2026-12-22T18:40:16.000Z",
    "desc": "Atualização inclui correção para uma vulnerabilidade crítica e 13 graves. Nova versão também está sendo distribuída para Android.",
+   "deal": false
+  },
+  {
+   "title": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T17:58:54.000Z",
+   "desc": "Senado aprova projeto com regras econômicas para as \"big techs\" - empresas de tecnologia A Itália ampliou a cobrança de impostos sobre grandes empresas de tecnologia e passou a mirar o Spotify, o TikTok e o Google, dono do YouTube. O país investiga se essas plataformas deixaram de pagar o Imposto sobre Valor Agregado…",
    "deal": false
   },
   {
@@ -993,6 +1089,142 @@
    "source": "Tecnoblog",
    "date": "2026-12-22T13:40:07.000Z",
    "desc": "Falha impediu parte dos jogadores de entrar nas contas e acessar jogos. Foi a segunda grande interrupção da plataforma em 2026.",
+   "deal": false
+  },
+  {
+   "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T10:36:48.000Z",
+   "desc": "Ann Wang/Reuters Indonésia, Singapura, Tailândia, Malásia e… Brasil. A presença do país na lista de destinos que passaram a enfrentar restrições para importar chips de inteligência artificial (IA) de empresas americanas a partir de novembro chamou atenção. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 É o…",
+   "deal": false
+  },
+  {
+   "title": "Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-22T06:00:00.000Z",
+   "desc": "Celular Seguro Reprodução/TV Globo Antes de viajar ou participar das festas de fim de ano, uma forma de reduzir os prejuízos em caso de roubo, furto ou perda do celular é cadastrar o aparelho no Celular Seguro. A plataforma do governo federal permite enviar alertas a operadoras de telefonia, bancos e outras…",
+   "deal": false
+  },
+  {
+   "title": "Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T22:13:53.000Z",
+   "desc": "Empresas da China driblam restrições dos EUA para acessar chips de IA O Congresso dos Estados Unidos aprovou, nesta segunda-feira (21), uma série de medidas para reforçar os controles de exportação de chips semicondutores, em meio a temores de uma espionagem da China na corrida tecnológica envolvendo a inteligência…",
+   "deal": false
+  },
+  {
+   "title": "Anthropic, criadora do Claude, lança novos modelos de IA com regras de segurança mais rígidas",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/anthropic-novos-modelos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T21:41:56.000Z",
+   "desc": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time' A Anthropic, empresa responsável pelo Claude, anunciou nesta segunda-feira (21) o lançamento de dois novos modelos de inteligência artificial (IA): o Claude Opus 5.6 e o Claude Sonnet 5.6. Segundo a empresa, as novas versões oferecem…",
+   "deal": true
+  },
+  {
+   "title": "IA da DeepSeek consegue invadir sistemas e roubar dados em menos de 5 minutos, aponta estudo",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T20:34:19.000Z",
+   "desc": "O DeepSeek mostrou que a China também pode desenvolver os \"cérebros\" da IA Reuters Modelos de inteligência artificial (IA) com pesos abertos, como o DeepSeek V4.1 Flash, conseguem explorar falhas de segurança e roubar dados em menos de cinco minutos, a um custo inferior a US$ 0,25, segundo testes da startup de…",
+   "deal": false
+  },
+  {
+   "title": "Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T19:11:24.000Z",
+   "desc": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que cria regras contra a chamada obsolescência programada de dispositivos eletrônicos como celulares e computadores. O texto coloca que empresas não podem atuar para diminuir a durabilidade de produtos no mercado brasileiro. 🔎 A obsolescência…",
+   "deal": false
+  },
+  {
+   "title": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T17:43:47.000Z",
+   "desc": "Congresso realiza votações hoje: IA é um dos itens de sessão que antecede recesso A OpenAI, criadora do ChatGPT, anunciou nesta segunda-feira (21) que vai permitir que algumas empresas e pesquisadores tenham acesso a modelos avançados de inteligência artificial (IA) que, até agora, eram utilizados internamente pela…",
+   "deal": false
+  },
+  {
+   "title": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T12:34:23.000Z",
+   "desc": "CEO da Nvidia Jensen Huang. Kevin Lamarque / Reuters Investidores ativistas apresentaram duas propostas à Nvidia para facilitar a destituição de membros do conselho de administração e exigir mais transparência sobre os gastos da empresa com lobby. As iniciativas aumentam a pressão sobre os conselheiros, questionados…",
+   "deal": false
+  },
+  {
+   "title": "Nove pessoas são indiciadas por ataque hacker milionário a banco francês",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/21/nove-pessoas-sao-indiciadas-por-ataque-hacker-milionario-a-banco-frances.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T09:45:30.000Z",
+   "desc": "Confissão de suspeito preso por ataque hacker detalha esquema que desviou mais de R$ 540 milhões Fantástico Nove pessoas foram indiciadas e cinco tiveram a prisão preventiva decretada por suspeita de participação em um ciberataque ao banco francês Crédit Mutuel Arkéa. Os criminosos conseguiram roubar parte dos…",
+   "deal": false
+  },
+  {
+   "title": "OpenAI interrompe experimento após agentes de IA organizarem casamento coletivo",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento-coletivo.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-21T03:32:01.000Z",
+   "desc": "Foto ilustrativa mostra o logo do ChatGPT, da OpenAI, na França. Relatos de usuários levantam alertas sobre possíveis delírios ligados ao uso intenso de chatbots de IA. SEBASTIEN BOZON / AFP A OpenAI informou que interrompeu um experimento envolvendo um modelo de IA interno depois que agentes começaram a perseguir…",
+   "deal": false
+  },
+  {
+   "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-20T19:09:31.000Z",
+   "desc": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP O Senado dos Estados Unidos aprovou neste domingo (20) três projetos de lei para reforçar o controle das exportações de chips após o escândalo envolvendo a fabricante Nvidia, o que pode provocar uma reação negativa da…",
+   "deal": false
+  },
+  {
+   "title": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-20T13:42:41.000Z",
+   "desc": "Experimento do MIT mostra como sinais de rádio e inteligência artificial permitem reproduzir os movimentos de uma pessoa mesmo quando ela está atrás de uma parede Reprodução/MIT Após a devastadora avalanche ocorrida no Nepal em 2026, acreditava-se que houvesse centenas de sobreviventes presos no subsolo. Siga o canal…",
+   "deal": false
+  },
+  {
+   "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-20T03:00:01.000Z",
+   "desc": "ANPD recebeu mais de mil comunicações de incidentes de segurança em 2026 Getty Images via BBC Nos últimos meses, empresas de diferentes setores em vários países comunicaram ataques hackers que podem ter exposto dados pessoais de milhares de pessoas. No Brasil, uma série de casos também chamou a atenção. Entre eles…",
+   "deal": false
+  },
+  {
+   "title": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/19/como-ferramenta-de-ia-esta-turbinando-ataques-hackers-caos-na-ciberseguranca-chegou.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T18:05:55.000Z",
+   "desc": "A Austrália foi um dos países a registrar ataques cibernéticos que elevaram a temperatura de refrigeradores de supermercados Asanka Ratnayake/Getty Images via BBC Observe a imagem abaixo. Cada logotipo representa uma organização atingida por um ataque cibernético desde o início de novembro. Nenhum setor parece estar a…",
+   "deal": false
+  },
+  {
+   "title": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/19/o-que-e-a-singularidade-da-ia-e-quando-saberemos-que-as-maquinas-superarao-os-humanos.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T17:18:39.000Z",
+   "desc": "Uma das grandes questões levantadas pela singularidade é qual papel nós, seres humanos, desempenharíamos em um mundo no qual as máquinas fossem mais inteligentes do que nós Getty Images O que é mais inteligente: a humanidade como um todo ou a tecnologia que criamos? Por enquanto, a humanidade. Pelo menos é o que…",
+   "deal": false
+  },
+  {
+   "title": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T08:00:00.000Z",
+   "desc": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos receios em relação à capacidade da inteligência artificial…",
+   "deal": false
+  },
+  {
+   "title": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-19T06:00:01.000Z",
+   "desc": "Gravidez, mulher grávida. Reprodução/DPESP A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que apresentou uma declaração médica adulterada para justificar uma falta. Durante a investigação, a empresa encontrou, no histórico pessoal da trabalhadora no ChatGPT, um pedido…",
    "deal": false
   }
  ],
