@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-25T03:58:59.979Z",
+ "updated": "2026-12-25T09:59:43.523Z",
  "searches": [
+  {
+   "term": "penhora",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "TJ mantém penhora de 10% da aposentadoria de idoso de 72 anos para pagar dívida",
+     "url": "https://www.fatosdematogrosso.com.br/juridico/tj-mantem-penhora-de-10-da-aposentadoria-de-idoso-de-72-anos-para-pagar-divida/21505",
+     "source": "Fatos de Mato Grosso"
+    }
+   ]
+  },
+  {
+   "term": "em",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Entenda por que Felipe Anderson e Emiliano Martínez podem ser os primeiros a deixar o Palmeiras",
+     "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/entenda-por-que-felipe-anderson-e-emiliano-martinez-podem-ser-os-primeiros-a-deixar-o-palmeiras.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Receita de R$ 1,3 bi e R$ 442 mi em vendas: as contas do Palmeiras em 2027",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/receita-de-r-13-bi-e-r-442-mi-em-vendas-as-contas-do-palmeiras-em-2027.ghtm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "prio3",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "PRIO (PRIO3) aprova R$ 1,15 bi em dividendos e nova recompra de até 10%",
+     "url": "https://investidor10.com.br/noticias/prio-prio3-aprova-r-1-15-bi-em-dividendos-e-nova-recompra-de-ate-10-124664/",
+     "source": "Investidor10"
+    },
+    {
+     "title": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027",
+     "url": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
+     "source": "InfoMoney"
+    }
+   ]
+  },
+  {
+   "term": "o",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Klopp é surpreendido com mensagem de Guardiola durante entrevista: \"Estou muito chateado com você\"",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/25/klopp-e-surpreendido-com-mensagem-de-guardiola-durante-entrevista-estou-muito-chateado-com-voce.ghtml",
+     "source": "ge"
+    }
+   ]
+  },
+  {
+   "term": "190",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Concurso Prefeitura de Gramado-RS 26/27: Sai edital com 190 vagas de até R$ 6.458",
+     "url": "https://www.acheconcursos.com.br/concursos-rio-grande-do-sul/concurso-prefeitura-de-gramado-rs-26-27-edital-190-vagas-95580",
+     "source": "Ache Concursos"
+    },
+    {
+     "title": "Estudantes do ensino médio e superior podem conquistar oportunidades na Prefeitura de Gramado",
+     "url": "https://hortensiasnews.com.br/estudantes-do-ensino-medio-e-superior-podem-conquistar-oportunidades-na-prefeitura-de-gramado/49148",
+     "source": "Hortênsias News"
+    }
+   ]
+  },
   {
    "term": "argentina",
    "traffic": "100+",
@@ -16,111 +86,65 @@
      "source": "InfoMoney"
     }
    ]
-  },
-  {
-   "term": "190",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Concurso Prefeitura de Gramado-RS 26/27: Sai edital com 190 vagas de até R$ 6.458",
-     "url": "https://www.acheconcursos.com.br/concursos-rio-grande-do-sul/concurso-prefeitura-de-gramado-rs-26-27-edital-190-vagas-95580",
-     "source": "Ache Concursos"
-    },
-    {
-     "title": "Estudantes do ensino médio e superior podem conquistar oportunidades na Prefeitura de Gramado",
-     "url": "https://hortensiasnews.com.br/estudantes-do-ensino-medio-e-superior-podem-conquistar-oportunidades-na-prefeitura-de-gramado/49148",
-     "source": "Hortênsias News"
-    }
-   ]
-  },
-  {
-   "term": "ano novo",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Baladas, restaurantes, bares e hotéis da capital paulista têm agenda plural para o Réveillon",
-     "url": "https://guia.folha.uol.com.br/restaurantes/2026/12/baladas-restaurantes-bares-e-hoteis-da-capital-paulista-tem-agenda-plural-para-o-reveillon.shtml",
-     "source": "Guia Folha"
-    },
-    {
-     "title": "Restaurantes da Zona Oeste com menus especiais para o Natal",
-     "url": "https://www.estadao.com.br/paladar/restaurantes-e-bares/restaurantes-da-zona-oeste-com-menus-especiais-para-o-natal/",
-     "source": "Estadão"
-    }
-   ]
-  },
-  {
-   "term": "virginia",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "De biquíni de oncinha, Ana Castela exibe abdômen trincado sob calor de 34°C",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/24/biquini-oncinha-ana-castela-exibe-abdomen.ghtm",
-     "source": "UOL"
-    }
-   ]
-  },
-  {
-   "term": "desenho",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "8 aberturas de desenhos que ficaram famosas no Brasil",
-     "url": "https://www.legiaodosherois.com.br/lista/8-aberturas-de-desenhos-que-ficaram-famosas-no-brasil.html",
-     "source": "Legião dos Heróis"
-    },
-    {
-     "title": "Idosa sai de cirurgia com caveira desenhada na perna em hospital de Vila Velha",
-     "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/24/idosa-sai-de-cirurgia-com-caveira-desenhada-na-perna-em-hospital-de-vila-velha.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "ps5",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "PlayStation inicia Promoção de Férias; grandes jogos em oferta",
-     "url": "https://www.adrenaline.com.br/games/playstation/playstation-inicia-promocao-de-ferias-grandes-jogos-em-oferta/",
-     "source": "Adrenaline"
-    },
-    {
-     "title": "The Last of Us Part II e mais games de PS5 e PS4 com até 90% OFF",
-     "url": "https://www.estadao.com.br/tecmundo/voxel/the-last-of-us-part-ii-e-mais-games-de-ps5-e-ps4-com-ate-90-off/",
-     "source": "Estadão"
-    }
-   ]
-  },
-  {
-   "term": "arnold schwarzenegger",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Em 1990, Macaulay Culkin desbancou Xuxa, Paquitas e Arnold Schwarzenegger no Brasil; com salário de US$ 1 milhão, astro de 'Esqueceram de Mim' fez piada ao falar de Donald Trump",
-     "url": "https://www.purepeople.com.br/noticia/feliz-natal-esqueceram-de-mim-classico-filme-desbancou-xuxa-paquitas-stallone-e-schwarzenegger-no-brasil-no-fim-do-ano-em-1990-numeros_a427901/1",
-     "source": "Purepeople"
-    }
-   ]
-  },
-  {
-   "term": "paulo ricardo",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Paulo Ricardo volta a São Paulo com turnê \"Reinventar\"",
-     "url": "https://g1.globo.com/globonews/jornal-globonews/video/paulo-ricardo-volta-a-sao-paulo-com-turne-reinventar-15354087.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Amadeu Brutus vence o 'The Voice Brasil 2026'",
-     "url": "https://www.gazetadigital.com.br/variedades/celebridades/amadeu-brutus-vence-o-the-voice-brasil-2026/868791",
-     "source": "Gazeta Digital"
-    }
-   ]
   }
  ],
  "news": [
+  {
+   "title": "No clima do Natal, conheça 6 animais que também dão presentes",
+   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/no-clima-do-natal-conheca-6-animais-que-tambem-dao-presentes/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T09:30:00.000Z",
+   "desc": "De bolas de saliva a presas embrulhadas em seda, diferentes espécies oferecem presentes durante o acasalamento e até para seres humanos",
+   "deal": true
+  },
+  {
+   "title": "Como entrar no programa Beta do YouTube no Android e iOS",
+   "url": "https://canaltech.com.br/apps/como-entrar-no-programa-beta-do-youtube-no-android-e-ios/",
+   "source": "Canaltech",
+   "date": "2026-12-25T09:00:09.000Z",
+   "desc": "O programa Beta do YouTube permite testar versões experimentais do aplicativo antes do lançamento para o público geral. Com isso, os participantes recebem acesso antecipado a novos recursos e ajudam o Google a identificar falhas e aprimorar a plataforma. As versões de teste funcionam como atualizações comuns do…",
+   "deal": false
+  },
+  {
+   "title": "Resumo do OD: robôs avançam em 2026; Trump mira chips de IA e mais!",
+   "url": "https://olhardigital.com.br/2026/12/25/pro/resumo-do-od-robos-avancam-em-2026-trump-mira-chips-de-ia-e-mais/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T08:15:00.000Z",
+   "desc": "É Natal, mas a tecnologia continua movimentando o noticiário! Nesta quinta-feira (24), o presidente dos Estados Unidos, Donald Trump, confirmou que pretende sancionar uma lei que amplia as restrições à exportação de chips de inteligência artificial para a China. A decisão provocou uma reação de Pequim, que ameaça…",
+   "deal": false
+  },
+  {
+   "title": "Como um cometa de Natal mudou o que a astronomia sabia sobre o Universo",
+   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/como-um-cometa-de-natal-mudou-o-que-a-astronomia-sabia-sobre-o-universo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T08:10:00.000Z",
+   "desc": "A descoberta de um cometa na noite de Natal de 1758 confirmou uma previsão histórica e mudou a maneira como a astronomia entendia o Universo",
+   "deal": true
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta sexta-feira 25/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-sexta-feira-25-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T07:28:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 25 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "O maior avanço dos robôs em 2026 não foi a cambalhota que você viu no TikTok",
+   "url": "https://olhardigital.com.br/2026/12/25/robotica/o-maior-avanco-dos-robos-em-2026-nao-foi-a-cambalhota-que-voce-viu-no-tiktok/",
+   "source": "Olhar Digital",
+   "date": "2026-12-25T07:02:00.000Z",
+   "desc": "A IA agora entende melhor o ambiente, mas o mundo real ainda cobra preço alto por falhas; entenda o que mudou no mundo dos robôs em 2026",
+   "deal": false
+  },
+  {
+   "title": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-25T06:30:41.000Z",
+   "desc": "Cybercrime; hacker; crimes digitais; crimes virtuais Kevin Horvart/Unplash A agência alfandegária da Coreia do Sul informou nesta sexta-feira (25) que um ataque cibernético, supostamente realizado por inteligência artificial, comprometeu seu sistema de declaração online para viajantes, expondo os dados pessoais de…",
+   "deal": false
+  },
   {
    "title": "12 gadgets de até R$ 30 que servem como lembrancinha de Natal",
    "url": "https://canaltech.com.br/produtos/12-gadgets-de-ate-r-30-que-servem-como-lembrancinha-de-natal/",
@@ -210,14 +234,6 @@
    "deal": false
   },
   {
-   "title": "Robô explorador da NASA bate recorde de permanência em Marte",
-   "url": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/robo-explorador-da-nasa-bate-recorde-de-permanencia-em-marte/",
-   "source": "Olhar Digital",
-   "date": "2026-12-24T18:32:38.000Z",
-   "desc": "O rover Curiosity bate recorde em Marte e segue investigando sinais de água e condições favoráveis à vida no planeta",
-   "deal": false
-  },
-  {
    "title": "4 ótimos processadores para fazer overclock no PC gamer",
    "url": "https://canaltech.com.br/hardware/otimos-processadores-para-fazer-overclock-pc-gamer/",
    "source": "Canaltech",
@@ -242,14 +258,6 @@
    "deal": false
   },
   {
-   "title": "IA identifica teste nuclear da China em foto de 1968 da missão Apollo 8",
-   "url": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/ia-identifica-teste-nuclear-da-china-em-foto-de-1968-da-missao-apollo-8/",
-   "source": "Olhar Digital",
-   "date": "2026-12-24T16:26:20.000Z",
-   "desc": "Pesquisador usou o modelo de IA Opus 5.6, da Anthropic, para identificar um teste nuclear chinês em fotografias feitas pela missão Apollo 8 em 1968",
-   "deal": false
-  },
-  {
    "title": "7 consoles temáticos de Zelda mais bonitos",
    "url": "https://canaltech.com.br/games/consoles-tematicos-zelda-mais-bonitos/",
    "source": "Canaltech",
@@ -263,30 +271,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-24T15:50:35.000Z",
    "desc": "Midea AI Ecomaster está 17% mais barato em oferta no Magazine Luiza. Modelo utiliza tecnologia Inverter e inteligência artificial integrada em diversas funções presentes",
-   "deal": true
-  },
-  {
-   "title": "Smartwatches em promoção: veja uma seleção com ótimas opções na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/24/reviews/smartwatches-em-promocao-veja-uma-selecao-com-otimas-opcoes-na-amazon-9/",
-   "source": "Olhar Digital",
-   "date": "2026-12-24T15:40:00.000Z",
-   "desc": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três opções em promoção na Amazon que valem a atenção — entre elas, modelos Samsung Galaxy Fit3 e um smartwatch feminino com tela AMOLED. Confira: Samsung Galaxy Fit3 — Rosé A versão rosé do Galaxy Fit3 entrega as […]",
-   "deal": true
-  },
-  {
-   "title": "China ameaça retaliar se EUA restringirem exportação de chips de IA",
-   "url": "https://olhardigital.com.br/2026/12/24/pro/china-ameaca-retaliar-se-eua-restringirem-exportacao-de-chips-de-ia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-24T15:39:25.000Z",
-   "desc": "China ameaça adotar contramedidas se Trump sancionar projeto dos EUA que amplia restrições à exportação de chips de IA",
-   "deal": false
-  },
-  {
-   "title": "GTA VI no Xbox e mais: selecionamos os melhores jogos em promoção agora",
-   "url": "https://olhardigital.com.br/2026/12/24/reviews/gta-vi-no-xbox-e-mais-selecionamos-os-melhores-jogos-em-promocao-agora/",
-   "source": "Olhar Digital",
-   "date": "2026-12-24T15:20:00.000Z",
-   "desc": "Se você tem um Xbox e está de olho em bons jogos, chegou a hora certa. Reunimos uma seleção com três títulos em oferta na Amazon — de um dos lançamentos mais aguardados dos últimos anos a um clássico que agrada toda a família. Dá uma olhada. Grand Theft Auto VI – Xbox Series X/S […]",
    "deal": true
   },
   {
@@ -866,14 +850,6 @@
    "deal": false
   },
   {
-   "title": "Veja como regularizar dívidas do pedágio Free Flow antes de viajar",
-   "url": "https://canaltech.com.br/carros/veja-como-regularizar-dividas-do-pedagio-free-flow-antes-de-viajar/",
-   "source": "Canaltech",
-   "date": "2026-12-23T12:03:00.000Z",
-   "desc": "Quem passou por pórticos de pedágio eletrônico e não pagou a tarifa precisa resolver a situação antes de pegar a estrada novamente. O sistema free flow continua cobrando normalmente, mesmo sem praças físicas ou cancelas, e a falta de pagamento pode gerar consequências financeiras e administrativas. O prazo excepcional…",
-   "deal": false
-  },
-  {
    "title": "Tesla é processada após morte de médico em acidente com piloto automático",
    "url": "https://g1.globo.com/carros/noticia/2026/12/23/tesla-e-processada-apos-morte-de-medico-em-acidente-com-piloto-automatico.ghtml",
    "source": "g1 Tecnologia",
@@ -1240,30 +1216,6 @@
    "date": "2026-12-18T19:26:46.000Z",
    "desc": "Megaspeed Reprodução/TV Globo Os Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Singapura no centro do escândalo envolvendo a Nvidia e seu CEO, Jensen Huang. A atualização da lista foi…",
    "deal": false
-  },
-  {
-   "title": "Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/18/elizabeth-holmes-pede-anulacao-condenacao-fraude.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-18T09:51:59.000Z",
-   "desc": "Elizabeth Holmes em cena de 'Tudo pode ser visto' Divulgação Elizabeth Holmes, fundadora de uma startup do Vale do Silício que caiu em desgraça, pediu na quinta-feira (17) a anulação de sua condenação por quatro acusações de fraude contra os investidores que apoiaram sua empresa. ✅ Siga o canal de notícias…",
-   "deal": false
-  },
-  {
-   "title": "O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
-   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/o-anjo-da-guarda-da-bagagem-como-os-rastreadores-podem-salvar-ou-nao-sua-viagem-de-fim-de-ano.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-18T06:00:56.000Z",
-   "desc": "Close de uma mão segurando um conjunto de chaves de carro com vários chaveiros e um rastreador de objetos Pexels A exceção é o Moto Tag 2, da Motorola, que funciona com o ecossistema Android em geral usando a \"Rede Encontre Meu Dispositivo do Google\". O da Xiaomi promete funcionar com as duas plataformas, mas o Guia…",
-   "deal": false
-  },
-  {
-   "title": "iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
-   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/iphone-duo-tela-fosca-e-visual-de-mini-tablet-acertam-mas-software-nao-esta-no-nivel-do-preco-cobrado.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-18T05:00:00.000Z",
-   "desc": "A VERDADE sobre o iPhone Duo! Com R$ 22 mil sobrando, você compra um carro popular usado ou um iPhone Duo, o novo celular dobrável da Apple? O Guia de Compras teve acesso a uma unidade do aparelho para entender se a experiência justifica o preço. Lançado em outubro, o modelo inicialmente tinha prazos longos de…",
-   "deal": true
   }
  ],
  "puladas": {
