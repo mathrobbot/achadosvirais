@@ -1,19 +1,51 @@
 {
- "updated": "2026-12-26T03:58:51.260Z",
+ "updated": "2026-12-26T06:59:39.259Z",
  "searches": [
   {
-   "term": "warriors x nuggets",
-   "traffic": "5000+",
+   "term": "novela quem ama cuida",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Nuggets x Warriors: onde assistir ao vivo, horário e palpite do encontro Jokic x Curry",
-     "url": "https://www.espn.com.br/nba/artigo/_/id/17670003/nba-denver-nuggets-x-golden-state-warriors-onde-assistir-ao-vivo-horario-palpite-encontro-jokic-x-curry",
+     "title": "Tom usa comparsas para atacar Cléber e aterrorizar Elenice em Quem Ama Cuida",
+     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/tom-usa-comparsas-para-atacar-cleber-e-aterrorizar-elenice-em-quem-ama-cuida-161147",
+     "source": "Notícias da TV"
+    },
+    {
+     "title": "Fuga de Tom aterroriza Adriana e Pedro em ‘Quem Ama Cuida’",
+     "url": "https://ofuxico.com.br/novelas/quem-ama-cuida/fuga-de-tom-aterroriza-adriana-e-pedro-em-quem-ama-cuida/",
+     "source": "OFuxico"
+    }
+   ]
+  },
+  {
+   "term": "warriors x nuggets",
+   "traffic": "10000+",
+   "news": [
+    {
+     "title": "Jokic anota triplo-duplo, ofusca Gui Santos, e Nuggets vencem Warriors na rodada de Natal da NBA.",
+     "url": "https://www.espn.com.br/nba/artigo/_/id/17677205/nba-nuggets-jokic-vencem-warriors-gui-santos-curry-rodada-natal",
      "source": "ESPN Brasil"
     },
     {
      "title": "Curry tem recorde no Natal como trunfo contra Jokic na NBA",
      "url": "https://www.lance.com.br/nba/curry-tem-recorde-no-natal-como-trunfo-contra-jokic-na-nba.html",
      "source": "LANCE!"
+    }
+   ]
+  },
+  {
+   "term": "palmeiras dione",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Palmeiras confia na contratação de joia senegalesa cobiçada pelo Barcelona",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/25/palmeiras-confia-na-contratacao-de-joia-senegalesa-cobicada-pelo-barcelona.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Palmeiras entra na briga com Barcelona e City por Ibrahima Dione, promessa senegalesa",
+     "url": "https://esportes.r7.com/jogada-10/palmeiras-entra-na-briga-com-barcelona-e-city-por-ibrahima-dione-promessa-senegalesa-25122026/",
+     "source": "R7 Esportes"
     }
    ]
   }
@@ -1146,17 +1178,13 @@
    "date": "2026-12-19T08:00:00.000Z",
    "desc": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos receios em relação à capacidade da inteligência artificial…",
    "deal": false
-  },
-  {
-   "title": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-19T06:00:01.000Z",
-   "desc": "Gravidez, mulher grávida. Reprodução/DPESP A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que apresentou uma declaração médica adulterada para justificar uma falta. Durante a investigação, a empresa encontrou, no histórico pessoal da trabalhadora no ChatGPT, um pedido…",
-   "deal": false
   }
  ],
  "puladas": {
+  "em-mensagem-de-natal-papa-leao-xiv-pede-que-mundo-desperte-para-riscos": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-26T06:59:13.098Z"
+  },
   "5-tablets-para-presentear-no-natal-sem-gastar-como-em-um-notebook": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-26T03:58:51.183Z"
