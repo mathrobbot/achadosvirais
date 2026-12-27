@@ -1,72 +1,136 @@
 {
- "updated": "2026-12-27T03:59:08.520Z",
+ "updated": "2026-12-27T09:59:07.296Z",
  "searches": [
+  {
+   "term": "cachorro",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Homem morre após ser atacado por cão em Pouso Alegre, MG",
+     "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/25/homem-morre-apos-ser-atacado-por-cao-em-pouso-alegre-mg.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Empresário morre após ataque de rottweiler da família em MG",
+     "url": "https://www.metropoles.com/minas-gerais/empresario-morre-apos-ataque-de-rottweiler-da-familia-em-mg",
+     "source": "Metrópoles"
+    }
+   ]
+  },
+  {
+   "term": "esporte clube vitória",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
+     "url": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+     "source": "ESPN Brasil"
+    },
+    {
+     "title": "Vitória fica perto de contratar lateral campeão da Libertadores para 2027",
+     "url": "https://www.correio24horas.com.br/esportes/vitoria-fica-perto-de-contratar-lateral-campeao-da-libertadores-para-2027-1226",
+     "source": "Jornal Correio"
+    }
+   ]
+  },
+  {
+   "term": "1",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Roupa Nova sai de cena sem nunca ter perdido a força popular, mas também sem o devido reconhecimento da crítica",
+     "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/26/roupa-nova-sai-de-cena-sem-nunca-ter-perdido-a-forca-popular-mas-tambem-sem-o-devido-reconhecimento-da-critica.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Roupa Nova anuncia o fim: ex-vocalista Paulinho morreu de covid em 2020",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/26/roupa-nova-anuncia-o-fim-ex-vocalista-paulinho-morreu-de-covid-em-2020.htm",
+     "source": "UOL"
+    }
+   ]
+  },
+  {
+   "term": "adson vasco",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "São Paulo avança por empréstimo de Adson, atacante do Vasco",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/26/sao-paulo-avanca-por-emprestimo-de-adson-atacante-do-vasco.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse",
+     "url": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678955/sao-paulo-abre-conversas-atacante-ex-corinthians-fortaleza-inter-tambem-interesse",
+     "source": "ESPN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "felipe cavalliere",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Maiara aceita pedido de casamento de cantor Felipe Cavalliere; vídeo",
+     "url": "https://g1.globo.com/go/goias/noticia/2026/12/26/maiara-aceita-pedido-de-casamento-de-cantor-felipe-cavalliere-video.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "'Mil vezes sim!': Maiara é pedida em casamento em surpresa romântica e reação da irmã de Maraisa emociona a web. 'Que momento'",
+     "url": "https://www.purepeople.com.br/noticia/video-pedido-de-casamento-de-maiara-tem-surpresa-romantica-e-reacao-emocionante-da-irma-de-maraisa_a427958/1",
+     "source": "Purepeople"
+    }
+   ]
+  },
   {
    "term": "notícia",
    "traffic": "10000+",
    "news": [
     {
-     "title": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/27/presidente-de-cuba-diz-que-a-ilha-nao-se-rendera-diante-de-uma-agressao-dos-eua.ghtml",
+     "title": "'Começou a me reconhecer de novo', diz neta de idosa morta em incêndio em lar de idosos",
+     "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/comecou-a-me-reconhecer-de-novo-diz-neta-de-idosa-morta-em-incendio-em-lar-de-idosos.ghtml",
      "source": "G1"
     },
     {
-     "title": "EUA exibem poderio militar enquanto Trump avalia possível ataque a Cuba",
-     "url": "https://www.cnnbrasil.com.br/internacional/eua-exibem-poderio-militar-enquanto-trump-avalia-possivel-ataque-a-cuba/",
-     "source": "CNN Brasil"
-    }
-   ]
-  },
-  {
-   "term": "clippers x grizzlies",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Clippers x Grizzlies: horário e onde acompanhar o duelo da NBA",
-     "url": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
-     "source": "O Fluminense"
-    },
-    {
-     "title": "Los Angeles Clippers x Memphis Grizzlies: horário e onde assistir ao vivo pela NBA",
-     "url": "https://www.itatiaia.com.br/esportes/basquete/nba/los-angeles-clippers-x-memphis-grizzlies-horario-e-onde-assistir-ao-vivo-pela-nba/",
-     "source": "Rádio Itatiaia"
-    }
-   ]
-  },
-  {
-   "term": "previsão do tempo santos",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Previsão do tempo hoje para Santos (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/santos-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santos-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Fim de semana terá calor e possibilidade de chuva na Baixada Santista",
-     "url": "https://jornaldaorla.com.br/noticias/fim-de-semana-tera-calor-e-possibilidade-de-chuva-na-baixada-santista/",
-     "source": "Jornal da Orla"
-    }
-   ]
-  },
-  {
-   "term": "previsão do tempo praia grande",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Previsão do tempo hoje para São Vicente (SP): Muitas nuvens o dia todo, com aberturas de sol",
-     "url": "https://g1.globo.com/sp/santos-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-vicente-sp-sol-com-aumento-de-nuvens-a-tarde-e-pancadas-de-chuva-a-noite.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Previsão do tempo hoje para Praia Grande (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/santos-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-praia-grande-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-     "source": "G1"
+     "title": "O que falta saber sobre o incêndio que matou 14 em casa de repouso em SC",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/27/incendio-lar-de-idosos-sc-dezembro-2026.ghtm",
+     "source": "UOL Notícias"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Como entrar no Instagram Beta e testar recursos antecipados",
+   "url": "https://canaltech.com.br/apps/instagram-beta-como-entrar-testar-recursos-antecipados/",
+   "source": "Canaltech",
+   "date": "2026-12-27T09:00:06.000Z",
+   "desc": "O Instagram Beta é o programa oficial de testes da rede social da Meta, que possibilita que usuários experimentem novos recursos, mudanças na interface e correções antes da liberação para o público geral. A versão de testes traz ferramentas e alterações que ainda estão em desenvolvimento, como mudanças na fonte dos…",
+   "deal": false
+  },
+  {
+   "title": "Android em 2027: seis mudanças que vão moldar os celulares no próximo ano",
+   "url": "https://olhardigital.com.br/2026/12/27/carros-e-tecnologia/android-em-2027-seis-mudancas-que-vao-moldar-os-celulares-no-proximo-ano/",
+   "source": "Olhar Digital",
+   "date": "2026-12-27T09:00:00.000Z",
+   "desc": "Chegada do Android 18, novas regras para instalar apps fora da Play Store, baterias maiores e preços mais altos podem marcar o próximo ano.",
+   "deal": false
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua deste domingo 27/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/27/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-deste-domingo-27-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-27T07:36:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 27 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Projeções para o futuro da gerontecnologia",
+   "url": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/27/projecoes-para-o-futuro-da-gerontecnologia.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-27T07:00:01.000Z",
+   "desc": "A gerontóloga Keren Etkin é autora de The AgeTech Revolution, um livro sobre a interseção entre tecnologia e envelhecimento, e criadora da AgeTech Academy, onde trabalha com empresas de tecnologia, aceleradoras de startups e organizações de cuidados para idosos. Ela acaba de fazer um balanço do ano com projeções para…",
+   "deal": false
+  },
   {
    "title": "TV TCL de 85 polegadas: quanto vale pagar no fim do ano?",
    "url": "https://canaltech.com.br/tv/tv-tcl-de-85-polegadas-quanto-vale-pagar-no-fim-do-ano/",
@@ -196,27 +260,11 @@
    "deal": true
   },
   {
-   "title": "China deve fazer teste de pouso e decolagem na Lua em 2027",
-   "url": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/china-deve-fazer-teste-de-pouso-e-decolagem-na-lua-em-2027/",
-   "source": "Olhar Digital",
-   "date": "2026-12-26T15:12:21.000Z",
-   "desc": "A China planeja testar o pouso e a decolagem de um módulo na Lua em 2027, como preparação para enviar seus primeiros astronautas para lá até 2030",
-   "deal": false
-  },
-  {
    "title": "7 carros híbridos lançados em 2026 que conquistaram o Brasil",
    "url": "https://canaltech.com.br/carros/7-carros-hibridos-lancados-em-2026-que-conquistaram-o-brasil/",
    "source": "Canaltech",
    "date": "2026-12-26T15:01:00.000Z",
    "desc": "O mercado de carros eletrificados no Brasil cresceu demais em 2026 e, além dos BEVs, também chamados de elétricos puros, recebeu uma série de novidades no segmento dos híbridos, composto por leves, plenos e plug-ins. Entre os lançamentos mais recentes podemos destacar o Caoa Changan CS55 Ultra Hybrid, que chegou às…",
-   "deal": true
-  },
-  {
-   "title": "Hora de equipar seu setup: seleção de tablets e acessórios em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/26/reviews/hora-de-equipar-seu-setup-selecao-de-tablets-e-acessorios-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-26T15:00:00.000Z",
-   "desc": "Se você está pensando em renovar seu tablet ou turbinar o uso do que já tem, a Amazon reúne agora algumas opções bem interessantes para diferentes perfis e necessidades. Reunimos três produtos em destaque — de acessório versátil a tablets completos — para facilitar sua escolha. Dá uma olhada. Caneta Stylus Touch em…",
    "deal": true
   },
   {
@@ -706,14 +754,6 @@
    "date": "2026-12-23T22:47:00.000Z",
    "desc": "Vingadores: Guerras Secretas será o último crossover da Saga do Multiverso, com a promessa de amarrar toda a narrativa do Universo Cinematográfico Marvel (MCU) desde a vitória dos Heróis Mais Poderosos da Terra sobre Thanos. Porém, muita gente acredita que o longa-metragem será responsável por um grande reboot da…",
    "deal": false
-  },
-  {
-   "title": "Toyota derruba preços da nova Hilux mas não para todo mundo; confira",
-   "url": "https://canaltech.com.br/carros/toyota-derruba-precos-da-nova-hilux-mas-nao-para-todo-mundo-confira/",
-   "source": "Canaltech",
-   "date": "2026-12-23T22:02:00.000Z",
-   "desc": "A nova geração da Toyota Hilux mal chegou ao mercado brasileiro e já aparece com condições especiais de compra. A picape está com os preços no chão, com abatimentos de 13% em quatro configurações com tração 4x4 e câmbio automático. A campanha, voltada para venda direta, reduz os preços em até R$ 41.078,70, dependendo…",
-   "deal": true
   },
   {
    "title": "Custo-benefício: Soundbar LG de 300 W com IA tem melhor preço no Meli",
