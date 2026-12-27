@@ -1,4 +1,37 @@
 {
+ "tv-tcl-de-85-polegadas-quanto-vale-pagar-no-fim-do-ano": {
+  "title": "TCL 85P8L: até que preço a TV gigante de 144 Hz compensa",
+  "intro": "Televisão de 85 polegadas ainda pesa no bolso, mas a temporada de promoções costuma aproximar esse tamanho de mais gente. A TCL 85P8L é um bom exemplo: na Black Friday ela apareceu por R$ 5.549 e, em dezembro, voltou a ficar mais cara. A dúvida de quem perdeu aquela oferta é simples: dá para comprar agora ou é melhor segurar a ansiedade?",
+  "body": [
+   {
+    "h": "O que mudou depois da Black Friday"
+   },
+   "O valor de novembro ficou cerca de 14,7% abaixo do que se encontrou em dezembro. É uma diferença grande para um produto dessa faixa e serve de régua para qualquer anúncio que aparecer daqui para a frente. Se a sua TV atual ainda dá conta do recado, faz sentido aguardar outra promoção que chegue perto dos R$ 5.500.",
+   {
+    "h": "Quanto pagar, na prática"
+   },
+   "Pense em um semáforo. O sinal está verde quando o anúncio marca R$ 5.600 ou menos, porque aí o valor praticamente repete o melhor momento do modelo. De R$ 5.600 a R$ 6.000, o negócio continua bom, principalmente para quem já decidiu que quer esse tamanho de tela com 144 Hz.",
+   "O sinal fecha quando a etiqueta passa de R$ 6.300. Nesse ponto, o mais sensato é olhar concorrentes ou deixar o produto na lista de desejos até o preço cair. Um teto razoável para este fim de ano é R$ 6.000, já contando a entrega.",
+   {
+    "h": "O que a TV oferece"
+   },
+   "A tela é 4K e usa QLED, tecnologia em que pontos quânticos aumentam a variedade de cores exibidas. A taxa de 144 Hz é nativa e deixa os movimentos mais fluidos, algo que se percebe em uma partida de futebol, em um filme de ação ou em um game acelerado.",
+   "Quem joga no console ganha ainda o VRR. O recurso faz a tela acompanhar o ritmo de quadros enviado pelo videogame, o que diminui aquelas falhas em que a imagem parece rasgada. Para o streaming, o sistema é o Google TV, com os aplicativos em um só lugar e busca por voz.",
+   "No som, a TCL apostou em um conjunto 2.1 da Onkyo que funciona com Dolby Atmos e já traz o subwoofer embutido. Com graves mais encorpados de fábrica, a soundbar pode ficar para depois.",
+   {
+    "h": "Meça a sala antes de clicar em comprar"
+   },
+   "Este é o detalhe que muita gente esquece. São quase 1,9 metro de largura e 30,9 kg, isso sem contar a caixa. Confira se o rack aguenta e comporta o aparelho, se sobra espaço na parede e se o volume passa pela porta, pelo corredor e pelo elevador. Veja também o frete, que pode transformar um preço ótimo em um preço apenas comum.",
+   {
+    "h": "O que isso muda para quem compra"
+   },
+   "A lição vale para qualquer eletrônico caro: saber o menor preço recente evita cair em desconto de fachada. No caso da TCL 85P8L, a conta final com entrega é o que decide. Até R$ 6.000, é uma compra defensável para cinema em casa, esporte e jogos. Acima disso, a paciência tende a render mais do que a pressa."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/tv/tv-tcl-de-85-polegadas-quanto-vale-pagar-no-fim-do-ano/",
+  "date": "2026-12-26T23:00:00.000Z",
+  "written": "2026-12-27T00:59:10.964Z"
+ },
  "como-a-multitarefa-digital-esta-esgotando-o-cerebro-humano": {
   "title": "Seu dia já tem 32 horas de tela? O que fazer tudo ao mesmo tempo causa na cabeça",
   "intro": "Responder mensagem com a série rodando ao fundo, enquanto uma conversa com a inteligência artificial fica aberta em outra aba. Se isso parece a sua noite, você não está só. Um levantamento feito nos Estados Unidos estima que o contato com tecnologia já passa de 13 horas e meia por dia, e estudiosos do comportamento avisam que a mente não acompanha esse ritmo de graça.",
@@ -64,6 +97,39 @@
   "url": "https://canaltech.com.br/carros/quais-carros-a-geely-vai-lancar-no-brasil-em-2027/",
   "date": "2026-12-26T20:07:00.000Z",
   "written": "2026-12-26T22:00:19.589Z"
+ },
+ "7-melhores-recompilacoes-de-jogos-feitas-em-2026": {
+  "title": "De Zelda a Bloodborne: os clássicos de console que ganharam vida no PC em 2026",
+  "intro": "Jogar no computador um título que nasceu preso a um console ficou bem mais comum em 2026. Fãs e desenvolvedores independentes lançaram uma leva de versões não oficiais para PC, algumas de jogos pedidos há anos. O empurrão veio da inteligência artificial, que acelerou um trabalho antes lento e tirou da gaveta projetos parados há muito tempo.",
+  "body": [
+   {
+    "h": "Recompilar não é emular"
+   },
+   "O emulador interpreta o jogo enquanto ele roda, como um intérprete que traduz uma conversa ao vivo. A recompilação faz a tradução antes: o código do console é desmontado e convertido para C++, gerando um programa que o computador entende diretamente. O resultado roda de forma nativa e costuma ser mais eficiente.",
+   "Até pouco tempo atrás, essa conversão exigia revisar cada linha à mão. Hoje, boa parte dela é feita por ferramentas automáticas. Uma regra continua valendo para todos os projetos citados aqui: é preciso ter uma cópia do jogo original.",
+   {
+    "h": "Nintendo na frente da fila"
+   },
+   "Ocarina of Time, de 1998, é um dos destaques. O projeto OoT: Recompiled parte da edição americana e entrega um executável para Windows com ray tracing, salvamento rápido e modo foto. O remake recente da mesma aventura, feito para o Switch 2, também já virou alvo de três iniciativas parecidas.",
+   "Banjo-Kazooie, do Nintendo 64, abriu o ano em janeiro. A nova versão ocupa telas largas, alcança 120 quadros por segundo ou mais e aceita texturas em alta definição, além de aventuras montadas pela comunidade. Já o primeiro Metroid Prime, do GameCube, passou a funcionar com mouse e teclado e a permitir ajuste do campo de visão. Há edições para Windows, Mac e, em um dos projetos, Linux.",
+   {
+    "h": "Corrida, espionagem e um ouriço sombrio"
+   },
+   "Um brasileiro aparece na lista. O desenvolvedor moesuito criou o GT4Recomp, que leva Gran Turismo 4, do PlayStation 2, ao Windows. A imagem pode chegar internamente a 8K, com 60 quadros fixos, e volantes como o Driving Force Pro, da Logitech, são reconhecidos.",
+   "Outro caso curioso é a remasterização de GoldenEye 007 para Xbox 360, cancelada antes de chegar às lojas. A partir de um código que vazou em 2021, SunJaycy publicou uma edição para PC com partidas online. Shadow the Hedgehog também entrou na onda, e a base escolhida foi a do primeiro Xbox, porque o processador daquele console era da mesma família dos usados em computadores. O jogo ganhou conquistas próprias, brilho refeito e resolução maior.",
+   {
+    "h": "Bloodborne, o pedido mais insistente"
+   },
+   "Lançado em 2015, Bloodborne segue sem edição oficial para computador. A comunidade não esperou: bbport e bloodborne-recomp já executam o jogo no PC, embora o segundo ainda esteja incompleto. Um terceiro grupo anunciou o Paleblood, que pretende reconstruir o código manualmente, com cerca de 10,6 milhões de instruções pela frente.",
+   {
+    "h": "O que isso muda para quem joga"
+   },
+   "Para quem tem um PC e uma coleção antiga guardada, esses projetos dão vida nova a jogos que dependiam de aparelhos fora de linha. Vale guardar discos e cartuchos, já que o original continua necessário. Antes de baixar qualquer coisa, lembre que são trabalhos não oficiais, em estágios diferentes de acabamento, e sem o suporte das donas das marcas. Teclado, mouse, controle ou volante que você já tem podem ser suficientes para começar."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/melhores-recompilacoes-jogos-de-2026/",
+  "date": "2026-12-26T19:00:00.000Z",
+  "written": "2026-12-27T00:59:15.519Z"
  },
  "7-coisas-acessiveis-uma-casa-comum-em-inteligente-sem-reforma": {
   "title": "Casa inteligente sem quebra-quebra: por onde começar gastando pouco esforço",
