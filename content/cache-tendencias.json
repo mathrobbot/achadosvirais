@@ -1,158 +1,193 @@
 {
- "updated": "2026-12-28T15:59:46.764Z",
+ "updated": "2026-12-28T18:59:30.585Z",
  "searches": [
   {
-   "term": "bruna marquezine",
-   "traffic": "5000+",
+   "term": "paul walker",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Mãe de Shawn Mendes presenteia Bruna Marquezine e cantor durante Natal no Brasil",
-     "url": "https://www.correio24horas.com.br/em-alta/mae-de-shawn-mendes-presenteia-bruna-marquezine-e-cantor-durante-natal-no-brasil-1226",
-     "source": "Jornal Correio"
-    },
-    {
-     "title": "Shawn Mendes publica primeira foto celebrando o Natal com Bruna Marquezine",
-     "url": "https://capricho.abril.com.br/entretenimento/shawn-mendes-publica-primeira-foto-celebrando-o-natal-com-bruna-marquezine/",
+     "title": "Sessão da Tarde hoje: Qual filme a Globo exibe nesta segunda-feira (28/12/2026)",
+     "url": "https://capricho.abril.com.br/entretenimento/sessao-da-tarde-hoje-qual-filme-a-globo-exibe-nesta-segunda-feira-28-12-2026/",
      "source": "Capricho"
     }
    ]
   },
   {
-   "term": "jacy",
+   "term": "silas malafaia",
    "traffic": "200+",
    "news": [
     {
-     "title": "Coritiba rejeita oferta do Santos por Jacy, aumenta pedida e busca renovação",
-     "url": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/27/coritiba-rejeita-oferta-do-santos-aumenta-pedida-por-jacy-e-busca-renovacao.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Coritiba recusa nova oferta do Santos pelo zagueiro Jacy",
-     "url": "https://www.lance.com.br/santos/coritiba-recusa-nova-oferta-do-santos-pelo-zagueiro-jacy.html",
-     "source": "LANCE!"
-    }
-   ]
-  },
-  {
-   "term": "clima do brasil",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Janeiro: como será o clima no Brasil?",
-     "url": "https://portal.inmet.gov.br/noticias/janeiro-como-ser%C3%A1-o-clima-no-brasil-5",
-     "source": "INMET"
-    },
-    {
-     "title": "Inmet prevê chuva acima da média em janeiro no Nordeste, Sudeste e Centro-Oeste",
-     "url": "https://www.canalrural.com.br/diversos/inmet-preve-chuva-acima-da-media-em-janeiro-no-nordeste-sudeste-e-centro-oeste/",
-     "source": "Canal Rural"
-    }
-   ]
-  },
-  {
-   "term": "klauss",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Grêmio mira folha de R$ 18 milhões e regras da Anresf",
-     "url": "https://ofluminense.com.br/gremio-reducao-folha-18-milhoes-anresf-2027/",
-     "source": "O Fluminense"
-    },
-    {
-     "title": "De volta ao Tricolor: João Klauss é anunciado como novo atacante do Grêmio",
-     "url": "https://www.ogol.com.br/noticias/gremio-tem-reforco-para-o-ataque/1295948",
-     "source": "ogol.com.br"
-    }
-   ]
-  },
-  {
-   "term": "ingressos supercopa do brasil 2027",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Supercopa: venda de ingressos começa nesta segunda-feira, às 14h; faça seu reconhecimento facial!",
-     "url": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-comeca-nesta-segunda-feira-as-14h",
-     "source": "Metrópoles"
-    },
-    {
-     "title": "Rodrigo Mattos: Rivalidade e apelo levam CBF a optar por Flamengo x Palmeiras em Brasília",
-     "url": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/24/rivalidade-e-apelo-levam-cbf-a-optar-por-flamengo-x-palmeiras-em-brasilia.htm",
-     "source": "UOL"
-    }
-   ]
-  },
-  {
-   "term": "gabigol",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Santos insiste em novo empréstimo de Gabigol e negocia com o Cruzeiro",
-     "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/santos-insiste-em-novo-emprestimo-de-gabigol-e-negocia-com-o-cruzeiro.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Santos tem princípio de acordo com Cruzeiro por novo empréstimo de Gabigol; veja os detalhes",
-     "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17682578/santos-tem-principio-de-acordo-com-cruzeiro-por-novo-emprestimo-de-gabigol-veja-os-detalhes",
-     "source": "ESPN Brasil"
-    }
-   ]
-  },
-  {
-   "term": "domingo espetacular",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Empresário é atropelado em praia e grava vídeo de despedida para filhos #DomingoEspetacular #Shorts",
-     "url": "https://record.r7.com/domingo-espetacular/empresario-e-atropelado-em-praia-e-grava-video-de-despedida-para-filhos-domingoespetacular-shorts-28122026/",
-     "source": "R7"
-    },
-    {
-     "title": "Viúva de pernambucano atropelado em Roraima faz homenagem na missa de sétimo dia: \"saudade eterna\"",
-     "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732566-viuva-de-pernambucano-atropelado-em-roraima-faz-homenagem-na-missa-de-setimo-dia-saudade-eterna.html",
-     "source": "Diario de Pernambuco"
-    }
-   ]
-  },
-  {
-   "term": "joaquín lavega",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Botafogo tenta Lavega, do Fluminense, para abater dívida por Savarino",
-     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/botafogo-tenta-lavega-do-fluminense-para-abater-divida-por-savarino.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Fluminense vive dilema com trio e tenta encontrar interessados",
-     "url": "https://odia.ig.com.br/esporte/fluminense/2026/12/7334935-fluminense-vive-dilema-com-trio-e-tenta-encontrar-interessados.html",
-     "source": "O Dia"
-    }
-   ]
-  },
-  {
-   "term": "decreto",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Salário-paternidade passa a integrar oficialmente o sistema do INSS em janeiro",
-     "url": "https://g1.globo.com/go/goias/videos-bom-dia-go/video/salario-paternidade-passa-a-integrar-oficialmente-o-sistema-do-inss-em-janeiro-15366639.ghtml",
+     "title": "Moraes vê finalidade política e veta visita de Silas Malafaia a Jair Bolsonaro",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/28/moraes-ve-finalidade-politica-e-veta-visita-de-silas-malafaia-a-jair-bolsonaro.ghtml",
      "source": "G1"
     },
     {
-     "title": "Licença-paternidade dobra a partir de janeiro de 2027; entenda o que muda",
-     "url": "https://www.jornalopcao.com.br/justica/licenca-paternidade-dobra-a-partir-de-janeiro-de-2027-entenda-o-que-muda-908207/",
-     "source": "Jornal Opção"
+     "title": "Moraes nega visita de Malafaia a Bolsonaro, mas libera a de padre",
+     "url": "https://www.poder360.com.br/poder-justica/moraes-nega-visita-de-malafaia-a-bolsonaro-mas-libera-a-de-padre/",
+     "source": "Poder360"
+    }
+   ]
+  },
+  {
+   "term": "tiquinho soares",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Tiquinho Soares não terá contrato renovado e encerra passagem pelo Botafogo",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tiquinho-soares-nao-tera-contrato-renovado-e-encerra-passagem-o-botafogo.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Botafogo planeia corte na folha salarial e ex-Benfica não escapa",
+     "url": "https://www.abola.pt/noticias/botafogo-planeia-corte-na-folha-salarial-e-ex-benfica-nao-escapa-2026122720573881972",
+     "source": "A Bola"
+    }
+   ]
+  },
+  {
+   "term": "cvcb3",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
+     "url": "https://www.infomoney.com.br/mercados/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes/",
+     "source": "InfoMoney"
+    },
+    {
+     "title": "CVC (CVCB3) recebe prazo da B3 para deixar condição de ‘penny stock’",
+     "url": "https://www.moneytimes.com.br/cvc-cvcb3-recebe-prazo-da-b3-para-deixar-condicao-de-penny-stock-laml/",
+     "source": "Money Times"
+    }
+   ]
+  },
+  {
+   "term": "comissão",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Comissão de transição apresenta relatório de situação do RN",
+     "url": "https://g1.globo.com/rn/rio-grande-do-norte/videos-rntv-1-edicao/video/comissao-de-transicao-apresenta-relatorio-de-situacao-do-rn-15367770.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "🚨 URGENTE — RESUMO DO RELATÓRIO DA TRANSIÇÃO: Cadu quer virar a chave do RN em 100 dias com 52 ações: reforma do Estado, Hospital Metropolitano, terceira ponte, Porto-Indústria Verde, Pé-de-Meia estadual e Cartão Educação",
+     "url": "https://www.opotiguar.com.br/urgente-resumo-do-relatorio-da-transicao-cadu-quer-virar-a-chave-do-rn-em-100-dias-com-52-acoes-reforma-do-estado-hospital-metropolitano-terceira-ponte-porto-industria-verde-pe-de-meia-estadual-e-cartao-educacao",
+     "source": "O Potiguar"
     }
    ]
   }
  ],
  "news": [
   {
+   "title": "Character.AI muda de dono: o que acontece com quem criou laços com chatbots?",
+   "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/character-ai-muda-de-dono-o-que-acontece-com-quem-criou-lacos-com-chatbots/",
+   "source": "Olhar Digital",
+   "date": "2026-12-28T18:40:50.000Z",
+   "desc": "Venda do aplicativo foi aprovada pela Justiça estadunidense em 16 de dezembro, como parte do processo de falência da empresa responsável pelo serviço",
+   "deal": false
+  },
+  {
+   "title": "Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA",
+   "url": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
+   "source": "Canaltech",
+   "date": "2026-12-28T18:30:00.000Z",
+   "desc": "Em uma nova versão da política de privacidade do PlayStation, a Sony revelou que pode utilizar as informações pessoais dos usuários para desenvolver e treinar modelos de Inteligência Artificial e Machine Learning (ML). Esta é a primeira vez que a companhia japonesa menciona IA e ML em sua política de privacidade. A…",
+   "deal": false
+  },
+  {
+   "title": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
+   "url": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
+   "source": "Canaltech",
+   "date": "2026-12-28T18:27:00.000Z",
+   "desc": "O Google anunciou, neste domingo (27), que começou a implementar restrições no Gemini para impedir que a inteligência artificial (IA) seja utilizada para quebrar sistemas de criptografia que protegem informações como mensagens privadas e transações financeiras. As limitações começaram pelos modelos Gemini 4 Carbon e…",
+   "deal": false
+  },
+  {
+   "title": "Projeto na Câmara pode “restringir” quem fizer prova da CNH em carro automático",
+   "url": "https://canaltech.com.br/carros/projeto-na-camara-pode-restringir-quem-fizer-prova-da-cnh-em-carro-automatico/",
+   "source": "Canaltech",
+   "date": "2026-12-28T18:05:05.000Z",
+   "desc": "A Câmara dos Deputados analisa um projeto de lei que cria uma restrição de câmbio na Carteira Nacional de Habilitação (CNH). Segundo o texto, quem realizar o exame prático em um carro automático só poderia dirigir veículos desse tipo, com a limitação registrada no documento. Originalmente, a proposta buscava apenas…",
+   "deal": false
+  },
+  {
+   "title": "iPhone Duo 2 pode herdar câmeras do iPhone 18 Pro",
+   "url": "https://canaltech.com.br/smartphone/iphone-duo-2-pode-herdar-cameras-do-iphone-18-pro/",
+   "source": "Canaltech",
+   "date": "2026-12-28T17:59:53.000Z",
+   "desc": "O iPhone Duo 2 pode ser equipado com o mesmo conjunto de câmeras do iPhone 18 Pro. De acordo com o informante Fixed Focus Digital, a Apple também deve aproveitar o design do módulo fotográfico do modelo Pro em seu próximo celular dobrável. A mudança, no entanto, pode comprometer a compatibilidade com alguns…",
+   "deal": false
+  },
+  {
+   "title": "Calor extremo: 953 cidades podem entrar em alerta até o Ano Novo; veja como se proteger",
+   "url": "https://olhardigital.com.br/2026/12/28/medicina-e-saude/calor-extremo-953-cidades-podem-entrar-em-alerta-ate-o-ano-novo-veja-como-se-proteger/",
+   "source": "Olhar Digital",
+   "date": "2026-12-28T17:51:02.000Z",
+   "desc": "O Brasil enfrenta uma onda de calor que deve atingir cada vez mais municípios nos últimos dias de 2026. Diante do cenário, o Ministério da Saúde reforçou, nesta segunda-feira (28), as orientações para proteger a população dos efeitos das altas temperaturas. Segundo o painel de monitoramento da pasta, 483 municípios…",
+   "deal": false
+  },
+  {
+   "title": "Monitor QHD: 10 modelos com alta resolução para comprar em 2027",
+   "url": "https://tecnoblog.net/guias/melhor-monitor-qhd/",
+   "source": "Tecnoblog",
+   "date": "2026-12-28T17:45:48.000Z",
+   "desc": "Selecionamos os melhores monitores com resolução Quad HD para maior definição de imagem; veja modelos da Samsung, Dell, LG e mais marcas",
+   "deal": false
+  },
+  {
+   "title": "BYD libera ‘piloto automático’ de graça para milhões de carros na China",
+   "url": "https://olhardigital.com.br/2026/12/28/carros-e-tecnologia/byd-libera-piloto-automatico-de-graca-para-milhoes-de-carros-na-china/",
+   "source": "Olhar Digital",
+   "date": "2026-12-28T17:18:47.000Z",
+   "desc": "Atualização na China chega até ao elétrico mais barato da marca; sistema vem ao Brasil em 2027, mas marca não informou qual versão",
+   "deal": false
+  },
+  {
+   "title": "Nintendo Switch 2 desbloqueado ganha cliente Steam e roda jogos de PC a 30 FPS",
+   "url": "https://canaltech.com.br/games/nintendo-switch-2-desbloqueado-ganha-cliente-steam-e-roda-jogos-de-pc-a-30-fps/",
+   "source": "Canaltech",
+   "date": "2026-12-28T17:07:00.000Z",
+   "desc": "Consoles desbloqueados estão rodando muito mais do que cópias pirateadas da própria plataforma. Já vimos o PS5 rodando jogos de PC, e agora é a vez do Nintendo Switch 2 rodar o Steam e seus jogos. Isso acontece com uma criação do modder Marcus André (conhecido no GitHub como marcussacana), disponível para qualquer…",
+   "deal": false
+  },
+  {
+   "title": "WhatsApp ativa criptografia pós-quântica, mas não mostra quais chats estão protegidos",
+   "url": "https://canaltech.com.br/apps/whatsapp-ativa-criptografia-pos-quantica-mas-nao-mostra-quais-chats-estao-protegidos/",
+   "source": "Canaltech",
+   "date": "2026-12-28T17:01:00.000Z",
+   "desc": "O WhatsApp começou a liberar a criptografia pós-quântica para proteger as mensagens dos usuários contra possíveis ataques de computadores quânticos no futuro. O mensageiro, contudo, ainda não permite identificar quais conversas já receberam a camada adicional de segurança. A Meta confirmou o início da distribuição na…",
+   "deal": false
+  },
+  {
+   "title": "Notebook Acer Aspire Go 15 fica em promoção com parcelamento na Amazon",
+   "url": "https://tecnoblog.net/achados/notebook-acer-aspire-go-15-fica-em-promocao-com-parcelamento-na-amazon/",
+   "source": "Tecnoblog",
+   "date": "2026-12-28T16:45:38.000Z",
+   "desc": "Aspire Go 15 tem RAM DDR5 expansível e SSD de 512 GB; notebook da Acer fica 46% abaixo do preço em oferta no prazo com cupom",
+   "deal": true
+  },
+  {
+   "title": "Harry Potter: saiba fazer o teste oficial para descobrir sua casa em Hogwarts",
+   "url": "https://tecnoblog.net/responde/como-descobrir-sua-casa-de-harry-potter-teste-oficial/",
+   "source": "Tecnoblog",
+   "date": "2026-12-28T16:42:26.000Z",
+   "desc": "Todos já sabem que a casa de Harry é a Grifinória (Gryffindor); faça o quiz oficial em português e descubra a qual casa de Hogwarts você pertenceria",
+   "deal": false
+  },
+  {
+   "title": "O que torna a ultrapassagem na estrada uma das manobras mais arriscadas?",
+   "url": "https://canaltech.com.br/carros/o-que-torna-a-ultrapassagem-na-estrada-uma-das-manobras-mais-arriscadas/",
+   "source": "Canaltech",
+   "date": "2026-12-28T16:05:05.000Z",
+   "desc": "Quem está se preparando para pegar a estrada neste fim de ano deve redobrar a atenção na hora das ultrapassagens. É que esta manobra exige tomada de decisão rápida e precisa dos motoristas, que em poucos segundos precisam calcular distância, velocidade e condições da pista para evitar colisões frontais. Ao…",
+   "deal": false
+  },
+  {
    "title": "Gmail vai piorar na semana que vem; veja o que muda",
    "url": "https://tecnoblog.net/noticias/gmail-vai-piorar-na-semana-que-vem-veja-o-que-muda/",
    "source": "Tecnoblog",
    "date": "2026-12-28T15:48:03.000Z",
-   "desc": "Google vai descontinuar o Gmailify e a importação automática de mensagens via POP.",
+   "desc": "Google acaba com o Gmailify e a importação automática de mensagens via POP.",
    "deal": false
   },
   {
@@ -161,6 +196,14 @@
    "source": "Tecnoblog",
    "date": "2026-12-28T15:45:23.000Z",
    "desc": "Galaxy Tab S12 Ultra (512 GB) com 12 GB de RAM e tela de 14,6\" atinge o menor preço que já vimos, com desconto de 37% em até 12x sem juros na Amazon",
+   "deal": true
+  },
+  {
+   "title": "Smartwatches em promoção: veja uma seleção de relógios inteligentes para não perder",
+   "url": "https://olhardigital.com.br/2026/12/28/reviews/smartwatches-em-promocao-veja-uma-selecao-de-relogios-inteligentes-para-nao-perder-2/",
+   "source": "Olhar Digital",
+   "date": "2026-12-28T15:40:00.000Z",
+   "desc": "Os relógios inteligentes conquistaram espaço no dia a dia de muita gente — e agora é uma boa hora para garantir o seu. Reunimos três opções de smartwatch em promoção na Amazon, com modelos para diferentes perfis e estilos de vida. Dá uma olhada! Samsung Galaxy Fit3 — Rosé A versão Rosé do Galaxy Fit3 […]",
    "deal": true
   },
   {
@@ -300,38 +343,6 @@
    "deal": false
   },
   {
-   "title": "Os 5 remakes mais vendidos da história dos games",
-   "url": "https://olhardigital.com.br/2026/12/28/games-e-consoles/remakes-mais-vendidos-historia-games/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T14:00:00.000Z",
-   "desc": "De Resident Evil a Silent Hill, releituras de clássicos dos videogames movimentam milhões de vendas e se consolidam como uma estratégia importante da indústria",
-   "deal": false
-  },
-  {
-   "title": "Fones Bluetooth com boa bateria e cancelamento de ruído em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/28/reviews/fones-bluetooth-com-boa-bateria-e-cancelamento-de-ruido-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T14:00:00.000Z",
-   "desc": "Se você está em busca de um bom fone Bluetooth, a Amazon reúne opções interessantes para diferentes perfis — de quem quer praticidade no dia a dia a quem treina com frequência e precisa de resistência à água e autonomia de bateria prolongada. Separamos três modelos que chamaram a atenção e merecem uma olhada. PHILIPS…",
-   "deal": true
-  },
-  {
-   "title": "China ameaça revidar lei de chips dos Estados Unidos",
-   "url": "https://olhardigital.com.br/2026/12/28/pro/china-ameaca-revidar-lei-de-chips-dos-estados-unidos/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T13:48:29.000Z",
-   "desc": "Pequim promete contramedidas se a regra entrar em vigor; mercado americano também reage ao ataque dos EUA a alvos em Cuba",
-   "deal": false
-  },
-  {
-   "title": "Sua memória RAM está travando tudo? Veja estas opções DDR5 em promoção",
-   "url": "https://olhardigital.com.br/2026/12/28/reviews/sua-memoria-ram-esta-travando-tudo-veja-estas-opcoes-ddr5-em-promocao-4/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T13:40:00.000Z",
-   "desc": "Se o seu computador anda travando ou você está montando uma nova máquina, este é o momento certo para investir em memória RAM. Reunimos três opções de módulos DDR5 da xQuant disponíveis na Amazon — tecnologia atual, chips confiáveis e frequências que fazem diferença no desempenho do seu sistema. Confira: xQuant…",
-   "deal": true
-  },
-  {
    "title": "Microsoft quer deixar seu SSD 34% mais rápido no Windows",
    "url": "https://tecnoblog.net/noticias/microsoft-quer-deixar-seu-ssd-34-mais-rapido-no-windows/",
    "source": "Tecnoblog",
@@ -420,11 +431,11 @@
    "deal": true
   },
   {
-   "title": "Como o smartwatch sabe que estou dormindo?",
+   "title": "'Bom de cama': saiba como o smartwatch mede o sono no pulso",
    "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/sono-como-smartwatch-sabe-que-estou-dormindo-1.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-28T07:00:01.000Z",
-   "desc": "Você é \"bom de cama\" mesmo? Calma, não é o que está pensando: a tecnologia ajuda a dar essa resposta, pelo menos em relação às suas noites de sono. Com sensores ópticos e rastreadores de movimento, o smartwatch consegue avaliar como foi a sua noite de sono, com resultados comparáveis aos de estudos médicos. Veja no…",
+   "desc": "Como o smartwatch sabe que estou dormindo? Você é \"bom de cama\" mesmo? Calma, não é o que está pensando: a tecnologia ajuda a dar essa resposta, pelo menos em relação às suas noites de sono. Com sensores ópticos e rastreadores de movimento, o smartwatch consegue avaliar como foi a sua noite de sono, com resultados…",
    "deal": false
   },
   {
@@ -684,67 +695,11 @@
    "deal": false
   },
   {
-   "title": "10 melhores filmes lançados em 2026",
-   "url": "https://canaltech.com.br/entretenimento/melhores-filmes-lancados-em-2026/",
-   "source": "Canaltech",
-   "date": "2026-12-26T11:00:00.000Z",
-   "desc": "Mais um ano está chegando ao fim, o que significa que chegou o momento de fazer aquela tradicional retrospectiva do melhor que o cinema teve para oferecer em 2026. Foram meses recheados de lançamentos aguardados e algumas surpresas que movimentaram debates acalorados nas redes sociais. Teve de tudo um pouco: drama e…",
-   "deal": true
-  },
-  {
-   "title": "Cheiro de cigarro no carro não sai? Veja como eliminar de vez o mau odor",
-   "url": "https://canaltech.com.br/carros/cheiro-de-cigarro-no-carro-nao-sai-veja-como-eliminar-de-vez-o-mau-odor/",
-   "source": "Canaltech",
-   "date": "2026-12-26T10:01:00.000Z",
-   "desc": "Já aconteceu de você perceber o cheiro persistente de cigarro em carros usados ou no veículo de algum motorista fumante? Quem não gosta do odor deve ter percebido que é difícil removê-lo: mesmo após uma boa limpeza, o cheiro continua, porque os componentes da fumaça se aderem à poeira e às superfícies internas do…",
-   "deal": false
-  },
-  {
-   "title": "Como entrar no WhatsApp Beta e testar recursos antecipados",
-   "url": "https://canaltech.com.br/apps/whatsapp-beta-como-entrar-testar-recursos-antecipados/",
-   "source": "Canaltech",
-   "date": "2026-12-26T09:00:00.000Z",
-   "desc": "O WhatsApp Beta é uma versão de testes do aplicativo de mensagens que antecipa novidades antes do lançamento oficial. Quem participa do programa pode experimentar ferramentas que ainda estão em desenvolvimento e ajudar a Meta a identificar erros, receber feedback dos participantes e corrigir problemas antes do…",
-   "deal": false
-  },
-  {
    "title": "O cerco internacional aos óculos inteligentes da Meta",
    "url": "https://g1.globo.com/mundo/noticia/2026/12/25/o-cerco-internacional-aos-oculos-inteligentes-da-meta.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-25T23:42:21.000Z",
    "desc": "o CEO da Meta, Mark Zuckerberg, usa óculos Meta Ray-Ban Display durante apresentação da nova linha de óculos inteligentes no evento Meta Connect, em Menlo Park, Califórnia (EUA), em 17 de setembro de 2025. REUTERS/Carlos Barria Um tribunal determinou nesta semana que a gigante americana de tecnologia Meta suspenda…",
-   "deal": false
-  },
-  {
-   "title": "10 melhores séries de super-heróis de todos os tempos",
-   "url": "https://canaltech.com.br/entretenimento/melhores-series-de-super-herois-todos-os-tempos/",
-   "source": "Canaltech",
-   "date": "2026-12-25T22:00:00.000Z",
-   "desc": "As adaptações de HQs geralmente ganham notoriedade nos cinemas, mas são as que chegam à tela da TV e das plataformas de streaming que te acompanham nos bons e maus momentos — com lições de vida, maturidade e histórias mais criativas. Se você acha que filme de super-herói é “tudo a mesma coisa”, ao ver como os seriados…",
-   "deal": true
-  },
-  {
-   "title": "O que é friendslop, o \"gênero\" que atraiu milhões de jogadores em 2026?",
-   "url": "https://canaltech.com.br/games/o-que-e-friendslop-genero-jogo/",
-   "source": "Canaltech",
-   "date": "2026-12-25T21:00:00.000Z",
-   "desc": "A pandemia mudou totalmente os rumos da indústria dos games, e não estamos falando somente da recessão com a qual o mercado passou a lidar após 2022. Neste período, os jogos eletrônicos viveram o seu auge, e não seria diferente. Pessoas de todo o mundo adotaram o \"fique em casa\", o que permitiu um número maior de…",
-   "deal": false
-  },
-  {
-   "title": "Quais carros a Ford vai lançar no Brasil em 2027?",
-   "url": "https://canaltech.com.br/carros/quais-carros-a-ford-vai-lancar-no-brasil-em-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-25T20:01:00.000Z",
-   "desc": "A Ford confirmou uma agenda cheia para o Brasil em 2027, com novidades em diferentes segmentos. A fabricante vai ampliar a família Territory, lançar novas configurações da Ranger e trazer uma versão eletrificada do Bronco. A lista reúne oito novidades entre modelos e versões. A estratégia tem forte presença da…",
-   "deal": true
-  },
-  {
-   "title": "12 arquivos para imprimir em 3D e deixar seu setup mais organizado",
-   "url": "https://canaltech.com.br/produtos/12-arquivos-para-imprimir-em-3d-e-deixar-seu-setup-mais-organizado/",
-   "source": "Canaltech",
-   "date": "2026-12-25T19:00:00.000Z",
-   "desc": "Um setup organizado não depende apenas de móveis e acessórios caros. Com uma impressora 3D, dá para criar suportes sob medida, esconder cabos, guardar periféricos e aproveitar melhor cada espaço da mesa. Melhor ainda: muitos projetos são gratuitos e permitem personalizar cores e dimensões. Selecionamos 12 modelos…",
    "deal": false
   },
   {
@@ -808,7 +763,7 @@
    "url": "https://tecnoblog.net/achados/ar-condicionado-midea-de-9-000-btus-entra-em-oferta-para-o-verao/",
    "source": "Tecnoblog",
    "date": "2026-12-24T15:50:35.000Z",
-   "desc": "Midea AI Ecomaster está 17% mais barato em oferta no Magazine Luiza. Modelo utiliza tecnologia Inverter e inteligência artificial integrada em diversas funções presentes",
+   "desc": "Midea AI Ecomaster está 19% mais barato em oferta na Amazon; modelo utiliza tecnologia Inverter e inteligência artificial integrada em diversas funções presentes",
    "deal": true
   },
   {
@@ -1156,36 +1111,12 @@
    "deal": false
   },
   {
-   "title": "Google corrige 16 falhas de segurança no Chrome",
-   "url": "https://tecnoblog.net/noticias/google-corrige-16-falhas-de-seguranca-no-chrome/",
-   "source": "Tecnoblog",
-   "date": "2026-12-22T18:40:16.000Z",
-   "desc": "Atualização inclui correção para uma vulnerabilidade crítica e 13 graves. Nova versão também está sendo distribuída para Android.",
-   "deal": false
-  },
-  {
    "title": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-22T17:58:54.000Z",
    "desc": "Senado aprova projeto com regras econômicas para as \"big techs\" - empresas de tecnologia A Itália ampliou a cobrança de impostos sobre grandes empresas de tecnologia e passou a mirar o Spotify, o TikTok e o Google, dono do YouTube. O país investiga se essas plataformas deixaram de pagar o Imposto sobre Valor Agregado…",
    "deal": false
-  },
-  {
-   "title": "Galaxy Z Flip 7 (256 GB) tem preço similar ao da Black November na Amazon",
-   "url": "https://tecnoblog.net/achados/galaxy-z-flip-7-256-gb-tem-preco-similar-ao-da-black-november-na-amazon/",
-   "source": "Tecnoblog",
-   "date": "2026-12-22T17:42:40.000Z",
-   "desc": "Galaxy Z Flip 7 com tela interna de 6,9 polegadas e chipset intermediário sai pela metade do preço com pagamento via Pix",
-   "deal": true
-  },
-  {
-   "title": "Samsung lança chip Exynos 2700, cotado para o Galaxy S27",
-   "url": "https://tecnoblog.net/noticias/samsung-lanca-chip-exynos-2700-cotado-para-o-galaxy-s27/",
-   "source": "Tecnoblog",
-   "date": "2026-12-22T15:58:41.000Z",
-   "desc": "Processador de 2 nanômetros promete desempenho gráfico até 33% maior e traz um novo desenho para dissipar calor.",
-   "deal": true
   },
   {
    "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
@@ -1233,14 +1164,6 @@
    "source": "g1 Tecnologia",
    "date": "2026-12-21T19:11:24.000Z",
    "desc": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que cria regras contra a chamada obsolescência programada de dispositivos eletrônicos como celulares e computadores. O texto coloca que empresas não podem atuar para diminuir a durabilidade de produtos no mercado brasileiro. 🔎 A obsolescência…",
-   "deal": false
-  },
-  {
-   "title": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-21T17:43:47.000Z",
-   "desc": "Congresso realiza votações hoje: IA é um dos itens de sessão que antecede recesso A OpenAI, criadora do ChatGPT, anunciou nesta segunda-feira (21) que vai permitir que algumas empresas e pesquisadores tenham acesso a modelos avançados de inteligência artificial (IA) que, até agora, eram utilizados internamente pela…",
    "deal": false
   }
  ],

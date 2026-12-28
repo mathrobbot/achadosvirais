@@ -1,4 +1,103 @@
 {
+ "seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos": {
+  "title": "Joga no PlayStation? Sua atividade pode virar material de treino para a IA da Sony",
+  "intro": "Quem liga o console para relaxar talvez não imagine, mas o que acontece ali pode ajudar a construir inteligência artificial. A Sony mexeu na política de privacidade do PlayStation e, pela primeira vez, colocou no texto que dados pessoais dos jogadores podem servir para criar e treinar modelos de IA e de aprendizado de máquina.",
+  "body": [
+   {
+    "h": "O que mudou no documento"
+   },
+   "A novidade está na parte que trata dos serviços. Ali, a empresa passa a prever o uso das informações dos usuários em novas tecnologias, com menção direta à inteligência artificial. O mesmo trecho fala em melhorar os menus e a forma como os jogos rodam.",
+   "O aviso demorou a chegar. O email que explica a atualização só apareceu em algumas caixas de entrada três meses depois de a regra entrar em vigor. Procurada pela imprensa para comentar as mudanças e esse intervalo, a representação da marca no Brasil não tinha respondido até a publicação da notícia.",
+   {
+    "h": "Quais dados entram na conta"
+   },
+   "A lista é longa. O sistema registra automaticamente imagens das partidas, o que o jogador faz dentro do game, o aparelho usado e os acessórios ligados a ele. Também ficam anotados os horários de uso, as músicas tocadas, os downloads, os compartilhamentos e a frequência com que a pessoa recorre ao chat.",
+   "A coleta não se limita ao videogame. Quem entra na conta pelo celular ou pelo computador também está incluído, assim como quem faz buscas, publica conteúdo ou troca mensagens, sejam elas escritas ou faladas.",
+   {
+    "h": "Dá para pedir a exclusão, mas com limites"
+   },
+   "O jogador pode consultar o que a Sony guarda, corrigir erros e solicitar uma cópia. Também pode pedir que tudo seja apagado, só que esse direito vale apenas em situações definidas pela legislação. Mesmo depois do pedido, parte do material pode continuar arquivada, por exemplo para combater fraudes, cumprir obrigações legais ou manter cópias de segurança.",
+   {
+    "h": "Como estão as concorrentes"
+   },
+   "A Microsoft fala abertamente sobre treinar IA com dados de usuários desde 2023, pelo menos. Já a Nintendo não cita essa prática na política que publica para o público brasileiro.",
+   "No caso da Sony, o interesse pelo assunto não é novo. Ao longo de 2026 vieram a público várias patentes da marca na área, entre elas a de um assistente capaz de pegar o controle e vencer um chefão no lugar do jogador. Em outubro, o PS5 comum ganhou o QSSR, recurso que usa IA para melhorar a imagem, com estreia em Ghost of Yotei e Marvel's Wolverine.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Para quem já tem um PlayStation, vale reservar alguns minutos para ler a política atualizada e conhecer os direitos de acesso e correção. Para quem pensa em comprar um console, a privacidade vira mais um ponto de comparação entre as marcas, ao lado do catálogo e do preço. E o preço também sente o efeito da IA: a procura dos data centers por memória e outros componentes tem encarecido o PS5, o Switch 2 e os aparelhos da linha Xbox Series."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
+  "date": "2026-12-28T18:30:00.000Z",
+  "written": "2026-12-28T18:59:17.544Z"
+ },
+ "medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do": {
+  "title": "Google põe freio no Gemini para evitar que a IA ajude a quebrar códigos de segurança",
+  "intro": "A mesma inteligência artificial que resume textos e escreve programas pode, em mãos erradas, ajudar a abrir cadeados digitais. Foi com esse receio que o Google começou a limitar o que o Gemini responde quando o assunto é derrubar a criptografia, a tecnologia que embaralha conversas particulares e operações bancárias para que ninguém de fora consiga ler.",
+  "body": [
+   {
+    "h": "O que passa a ser bloqueado"
+   },
+   "O anúncio foi feito no domingo, 27 de dezembro. A trava mira pedidos que tentem usar o chatbot para atacar sistemas de proteção de dados. Os primeiros a receber a limitação são o Gemini 4 Neon e o Gemini 4 Carbon, que estão entre os modelos mais novos da casa.",
+   "As regras de uso também vão mudar. O texto passará a dizer com todas as letras que é proibido recorrer à IA generativa da empresa para fragilizar padrões de criptografia usados em larga escala.",
+   {
+    "h": "Por que a preocupação cresceu agora"
+   },
+   "O ponto central é a criptoanálise, campo que examina códigos de proteção em busca de falhas. Esse trabalho ajuda a descobrir pontos fracos, mas o Google avalia que a IA vem acelerando a área e aumentando depressa a chance de que métodos populares sejam vencidos.",
+   "Antes de decidir, a companhia conversou com o governo americano e com profissionais de cibersegurança. O tema já estava na mesa das autoridades: no começo de dezembro, a NSA e mais dois órgãos dos Estados Unidos divulgaram um alerta pedindo pressa na modernização das defesas digitais do país.",
+   {
+    "h": "A aposta na criptografia pós-quântica"
+   },
+   "Um dos caminhos defendidos nesse alerta é trocar os métodos atuais por outros preparados para a era da computação quântica. A ideia é adotar desde já fórmulas capazes de aguentar a força de máquinas que ainda estão por vir, em vez de esperar o problema aparecer.",
+   {
+    "h": "Quem pode sentir a diferença"
+   },
+   "A previsão da empresa é que poucos pedidos, e bem específicos, esbarrem no bloqueio. Quem desenvolve aplicativos, por exemplo, segue podendo contar com o Gemini para aplicar bibliotecas de criptografia e deixar seus produtos mais seguros.",
+   "Ainda assim, há um efeito colateral admitido pelo próprio Google. Programadores e pesquisadores com intenções legítimas podem receber uma recusa de vez em quando, porque o filtro nem sempre distingue o estudo sério da tentativa de ataque. A promessa é ajustar o sistema com o tempo para que esses enganos fiquem mais raros.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "No dia a dia, quase nada: a limitação atinge um tipo muito particular de pedido, longe das tarefas comuns de quem usa o assistente. O recado mais útil é outro. A proteção das suas mensagens e das suas compras depende de sistemas que precisam evoluir junto com a IA. Por isso, manter o celular, o computador e os aplicativos atualizados continua sendo um cuidado simples que vale a pena, assim como considerar o suporte a atualizações na hora de escolher um aparelho novo."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
+  "date": "2026-12-28T18:27:00.000Z",
+  "written": "2026-12-28T18:59:17.550Z"
+ },
+ "nintendo-switch-2-desbloqueado-ganha-cliente-steam-e-roda-jogos-de-pc": {
+  "title": "Steam no Switch 2? Projeto de fã leva jogos de computador ao portátil, mas há riscos",
+  "intro": "Abrir a biblioteca do Steam direto no Nintendo Switch 2 parece ideia de fórum, mas já saiu do papel. O modder Marcus André, que assina como marcussacana no GitHub, criou um programa que baixa e executa games de PC no console da Nintendo. O detalhe importante é que ele só funciona em aparelhos desbloqueados, o que traz riscos sérios para o dono.",
+  "body": [
+   {
+    "h": "O que o Steamgrator faz"
+   },
+   "O aplicativo se chama Steamgrator e foi publicado no dia 26 de dezembro. O usuário entra na própria conta escaneando um QR Code e, a partir daí, enxerga os títulos que possui e pode baixá-los. O progresso salvo na nuvem e as conquistas também acompanham o jogador.",
+   "A maior diferença para outras alternativas está em onde o jogo roda. Aqui não há transmissão de imagem vinda de outro computador ou servidor: quem faz todo o trabalho é o próprio Switch 2.",
+   {
+    "h": "A peça que faz tudo funcionar"
+   },
+   "Games feitos para Windows não abrem sozinhos no console. Por isso, o projeto depende de uma adaptação do Wine mantido pela Valve, ajustada para o aparelho da Nintendo. Esse componente precisa estar no cartão SD. Sem ele, dá para entrar na conta e baixar os arquivos, mas nenhum jogo de PC inicia.",
+   {
+    "h": "Como fica o desempenho"
+   },
+   "O exemplo divulgado pelo autor na rede social X é Dark Souls 3, que teria alcançado 30 quadros por segundo. É um resultado curioso para um projeto recém-lançado, mas não deve ser tomado como regra. O próprio desenvolvedor avisa que títulos que puxam muito do processador tendem a sofrer, já que o hardware tem limites.",
+   "Também existem arestas a aparar. Por enquanto, a conta precisa ser conectada de novo toda vez que o sistema reinicia, falha que o criador pretende resolver mais adiante.",
+   {
+    "h": "Os riscos de mexer no console"
+   },
+   "O Steamgrator é um homebrew, nome dado a programas caseiros feitos sem ligação com a fabricante, e ainda está no começo. Um erro na instalação pode deixar o videogame sinalizado nos sistemas da Nintendo. As consequências possíveis incluem perder a garantia e ficar impedido de jogar pela internet.",
+   "O recado do autor para quem não tem prática é ter paciência e esperar que surjam guias de configuração antes de tentar qualquer coisa.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Para a maioria das pessoas, a novidade vale mais como curiosidade do que como motivo de compra. Ela mostra que o Switch 2 tem fôlego para ir além do catálogo oficial, mas colocar em jogo a garantia e o acesso online de um console novo é um preço alto por um recurso ainda instável. Se a sua prioridade é aproveitar a coleção do Steam longe da mesa, faz mais sentido procurar um aparelho que rode esses jogos sem precisar de desbloqueio. Se o que atrai são os títulos da Nintendo, o melhor é manter o console como veio de fábrica."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/nintendo-switch-2-desbloqueado-ganha-cliente-steam-e-roda-jogos-de-pc-a-30-fps/",
+  "date": "2026-12-28T17:07:00.000Z",
+  "written": "2026-12-28T18:59:17.550Z"
+ },
  "port-gratuito-de-super-mario-galaxy-leva-8k-e-ray-tracing-ao-pc-e-andr": {
   "title": "Super Mario Galaxy ganha versão de fã para PC e celular, com imagem em até 8K",
   "intro": "Quem jogou Super Mario Galaxy no Wii, lá em 2007, tem um bom motivo para procurar o disco na gaveta. Um projeto de fãs batizado de Nebula v2 adaptou a aventura espacial do encanador para computadores e celulares, sem cobrar nada por isso e com gráficos que o console original nem sonhava em mostrar.",
