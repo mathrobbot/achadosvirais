@@ -1,4 +1,99 @@
 {
+ "port-gratuito-de-super-mario-galaxy-leva-8k-e-ray-tracing-ao-pc-e-andr": {
+  "title": "Super Mario Galaxy ganha versão de fã para PC e celular, com imagem em até 8K",
+  "intro": "Quem jogou Super Mario Galaxy no Wii, lá em 2007, tem um bom motivo para procurar o disco na gaveta. Um projeto de fãs batizado de Nebula v2 adaptou a aventura espacial do encanador para computadores e celulares, sem cobrar nada por isso e com gráficos que o console original nem sonhava em mostrar.",
+  "body": [
+   "A novidade ganhou um trailer na sexta-feira, 25 de dezembro, com um passeio por alguns dos mundos mais lembrados do jogo. Ela roda nos três principais sistemas de computador (Windows, macOS e Linux) e também em aparelhos com iOS e Android.",
+   {
+    "h": "Como o projeto funciona"
+   },
+   "O Nebula v2 não é um emulador. Ele usa uma técnica chamada recompilação estática: em vez de imitar o Wii por dentro do computador, o código do jogo é convertido para rodar direto na máquina nova. A base veio do Petari, trabalho da comunidade SMGCommunity que já tinha destrinchado o código do game. Quem assina a adaptação é um desenvolvedor conhecido como SpectraVJ.",
+   {
+    "h": "O que mudou no visual"
+   },
+   "A resolução pode ser escolhida entre 480p e 8K, e há opção de HDR 10. O ray tracing, que calcula o caminho da luz de forma mais realista, muda bastante a aparência de gelo, fogo, água e superfícies que refletem. Para aliviar o peso, dá para ligar as tecnologias de upscaling FSR, XeSS ou DLSS. Monitores rápidos também são aproveitados, inclusive sem limite de quadros.",
+   "Nos testes do próprio criador, feitos com uma placa RTX 5090, o jogo passou de 2.400 quadros por segundo em 4K sem o ray tracing. Com o efeito no máximo, partindo de 1440p e ampliando a imagem para 4K, a média ficou em 104. É uma placa topo de linha, então não espere esses números em um computador comum.",
+   {
+    "h": "Mods, dupla e acessibilidade"
+   },
+   "O pacote traz ainda jogo cooperativo, conquistas e textos em 14 idiomas. Os ícones na tela mudam conforme o controle conectado, e a plataforma LumaLink serve para criar e dividir modificações, além de converter as antigas do Wii. Para acessibilidade, há filtros para daltônicos, ajuste no tamanho dos diálogos e controle da tremida da tela.",
+   {
+    "h": "O detalhe que não dá para ignorar"
+   },
+   "A adaptação é gratuita, mas o jogo não vem junto. É preciso ter uma cópia original de Wii, e são aceitos discos do Japão, da Europa e da América do Norte. Também vale lembrar que se trata de um projeto não oficial.",
+   "Ele faz parte de uma onda que cresceu em 2026, puxada por ferramentas de inteligência artificial que aceleram esse tipo de trabalho. Dias antes, a continuação, Super Mario Galaxy 2, também tinha chegado ao PC pelas mãos de fãs. Nem tudo são flores: em outubro, o maior site dedicado a descompilar jogos antigos encerrou as atividades, e a culpa foi atribuída à própria IA.",
+   {
+    "h": "O que muda para você"
+   },
+   "Para quem guarda jogos antigos, a lição é simples: não se desfaça dos discos, porque eles podem ganhar vida nova. E, se a ideia é montar um computador para jogar, vale lembrar que o ray tracing é o recurso que mais pesa. Com ele desligado, a exigência cai muito, e um bom controle moderno pode fazer mais diferença na diversão do que a placa mais cara da loja."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/port-gratuito-de-super-mario-galaxy-leva-8k-e-ray-tracing-ao-pc-e-android/",
+  "date": "2026-12-28T15:30:09.000Z",
+  "written": "2026-12-28T15:59:46.647Z"
+ },
+ "dobravel-da-motorola-surge-em-certificacao-e-revela-design-e-carregame": {
+  "title": "Próximo Razr da Motorola aparece antes da hora e parece repetir a receita",
+  "intro": "O próximo celular dobrável da Motorola deu as caras antes do anúncio. O Razr 2027, que também atende por Razr 27 Flip, foi parar nos registros do Wireless Power Consortium, a entidade que certifica carregadores e aparelhos sem fio. Junto vieram imagens e uma boa pista do que esperar: poucas surpresas.",
+  "body": [
+   "O cadastro reúne três variantes do aparelho, identificadas pelos códigos XT2765-4, XT2765-3 e XT2765. A aposta é de lançamento já em janeiro de 2027, talvez no palco da CES, a grande feira de tecnologia do começo do ano. A Motorola ainda não confirmou nada.",
+   {
+    "h": "Um visual bem conhecido"
+   },
+   "Nas fotos, o telefone surge em verde-escuro, com a tela de fora tomando quase toda a parte de cima da tampa. As duas câmeras ficam em círculos separados, ao lado do flash, e a marca da empresa vai embaixo. Aberto, ele mostra a tela flexível com um furinho no centro para a câmera de selfie.",
+   "Se você achou parecido com o Razr 2026, não foi o único. A semelhança é tanta que as imagens podem até ser do modelo antigo, usadas só para preencher o cadastro. Por isso, é melhor não cravar o desenho final ainda.",
+   {
+    "h": "Recarga sem fio continua em 15 W"
+   },
+   "O registro aponta potência de 15 W sem fio, a mesma dos dobráveis básicos anteriores da marca. Quem torcia por um salto para 25 W não encontrou sinal disso nos papéis.",
+   "O padrão Qi 2.2.1 também é aceito, mas com uma pegadinha: tudo indica que o aparelho não terá ímãs embutidos. Na prática, para grudar o celular em um carregador magnético, será necessário comprar uma capinha própria para isso, da Motorola ou de outra fabricante.",
+   {
+    "h": "O que dizem os vazamentos"
+   },
+   "O restante da ficha vem de rumores. Fala-se em chip Dimensity 7550X, da MediaTek, com 256 GB para guardar arquivos e 8 GB de RAM. A bateria seria de 5.000 mAh, com recarga de 45 W na tomada.",
+   "A tela externa teria 4 polegadas e 120 Hz, enquanto a interna chegaria a 6,9 polegadas e 144 Hz. Também são citados Bluetooth 6.0, Wi-Fi 6E e proteção contra água e poeira, com os selos IP4X, IPX9 e IPX8. Além do verde-escuro, haveria um verde mais claro e um tom de bronze escovado.",
+   {
+    "h": "Vale esperar por ele?"
+   },
+   "Para quem está de olho em um dobrável, a mensagem é de calma. Se os rumores se confirmarem, a nova geração deve mudar pouco em relação à atual, o que torna o Razr 2026 uma opção a considerar caso apareça com um bom desconto. Já quem não tem pressa pode aguardar janeiro, comparar preços e só então decidir. E, se recarga magnética é importante no seu dia a dia, coloque o custo da capinha na conta antes de fechar a compra."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartphone/dobravel-da-motorola-surge-em-certificacao-e-revela-design-e-carregamento-sem-fio/",
+  "date": "2026-12-28T14:52:31.000Z",
+  "written": "2026-12-28T15:59:46.649Z"
+ },
+ "samsung-galaxy-buds-core-aparece-por-r-173-com-cupom-e-pix-na-oferta": {
+  "title": "Galaxy Buds Core por menos de R$ 175: o que o fone da Samsung entrega",
+  "intro": "Fone sem fio de marca conhecida, com cancelamento de ruído e preço baixo, é uma combinação que chama atenção. O Galaxy Buds Core, da Samsung, foi visto por R$ 173,40 em uma promoção que juntava cupom e pagamento no Pix. É menos da metade do que a marca sugeria no lançamento.",
+  "body": [
+   "Oferta assim costuma durar pouco, e o cupom pode acabar a qualquer momento. Então, mais útil do que correr atrás do valor exato é entender o que o fone faz bem, onde ele tem limites e para quem compensa.",
+   {
+    "h": "Silêncio no ônibus e no escritório"
+   },
+   "O destaque é o cancelamento ativo de ruído. Os microfones captam o barulho de fora e o fone trabalha para reduzir o que chega ao ouvido. Isso ajuda no metrô, no ônibus ou naquela sala de trabalho em que todo mundo fala ao mesmo tempo.",
+   "Quando você precisa prestar atenção ao redor, entra em cena o modo de som ambiente, que deixa passar vozes e outros sons sem que seja preciso tirar nada da orelha. O alto-falante de cada lado tem cerca de 6 mm e foi pensado para reforçar os graves.",
+   {
+    "h": "Bateria: atenção ao número"
+   },
+   "As 35 horas anunciadas pela Samsung somam a carga do estojo e valem somente com o cancelamento desligado. Com ele em uso, o total fica em até 20 horas. Ainda é bastante, mas é esse segundo número que importa para quem pretende deixar o recurso sempre ativo. O estojo guarda 500 mAh, e cada lado tem 65 mAh.",
+   {
+    "h": "Melhor com celular Samsung"
+   },
+   "O fone usa Bluetooth 5.4 e conversa com outros aparelhos compatíveis, com sensores de toque para controlar a música. Só que parte da graça está em usar com um Galaxy. Nos modelos compatíveis, ele trabalha com o Galaxy AI para traduzir e interpretar conversas em outro idioma. O Samsung Find, por sua vez, dá uma força quando um dos lados some no sofá.",
+   {
+    "h": "Pode suar, não pode nadar"
+   },
+   "A certificação IP54 segura poeira e respingos. Dá para caminhar e fazer um treino leve sem susto, mas piscina e mergulho estão fora de questão.",
+   {
+    "h": "O que isso muda na hora da compra"
+   },
+   "Se você já tem um celular Galaxy, este é um fone que faz sentido por reunir bons recursos em uma faixa de preço acessível. Se usa outra marca, ele continua servindo para música e chamadas, mas compare com os concorrentes, porque a tradução pode ficar de fora. Nos dois casos, use os R$ 173,40 como referência: confira o valor final no carrinho, já com cupom e forma de pagamento, antes de confirmar o pedido."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/fone-de-ouvido/samsung-galaxy-buds-core-aparece-por-r-173-com-cupom-e-pix-na-oferta/",
+  "date": "2026-12-28T14:31:14.000Z",
+  "written": "2026-12-28T15:59:46.650Z"
+ },
  "samsung-da-pistas-de-que-galaxy-z-fold-9-tera-suporte-a-s-pen": {
   "title": "A caneta pode voltar: código da Samsung aponta S Pen no próximo Fold",
   "intro": "Quem sente falta de rabiscar na tela grande do dobrável da Samsung ganhou um motivo para ter esperança. O aplicativo de notas da própria marca traz referências a um aparelho ainda não lançado, que tudo indica ser o Galaxy Z Fold 9, em trechos ligados ao uso da S Pen. Nada foi anunciado oficialmente, mas os sinais combinam entre si.",
