@@ -1,4 +1,36 @@
 {
+ "7-cuidados-com-os-eletros-da-sua-casa-antes-de-viajar-no-fim-de-ano": {
+  "title": "Vai viajar no Ano-Novo? Veja o que tirar da tomada e o que deixar ligado",
+  "intro": "Mala pronta, carro abastecido e aquela dúvida na porta de casa: desligo tudo ou deixo como está? A resposta muda de aparelho para aparelho. Alguns podem descansar sem problema, outros têm trabalho a fazer enquanto você curte a folga. As orientações a seguir vêm de Thiago Dias, executivo que cuida da área de eletrodomésticos da Samsung no Brasil.",
+  "body": [
+   {
+    "h": "Geladeira: quase sempre fica ligada"
+   },
+   "Quem vai passar alguns dias ou poucas semanas fora não tem motivo para desligar o refrigerador. Com ninguém abrindo a porta toda hora, dá até para rever a temperatura escolhida. Se o seu modelo tiver o modo Férias, melhor ainda: ele diminui o trabalho da parte dos alimentos frescos e deixa o freezer funcionando como sempre, sem risco para os congelados.",
+   "Desligar só faz sentido quando a ausência for longa, e com a geladeira sem nada dentro. Aí o roteiro é esvaziar, descongelar se o aparelho precisar, limpar por dentro e deixar uma fresta nas portas. O ar circulando é o que impede o mofo e aquele cheiro ruim na volta.",
+   {
+    "h": "O que pode sair da tomada"
+   },
+   "Televisor, lava-louças, lavadora e lava e seca entram na lista dos que podem ser desconectados. Só confira antes se nenhum ciclo ficou pela metade. São dois ganhos: acaba o gasto do modo de espera, e o aparelho fica protegido se a energia oscilar, algo mais comum em época de temporal.",
+   {
+    "h": "Máquina de lavar pede um carinho extra"
+   },
+   "Aqui não basta puxar o plugue. Feche também o registro, porque um vazamento com a casa vazia pode demorar para ser notado. Olhe o tambor e veja se sobrou água ou sujeira.",
+   "Vale reservar uns minutos para a limpeza: tire os fiapos presos no filtro, passe um pano na borracha da porta e dê uma olhada na gavetinha do sabão. Se o tempo permitir, rode o ciclo de manutenção antes de desligar. Na volta, a máquina estará pronta para encarar a pilha de roupa da viagem.",
+   {
+    "h": "Casa inteligente depende do roteador"
+   },
+   "Se você pretende controlar algum equipamento pelo celular durante o passeio, não desligue a internet. Sem o roteador funcionando, os aparelhos conectados perdem o contato com você, e os recursos à distância param de responder.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "Nenhum desses cuidados exige comprar nada, e juntos eles ajudam a poupar energia e a evitar surpresas na chegada. Já para quem está pensando em trocar de eletrodoméstico, fica a dica: recursos como modo Férias na geladeira e ciclo de manutenção na lavadora parecem detalhe na ficha do produto, mas mostram seu valor justamente quando a casa fica vazia."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/eletro/7-cuidados-com-os-eletros-da-sua-casa-antes-de-viajar-no-fim-de-ano/",
+  "date": "2026-12-27T23:00:00.000Z",
+  "written": "2026-12-28T00:59:27.577Z"
+ },
  "ascensao-chinesa-6-jogos-que-comprovam-que-a-china-e-uma-forca-no-merc": {
   "title": "Do celular ao blockbuster: como a China entrou na briga dos grandes games",
   "intro": "Durante anos, falar de jogo chinês era falar de celular. Nesse terreno o país manda sem rival, mas a conversa mudou: os estúdios de lá agora também fazem superproduções para PC e consoles, com uma identidade que ninguém confunde.",
@@ -93,6 +125,71 @@
   "url": "https://canaltech.com.br/carros/quais-carros-a-chevrolet-vai-lancar-no-brasil-em-2027/",
   "date": "2026-12-27T20:04:00.000Z",
   "written": "2026-12-27T21:59:25.189Z"
+ },
+ "gemini-ganha-bloqueios-contra-tentativas-de-quebrar-criptografia": {
+  "title": "Google coloca freio no Gemini para proteger os segredos da internet",
+  "intro": "O Gemini passou a recusar pedidos que tentem usar a inteligência artificial para derrubar a criptografia, a tecnologia que embaralha dados para que só o destinatário consiga ler. As travas começaram a chegar às versões mais novas do modelo, chamadas Carbon e Neon, e vêm acompanhadas de regras de uso mais claras sobre o tema.",
+  "body": [
+   {
+    "h": "Por que isso importa"
+   },
+   "Mesmo sem perceber, você depende da criptografia o dia inteiro. Ela está por trás das conversas privadas, das transações do banco, dos arquivos guardados na nuvem e até das atualizações que os seus aparelhos baixam.",
+   "O problema é que a área dedicada a encontrar falhas nesses sistemas, a criptoanálise, vem avançando depressa. Com a ajuda da IA e dos computadores quânticos, parte das proteções atuais pode deixar de ser tão segura quanto é hoje. O próprio Google reconhece que a inteligência artificial está apressando esse risco.",
+   {
+    "h": "O que o Gemini não vai mais fazer"
+   },
+   "São três frentes barradas. A primeira é a mais óbvia: atacar os sistemas de proteção que todo mundo usa. A segunda é tentar tornar fáceis os problemas matemáticos que servem de base para essas proteções, já que a segurança vem exatamente da dificuldade de resolvê-los. A terceira, mais teórica, envolve encurtar a distância entre categorias de problemas computacionais quando isso puder prejudicar a segurança.",
+   {
+    "h": "Estudo e defesa seguem liberados"
+   },
+   "A empresa diz que mirou em pedidos bem específicos, para não atrapalhar quem trabalha ou estuda. Professores e alunos ainda podem usar a ferramenta para aprender sobre o assunto, e pesquisadores continuam contando com ela para montar e conferir provas matemáticas.",
+   "Quem cuida da segurança de programas também mantém o acesso: dá para fazer auditorias, reescrever trechos vulneráveis e preparar códigos para a nova geração de proteção. O Google admite, porém, que o filtro pode errar e segurar um pedido honesto de vez em quando, e promete ajustes para que isso aconteça menos.",
+   {
+    "h": "A corrida pela proteção do futuro"
+   },
+   "No começo de dezembro, órgãos de segurança digital do governo americano, entre eles a NSA e a CISA, pediram pressa na adoção da chamada criptografia pós-quântica, pensada para resistir às máquinas quânticas. O Google e mais sete organizações do setor assumiram o compromisso de ajudar nessa mudança.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "No uso comum do Gemini, a tendência é você nem notar a diferença, já que os bloqueios miram situações raras. O recado prático é outro: a proteção dos seus dados está sendo renovada nos bastidores, e parte dela chega por meio de atualizações. Por isso, manter celular, computador e aplicativos em dia continua sendo um hábito simples que vale a pena, assim como considerar o suporte a atualizações na hora de escolher um aparelho novo."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/gemini-ganha-bloqueios-contra-tentativas-de-quebrar-criptografia/",
+  "date": "2026-12-27T19:00:18.000Z",
+  "written": "2026-12-28T00:59:27.579Z"
+ },
+ "celular-x-tablet-gamer-da-redmagic-em-qual-vale-mais-a-pena-para-jogar": {
+  "title": "RedMagic 12 Pro ou Astra 2: qual combina com o seu jeito de jogar?",
+  "intro": "A RedMagic tem dois aparelhos feitos para quem leva jogo a sério, e a dúvida entre eles é justa. De um lado está o 12 Pro, um celular cheio de recursos para partidas rápidas. Do outro, o Astra 2, um tablet compacto que aposta no conforto da tela maior. Os dois são fortes, mas atendem jogadores bem diferentes.",
+  "body": [
+   {
+    "h": "Tela: o tablet sai na frente"
+   },
+   "A fluidez não desempata, porque ambos usam painel OLED que chega a 185 Hz. O que muda é o espaço. O Astra 2 oferece 9,06 polegadas, enquanto o telefone fica em 6,85.",
+   "Na prática, mapas e menus ficam mais fáceis de ler no tablet, e os botões virtuais ganham folga para os dedos. Jogos de estratégia, aventuras e RPGs são os que mais aproveitam. E, por ser menor que um tablet comum, ele não chega a cansar as mãos.",
+   {
+    "h": "Controles: ponto para o celular"
+   },
+   "O 12 Pro traz gatilhos físicos na lateral, com resposta de 520 Hz. É como ter botões de controle embutidos no telefone, ótimos para atirar, acelerar ou soltar um golpe sem cobrir a imagem com o polegar. O tablet não tem nada parecido, então ali tudo depende do toque.",
+   {
+    "h": "Mobilidade, bateria e calor"
+   },
+   "Com 223 gramas e 5G, o celular vai no bolso e funciona em qualquer lugar com sinal. Já o Astra 2 só se conecta por Wi-Fi e chega a 363 gramas, o que pede mãos um pouco mais firmes e uma rede por perto para jogar online.",
+   "Na bateria há quase um empate: 8.400 mAh no telefone e 8.300 mAh no tablet. A recarga também é parecida, com máximo de 80 W no primeiro e 75 W no segundo.",
+   "Para segurar a temperatura, os dois usam metal líquido e câmara de vapor. O 12 Pro ainda soma uma ventoinha que gira a até 25.500 RPM e um circuito duplo de refrigeração líquida.",
+   {
+    "h": "Preço pesa na decisão"
+   },
+   "Aqui a vantagem é do tablet. Na loja oficial da marca, o Astra 2 parte de R$ 6.499, e o 12 Pro mais simples custa R$ 7.999. São R$ 1.500 de distância, valor que merece uma conta com calma.",
+   {
+    "h": "O que isso muda para quem vai comprar"
+   },
+   "Se você disputa partidas competitivas, joga fora de casa e quer um aparelho só para tudo, o 12 Pro justifica o gasto maior. Se já tem um bom celular e gosta de longas sessões no sofá, o Astra 2 entrega mais tela por menos dinheiro. Antes de fechar a compra, pense em onde você joga e quais são os seus títulos favoritos: isso vai dizer mais do que qualquer número da ficha técnica."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartphone/celular-x-tablet-gamer-da-redmagic-qual-vale-mais-a-pena-para-jogar/",
+  "date": "2026-12-27T19:00:00.000Z",
+  "written": "2026-12-28T00:59:27.580Z"
  },
  "smartwatch-x-smartband-qual-vale-a-pena-comprar-em-2027": {
   "title": "Relógio completo ou pulseira simples? O que pesa na escolha entre Galaxy Watch Ultra e Galaxy Fit3",
