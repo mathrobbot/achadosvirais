@@ -1,4 +1,38 @@
 {
+ "eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china": {
+  "title": "Chips de IA com rastreador: a nova lei americana que mexe com Nvidia, AMD e o mercado global",
+  "intro": "Os processadores que movem a inteligência artificial vão passar a ser vigiados depois de sair da fábrica. Um pacote aprovado pelo Congresso dos Estados Unidos obriga fabricantes a saber onde certos chips avançados foram parar e aperta o cerco à venda de máquinas para a indústria chinesa. O presidente Donald Trump avisou que não vai assinar o texto, mas também não vai barrá-lo, e a previsão é de que ele passe a valer em 1º de janeiro.",
+  "body": [
+   {
+    "h": "Como vai funcionar o rastreamento"
+   },
+   "A preocupação de Washington é com o desvio: um componente é vendido dentro da lei a um cliente de outro país e, mais tarde, aparece na China. Para fechar essa brecha, a norma prevê checagem de localização e inspeções presenciais. Se uma empresa notar sinais de que o produto caiu em mãos não autorizadas, terá de avisar as autoridades.",
+   "Isso tende a encarecer a operação de marcas como AMD e Nvidia. Esta última já tinha se adiantado em novembro, ao anunciar que cobraria tecnologia de localização de alguns provedores de nuvem estrangeiros.",
+   "Os parlamentares também ganham espaço. Certas licenças de venda para destinos restritos precisarão ser comunicadas a eles pelo menos 15 dias antes. O uso remoto de computação avançada, feito a distância em centros de dados, entra igualmente na mira.",
+   {
+    "h": "Pressão sobre quem fabrica as máquinas"
+   },
+   "Não basta controlar o chip pronto. Os americanos querem que países parceiros adotem limites parecidos em até 150 dias, o que pode atingir a japonesa Tokyo Electron e a holandesa ASML. O alcance vai além de equipamentos novos e pode incluir o conserto e o suporte dos que já funcionam em fábricas chinesas.",
+   "Algumas unidades que SK Hynix e Samsung mantêm na China parecem ter ficado de fora. Já a União Europeia demonstrou incômodo com o possível efeito sobre o fornecimento de peças.",
+   {
+    "h": "A briga pela cópia de modelos de IA"
+   },
+   "Outro ponto trata da destilação, método em que uma IA menor aprende com as respostas de outra mais potente. A prática é legítima, mas os Estados Unidos acusam companhias chinesas de usá-la sem permissão para aproveitar o trabalho de rivais. O governo terá de avaliar punições para esses casos.",
+   {
+    "h": "Como a China pode responder"
+   },
+   "Pequim criticou o pacote e fala em contramedidas. Uma carta na manga são as terras raras, matéria-prima de eletrônicos cujo processamento está em boa parte concentrado no país. A trégua comercial entre as duas potências, estendida por seis meses, também pode ficar abalada.",
+   "Enquanto isso, a Huawei e outras empresas locais correm para melhorar seus próprios processadores, que especialistas ainda consideram menos potentes que os melhores da Nvidia.",
+   {
+    "h": "O que muda para quem compra tecnologia"
+   },
+   "Nada muda de imediato na sua próxima compra, já que o foco são chips avançados de IA, e não os de celulares e notebooks comuns. O risco é indireto: se a disputa chegar às terras raras ou travar o fornecimento de componentes, eletrônicos de vários tipos podem sentir o impacto. Por enquanto, não há motivo para antecipar uma compra só por causa da nova lei, mas vale acompanhar os próximos passos dos dois lados."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
+  "date": "2026-12-28T23:19:02.000Z",
+  "written": "2026-12-29T00:59:51.498Z"
+ },
  "comprou-um-playstation-5-novo-nao-jogue-a-caixa-fora": {
   "title": "PlayStation diz que pode descartar a embalagem do PS5, mas a regra de devolução dela discorda",
   "intro": "Quem ganhou um PS5 no Natal recebeu um conselho curioso da própria marca. No sábado, dia 26, o perfil britânico do PlayStation no X avisou aos donos do console que não havia problema em se livrar da caixa. Parecia uma brincadeira inofensiva de fim de ano, só que ela esbarra no que a empresa exige de quem precisa devolver um produto.",
@@ -98,6 +132,37 @@
   "url": "https://canaltech.com.br/smartphone/iphone-20-pro-max-pode-ter-a-maior-bateria-da-historia-dos-celulares-da-apple/",
   "date": "2026-12-28T20:28:19.000Z",
   "written": "2026-12-28T21:59:21.294Z"
+ },
+ "pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-202": {
+  "title": "Empréstimo no meio do Pix só com o seu sim: o que o Banco Central vai exigir dos aplicativos",
+  "intro": "Sabe aquela oferta de crédito que surge bem na hora de fazer um Pix? Ela vai ter de pedir licença. O Banco Central atualizou o manual que define como o serviço deve aparecer nos aplicativos e deu aos bancos um prazo para se adaptar, que termina em 1º de julho de 2027. O pacote mexe com empréstimos, com cobranças que aceitam boleto e com pagamentos automáticos em contas-salário.",
+  "body": [
+   {
+    "h": "Crédito só depois de autorização e de um dia de espera"
+   },
+   "Hoje, alguns bancos deixam o cliente pegar dinheiro emprestado no próprio fluxo da transferência. Quem recebe fica com o valor cheio na hora, e quem paga assume a dívida. Pela nova regra, essa opção só poderá ser exibida a quem tiver concordado antes, e a primeira oferta terá de esperar ao menos 24 horas depois da ativação.",
+   "A ideia é dar tempo para pensar e frear a contratação por impulso. A tela também precisará deixar evidente que se trata de um empréstimo, sem disfarçá-lo de simples forma de pagamento e sem dar a ele mais destaque do que ao saldo da conta.",
+   {
+    "h": "Um cantinho próprio para acompanhar a dívida"
+   },
+   "Os aplicativos ganharão uma seção chamada Empréstimo no Pix. Nela, o cliente vai poder simular valores, tirar dúvidas e conferir o que já contratou. O espaço deverá trazer ainda alertas sobre endividamento e sobre o que acontece quando uma parcela atrasa.",
+   {
+    "h": "Menos chance de pagar a mesma conta duas vezes"
+   },
+   "Muitas cobranças já vêm com as duas opções, código de barras e Pix. O problema é que nem sempre fica claro se uma delas já foi usada ou deixou de valer. Agora, o aplicativo terá de informar se o Pix segue disponível naquela cobrança e avisar quando não estiver. Orientações sobre agendamentos e sobre como reaver valores também passam a ser obrigatórias.",
+   {
+    "h": "Pix Automático chega à conta-salário"
+   },
+   "A modalidade que quita mensalidades e contas de consumo sem confirmação a cada mês poderá ser usada em contas-salário a partir de julho de 2027. Para isso, o titular precisará dar o aval antes. Depois, deverá encontrar no aplicativo os meios para rever permissões, ajustar limites e consultar o que foi debitado.",
+   {
+    "h": "O que muda para quem compra e paga pelo celular"
+   },
+   "Para quem faz compras online, a promessa é de telas mais claras e menos surpresas. Como os bancos têm até a metade de 2027 para se ajustar, porém, os cuidados de sempre continuam valendo. Leia a tela inteira antes de confirmar, verifique se o dinheiro sai do saldo ou de um empréstimo e, ao pagar uma cobrança por Pix, guarde o comprovante e não pague o boleto correspondente. Quando a autorização para ofertas de crédito aparecer, lembre que ela depende de você: se não quiser ver esse tipo de proposta, basta não autorizar."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/28/pro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-2027-veja-mudancas/",
+  "date": "2026-12-28T20:20:33.000Z",
+  "written": "2026-12-29T00:59:51.500Z"
  },
  "seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos": {
   "title": "Joga no PlayStation? Sua atividade pode virar material de treino para a IA da Sony",
