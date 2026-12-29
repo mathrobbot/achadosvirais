@@ -1,4 +1,108 @@
 {
+ "tcl-lanca-tv-gigante-de-115-polegadas-com-brilho-de-10-000-nits": {
+  "title": "Cinema na parede: nova TV da TCL tem 115 polegadas e só 32 mm de espessura",
+  "intro": "Quem sonha em trocar o cinema pelo sofá ganhou mais um motivo para medir a parede da sala. A TCL apresentou na China, nesta terça-feira (29), a X11M, uma televisão de 115 polegadas que aposta em brilho altíssimo e em um corpo surpreendentemente fino. O preço acompanha o tamanho: na conversão direta, passa dos R$ 80 mil.",
+  "body": [
+   {
+    "h": "Enorme na frente, fina de lado"
+   },
+   "A primeira surpresa está no perfil do aparelho. Mesmo com uma tela desse porte, são apenas 32 mm de espessura. Dá para pendurar a TV ou deixá-la apoiada em um móvel, usando o suporte de mesa. Ou seja, a instalação na parede é uma opção, não uma obrigação.",
+   {
+    "h": "O que há por trás do brilho"
+   },
+   "O número que mais chama a atenção é o pico de 10.000 nits, a medida usada para indicar a intensidade da luz que a tela emite. A X11M está entre as primeiras TVs da marca com o painel SQD-Mini LED, criado para entregar cores mais fiéis e um contraste melhor.",
+   "A luz da tela é dividida em 20.736 zonas, e cada uma pode ser ajustada separadamente. Na prática, a TV consegue clarear um ponto da cena e manter o resto escuro. A fabricante também redesenhou as microlentes e as películas do painel para diminuir aquele halo que às vezes aparece em volta de uma legenda ou de uma lua em fundo preto.",
+   {
+    "h": "Inteligência artificial e som caprichado"
+   },
+   "Um chip novo, batizado de TSR AI, cuida de melhorar vídeos de qualidade mais baixa. Ele tenta recuperar contornos e texturas que se perderam, algo bem-vindo em uma tela onde qualquer defeito aparece ampliado. No áudio, a própria TCL criou o sistema de alto-falantes, e a afinação contou com a ajuda do laboratório da dinamarquesa Bang & Olufsen.",
+   {
+    "h": "Versões menores também chegaram"
+   },
+   "Para quem não tem um salão em casa, a marca mostrou ainda as famílias Q10N e Q10N Pro, que vão de 55 a 98 polegadas e quase não têm bordas. Elas usam o mesmo tipo de painel e podem alcançar o mesmo pico de brilho, mas com menos zonas de luz: no máximo 8.556. A TCL fala em um ganho de 40% no controle da iluminação com a nova estrutura.",
+   {
+    "h": "Quanto custa"
+   },
+   "A gigante saiu por 99.999 yuans, cerca de R$ 83 mil na conversão direta. As outras duas linhas começam em 7.999 yuans, perto de R$ 6.600, e chegam a 31.499 yuans, algo como R$ 26.300. Há descontos de estreia no mercado chinês.",
+   {
+    "h": "O que muda para você"
+   },
+   "Por enquanto, a novidade serve mais como referência do que como opção de compra, já que a TCL não informou se essas TVs serão vendidas no Brasil. Vale lembrar que os valores em reais são só uma conversão e não indicam um possível preço por aqui. Se você está pesquisando uma TV nova, o lançamento ajuda a saber o que observar na ficha técnica: além do tamanho, compare o pico de brilho, a quantidade de zonas de iluminação e o cuidado do fabricante em reduzir halos nas cenas escuras."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/eletro/tcl-lanca-tv-gigante-de-115-polegadas-com-brilho-de-10000-nits/",
+  "date": "2026-12-29T20:20:07.000Z",
+  "written": "2026-12-29T21:59:29.550Z"
+ },
+ "jailbreak-do-ps5-elnino-quebra-firmware-14-42-da-sony-em-apenas-nove-d": {
+  "title": "Proteção nova do PS5 durou pouco: desbloqueio apareceu na véspera de Natal",
+  "intro": "A disputa entre a Sony e a turma que desbloqueia videogames ganhou mais um capítulo neste fim de ano. A versão 14.42 do sistema do PlayStation 5, distribuída em 15 de dezembro para reforçar a segurança, foi superada no dia 24. A brecha atende pelo nome de ElNino e usa o próprio navegador do console como porta de entrada.",
+  "body": [
+   {
+    "h": "Como a brecha surgiu"
+   },
+   "O ElNino veio a público em 22 de dezembro, assinado por três desenvolvedores que usam os apelidos GK1899, Ascend e BreadJS. No começo, ele não funcionava nas duas edições mais novas do sistema. Isso mudou rápido: outro programador, sidharthify, fez a adaptação para a 14.40 com um PS5 Slim comum, desses vendidos em loja. Em seguida, BreadJS incluiu a 14.42 na lista.",
+   "Não foi um caso isolado. A própria 14.40 já havia sido vencida antes, em cerca de uma semana, por um desenvolvedor chamado Mansour.",
+   {
+    "h": "O que esse desbloqueio faz"
+   },
+   "A falha está no WebKit, o componente que faz o navegador funcionar. A partir dele, o método chega ao núcleo do sistema, a parte que controla todo o aparelho. Não é preciso abrir o console nem trocar peças. Por outro lado, o efeito é temporário: basta reiniciar o videogame para que tudo volte ao normal.",
+   "Com o acesso liberado, passam a rodar programas caseiros, conhecidos como homebrew, que não têm o aval da Sony. Alguns já foram atualizados para a versão mais recente do sistema e prometem mexer no desempenho dos jogos, com mais quadros por segundo, modo de 120 Hz e memória adicional.",
+   {
+    "h": "Por que a Sony está mais rígida"
+   },
+   "A empresa vem endurecendo a postura desde a segunda metade do ano, e a chegada de GTA 6 acelerou esse movimento. A atualização 14.40, do início de dezembro, já tinha como alvo os desbloqueios e as cópias ilegais do jogo da Rockstar.",
+   "Nem o PS4 ficou de fora. O console da geração passada recebeu em novembro uma correção feita sem alarde, também com a intenção de segurar a pirataria.",
+   {
+    "h": "Uma corrida sem linha de chegada"
+   },
+   "O padrão se repete: sai uma correção, a comunidade estuda o que mudou e, dias depois, aparece um caminho alternativo. O intervalo de nove dias mostra como está curto o fôlego de cada nova barreira. Por isso, não seria surpresa ver outras atualizações de segurança nas próximas semanas, embora nada tenha sido anunciado até aqui.",
+   {
+    "h": "O que muda para quem tem um PS5"
+   },
+   "Para quem só quer ligar o videogame e jogar, nada muda no dia a dia, e o mais sensato é manter o sistema atualizado, já que as novas versões trazem correções de segurança. Já quem se anima com a ideia de desbloquear deve pensar duas vezes: são programas não oficiais, que mexem na parte mais delicada do console e entram na mira da fabricante a cada atualização. E para quem está de olho em um PS5 novo, essa briga não deve pesar na decisão. Jogos disponíveis, preço e espaço de armazenamento continuam sendo critérios bem mais úteis."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/jailbreak-do-ps5-elnino-quebra-firmware-1442-da-sony-em-apenas-nove-dias/",
+  "date": "2026-12-29T20:17:00.000Z",
+  "written": "2026-12-29T21:59:29.553Z"
+ },
+ "google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet": {
+  "title": "Gemini no modo avião? Google prepara IA que responde mesmo sem sinal",
+  "intro": "Ficar sem internet pode deixar de ser sinônimo de ficar sem assistente. O Google trabalha em uma opção para o Gemini funcionar com o celular desconectado, usando uma inteligência artificial guardada na memória do próprio aparelho. O recurso ainda não foi lançado, mas suas pistas já aparecem dentro do aplicativo do Google para Android.",
+  "body": [
+   {
+    "h": "Como a novidade foi encontrada"
+   },
+   "A descoberta é do site Android Authority, que vasculhou o código de uma versão recente do app e conseguiu fazer a tela do recurso aparecer. O teste parou aí: não houve demonstração de uma conversa de verdade sem conexão. O Google também não disse quando a função chega nem quais telefones vão recebê-la.",
+   {
+    "h": "Um download e pronto"
+   },
+   "Para usar, será preciso baixar antes o Gemma 4, um modelo da empresa feito para rodar direto no celular. O arquivo tem por volta de 2,6 GB, então convém reservar espaço e fazer isso no Wi-Fi.",
+   "A troca entre os dois modos promete ser simples. As mensagens ficam reunidas no mesmo bate-papo, esteja você conectado ou não. O código sugere ainda que o app poderá perceber a queda do sinal e oferecer a mudança por conta própria.",
+   {
+    "h": "Onde ajuda e onde não ajuda"
+   },
+   "Pense em uma viagem. Você inicia o roteiro no sofá de casa, segue ajustando os detalhes dentro do avião e, ao pousar, retoma a versão completa do assistente. Sem sinal, a IA daria conta de dividir os passeios pelos dias, lembrar o que colocar na mala e indicar lugares conhecidos.",
+   "O limite aparece quando a pergunta depende do que está acontecendo agora. Atraso de voo, chance de chuva e ingresso ainda à venda são informações que exigem conexão. Desligado da rede, o modelo só conta com o que aprendeu no treinamento e com o que você escrever na conversa.",
+   {
+    "h": "Atenção às respostas"
+   },
+   "O Google avisa, nos documentos do Gemma 4, que ele pode errar ou trazer dados velhos. Também falta saber se a qualidade cai muito em relação ao Gemini conectado e o que o app fará diante de um pedido que só a internet resolve.",
+   {
+    "h": "Dá para testar algo parecido hoje"
+   },
+   "Os curiosos não precisam esperar. O aplicativo Google AI Edge Gallery, que existe para iPhone e Android, já deixa instalar versões do Gemma 4 e conversar com elas sem rede depois do download.",
+   {
+    "h": "O que muda para quem usa ou vai comprar celular"
+   },
+   "Se o recurso sair do papel, o assistente passa a ser útil no avião, na estrada e em qualquer lugar onde o sinal some. Para quem pretende trocar de aparelho, a dica é olhar com carinho para o armazenamento, porque uma IA instalada no telefone ocupa um bom espaço. Só não vale escolher um modelo contando com essa função: enquanto o Google não divulgar a lista de compatíveis, ela é uma promessa. E, conectado ou não, confira as informações importantes antes de confiar nelas."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
+  "date": "2026-12-29T20:03:00.000Z",
+  "written": "2026-12-29T21:59:29.554Z"
+ },
  "lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060": {
   "title": "Tela grande, peso pequeno: LG Gram Pro 17 chega com RTX 5060 e 1,57 kg",
   "intro": "Notebook de 17 polegadas com placa de vídeo dedicada costuma ser sinônimo de mochila pesada. A LG quer mudar essa fama com o novo Gram Pro 17, que marca 1.570 gramas na balança e é apresentado como o gamer mais leve do mundo nesse tamanho. O computador será a principal atração da marca na CES 2027.",
