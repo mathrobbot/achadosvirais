@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-29T06:59:25.346Z",
+ "updated": "2026-12-29T09:59:35.940Z",
  "searches": [
+  {
+   "term": "temperaturas brasil",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Cidade de SP chega ao 9º dia consecutivo acima de 30°C; semana pode ter recorde histórico",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/cidade-de-sp-chega-ao-9o-dia-consecutivo-acima-de-30c-semana-pode-ter-recorde-historico.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Até 40ºC: Inmet emite novo alerta vermelho de \"grande perigo\" para onda de calor no Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/ate-40oc-inmet-emite-novo-alerta-vermelho-de-grande-perigo-para-onda-de-calor-no-brasil/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "tribunal de contas do distrito federal",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Gilmar Mendes manda Tribunal de Contas do DF explicar gratificações pagas após decisões do STF sobre penduricalhos",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/29/gilmar-mendes-manda-tribunal-de-contas-do-df-explicar-gratificacoes-pagas-apos-decisoes-do-stf-sobre-penduricalhos.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Gilmar cobra explicações do TCDF sobre pagamento de penduricalhos",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-cobra-explicacoes-do-tcdf-sobre-pagamento-de-penduricalhos",
+     "source": "Metrópoles"
+    }
+   ]
+  },
+  {
+   "term": "resultado da lotomania",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Lotomania: Prêmio acumula e chega a R$ 9,2 milhões; confira números",
+     "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/28/lotomania-concurso-3016-sorteio-28-de-dezembro.htm",
+     "source": "UOL Notícias"
+    },
+    {
+     "title": "Lotomania hoje: resultado do concurso 3016 e números sorteados",
+     "url": "https://g1.globo.com/loterias/lotomania/noticia/2026/12/28/lotomania-hoje-resultado-do-concurso-3016-e-numeros-sorteados.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "investidor10",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Petrobras (PETR4) e 8 ações mais baratas pelo método Bazin",
+     "url": "https://investidor10.com.br/noticias/petrobras-petr4-e-8-acoes-mais-baratas-pelo-metodo-bazin-124727/",
+     "source": "Investidor10"
+    },
+    {
+     "title": "Taxas do Tesouro Direto reduzem alta em sessão marcada por ataque dos EUA a Cuba",
+     "url": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/",
+     "source": "InfoMoney"
+    }
+   ]
+  },
+  {
+   "term": "grupo mateus",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "As 20 maiores redes de supermercados faturam R$ 460,7 bi",
+     "url": "https://www.agrolink.com.br/noticias/as-20-maiores-redes-de-supermercados-faturam-r--460-7-bi_522799.html",
+     "source": "Agrolink"
+    },
+    {
+     "title": "Grupo Mateus encerra atividades de 28 lojas e elimina 6.673 postos de trabalho",
+     "url": "https://aciara.com.br/grupo-mateus-encerra-atividades-de-28-lojas-elimina-6673-postos-de-trabalho/",
+     "source": "Acia Araçatuba"
+    }
+   ]
+  },
+  {
+   "term": "dia de sorte",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "G1 | Loterias - Dia de Sorte 1383",
+     "url": "https://g1.globo.com/loterias/video/g1-loterias-dia-de-sorte-1383-15368936.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Dia de Sorte: confira o resultado do concurso 1383 sorteado nesta segunda-feira (28)",
+     "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1383-sorteado-nesta-segunda-feira-28/",
+     "source": "InfoMoney"
+    }
+   ]
+  },
+  {
+   "term": "g",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Times do G-12 e da Série A vão buscar reforços no CRB",
+     "url": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/29/times-do-g-12-e-da-serie-a-vao-buscar-reforcos-no-crb.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Botafogo tem interesse na contratação de meia de clube da Série B",
+     "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7335208-botafogo-tem-interesse-na-contratacao-de-meia-de-clube-da-serie-b.html",
+     "source": "O Dia"
+    }
+   ]
+  },
   {
    "term": "apple tv",
    "traffic": "200+",
@@ -16,41 +128,49 @@
      "source": "Omelete"
     }
    ]
-  },
-  {
-   "term": "garnacho",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "PSG vai ao mercado para reforçar ataque após lesões",
-     "url": "https://esporte.ig.com.br/futebol/2026-12-28/psg-vai-ao-mercado-para-reforcar-ataque-apos-lesoes.html",
-     "source": "iG Esportes"
-    }
-   ]
-  },
-  {
-   "term": "betano",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Fim das bets força reformulação na CBF, com mudanças na seleção e revisão de ‘supersalários’",
-     "url": "https://www.estadao.com.br/esportes/futebol/fim-das-bets-forca-reformulacao-na-cbf-com-mudancas-na-selecao-e-revisao-de-supersalarios/",
-     "source": "Estadão"
-    },
-    {
-     "title": "Sem as bets, 16 dos 20 clubes da Série A estão sem patrocínio master para 2027",
-     "url": "https://www.infomoney.com.br/esportes/sem-as-bets-16-dos-20-clubes-da-serie-a-estao-sem-patrocinio-master-para-2027/",
-     "source": "InfoMoney"
-    }
-   ]
   }
  ],
  "news": [
+  {
+   "title": "Código-fonte do Windows 3.1 vaza na web com piadas sobre Trump e Bill Gates",
+   "url": "https://tecnoblog.net/noticias/codigo-fonte-do-windows-3-1-vaza-na-web-com-piadas-sobre-trump-e-bill-gates/",
+   "source": "Tecnoblog",
+   "date": "2026-12-29T09:48:27.000Z",
+   "desc": "Versão do sistema operacional de 1992 é publicada no Internet Archive dentro de um CD de instalação da IBM.",
+   "deal": false
+  },
+  {
+   "title": "Resumo do OD: segurança na IA; IA desvenda mistério e EUA atacam Cuba",
+   "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/resumo-do-od-seguranca-na-ia-ia-desvenda-misterio-e-eua-atacam-cuba/",
+   "source": "Olhar Digital",
+   "date": "2026-12-29T09:00:00.000Z",
+   "desc": "E mais: Megaspeed acusada em Singapura; Pix com novas regras; China e chips de IA dos EUA",
+   "deal": false
+  },
+  {
+   "title": "Everton x Manchester City: onde assistir, horário e escalações do jogo da Premier League",
+   "url": "https://olhardigital.com.br/2026/12/29/internet-e-redes-sociais/everton-x-manchester-city-onde-assistir-horario-e-escalacoes-do-jogo-da-premier-league-2/",
+   "source": "Olhar Digital",
+   "date": "2026-12-29T08:30:00.000Z",
+   "desc": "Confira onde assistir, horário e prováveis escalações de Everton e Manchester City; o duelo é válido pela 18ª rodada da Premier League",
+   "deal": false
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta terça-feira 29/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-terca-feira-29-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-29T08:27:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 29 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Relembre! Em 2026, Brasil lançou foguete e ganhou computadores quânticos",
+   "url": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/relembre-em-2026-brasil-lancou-foguete-e-ganhou-computadores-quanticos/",
+   "source": "Olhar Digital",
+   "date": "2026-12-29T07:05:00.000Z",
+   "desc": "A ciência brasileira teve um ano movimentado em 2026, com avanços na medicina, exploração espacial, tecnologia e descobertas paleontológicas",
+   "deal": false
+  },
   {
    "title": "Disney+, HBO Max, Netflix e Prime Video: veja os lançamentos da semana (28 de dezembro a 3 de janeiro)",
    "url": "https://olhardigital.com.br/2026/12/28/cinema-e-streaming/disney-hbo-max-netflix-e-prime-video-veja-os-lancamentos-da-semana-28-de-dezembro-a-3-de-janeiro/",
@@ -140,14 +260,6 @@
    "deal": false
   },
   {
-   "title": "Pix terá novas regras para empréstimos, boletos e contas-salário em 2027; veja mudanças",
-   "url": "https://olhardigital.com.br/2026/12/28/pro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-2027-veja-mudancas/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T20:20:33.000Z",
-   "desc": "BC exige autorização prévia para ofertas de crédito, estabelece medidas contra pagamentos duplicados e amplia controles do Pix Automático",
-   "deal": false
-  },
-  {
    "title": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas",
    "url": "https://canaltech.com.br/hardware/nada-de-novas-gpus-na-ces-2027-asus-recua-em-teaser-e-frustra-expectativas/",
    "source": "Canaltech",
@@ -172,35 +284,11 @@
    "deal": true
   },
   {
-   "title": "China avança para criar primeira lei nacional abrangente sobre IA",
-   "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T19:59:54.000Z",
-   "desc": "Projeto apresentado ao Legislativo tem 81 artigos, prevê classificação de sistemas por níveis de risco e estabelece responsabilidades para empresas e indivíduos",
-   "deal": false
-  },
-  {
-   "title": "Garmin Venu X1 é um smartwatch com tela grande, recursos avançados de saúde e design ultrafino",
-   "url": "https://olhardigital.com.br/2026/12/28/reviews/garmin-venu-x1-e-um-smartwatch-com-tela-grande/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T19:35:57.000Z",
-   "desc": "Esse relógio inteligente combina uma tela AMOLED ampla, construção extremamente fina, recursos avançados de saúde e ferramentas para quem pratica esportes",
-   "deal": false
-  },
-  {
    "title": "Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
    "url": "https://tecnoblog.net/noticias/galaxy-studio-fone-de-ouvido-over-ear-da-samsung-ja-pode-vir-ao-brasil/",
    "source": "Tecnoblog",
    "date": "2026-12-28T19:20:26.000Z",
    "desc": "Galaxy Studio passa pela homologação da Anatel. Empresa deve retornar ao formato após 12 anos.",
-   "deal": false
-  },
-  {
-   "title": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
-   "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
-   "source": "Olhar Digital",
-   "date": "2026-12-28T19:14:49.000Z",
-   "desc": "Declarações apresentadas à Justiça dos EUA apontam pressão para acelerar lançamentos de IA, reduzir avaliações de risco e contornar exigências internas; empresas contestam relatos",
    "deal": false
   },
   {
@@ -1068,14 +1156,6 @@
    "deal": true
   },
   {
-   "title": "Google finalmente admite que seus resumos derrubam audiência de sites (e volta atrás)",
-   "url": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/",
-   "source": "Tecnoblog",
-   "date": "2026-12-22T21:48:01.000Z",
-   "desc": "Informações são levantadas pelo Gemini já no resultado de busca e, segundo a própria empresa, “muito menos pessoas” têm clicado nos links originais. Post já foi apagado.",
-   "deal": false
-  },
-  {
    "title": "X fora do ar? Rede social tem instabilidade nesta terça-feira",
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/22/x-fora-do-ar-rede-social-tem-instabilidade-nesta-terca-feira.ghtml",
    "source": "g1 Tecnologia",
@@ -1101,6 +1181,14 @@
   }
  ],
  "puladas": {
+  "codigo-fonte-do-windows-3-1-vaza-34-anos-depois-com-piadas-e-palavroes": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-29T09:59:17.196Z"
+  },
+  "notebook-acer-aspire-go-15-fica-em-promocao-com-parcelamento-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-29T09:58:43.060Z"
+  },
   "disney-hbo-max-netflix-e-prime-video-veja-os-lancamentos-da-semana-28": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-29T00:59:32.297Z"

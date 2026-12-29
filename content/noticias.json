@@ -1,4 +1,36 @@
 {
+ "everton-x-manchester-city-onde-assistir-horario-e-escalacoes-do-jogo-d": {
+  "title": "City de Haaland encara um Everton em crise: como ver o jogo na TV e no celular",
+  "intro": "De um lado, um time que não sabe o que é perder há sete partidas e persegue a liderança. Do outro, uma equipe que não vence justamente há sete jogos. É nesse contraste que Everton e Manchester City se enfrentam pela 18ª rodada do Campeonato Inglês, e dá para acompanhar tudo ao vivo do Brasil.",
+  "body": [
+   {
+    "h": "Onde a partida vai passar"
+   },
+   "São dois caminhos. Quem tem TV por assinatura encontra a transmissão na ESPN. Quem prefere streaming pode abrir o Disney+, que mostra o confronto em tempo real. O horário exato aparece na programação do canal e na página do jogo dentro do aplicativo.",
+   {
+    "h": "Momentos opostos na tabela"
+   },
+   "O City soma 34 pontos e ocupa a segunda posição. A distância para o Arsenal, que lidera, é de quatro pontos, então qualquer tropeço pesa. A confiança está em alta: nas duas rodadas mais recentes, a equipe bateu Newcastle e Hull City.",
+   "A situação do Everton é bem mais delicada. O clube aparece em 14º lugar e, na sequência sem vitórias, foi derrotado cinco vezes. As três últimas derrotas vieram em série, o que aumenta a pressão por uma reação diante de um adversário tão forte.",
+   {
+    "h": "O que esperar do City"
+   },
+   "Enzo Maresca deve apostar em um ataque com Haaland, acompanhado por Doku e Semenyo. No meio, a tendência é ver Bouaddi, Enzo Fernandez e Anderson. A defesa provável tem Gvardiol e Khusanov pelos lados, com Guéhi e Rubén Dias no centro. A dúvida está no gol: Donnarumma é o favorito, mas Rulli pode aparecer.",
+   {
+    "h": "Como o Everton deve jogar"
+   },
+   "David Moyes tende a escalar Barry na frente, com o apoio de Grealish e Dibling. Dewsbury-Kelly e Armstrong são esperados no meio, e a outra vaga está entre Garner e Hackney. Atrás, Mykolenko, Branthwaite, Tarkowski e Rohl devem proteger o goleiro Pickford.",
+   "Vale lembrar que essas formações são apenas prováveis. Os times oficiais costumam sair perto de uma hora antes de a bola rolar, então mudanças de última hora são possíveis.",
+   {
+    "h": "O que isso muda para quem assiste em casa ou na rua"
+   },
+   "Com o jogo disponível também no streaming, a TV da sala deixou de ser obrigatória: celular, tablet ou computador resolvem. Para não passar raiva, atualize o aplicativo e confira seu login com antecedência, prefira uma rede Wi-Fi estável e deixe o carregador por perto. E, antes de assinar qualquer serviço só por causa de uma partida, veja se o seu pacote atual já não inclui a ESPN ou o Disney+."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/29/internet-e-redes-sociais/everton-x-manchester-city-onde-assistir-horario-e-escalacoes-do-jogo-da-premier-league-2/",
+  "date": "2026-12-29T08:30:00.000Z",
+  "written": "2026-12-29T09:59:17.192Z"
+ },
  "eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china": {
   "title": "Chips de IA com rastreador: a nova lei americana que mexe com Nvidia, AMD e o mercado global",
   "intro": "Os processadores que movem a inteligência artificial vão passar a ser vigiados depois de sair da fábrica. Um pacote aprovado pelo Congresso dos Estados Unidos obriga fabricantes a saber onde certos chips avançados foram parar e aperta o cerco à venda de máquinas para a indústria chinesa. O presidente Donald Trump avisou que não vai assinar o texto, mas também não vai barrá-lo, e a previsão é de que ele passe a valer em 1º de janeiro.",
@@ -557,6 +589,41 @@
   "date": "2026-12-28T14:31:14.000Z",
   "written": "2026-12-28T15:59:46.650Z"
  },
+ "codigo-fonte-do-windows-3-1-vaza-34-anos-depois-com-piadas-e-palavroes": {
+  "title": "Vazou o interior do Windows 3.1, e ele guarda piadas sobre Elvis e Bill Gates",
+  "intro": "Um pedaço da história da computação apareceu de surpresa na internet. Na sexta-feira, dia 25, o Windows 3.1 teve seu código-fonte publicado no Internet Archive, o grande acervo digital que preserva conteúdos antigos da rede. Além de linhas de programação, os arquivos revelam o senso de humor, nem sempre comportado, de quem trabalhava na Microsoft no começo dos anos 1990.",
+  "body": [
+   {
+    "h": "De onde saiu esse material"
+   },
+   "Os arquivos vieram da imagem digital de um CD gravado em 1997, que provavelmente circulava entre desenvolvedores da IBM. Dentro dele estavam conteúdos com data de março de 1992. Ninguém sabe, até agora, quem colocou tudo isso à disposição do público.",
+   {
+    "h": "Por que a IBM tinha código da Microsoft"
+   },
+   "Parece estranho encontrar o Windows no disco de uma rival, mas há um motivo. As companhias já foram aliadas e criaram juntas o OS/2. Depois, a IBM obteve uma licença para usar o código do Windows, e assim o seu sistema conseguia abrir programas feitos para a plataforma da Microsoft. A versão que vazou é exatamente essa, adaptada para funcionar com o OS/2.",
+   {
+    "h": "As brincadeiras escondidas"
+   },
+   "Parte das piadas está em anotações que os programadores deixavam no meio do código. Outra parte aparece em arquivos de teste, com manchetes absurdas ao estilo dos tabloides. Uma delas traz uma mulher que diz esperar um bebê de Bill Gates, novidade que ela teria recebido de Elvis Presley em um sonho, embora não houvesse gravidez alguma. Outra garante que o cantor segue vivo e só tirou um descanso.",
+   "Também há palavrões e piadas de gosto duvidoso com famosos da época, entre eles Donald Trump, que ainda era só empresário.",
+   {
+    "h": "Sobrou até para o criador da Steam"
+   },
+   "Gabe Newell, que mais tarde ajudaria a fundar a Valve, era funcionário da Microsoft e virou personagem. No Write, o editor de textos do sistema, um colega anotou que o programa precisava checar a área de transferência mais uma vez. O motivo: alguém esperto como Newell poderia copiar outra coisa em um segundo aplicativo com uma janela de diálogo ainda na tela.",
+   {
+    "h": "Já tem gente fazendo funcionar"
+   },
+   "A comunidade não perdeu tempo. Ao menos dois programadores colocaram no GitHub guias que mostram como compilar os arquivos e dar partida no velho sistema.",
+   {
+    "h": "O que isso muda para quem usa tecnologia"
+   },
+   "No dia a dia, praticamente nada: o Windows 3.1 tem mais de três décadas e o vazamento interessa sobretudo a curiosos, pesquisadores e fãs de computadores antigos. Se bater a nostalgia, tenha cautela com downloads de origem desconhecida e lembre que um código vazado não se torna livre para uso só porque está na internet. Para trabalhar, estudar e navegar, o caminho seguro continua sendo um sistema atual e com atualizações em dia."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/software/codigo-fonte-do-windows-31-vaza-34-anos-depois-com-piadas-e-palavroes/",
+  "date": "2026-12-28T14:02:00.000Z",
+  "written": "2026-12-29T09:59:35.853Z"
+ },
  "samsung-da-pistas-de-que-galaxy-z-fold-9-tera-suporte-a-s-pen": {
   "title": "A caneta pode voltar: código da Samsung aponta S Pen no próximo Fold",
   "intro": "Quem sente falta de rabiscar na tela grande do dobrável da Samsung ganhou um motivo para ter esperança. O aplicativo de notas da própria marca traz referências a um aparelho ainda não lançado, que tudo indica ser o Galaxy Z Fold 9, em trechos ligados ao uso da S Pen. Nada foi anunciado oficialmente, mas os sinais combinam entre si.",
@@ -652,6 +719,38 @@
   "url": "https://canaltech.com.br/games/ps6-pode-chegar-mais-barato-do-que-o-esperado-com-subsidio-pesado-da-sony/",
   "date": "2026-12-28T12:30:00.000Z",
   "written": "2026-12-28T12:59:14.351Z"
+ },
+ "novo-rumor-aponta-data-de-lancamento-do-iphone-18-veja": {
+  "title": "iPhone 18 pode dar as caras em 10 de março, mas ainda há dúvidas no ar",
+  "intro": "Quem está de olho no próximo iPhone ganhou uma data para anotar a lápis. Um perfil do X dedicado a vazamentos, o @earlyappleleaks, indicou no sábado, dia 26, que o iPhone 18 teria seu momento em 10 de março de 2027. A Apple não confirmou nada, e a própria publicação deixou uma pergunta importante sem resposta.",
+  "body": [
+   {
+    "h": "Anúncio ou chegada às lojas?"
+   },
+   "O perfil não esclareceu o que aconteceria nesse dia. Pode ser a revelação do aparelho ou o começo das vendas, e a diferença importa para quem planeja a compra. O histórico recente ajuda a entender: em 2026, a marca revelou o iPhone 17e no dia 2 de março e só passou a vendê-lo no dia 11. Se o roteiro se repetir, haverá um pequeno intervalo entre conhecer o iPhone 18 e poder levá-lo para casa.",
+   {
+    "h": "Por que ele não veio em setembro"
+   },
+   "A Apple dividiu a família em duas levas. Na primeira, em setembro, mostrou os modelos 18 Pro e 18 Pro Max, além do iPhone Duo, sua estreia entre os dobráveis. A versão comum ficou para depois, o que explica a expectativa em torno do início de 2027.",
+   "O rumor combina com o que já dizia Mark Gurman, repórter da Bloomberg que acompanha a empresa. Pela apuração dele, o modelo básico e o 18e sairiam em fevereiro ou março.",
+   {
+    "h": "Outros dois celulares na fila"
+   },
+   "O iPhone 18 talvez não venha sozinho. São esperados também o 18e, opção mais em conta da linha, e o iPhone Air 2, nova geração do celular mais fino da Apple. Só que o post do X fala apenas do iPhone 18: a companhia dos demais é uma suposição baseada em relatos antigos.",
+   "Gurman acredita ainda em lançamentos feitos em duas fases. Nesse cenário, o Air 2 poderia ficar para um pouco mais tarde, sem passar do primeiro semestre.",
+   {
+    "h": "Talvez nem haja evento"
+   },
+   "Não conte com um grande espetáculo. O 16e e o 17e foram revelados por meio de simples comunicados, sem apresentação própria, e a empresa pode usar a mesma fórmula. Há outro ponto de atenção: a fabricação do iPhone 18 teria sofrido mais um atraso, com risco de poucas unidades no começo.",
+   {
+    "h": "O que isso muda para quem vai comprar"
+   },
+   "Se o seu celular atual ainda dá conta do recado, esperar até março pode valer a pena, seja para ver as novidades, seja para comparar com os modelos que já estão à venda. Se a troca é urgente, não faz sentido travar a decisão por causa de uma data sem confirmação. E quem fizer questão do iPhone 18 logo na estreia deve se preparar para a chance de estoque curto."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartphone/novo-rumor-aponta-data-de-lancamento-do-iphone-18-veja/",
+  "date": "2026-12-28T10:13:09.000Z",
+  "written": "2026-12-29T09:59:17.196Z"
  },
  "samsung-anuncia-camera-que-tira-fotos-melhores-a-noite-mas-s27-ultra-p": {
   "title": "Novo sensor de 200 MP da Samsung enxerga melhor no escuro, e o S27 Ultra pode não ganhar",
