@@ -1,72 +1,192 @@
 {
- "updated": "2026-12-30T06:59:19.101Z",
+ "updated": "2026-12-30T09:59:38.821Z",
  "searches": [
   {
-   "term": "calendário",
-   "traffic": "100+",
+   "term": "internacional",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Calendário 2027: governo divulga lista de feriados e pontos facultativos; veja datas",
-     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/calendario-2027-governo-divulga-lista-de-feriados-e-pontos-facultativos-veja-datas.ghtml",
+     "title": "Inter notifica jogadores que ainda não se apresentaram: \"Serão descontados\"",
+     "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/29/inter-notifica-jogadores-que-ainda-nao-se-apresentaram-serao-descontados.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Internacional desconta salários de quarteto que não se apresentou para pré-temporada",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/internacional-desconta-salarios-de-quarteto-que-nao-se-apresentou-para-pre-temporada/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "g1",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/governo-dos-eua-emite-alerta-de-seguranca-para-o-reveillon-de-copacabana.ghtml",
      "source": "G1"
     },
     {
-     "title": "Prefeitura divulga calendário de feriados e pontos facultativos de 2027 em Lucas do Rio Verde",
-     "url": "https://lucasdorioverde.mt.gov.br/site/noticias/15406",
-     "source": "Prefeitura de Lucas do Rio Verde"
+     "title": "'Maior Encontro do Samba' e drama 'Ida': o que ver na TV e no streaming nesta terça",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/maior-encontro-do-samba-e-drama-ida-o-que-ver-na-tv-e-no-streaming-nesta-terca.shtml",
+     "source": "Folha de S.Paulo"
     }
    ]
   },
   {
-   "term": "larissa góes",
+   "term": "linha 7 rubi agora",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Deslizamento de terra, furto de cabos e falha em equipamento afetam três linhas de trens e metrô de SP",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/deslizamento-de-terra-e-furto-de-cabos-afetam-circulacao-de-trens-em-duas-linhas-de-sp.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Gestão Tarcísio investiga descarrilamento de trem e falha que levou passageiros aos trilhos em SP",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/gestao-tarcisio-investiga-descarrilamento-de-trem-e-falha-que-levou-passageiros-aos-trilhos-em-sp.shtml",
+     "source": "Folha de S.Paulo"
+    }
+   ]
+  },
+  {
+   "term": "esporte clube vitória",
    "traffic": "100+",
    "news": [
     {
-     "title": "Nova personagem entra em Lá na Minha Terra e expõe passado do pastor Geison",
-     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/nova-personagem-entra-em-la-na-minha-terra-e-expoe-passado-do-pastor-geison-161491",
-     "source": "Notícias da TV"
+     "title": "Vitória anuncia que não vai renovar com sete jogadores e chega a 11 saídas para 2027",
+     "url": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/29/vitoria-anuncia-que-nao-vai-renovar-com-sete-jogadores-para-2027.ghtml",
+     "source": "ge"
     },
     {
-     "title": "Veterinária Ana Rosa chega a Lavra Seca e revela segredos do pastor Geison",
-     "url": "https://sobralonline.com.br/novela-ana-rosa-revela-segredos-geison/",
-     "source": "Sobral Online"
+     "title": "Vitória anuncia saída de atacante de 26 anos após duas temporadas e cinco gols pelo clube",
+     "url": "https://www.correio24horas.com.br/esportes/vitoria-anuncia-saida-de-atacante-de-26-anos-apos-duas-temporadas-e-cinco-gols-pelo-clube-1226",
+     "source": "Jornal Correio"
     }
    ]
   },
   {
-   "term": "filme vingadores doutor destino",
-   "traffic": "10000+",
+   "term": "isenção fiscal",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Vingadores: Doutor Destino | Longa ultrapassa US$ 1.5 bilhão na bilheteria mundial",
-     "url": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-ultrapassa-1-bilhao-e-meio-bilheteria-mundial",
-     "source": "Omelete"
+     "title": "Idosos terão isenção de imposto para comprar carro novo ou moto com desconto de 30% nas lojas",
+     "url": "https://www.portaltemponovo.com.br/idosos-terao-isencao-de-imposto-e-desconto-de-30-para-carro-novo/",
+     "source": "Portal Tempo Novo"
     },
     {
-     "title": "\"Vingadores: Doutor Destino\" diverte, mas esquece que pode fazer mais",
-     "url": "https://mais.opovo.com.br/jornal/vidaearte/2026/12/29/vingadores-doutor-destino-diverte-mas-esquece-que-pode-fazer-mais.html",
-     "source": "O POVO"
+     "title": "IPI para idoso: desconto pode chegar a 30% com isenção",
+     "url": "https://www.spacemoney.com.br/economia/isencao-ipi-carro-idosos/",
+     "source": "SpaceMoney"
     }
    ]
   },
   {
-   "term": "previsão do tempo joinville",
-   "traffic": "100+",
+   "term": "agressão",
+   "traffic": "5000+",
    "news": [
     {
-     "title": "Saiba como fica a previsão do tempo em Joinville neste domingo",
-     "url": "https://www.pontonortejoinville.com.br/noticia/42384/saiba-como-fica-a-previsao-do-tempo-em-joinville-neste-domingo",
-     "source": "Ponto Norte"
+     "title": "Cubanos que fogem da ilha descobrem sobre ataques dos EUA em viagem ao Brasil: 'assustados'",
+     "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/30/cubanos-que-fogem-da-ilha-descobrem-sobre-ataques-dos-eua-em-viagem-ao-brasil-assustados.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Santa Catarina registra sensação térmica de até 58°C em meio a onda de calor intensa",
-     "url": "https://www.oimagem.com.br/noticia/23343-clima_santa_catarina_registra_sensacao_termica_de_ate_58_c_em_meio_a_onda_de_calor_intensa",
-     "source": "oimagem.com.br"
+     "title": "China alerta para 'caixa de Pandora' após ataque dos EUA a Cuba",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/china-alerta-para-caixa-de-pandora-apos-ataque-dos-eua-a-cuba.ghtm",
+     "source": "UOL Notícias"
+    }
+   ]
+  },
+  {
+   "term": "ricardo couto",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Este é Ricardo Couto - 28/12/2026 - Política",
+     "url": "https://fotografia.folha.uol.com.br/galerias/1885861936565354-este-e-ricardo-couto",
+     "source": "UOL"
+    },
+    {
+     "title": "Ricardo Couto abriga auditores no TJ e tenta blindar órgão ambiental alvo de Ruas",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/ricardo-couto-abriga-auditores-no-tj-e-tenta-blindar-orgao-ambiental-alvo-de-ruas.shtml",
+     "source": "Folha de S.Paulo"
+    }
+   ]
+  },
+  {
+   "term": "previsão do tempo salvador",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Clima para amanhã em Salvador: tempo nublado com calor estável",
+     "url": "https://novo2026.portaldoholanda.com.br/salvador/clima-para-amanha-em-salvador-tempo-nublado-com-calor-estavel",
+     "source": "Portal do Holanda"
+    },
+    {
+     "title": "O que fazer para sobreviver ao calor intenso: Codesal orienta para festas de fim de ano em Salvador",
+     "url": "https://www.metro1.com.br/noticias/cidade/193504,o-que-fazer-para-sobreviver-ao-calor-intenso-codesal-orienta-para-festas-de-fim-de-ano-em-salvador",
+     "source": "Rádio Metrópole"
+    }
+   ]
+  },
+  {
+   "term": "1",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Por que homem 'descolou' de toboágua de 41 metros? A física explica",
+     "url": "https://g1.globo.com/educacao/noticia/2026/12/29/por-que-homem-descolou-de-toboagua-de-41-metros-a-fisica-explica.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Vídeo: homem \"descola\" de toboágua de 41 metros durante descida no Ceará; física explica incidente",
+     "url": "https://www.cnnbrasil.com.br/nacional/video-homem-descola-de-toboagua-de-41-metros-durante-descida-no-ceara-fisica-explica-incidente/",
+     "source": "CNN Brasil"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Resumo do OD: Gemini hackeado; Starlink na Lua; chefões de IA depõem",
+   "url": "https://olhardigital.com.br/2026/12/30/seguranca/resumo-do-od-gemini-hackeado-starlink-na-lua-chefoes-de-ia-depoem/",
+   "source": "Olhar Digital",
+   "date": "2026-12-30T09:00:00.000Z",
+   "desc": "E mais: chefe de IA da Meta diminui humanos; multas pelo celular; Anthropic para de \"xeretar\" seu PC",
+   "deal": false
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta quarta-feira 30/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/30/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quarta-feira-30-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-30T08:33:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 30 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Aston Villa x Liverpool: onde assistir, horário e escalações do jogo da Premier League",
+   "url": "https://olhardigital.com.br/2026/12/30/internet-e-redes-sociais/aston-villa-x-liverpool-onde-assistir-horario-e-escalacoes-do-jogo-da-premier-league/",
+   "source": "Olhar Digital",
+   "date": "2026-12-30T08:30:00.000Z",
+   "desc": "Confira onde assistir, horário e prováveis escalações de Aston Villa e Liverpool; o duelo é válido pela 18ª rodada da Premier League",
+   "deal": false
+  },
+  {
+   "title": "Confira as datas de todos os eclipses de 2027",
+   "url": "https://olhardigital.com.br/2026/12/30/ciencia-e-espaco/confira-as-datas-de-todos-os-eclipses-de-2027/",
+   "source": "Olhar Digital",
+   "date": "2026-12-30T07:15:00.000Z",
+   "desc": "Dois eclipses solares e três lunares estão previstos para 2027. Confira o calendário completo, com datas, horários e regiões de visibilidade",
+   "deal": false
+  },
+  {
+   "title": "Quem está vencendo a guerra dos chips? A resposta não é tão simples",
+   "url": "https://olhardigital.com.br/2026/12/30/pro/quem-esta-vencendo-a-guerra-dos-chips-a-resposta-nao-e-tao-simples/",
+   "source": "Olhar Digital",
+   "date": "2026-12-30T07:03:00.000Z",
+   "desc": "China cresceu dentro de casa – e a Nvidia perdeu fatia por lá; entenda o que mudou em 2026 e as datas que podem mexer com a disputa em 2027",
+   "deal": false
+  },
   {
    "title": "Nature fora do ar: como pesquisadores estão sendo afetados pelo problema",
    "url": "https://olhardigital.com.br/2026/12/29/pro/nature-fora-do-ar-como-pesquisadores-estao-sendo-afetados-pelo-problema/",
@@ -124,14 +244,6 @@
    "deal": false
   },
   {
-   "title": "Anvisa manda recolher suplementos e alimentos por falhas na fabricação",
-   "url": "https://olhardigital.com.br/2026/12/29/medicina-e-saude/anvisa-manda-recolher-suplementos-e-alimentos-por-falhas-na-fabricacao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-29T22:33:11.000Z",
-   "desc": "Anvisa determinou o recolhimento de todos os alimentos, incluindo suplementos alimentares, fabricados pela Amazon Struthio",
-   "deal": false
-  },
-  {
    "title": "Série de Harry Potter humilha House of the Dragon e quebra recordes da HBO",
    "url": "https://canaltech.com.br/entretenimento/serie-de-harry-potter-humilha-house-of-the-dragon-e-quebra-recordes-da-hbo/",
    "source": "Canaltech",
@@ -148,14 +260,6 @@
    "deal": true
   },
   {
-   "title": "São Paulo bate recorde de calor e pode chegar a 38 °C antes do Ano Novo",
-   "url": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/sao-paulo-bate-recorde-de-calor-e-pode-chegar-a-38-c-antes-do-ano-novo/",
-   "source": "Olhar Digital",
-   "date": "2026-12-29T20:35:00.000Z",
-   "desc": "Termômetros do Inmet chegaram a 36,9 °C às 15h (horário de Brasília), na estação do Mirante de Santana, na zona norte da capital",
-   "deal": false
-  },
-  {
    "title": "TCL lança TV gigante de 115 polegadas com brilho de 10.000 nits",
    "url": "https://canaltech.com.br/eletro/tcl-lanca-tv-gigante-de-115-polegadas-com-brilho-de-10000-nits/",
    "source": "Canaltech",
@@ -169,14 +273,6 @@
    "source": "Canaltech",
    "date": "2026-12-29T20:17:00.000Z",
    "desc": "Um novo jailbreak conseguiu quebrar o recente firmware 14.42 do PlayStation 5 em apenas nove dias, permitindo o desbloqueio do console. O feito foi possível graças ao exploit baseado no navegador do PS5 chamado ElNino. O firmware 14.42 chegou ao console em 15 de dezembro com correções de segurança, mas foi destravado…",
-   "deal": false
-  },
-  {
-   "title": "CEO da Microsoft questiona se IA está realmente melhorando a vida das pessoas",
-   "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/ceo-da-microsoft-questiona-se-ia-esta-realmente-melhorando-a-vida-das-pessoas/",
-   "source": "Olhar Digital",
-   "date": "2026-12-29T20:11:34.000Z",
-   "desc": "Em uma reflexão publicada no LinkedIn, o executivo afirmou que às vezes se pergunta se todo esse progresso deixará a sociedade em uma situação melhor",
    "deal": false
   },
   {
@@ -225,22 +321,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-29T19:27:48.000Z",
    "desc": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação.",
-   "deal": false
-  },
-  {
-   "title": "Senado libera até R$ 9,8 mil mensais para senadores contratarem serviços de IA",
-   "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/senado-libera-ate-r-9-8-mil-mensais-para-senadores-contratarem-servicos-de-ia/",
-   "source": "Olhar Digital",
-   "date": "2026-12-29T19:21:00.000Z",
-   "desc": "Autorização permite que cada parlamentar destine até 25% do menor valor da cota parlamentar a esse tipo de despesa",
-   "deal": false
-  },
-  {
-   "title": "SpaceX quer criar Starlink para a Lua com mais de 600 satélites",
-   "url": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/spacex-quer-criar-starlink-para-a-lua-com-mais-de-600-satelites/",
-   "source": "Olhar Digital",
-   "date": "2026-12-29T18:58:31.000Z",
-   "desc": "Batizado de Lunarlink, o sistema seria uma espécie de versão lunar da Starlink, serviço de internet via satélite da empresa de Elon Musk",
    "deal": false
   },
   {
@@ -949,6 +1029,10 @@
   }
  ],
  "puladas": {
+  "a-ia-ja-preve-o-clima-extremo": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-30T09:59:30.775Z"
+  },
   "video-veja-as-noticias-mais-inusitadas-e-reais-de-2026-de-estatua-do-d": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-30T06:58:59.657Z"
