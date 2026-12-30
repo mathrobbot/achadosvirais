@@ -1,4 +1,69 @@
 {
+ "moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e": {
+  "title": "China entra na briga do DLSS: conheça o MTAGR, que usa IA para turbinar jogos",
+  "intro": "A disputa para deixar os jogos mais bonitos e fluidos com ajuda de inteligência artificial ganhou mais uma concorrente. A chinesa Moore Threads mostrou em Pequim, no dia 29 de dezembro, como funciona o MTAGR 1.0, seu pacote de recursos para aliviar o trabalho da placa de vídeo. A novidade dividiu o palco com uma nova placa da empresa, a MTT S180.",
+  "body": [
+   {
+    "h": "O que o MTAGR faz"
+   },
+   "São dois truques trabalhando juntos. O primeiro é a super-resolução: o jogo roda por dentro com menos pixels, o que pesa menos, e a IA se encarrega de remontar a cena no tamanho da tela. O segundo é a criação de quadros extras, encaixados entre os que a placa realmente desenhou, para que o movimento pareça mais suave.",
+   "A ideia não é inédita. Recursos assim já são comuns nas placas das grandes marcas e chegaram até aos consoles atuais, porque ajudam a rodar títulos pesados, com efeitos avançados de luz e resolução alta. O próprio MTAGR já tinha sido citado um ano antes, em dezembro de 2025, quando a fabricante apresentou a arquitetura Huagang.",
+   {
+    "h": "A comparação com a NVIDIA"
+   },
+   "Para chamar atenção, a Moore Threads colocou sua solução lado a lado com o DLSS 4.5. O teste usou um pedaço de cenário, um corredor abandonado, com zoom de três vezes. Na medida escolhida, chamada PSNR, que calcula o quanto a imagem refeita se aproxima da original, o MTAGR marcou 38,33 dB. O rival, configurado no Preset K, ficou com 35,89 dB.",
+   "Nessa conta, número maior é melhor. Mas vale o pé atrás: o resultado foi divulgado pela própria fabricante e mostra um único trecho. Ele não diz como a tecnologia se comporta em uma partida inteira, com câmera girando e muita ação na tela.",
+   {
+    "h": "Onde vai funcionar"
+   },
+   "O kit para desenvolvedores atende Windows e Linux e conversa com Vulkan e Direct3D 12, além da MUSA, plataforma da própria empresa. Também estão nos planos extensões para os motores gráficos mais usados e uma parceria com programadores em código aberto. Só que a companhia não explicou quais partes serão abertas nem sob qual licença.",
+   {
+    "h": "O que ainda falta saber"
+   },
+   "Falta bastante coisa. Nenhum jogo compatível foi listado, e não há medições que mostrem o ganho de fluidez, a estabilidade ou o atraso entre apertar o botão e ver a resposta. Outra dúvida é se donos de modelos antigos serão atendidos. É o caso da MTT S80, que em vários games sofreu até para acompanhar gráficos integrados da linha Radeon.",
+   {
+    "h": "O que muda para quem joga"
+   },
+   "Na prática, nada muda na hora da compra por enquanto. Quem está montando ou trocando o PC deve decidir pelo que já dá para testar: desempenho nos jogos favoritos, recursos de IA com suporte confirmado e preço. Ainda assim, mais uma empresa nessa corrida é uma boa notícia, já que a concorrência costuma empurrar todo mundo a melhorar. Antes de se empolgar com o MTAGR, espere a lista de jogos e os testes independentes."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/hardware/moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e-geracao-de-quadros/",
+  "date": "2026-12-30T12:37:00.000Z",
+  "written": "2026-12-30T12:59:05.551Z"
+ },
+ "galaxy-a38-e-a58-aparecem-em-registro-com-128-gb-e-lancamento-previsto": {
+  "title": "Próximos Galaxy A38 e A58 dão as caras e reacendem a dúvida: 128 GB ainda bastam?",
+  "intro": "A Samsung ainda não falou sobre eles, mas os sucessores da sua linha intermediária já deixam rastros. O Galaxy A38 5G e o Galaxy A58 5G surgiram em uma base de dados de comércio internacional, os dois com 128 GB de espaço interno. A estreia é aguardada para março de 2027.",
+  "body": [
+   {
+    "h": "O que os registros mostram"
+   },
+   "As listagens trazem unidades de demonstração, aquelas usadas para apresentar e avaliar um produto antes de ele chegar às lojas. Os códigos encontrados são o SM-A386B, do A38, e o SM-A586B, do A58, ambos com uma marcação que aponta para a Europa.",
+   "Esse tipo de movimentação costuma indicar que o projeto está adiantado: já existem aparelhos circulando, e a marca parece preparar o terreno para o anúncio. A dupla também passou pela URSEC, órgão do Uruguai, outro sinal de que a fila está andando.",
+   {
+    "h": "128 GB é o mínimo ou só uma das opções?"
+   },
+   "Aqui é preciso calma. O fato de as unidades registradas terem essa capacidade não prova que ela será o ponto de partida nas lojas. A Samsung não confirmou nada, e outras versões podem existir sem ter aparecido na base.",
+   "Se o número se mantiver, porém, os novos modelos vão reforçar uma escolha que já desperta comentários entre os celulares de preço médio. Fotos, vídeos, aplicativos e o próprio sistema ocupam cada vez mais lugar, e quem guarda tudo no aparelho sente o aperto mais cedo.",
+   {
+    "h": "Nem tudo deve melhorar"
+   },
+   "Os boatos que circulam até agora não prometem um salto em todos os pontos. No caso do A38, rumores anteriores falam em mudanças na tela e nas câmeras que podem representar um passo atrás diante do que se espera da categoria. São informações não oficiais, então o veredito só virá com a ficha técnica completa.",
+   "Também há relatos de que a fabricante trabalha em um intermediário com chip Exynos mais potente e 8 GB de memória RAM. Por ora, isso segue no campo da especulação.",
+   {
+    "h": "Quando chegam"
+   },
+   "A previsão de março de 2027 acompanha a renovação que a empresa faz todos os anos nessa família. Preços, cores e disponibilidade no Brasil ainda não são conhecidos.",
+   {
+    "h": "O que isso muda para quem vai comprar"
+   },
+   "Se o seu celular atual ainda dá conta, esperar até março pode valer a pena, nem que seja para comparar os novos com os que já estão à venda. Se a troca é urgente, não há motivo para travar a compra por causa de um registro sem confirmação. Nos dois casos, a lição é a mesma: olhe o armazenamento com carinho. Confira quanto espaço você usa hoje, pense nos próximos anos e, se vive apagando fotos para liberar memória, dê preferência a uma versão com mais de 128 GB."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartphone/galaxy-a38-e-a58-aparecem-em-registro-com-128-gb-e-lancamento-previsto-para-2027/",
+  "date": "2026-12-30T12:30:14.000Z",
+  "written": "2026-12-30T12:59:05.554Z"
+ },
  "resumo-do-od-gemini-hackeado-starlink-na-lua-chefoes-de-ia-depoem": {
   "title": "Multa no celular, código do Gemini roubado e internet na Lua: o que agitou a tecnologia",
   "intro": "O fim de 2026 não está nada parado no mundo da tecnologia. Em poucos dias, o Brasil se preparou para trocar a carta de multa por um aviso no telefone, o Google admitiu um roubo digital em pleno Natal e a empresa de Elon Musk mostrou que quer levar conexão para bem longe daqui. Reunimos os assuntos mais importantes e explicamos cada um sem enrolação.",
