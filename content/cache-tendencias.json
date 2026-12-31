@@ -1,177 +1,257 @@
 {
- "updated": "2026-12-31T09:59:37.951Z",
+ "updated": "2026-12-31T12:59:34.133Z",
  "searches": [
   {
-   "term": "previsão do tempo salvador",
-   "traffic": "200+",
+   "term": "pablo escobar",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Confira previsão do tempo para a virada do ano em Salvador e outras regiões da Bahia",
-     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/30/confira-previsao-do-tempo-para-a-virada-do-ano-em-salvador-e-outras-regioes-da-bahia.ghtml",
-     "source": "G1"
+     "title": "Na prisão federal, Pablo Escobar de GO usa fralda e não se alimenta sozinho",
+     "url": "https://www.metropoles.com/distrito-federal/na-prisao-federal-pablo-escobar-de-go-usa-fralda-e-nao-se-alimenta-sozinho",
+     "source": "Metrópoles"
     },
     {
-     "title": "Calor de até 39°C e possibilidade de temporais marcam a chegada de 2027 na Bahia",
-     "url": "https://www.correio24horas.com.br/minha-bahia/calor-de-ate-39c-e-possibilidade-de-temporais-marcam-a-chegada-de-2027-na-bahia-1226",
-     "source": "Jornal Correio"
+     "title": "VÍDEOS: Bom Dia Goiás desta quarta-feira, 30 de dezembro de 2026",
+     "url": "https://g1.globo.com/go/goias/edicao/2026/12/30/videos-bom-dia-goias-desta-quarta-feira-30-de-dezembro-de-2026.ghtml",
+     "source": "G1"
     }
    ]
   },
   {
-   "term": "assai",
+   "term": "al ettifaq",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Jogos de hoje, quinta-feira, 31 de dezembro: onde assistir futebol ao vivo e horários",
+     "url": "https://veja.abril.com.br/esporte/jogos-de-hoje-quinta-feira-31-de-dezembro-onde-assistir-futebol-ao-vivo-e-horarios/",
+     "source": "VEJA"
+    }
+   ]
+  },
+  {
+   "term": "al-ettifaq x al feiha",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Jogos de hoje, quinta-feira, 31 de dezembro: onde assistir futebol ao vivo e horários",
+     "url": "https://veja.abril.com.br/esporte/jogos-de-hoje-quinta-feira-31-de-dezembro-onde-assistir-futebol-ao-vivo-e-horarios/",
+     "source": "VEJA"
+    },
+    {
+     "title": "Futebol Hoje na TV (31/12): Jogos Ao Vivo – Quinta – Onde Assistir e Horários",
+     "url": "https://mantosdofutebol.com.br/2026/12/futebol-hoje-na-tv-31-12-jogos-ao-vivo-quinta-onde-assistir-e-horarios/",
+     "source": "Mantos do Futebol"
+    }
+   ]
+  },
+  {
+   "term": "kaio césar",
    "traffic": "200+",
    "news": [
     {
-     "title": "Dono do Pão de Açúcar obtém desconto de R$ 7,8 bi em dívidas com a União",
-     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/30/gpa-faz-acordo-que-garante-desconto-de-76-em-dividas-federais-de-r103-bi.htm",
-     "source": "UOL Economia"
+     "title": "Vasco pode assinar com queridinho da torcida do Corinthians",
+     "url": "https://www.terra.com.br/esportes/vasco/vasco-pode-assinar-com-queridinho-da-torcida-do-corinthians,5dfd83c62ca36f28a29d708dec3fd3167a7cn66s.html",
+     "source": "Terra"
     },
     {
-     "title": "Grupo Pão de Açúcar fecha acordo de R$ 10,2 bi e terá desconto de 61% em dívida com a União",
-     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/grupo-pao-de-acucar-fecha-acordo-de-r-102-bi-e-tera-desconto-de-61-em-divida-com-a-uniao/",
+     "title": "Vasco segue tentando contratar Kaio César e Matheus Gonçalves",
+     "url": "https://www.netvasco.com.br/n/399011/vasco-segue-tentando-contratar-kaio-cesar-e-matheus-goncalves",
+     "source": "netvasco"
+    }
+   ]
+  },
+  {
+   "term": "rei da america 2026",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; veja lista",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/paredes-supera-messi-e-dupla-do-palmeiras-e-e-eleito-rei-da-america-veja-lista.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+     "url": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+     "source": "ESPN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "posse do lula",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "PF mobiliza agentes em todo o País para evitar ameaças e atos violentos na posse de Lula",
+     "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/pf-mobiliza-agentes-em-todo-o-pais-para-evitar-ameacas-e-atos-violentos-na-posse-de-lula.htm",
+     "source": "UOL Notícias"
+    },
+    {
+     "title": "Lula Tetra: uma multidão a caminho de Brasília para celebrar a posse",
+     "url": "https://pt.org.br/lula-tetra-uma-multidao-a-caminho-de-brasilia-para-celebrar-a-posse/",
+     "source": "Partido dos Trabalhadores"
+    }
+   ]
+  },
+  {
+   "term": "nova zelandia",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Já é 2027 na Nova Zelândia: Oceania comemora a chegada do Ano Novo",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ja-e-2027-na-oceania-kiribati-e-primeira-nacao-a-receber-o-ano-novo.ghtm",
+     "source": "UOL Notícias"
+    },
+    {
+     "title": "Kiribati é o primeiro país a celebrar chegada de 2027",
+     "url": "https://www.cnnbrasil.com.br/internacional/kiribati-e-o-primeiro-pais-a-celebrar-chegada-de-2027/",
      "source": "CNN Brasil"
     }
    ]
   },
   {
-   "term": "tornado",
+   "term": "concurso unificado mg",
    "traffic": "100+",
    "news": [
     {
-     "title": "Defesa Civil de Chapecó teve sua melhor estrutura e maior desafio em 2026",
-     "url": "https://www.chapeco.sc.gov.br/noticia/13355/defesa-civil-de-chapeco-teve-sua-melhor-estrutura-e-maior-desafio-em-2026",
-     "source": "Prefeitura de Chapecó"
+     "title": "Edital Unificado MG SAIU! 307 vagas para níveis médio e superior",
+     "url": "https://blog.grancursosonline.com.br/concurso-unificado-mg-edital-publicado-2026/",
+     "source": "Blog Gran Cursos Online"
     },
     {
-     "title": "Considerado o maior evento climático em 50 anos, tornado F2 deixa R$ 39 milhões em prejuízos e afeta mais de 7 mil pessoas em SC",
-     "url": "https://ndmais.com.br/tempo/considerado-o-maior-evento-climatico-em-50-anos-tornado-f2-deixa-r-39-milhoes-em-prejuizos-e-afeta-mais-de-7-mil-pessoas-em-chapeco/",
-     "source": "ND Mais"
+     "title": "Concurso Unificado MG: 307 vagas com edital publicado",
+     "url": "https://www.monsterconcursos.com.br/blog/concurso-concurso-unificado-mg-mg-2027",
+     "source": "Monster Concursos"
     }
    ]
   },
   {
-   "term": "botafogo de futebol e regatas",
+   "term": "acougue",
    "traffic": "100+",
    "news": [
     {
-     "title": "Ziyech pode deixar o Botafogo e retornar ao Marrocos",
-     "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7335714-ziyech-pode-deixar-o-botafogo-e-retornar-ao-marrocos.html",
-     "source": "O Dia"
-    }
-   ]
-  },
-  {
-   "term": "oswaldo eustáquio",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Lulinha sofre derrota na Justiça da Espanha em ação contra Oswaldo Eustáquio",
-     "url": "https://www.gazetadopovo.com.br/republica/lulinha-sofre-derrota-na-justica-da-espanha-em-acao-contra-oswaldo-eustaquio/",
-     "source": "Gazeta do Povo"
-    },
-    {
-     "title": "Juíza espanhola arquiva queixa-crime de Lulinha contra Oswaldo Eustáquio",
-     "url": "https://sentidohorario.com.br/juiza-espanhola-arquiva-queixa-crime-de-lulinha-contra-oswaldo-eustaquio/",
-     "source": "sentidohorario.com.br"
-    }
-   ]
-  },
-  {
-   "term": "globo ao vivo",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Globo desengaveta em janeiro novela esquecida com Murilo Benício nunca reprisada",
-     "url": "https://resumodasnovelas.ig.com.br/globo-desengaveta-em-janeiro-novela-esquecida-com-murilo-benicio-nunca-reprisada/",
-     "source": "Portal iG"
-    },
-    {
-     "title": "Globoplay abre 2027 com grandes novidades",
-     "url": "https://www.bastidoresdatv.com.br/televisao/globoplay-abre-2027-com-grandes-novidades",
-     "source": "Bastidores da TV"
-    }
-   ]
-  },
-  {
-   "term": "apagão",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Quedas de energia no Rio aumentam 22% na área da Light, e tempo médio sem luz cresce 42%, aponta estudo",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/quedas-de-energia-no-rio-aumentam-na-area-da-light-e-tempo-medio-sem-luz-cresce.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Rio chega à véspera do Réveillon com 36 mil clientes sem luz",
-     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-chega-a-vespera-do-reveillon-com-36-mil-clientes-sem-luz.shtml",
+     "title": "Painel S.A.: Ofertas de Carnaval caíram e de açougue subiram em 2026",
+     "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/ofertas-de-carnaval-cairam-e-de-acougue-subiram-em-2026.shtml",
      "source": "Folha de S.Paulo"
-    }
-   ]
-  },
-  {
-   "term": "inteligência artificial",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Aline Sordili: Áudio vazado de chefe da Meta expõe o risco de delegar decisões à IA",
-     "url": "https://economia.uol.com.br/colunas/aline-sordili/2026/12/30/audio-vazado-de-chefe-da-meta-expoe-o-risco-de-delegar-decisoes-a-ia.htm",
-     "source": "UOL Economia"
     },
     {
-     "title": "Quem é Alexandr Wang? Entenda a polêmica envolvendo o chefe de IA da Meta",
-     "url": "https://veja.abril.com.br/tecnologia/quem-e-alexandr-wang-entenda-a-polemica-envolvendo-o-chefe-de-ia-da-meta/",
-     "source": "VEJA"
+     "title": "A carne que muita gente pede para moer inteira no açougue, mas que também rende cortes para fazer na churrasqueira, segundo açougueiro",
+     "url": "https://portal6.com.br/2026/12/30/a-carne-que-muita-gente-pede-para-moer-inteira-no-acougue-mas-que-tambem-rende-cortes-para-fazer-na-churrasqueira-segundo-acougueiro/",
+     "source": "Portal 6"
     }
    ]
   }
  ],
  "news": [
   {
+   "title": "Hora de trocar o relógio: veja uma seleção de smartwatches em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/31/reviews/hora-de-trocar-o-relogio-veja-uma-selecao-de-smartwatches-em-promocao-na-amazon-12/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T12:20:00.000Z",
+   "desc": "Se você está pensando em modernizar o pulso ou presentear alguém especial, este é um bom momento para dar uma olhada nas ofertas de smartwatches disponíveis na Amazon. Reunimos três opções com boas especificações — de relógios robustos com grau militar a modelos mais compactos com tela full touch — para facilitar a…",
+   "deal": true
+  },
+  {
+   "title": "Grécia proíbe acesso de menores de 15 anos às redes sociais a partir de 1º de janeiro",
+   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/grecia-proibe-acesso-de-menores-de-15-anos-as-redes-sociais-a-partir-de-1o-de-janeiro/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T12:15:34.000Z",
+   "desc": "País será o primeiro da União Europeia a adotar uma restrição nacional e responsabilizar plataformas digitais pela verificação da idade dos usuários. Medida busca proteger crianças, mas especialistas alertam para dificuldades de fiscalização",
+   "deal": false
+  },
+  {
+   "title": "Sem empilhar silício: como a Intel pretende bater o 3D V-Cache da AMD no Nova Lake",
+   "url": "https://canaltech.com.br/hardware/como-intel-vai-bater-o-3d-v-cache-da-amd/",
+   "source": "Canaltech",
+   "date": "2026-12-31T12:00:00.000Z",
+   "desc": "Depois de mais de dois anos sem uma arquitetura nova de processadores, a Intel mudará isso a partir da CES 2027, com o lançamento da série Core Ultra 4 Nova Lake, também chamada de Core Ultra 4000 nos vazamentos e rumores. Enquanto isso não acontece, vamos dar uma olhada na estrutura interna de uma CPU com 28 núcleos,…",
+   "deal": false
+  },
+  {
+   "title": "Ranking: os 10 jogos de celular que mais faturaram na história",
+   "url": "https://olhardigital.com.br/2026/12/31/games-e-consoles/ranking-jogos-celular-mais-faturaram-historia/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T12:00:00.000Z",
+   "desc": "De Candy Crush a Honor of Kings, jogos gratuitos com microtransações movimentam bilhões de dólares e ajudam a explicar o crescimento do mercado mobile no Brasil e no mundo",
+   "deal": false
+  },
+  {
+   "title": "Hora de economizar: iPhones Apple em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/31/reviews/hora-de-economizar-iphones-apple-em-promocao-na-amazon-47/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T12:00:00.000Z",
+   "desc": "Se você está de olho em um iPhone novo, chegou a hora certa. Reunimos três boas opções de iPhones Apple disponíveis na Amazon — entre modelos mais recentes e versões que seguem sendo referência em desempenho e qualidade de câmera. Confira cada um e escolha o que mais combina com o seu perfil. Apple iPhone […]",
+   "deal": true
+  },
+  {
+   "title": "Smartphones Samsung em promoção: confira uma seleção de modelos para todos os perfis",
+   "url": "https://olhardigital.com.br/2026/12/31/reviews/smartphones-samsung-em-promocao-confira-uma-selecao-de-modelos-para-todos-os-perfis/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T11:40:00.000Z",
+   "desc": "Se você está de olho em um smartphone Samsung novo, este é um bom momento para pesquisar. Reunimos três opções da linha Galaxy disponíveis na Amazon, com configurações que atendem desde quem busca o essencial até quem quer um pouco mais de desempenho e armazenamento. Confira: Samsung Galaxy A07 — 128GB, 4GB RAM,…",
+   "deal": true
+  },
+  {
+   "title": "NASA vai enviar drones ‘saltadores’ para explorar a Lua",
+   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/nasa-vai-enviar-drones-saltadores-para-explorar-a-lua/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T11:30:00.000Z",
+   "desc": "A ideia da NASA é lançar três drones a bordo do foguete New Glenn, da Blue Origin, em 2028",
+   "deal": false
+  },
+  {
+   "title": "Transforme sua TV com os melhores dispositivos de streaming em promoção",
+   "url": "https://olhardigital.com.br/2026/12/31/reviews/transforme-sua-tv-com-os-melhores-dispositivos-de-streaming-em-promocao-15/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T11:20:00.000Z",
+   "desc": "Se você ainda assiste conteúdo sem um dispositivo de streaming dedicado — ou quer atualizar o que já tem —, este é um bom momento para agir. Reunimos três opções em destaque no mercado, da Amazon e da Roku, para diferentes perfis de uso e tipos de televisor. Confira. Amazon Fire TV Stick HD — […]",
+   "deal": true
+  },
+  {
+   "title": "Hora de renovar a sala: Smart TVs 4K em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2026/12/31/reviews/hora-de-renovar-a-sala-smart-tvs-4k-em-promocao-na-amazon-113/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T11:00:29.000Z",
+   "desc": "Se você está pensando em trocar a TV da sala ou montar um setup mais completo, este é um bom momento para pesquisar. Reunimos três opções de Smart TVs 4K em promoção na Amazon, com modelos de 43 e 55 polegadas de marcas como LG e Hisense — boa variedade para diferentes tamanhos de ambiente […]",
+   "deal": true
+  },
+  {
+   "title": "Como fazer um gerador de imagens de \"bom dia\" de WhatsApp com o Muse",
+   "url": "https://canaltech.com.br/apps/como-fazer-um-gerador-de-imagens-de-bom-dia-de-whatsapp-com-o-muse/",
+   "source": "Canaltech",
+   "date": "2026-12-31T11:00:05.000Z",
+   "desc": "O Canaltech usou o Muse, agente pessoal de inteligência artificial (IA) da Meta, para criar um daqueles cartões de “bom dia” que circulam nos grupos de família do WhatsApp. Sobre a foto de um campo de girassóis, o “BOM DIA” em letras amarelas aparece ao lado de um coração vermelho. Abaixo da saudação, o cartão traz os…",
+   "deal": false
+  },
+  {
+   "title": "Jogos de hoje (31/12/26): onde assistir futebol ao vivo e horários das partidas",
+   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/jogos-de-hoje-31-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T11:00:00.000Z",
+   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (31/12/26) do futebol do Brasil e do mundo na TV e no streaming",
+   "deal": false
+  },
+  {
+   "title": "Carro fraco na serra? Entenda como a pressão atmosférica afeta o consumo",
+   "url": "https://canaltech.com.br/carros/carro-fraco-na-serra-entenda-como-a-pressao-atmosferica-afeta-o-consumo/",
+   "source": "Canaltech",
+   "date": "2026-12-31T10:02:00.000Z",
+   "desc": "Se você já dirigiu subindo a serra ou em algum local com a altitude mais elevada, pode ter percebido que o carro ficou mais fraco. Fique tranquilo, pois não é impressão: de fato, os carros com motor a combustão perdem, em média, 1% da potência máxima a cada 100 metros de elevação acima do nível do mar. A queda de…",
+   "deal": false
+  },
+  {
+   "title": "China bate recorde de lançamentos espaciais em 2026 e já mira na Lua",
+   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/china-bate-recorde-de-lancamentos-espaciais-em-2026-e-ja-mira-na-lua/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T10:00:00.000Z",
+   "desc": "Ao longo de 2026, a China realizou 99 lançamentos espaciais, sendo dois terços deles comerciais",
+   "deal": true
+  },
+  {
    "title": "5 motivos para você NÃO atualizar o sistema da sua smart TV",
    "url": "https://canaltech.com.br/tv/5-motivos-para-voce-nao-atualizar-o-sistema-da-sua-smart-tv/",
    "source": "Canaltech",
    "date": "2026-12-31T09:00:00.000Z",
    "desc": "Aceitar de imediato o aviso para atualizar o sistema da smart TV parece o caminho mais prático quando a notificação surge na tela de repente na tela. No entanto, polêmicas recentes sobre coleta invasiva de dados, excesso de anúncios e ajustes ocultos de imagem mostram que há motivos reais para ter cautela com esses…",
-   "deal": false
-  },
-  {
-   "title": "Mensagem de Feliz Ano Novo para WhatsApp: cartões e frases para enviar aos amigos e família no Réveillon 2027",
-   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mensagem-de-feliz-ano-novo-para-whatsapp-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-reveillon-2027/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T09:00:00.000Z",
-   "desc": "Cartões e frases podem ser compartilhados nas redes sociais, e reservam mensagens para amigos, família, companheiros e mais; confira",
-   "deal": false
-  },
-  {
-   "title": "Resumo do OD: FBI ajuda Google; Anthropic quase invadida; Grok “usa” IA rival",
-   "url": "https://olhardigital.com.br/2026/12/31/seguranca/resumo-do-od-fbi-ajuda-google-anthropic-quase-invadida-grok-usa-ia-rival/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T09:00:00.000Z",
-   "desc": "E mais: algoritmos de criptografia vulneráveis; Snapchat faz acordo; Diretor da Meta se desculpa",
-   "deal": false
-  },
-  {
-   "title": "Lua hoje: confira a fase da Lua desta quinta-feira 31/12/2026",
-   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quinta-feira-31-12-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T08:55:00.000Z",
-   "desc": "Em qual fase a Lua está hoje, 31 de dezembro de 2026? Confira e veja o calendário completo do mês",
-   "deal": false
-  },
-  {
-   "title": "Relembre os maiores espetáculos astronômicos de 2026",
-   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/relembre-os-maiores-espetaculos-astronomicos-de-2026/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T08:00:00.000Z",
-   "desc": "O céu nos encantou em 2026 com eclipses, auroras, bolas de fogo e encontros planetários. Confira os fenômenos que marcaram o ano",
-   "deal": false
-  },
-  {
-   "title": "O que mudou na sua internet em 2026 – e o que ainda vem por aí em 2027",
-   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/o-que-mudou-na-sua-internet-em-2026-e-o-que-ainda-vem-por-ai-em-2027/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T07:03:00.000Z",
-   "desc": "Contas de adolescentes ganharam travas e as big techs vão pagar um novo tributo; entenda o que já vale e o que ainda depende de decisão",
    "deal": false
   },
   {
@@ -191,14 +271,6 @@
    "deal": false
   },
   {
-   "title": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-31T05:00:01.000Z",
-   "desc": "g1 no É de Casa: Veja como proteger seus dados em caso de roubo ou perda de celular 🍾 Vai curtir o Réveillon em algum show ou festa? Em meio à diversão, também surge a preocupação com a segurança dos pertences, especialmente do celular, que guarda uma série de informações pessoais. Por isso, o g1 reuniu dicas para…",
-   "deal": false
-  },
-  {
    "title": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
    "url": "https://canaltech.com.br/hardware/mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforce-e-radeon/",
    "source": "Canaltech",
@@ -207,51 +279,11 @@
    "deal": false
   },
   {
-   "title": "Justiça dos EUA libera lei que restringe recursos viciantes de redes sociais para menores",
-   "url": "https://olhardigital.com.br/2026/12/30/pro/justica-dos-eua-libera-lei-que-restringe-recursos-viciantes-de-redes-sociais-para-menores/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T01:27:13.000Z",
-   "desc": "Juiz federal rejeitou pedido de Google, Meta e TikTok para suspender a legislação, que entra em vigor na sexta-feira (1)",
-   "deal": false
-  },
-  {
-   "title": "Chefe de IA da Microsoft prevê incidente grave envolvendo IA fora de controle em 2027",
-   "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-incidente-grave-envolvendo-ia-fora-de-controle-em-2027/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T00:44:44.000Z",
-   "desc": "Executivo também espera grandes avanços na medicina com a tecnologia no próximo ano",
-   "deal": false
-  },
-  {
    "title": "Jogadores investigam conteúdo cortado de GTA 6 para prever possíveis DLCs",
    "url": "https://canaltech.com.br/games/jogadores-investigam-conteudo-cortado-de-gta-6-para-prever-possiveis-dlcs/",
    "source": "Canaltech",
    "date": "2026-12-31T00:30:05.000Z",
    "desc": "Jogadores de GTA 6 estão mapeando e investigando conteúdos cortados do jogo enquanto especulam sobre possíveis DLCs para a campanha ou futuras novidades do modo online do título. Recursos como tênis, idas ao cinema, decoração de casa, rastejar e crafting estavam no desenvolvimento. Apesar de removidos do jogo final,…",
-   "deal": false
-  },
-  {
-   "title": "EUA identificam algoritmos de criptografia vulneráveis e alertam para riscos à segurança digital",
-   "url": "https://olhardigital.com.br/2026/12/30/seguranca/eua-identificam-algoritmos-de-criptografia-vulneraveis-e-alertam-para-riscos-a-seguranca-digital/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T00:16:02.000Z",
-   "desc": "Alerta envolve tecnologias usadas para proteger comunicações e informações na internet e reforça a necessidade de modernizar sistemas de segurança digital",
-   "deal": false
-  },
-  {
-   "title": "Volkswagen resgata Up! em novo carro elétrico para enfrentar rivais chineses",
-   "url": "https://olhardigital.com.br/2026/12/30/carros-e-tecnologia/volkswagen-resgata-up-em-novo-carro-eletrico-para-enfrentar-rivais-chineses/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T23:41:10.000Z",
-   "desc": "ID. Up será o novo carro de entrada da família elétrica da montadora alemã e tem lançamento previsto para 2027",
-   "deal": false
-  },
-  {
-   "title": "Resultado da Lotofácil de hoje: veja números e ganhadores do concurso 3867 (quarta, 30/12)",
-   "url": "https://olhardigital.com.br/2026/12/30/internet-e-redes-sociais/resultado-da-lotofacil-de-hoje-veja-numeros-e-ganhadores-do-concurso-3867-quarta-30-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T23:40:00.000Z",
-   "desc": "O sorteio do concurso 3867 da Lotofácil acontece na noite desta quarta-feira (30), às 21h. O prêmio está estimado em R$ 2 milhões",
    "deal": false
   },
   {
@@ -551,14 +583,6 @@
    "deal": false
   },
   {
-   "title": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/diretor-da-meta-pede-desculpas-apos-chamar-humanos-de-retardados-e-dizer-que-ia-vai-substitui-los.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-30T12:41:40.000Z",
-   "desc": "Reprodução O chefe do departamento de Inteligência Artificial da Meta, Alexandr Wang, pediu desculpas após ter trechos de um discurso que fez em um evento privado de tecnologia vazados. Segundo publicação do jornal norte-americano \"The New York Times\", o executivo chamou humanos de \"retardados\" e que a inteligência…",
-   "deal": false
-  },
-  {
    "title": "Moore Threads lança MTAGR, rival chinês do DLSS com upscaling por IA e geração de quadros",
    "url": "https://canaltech.com.br/hardware/moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e-geracao-de-quadros/",
    "source": "Canaltech",
@@ -631,14 +655,6 @@
    "deal": true
   },
   {
-   "title": "Google afirma que hacker acessou códigos de dois modelos de IA",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-30T11:08:28.000Z",
-   "desc": "Foto de arquivo mostra a sede do Google na Califórnia, nos EUA Marcio Jose Sanchez/AP Um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29). Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro em um…",
-   "deal": false
-  },
-  {
    "title": "WhatsApp ganha animação de Ano Novo 2027 com globo e confetes; veja como ativar",
    "url": "https://canaltech.com.br/apps/whatsapp-ganha-animacao-de-ano-novo-2027-com-globo-e-confetes-veja-como-ativar/",
    "source": "Canaltech",
@@ -668,14 +684,6 @@
    "source": "Canaltech",
    "date": "2026-12-30T10:40:03.000Z",
    "desc": "A chegada de 2027 vai trazer mudanças na forma como os motoristas brasileiros são informados sobre multas de trânsito. A partir de 1º de janeiro de 2027, as notificações de infrações vão ser enviadas por meio eletrônico — mais especificamente, pelo app CNH do Brasil, bem como pelo Portal de Serviços da Secretaria…",
-   "deal": false
-  },
-  {
-   "title": "VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/video-veja-as-noticias-mais-inusitadas-e-reais-de-2026-de-estatua-do-diabo-a-alerta-de-misantropia.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-30T06:00:00.000Z",
-   "desc": "As notícias mais inusitadas (e reais) de 2026 O ano de 2026 rendeu histórias incomuns. Uma estátua de 11 metros do diabo no Ceará, um padre que relatou conselhos a uma noiva para desistir do casamento e um candidato da Fuvest que usou palavras rebuscadas demais na redação estão entre os casos que chamaram a atenção.…",
    "deal": false
   },
   {
@@ -807,43 +815,11 @@
    "deal": false
   },
   {
-   "title": "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-29T17:36:00.000Z",
-   "desc": "Da esquerda para a direita, Mark Zuckerberg, da Meta, Sam Altman, da OpenAI, e Elon Musk, da xAI. Montagem/g1 Cinco dos principais executivos de empresas de tecnologia do mundo, incluindo Elon Musk, Mark Zuckerberg e Sam Altman, comparecerão em 9 de fevereiro ao Congresso dos Estados Unidos, onde os democratas…",
-   "deal": false
-  },
-  {
-   "title": "Disney+ bloqueia contas no Natal e revolta assinantes com trava fora de casa",
-   "url": "https://canaltech.com.br/entretenimento/disney-bloqueia-contas-no-natal-e-revolta-assinantes-com-trava-fora-de-casa/",
-   "source": "Canaltech",
-   "date": "2026-12-29T17:14:00.000Z",
-   "desc": "Um assinante do Disney+ identificado como CriticCat compartilhou sua frustração no X ao tentar assistir O Conto de Natal dos Muppets na casa da mãe na véspera de Natal e ser bloqueado pelo serviço de streaming por não estar na sua residência. Junto da publicação, que já passou de 2 milhões de visualizações, o usuário…",
-   "deal": true
-  },
-  {
    "title": "Galaxy S27 Ultra pode perder câmera com zoom óptico de 3x",
    "url": "https://tecnoblog.net/noticias/galaxy-s27-ultra-pode-perder-camera-com-zoom-optico-de-3x/",
    "source": "Tecnoblog",
    "date": "2026-12-29T17:03:17.000Z",
    "desc": "Samsung deve recorrer ao sensor principal de 200 MP para compensar a falta da teleobjetiva.",
-   "deal": false
-  },
-  {
-   "title": "TCC de milhões: Estudantes hackeiam antena da Starlink e ganham recompensa",
-   "url": "https://canaltech.com.br/seguranca/tcc-de-milhoes-estudantes-hackeiam-antena-da-starlink-e-ganham-recompensa/",
-   "source": "Canaltech",
-   "date": "2026-12-29T17:01:00.000Z",
-   "desc": "Dois estudantes da Universidade Técnica de Viena (TU Wien), na Áustria, conseguiram hackear uma antena da Starlink em uma pesquisa que se tornou um trabalho de conclusão de curso (TCC) e rendeu à dupla uma recompensa de aproximadamente US$ 100 mil (cerca de R$ 568 mil), segundo a emissora austríaca ORF. Georg Felber e…",
-   "deal": false
-  },
-  {
-   "title": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung",
-   "url": "https://canaltech.com.br/smartphone/iphone-20-pro-pode-ter-tela-oled-com-tecnologia-inedita-da-samsung/",
-   "source": "Canaltech",
-   "date": "2026-12-29T16:49:27.000Z",
-   "desc": "O suposto iPhone 20 Pro pode estrear uma nova tecnologia de tela OLED desenvolvida pela Samsung Display. De acordo com rumores, a Apple já teria aprovado o uso de novos materiais que permitem reproduzir uma variedade maior de cores sem comprometer a eficiência energética do painel. Batizado de M17, o novo conjunto de…",
    "deal": false
   },
   {
@@ -1039,111 +1015,23 @@
    "deal": false
   },
   {
-   "title": "Como o smartwatch descobre quando você dorme e acorda",
-   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/sono-como-smartwatch-sabe-que-estou-dormindo-1.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-28T07:00:01.000Z",
-   "desc": "Como o smartwatch sabe que estou dormindo? Você é \"bom de cama\" mesmo? Calma, não é o que está pensando: a tecnologia ajuda a dar essa resposta, pelo menos em relação às suas noites de sono. Com sensores ópticos e rastreadores de movimento, o smartwatch consegue avaliar como foi a sua noite de sono, com resultados…",
-   "deal": false
-  },
-  {
-   "title": "Celular caiu na água: saiba o que fazer para salvar o aparelho",
-   "url": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-caiu-na-agua-saiba-o-que-fazer-para-salvar-o-aparelho.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-28T05:00:00.000Z",
-   "desc": "Saiba o que fazer se o celular cair na água O celular caiu na água ou, por algum acidente, ficou encharcado. Calma, dá para tentar salvar o smartphone. O Guia de Compras reuniu as imelhores recomendações dos fabricantes para tentar resolver o problema. Nada de colocar o aparelho em um pote com arroz, hein? Veja a…",
-   "deal": false
-  },
-  {
-   "title": "Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-28T02:58:41.000Z",
-   "desc": "Megaspeed Reprodução/TV Globo A polícia de Singapura informou nesta segunda-feira (28) que cinco pessoas e sete empresas, incluindo a Megaspeed, foram formalmente acusadas na Justiça por transferência ilegal de chips de inteligência artificial da Nvidia. Segundo comunicado da polícia divulgado pela agência Reuters, o…",
-   "deal": false
-  },
-  {
-   "title": "Trump recua e diz que não assinará lei que restringe chips à China",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-27T21:56:15.000Z",
-   "desc": "Donald Trump ao lado de Xi Jinping durante sua chegada para a cúpula da Cooperação Econômica da Ásia e do Pacífico (APEC) em Shenzhen: para especialistas, Brasil está no meio do fogo cruzado da disputa entre as potências Mark Schiefelbein/Pool via Reuters O presidente dos Estados Unidos, Donald Trump, anunciou neste…",
-   "deal": false
-  },
-  {
-   "title": "Projeções para o futuro da gerontecnologia",
-   "url": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/27/projecoes-para-o-futuro-da-gerontecnologia.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-27T07:00:01.000Z",
-   "desc": "A gerontóloga Keren Etkin é autora de The AgeTech Revolution, um livro sobre a interseção entre tecnologia e envelhecimento, e criadora da AgeTech Academy, onde trabalha com empresas de tecnologia, aceleradoras de startups e organizações de cuidados para idosos. Ela acaba de fazer um balanço do ano com projeções para…",
-   "deal": false
-  },
-  {
-   "title": "O cerco internacional aos óculos inteligentes da Meta",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/o-cerco-internacional-aos-oculos-inteligentes-da-meta.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-25T23:42:21.000Z",
-   "desc": "o CEO da Meta, Mark Zuckerberg, usa óculos Meta Ray-Ban Display durante apresentação da nova linha de óculos inteligentes no evento Meta Connect, em Menlo Park, Califórnia (EUA), em 17 de setembro de 2025. REUTERS/Carlos Barria Um tribunal determinou nesta semana que a gigante americana de tecnologia Meta suspenda…",
-   "deal": false
-  },
-  {
-   "title": "Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-25T17:15:24.000Z",
-   "desc": "Papa Leão XIV faz alerta sobre IA e guerras globais O rei Charles III fez um apelo nesta sexta-feira (25) para que os avanços tecnológicos não \"ofusquem\" a humanidade das pessoas em sua tradicional mensagem de Natal, na qual mencionou as mudanças provocadas pela inteligência artificial (IA) e as preocupações geradas…",
-   "deal": false
-  },
-  {
    "title": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
    "url": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
    "source": "Tecnoblog",
    "date": "2026-12-25T13:26:00.000Z",
    "desc": "Investigação identificou centenas de trabalhos com números gerados por computador.",
    "deal": false
-  },
-  {
-   "title": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/papa-leao-faz-alerta-de-natal-sobre-ia-e-guerras-globais.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-25T12:01:53.000Z",
-   "desc": "Papa Leão XIV pede que mundo \"desperte\" para riscos da inteligência artificial O papa Leão XIV exortou o mundo, em uma fervorosa mensagem de Natal nesta sexta-feira, a \"despertar\" para os riscos da inteligência artificial e para o sofrimento humano na Ucrânia e em Gaza. ✅ Siga o canal de notícias internacionais do g1…",
-   "deal": true
-  },
-  {
-   "title": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-25T06:30:41.000Z",
-   "desc": "Cybercrime; hacker; crimes digitais; crimes virtuais Kevin Horvart/Unplash A agência alfandegária da Coreia do Sul informou nesta sexta-feira (25) que um ataque cibernético, supostamente realizado por inteligência artificial, comprometeu seu sistema de declaração online para viajantes, expondo os dados pessoais de…",
-   "deal": false
-  },
-  {
-   "title": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-24T18:51:47.000Z",
-   "desc": "Congresso americano restringe exportações de chips O presidente dos Estados Unidos, Donald Trump, disse nesta quinta-feira (24) que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de IA americanos, apesar do risco de retaliação chinesa. Siga o canal do g1 no WhatsApp Em entrevista à…",
-   "deal": false
-  },
-  {
-   "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-24T13:25:57.000Z",
-   "desc": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que…",
-   "deal": false
-  },
-  {
-   "title": "Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
-   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/24/justica-da-holanda-manda-meta-suspender-vendas-de-oculos-inteligentes-por-risco-a-privacidade.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-24T13:03:03.000Z",
-   "desc": "CEO da Meta, Mark Zuckerberg, experimenta os óculos inteligentes da Meta. Carlos Barria/Reuters A Justiça da Holanda determinou nesta quinta-feira (24) que a Meta suspenda imediatamente as vendas de seus óculos inteligentes no país. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 O tribunal entendeu que os…",
-   "deal": false
   }
  ],
  "puladas": {
+  "smartphones-samsung-em-promocao-confira-uma-selecao-de-modelos-para-to": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-31T12:58:50.336Z"
+  },
+  "hora-de-trocar-o-relogio-veja-uma-selecao-de-smartwatches-em-promocao": {
+   "motivo": "lista de ofertas",
+   "em": "2026-12-31T12:58:50.232Z"
+  },
   "o-assalto-thriller-de-fernando-meirelles-com-pattinson-ganha-data-na-n": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-31T06:59:28.209Z"

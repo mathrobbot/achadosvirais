@@ -1,4 +1,99 @@
 {
+ "sem-empilhar-silicio-como-a-intel-pretende-bater-o-3d-v-cache-da-amd-n": {
+  "title": "Intel Nova Lake: vazamento mostra a aposta em cache gigante para enfrentar a AMD nos games",
+  "intro": "A briga pelo melhor processador para jogos deve esquentar logo no começo de 2027. Uma imagem vazada do interior do Nova Lake, próxima geração da Intel para computadores de mesa, indica que a empresa quer encarar a AMD com muito mais memória cache, só que montada de um jeito diferente da rival.",
+  "body": [
+   "A apresentação é esperada para a CES 2027, e a família deve se chamar Core Ultra 4. Até lá, quase tudo o que se sabe vem de rumores. O desenho do chip foi publicado por Jaykihn, perfil conhecido por antecipar informações de hardware, e não pela fabricante.",
+   {
+    "h": "Por que o cache importa tanto"
+   },
+   "Cache é uma memória pequena e muito rápida que fica dentro do processador. Quanto mais dados cabem ali, menos vezes o chip precisa buscar informação na memória RAM, que é mais lenta. Jogos costumam se beneficiar bastante disso, e foi assim que a AMD assumiu a liderança: ela coloca uma camada adicional de cache por cima dos núcleos, técnica batizada de 3D V-Cache.",
+   {
+    "h": "Tudo no mesmo andar"
+   },
+   "A Intel preferiu não empilhar nada. No modelo de 28 núcleos mostrado no vazamento, um grande bloco de cache ocupa o centro da peça, com os núcleos de desempenho e os de eficiência divididos entre os dois lados. A intenção é encurtar o caminho dos dados e diminuir a demora na comunicação com a memória, justamente o que mais pesou contra a geração atual.",
+   "Os números que circulam impressionam. Somando os níveis L2 e L3, o Arrow Lake para em 76 MB. O sucessor ficaria entre 160 MB e 320 MB, conforme a versão.",
+   {
+    "h": "Parte do chip sairá das fábricas da TSMC"
+   },
+   "Outro detalhe é que o Nova Lake será feito de vários blocos, cada um com sua tecnologia de fabricação. Os modelos mais potentes teriam os núcleos principais produzidos pela taiwanesa TSMC, no processo N2P. A opção mais simples, com quatro núcleos de desempenho, ficaria em casa, no 18A-P da própria Intel. O bloco que conversa com a memória DDR5 usaria uma terceira receita, a Intel 3.",
+   "Também são esperadas mais conexões PCIe 5.0 e compatibilidade nativa com memórias que chegam a 8.000 MT/s.",
+   {
+    "h": "O que muda para quem vai montar um PC"
+   },
+   "Por enquanto, não há preço nem teste independente, então o desempenho em jogos continua sendo uma promessa. Quem precisa de um computador agora pode comprar com tranquilidade pelo que já existe e já foi avaliado. Para quem consegue esperar, vale acompanhar a CES e, principalmente, as primeiras medições em jogos reais. Se a ideia da Intel funcionar, a disputa com a AMD fica mais equilibrada, e o consumidor ganha mais opções na hora de escolher."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/hardware/como-intel-vai-bater-o-3d-v-cache-da-amd/",
+  "date": "2026-12-31T12:00:00.000Z",
+  "written": "2026-12-31T12:59:33.998Z"
+ },
+ "ranking-os-10-jogos-de-celular-que-mais-faturaram-na-historia": {
+  "title": "De graça só na entrada: como os jogos de celular viraram máquinas de bilhões",
+  "intro": "Baixar não custa nada, e mesmo assim eles estão entre os produtos mais lucrativos do entretenimento. Um ranking dos dez games de celular com maior faturamento mostra que nenhum deles cobra pelo download: o dinheiro vem todo das compras feitas durante a partida.",
+  "body": [
+   "Os dados são da consultoria Sensor Tower e foram publicados pelo site PocketGamer.biz. Um aviso importante: o levantamento é de outubro de 2023, então as posições podem ter mudado de lá para cá. O retrato do modelo de negócio, porém, continua atual.",
+   {
+    "h": "Candy Crush e a venda de uma segunda chance"
+   },
+   "O quebra-cabeça dos docinhos existe desde 2012 e é um dos grandes exemplos da fórmula. Quem trava em uma fase pode pagar por vidas, jogadas a mais ou ajudas especiais. Deu tão certo que a Activision Blizzard desembolsou US$ 5,9 bilhões pela King, dona do jogo, em 2016.",
+   {
+    "h": "Os gigantes da Ásia"
+   },
+   "Boa parte da lista faz sucesso principalmente na China e no Japão. Honor of Kings, da Tencent, já passou de 100 milhões de jogadores por dia e aparece com US$ 12,5 bilhões acumulados, embora a data exata dessa conta não seja informada. O sul-coreano Lineage M, por sua vez, superou US$ 1,2 bilhão em apenas um ano.",
+   "Entre os títulos japoneses, um recurso comum é o gacha, uma espécie de sorteio: o jogador gasta recursos sem saber qual personagem vai receber.",
+   {
+    "h": "Cada um cobra do seu jeito"
+   },
+   "Roblox segue outro caminho. Ele reúne experiências criadas pela própria comunidade e gira em torno de uma moeda virtual, o Robux. Já o game que levou a realidade aumentada para as ruas em 2016 também lucra com eventos e acordos com lojas físicas. Em estratégia, a Supercell ganha ao vender itens que apressam a evolução.",
+   "O ponto em comum é o tempo de vida. Em vez de concentrar as vendas na estreia, esses jogos recebem novidades constantes e continuam rendendo por anos.",
+   {
+    "h": "O Brasil entrou na onda"
+   },
+   "Por aqui, Free Fire e Candy Crush ilustram bem o fenômeno, já que basta um celular para participar. A PwC projetou, em 2025, que o mercado brasileiro de games chegue a US$ 3,67 bilhões até 2028, com os títulos casuais e sociais respondendo por mais de 80% dessa receita.",
+   {
+    "h": "O que isso muda para quem joga"
+   },
+   "Dá para se divertir sem gastar, mas é bom lembrar que esses jogos são planejados para oferecer uma compra na hora do aperto. Vale definir um limite mensal, exigir senha para pagamentos na loja de aplicativos e redobrar o cuidado quando o aparelho fica com crianças. Somar os pequenos gastos do mês também ajuda: às vezes, o jogo gratuito sai mais caro do que um título completo."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/31/games-e-consoles/ranking-jogos-celular-mais-faturaram-historia/",
+  "date": "2026-12-31T12:00:00.000Z",
+  "written": "2026-12-31T12:59:34.001Z"
+ },
+ "nasa-vai-enviar-drones-saltadores-para-explorar-a-lua": {
+  "title": "Drones sem hélice vão explorar a Lua aos pulos em missão da NASA prevista para 2028",
+  "intro": "Esqueça a imagem do drone zumbindo no parque. Os aparelhos que a NASA prepara para a Lua não têm hélices, andam aos saltos e usam motores de foguete para sair do chão. Três deles devem viajar em 2028, e um quarto ficará por aqui como reserva.",
+  "body": [
+   "O projeto já saiu do papel: há protótipos em construção, e os testes de campo começaram. A carona até o satélite será no New Glenn, foguete da Blue Origin.",
+   {
+    "h": "Por que um drone comum não funcionaria"
+   },
+   "Na Terra, as hélices empurram o ar para baixo e, com isso, mantêm o aparelho voando. Na Lua quase não existe atmosfera, ou seja, não há ar para empurrar. Um modelo tradicional giraria as pás sem sair do lugar.",
+   "A solução foi trocar as hélices por seis motores de foguete de pequeno porte. O equipamento sobe, faz uma curva no espaço e pousa mais adiante, apoiado em três pernas. Por isso, a comparação mais justa talvez seja com um gafanhoto, e não com um helicóptero.",
+   {
+    "h": "Poucos saltos, muito terreno"
+   },
+   "Cada unidade deve dar no máximo quatro pulos durante cerca de duas semanas de trabalho. Parece pouco, mas a soma chega a mais ou menos 5 km. A vantagem está em alcançar pontos complicados, onde um jipe-robô poderia ficar preso e uma pessoa correria riscos.",
+   {
+    "h": "Dez câmeras e uma busca por gelo"
+   },
+   "Os drones levarão a Lunar Dashcam, sistema que reúne dez câmeras com resolução de 24 megapixels. As imagens servirão para mapear o relevo e também para observar o que o jato dos motores faz com a poeira e o solo, informação útil para planejar pousos mais seguros.",
+   "A bordo haverá ainda sensores para procurar sinais de gelo escondido no subsolo e para medir a radiação. Tudo isso ajuda a entender o ambiente que os astronautas vão encontrar e a decidir onde instalar uma futura base.",
+   {
+    "h": "Os próximos passos"
+   },
+   "Antes da viagem, os aparelhos precisam provar que aguentam o tranco. A previsão é que as primeiras unidades fiquem prontas para os ensaios ambientais até o fim de 2027. Como em toda missão espacial, o calendário ainda pode mudar.",
+   {
+    "h": "O que isso muda para quem gosta de tecnologia"
+   },
+   "Nada disso vai parar na prateleira tão cedo, e nenhum drone à venda ganha função nova por causa da missão. Mesmo assim, o projeto deixa uma boa lição para quem pensa em comprar um: o ambiente manda no equipamento. Antes de escolher, pense em onde você vai voar, quanto tempo de bateria precisa e que qualidade de câmera faz diferença no seu uso. E, para quem só quer acompanhar, a expectativa é ver a Lua bem de perto pelas dez câmeras dos aparelhos."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/nasa-vai-enviar-drones-saltadores-para-explorar-a-lua/",
+  "date": "2026-12-31T11:30:00.000Z",
+  "written": "2026-12-31T12:59:34.001Z"
+ },
  "5-motivos-para-voce-nao-atualizar-o-sistema-da-sua-smart-tv": {
   "title": "Atualizar a smart TV na hora? Veja por que pode valer a pena esperar",
   "intro": "O aviso aparece no meio do filme e o impulso é apertar em aceitar para ele sumir logo. Só que a nova versão do sistema nem sempre deixa a televisão melhor. Em alguns casos ela traz mais propaganda, mais coleta de dados e menos agilidade. Antes de confirmar, vale entender o que está em jogo.",
