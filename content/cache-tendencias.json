@@ -1,115 +1,192 @@
 {
- "updated": "2026-12-31T18:59:44.320Z",
+ "updated": "2026-12-31T21:59:45.980Z",
  "searches": [
   {
-   "term": "sargento",
-   "traffic": "100+",
+   "term": "mercado",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Sargento da PM é morto a tiros após discussão em bar em Maceió; dois são presos",
-     "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/31/sargento-da-pm-e-morto-a-tiros-apos-discussao-em-bar-em-maceio-dois-sao-presos.ghtml",
+     "title": "Ações europeias encerram 2026 com quarto ganho anual consecutivo",
+     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/31/acoes-europeias-encerram-2026-com-quarto-ganho-anual-consecutivo.htm",
+     "source": "UOL Economia"
+    },
+    {
+     "title": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
+     "url": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
+     "source": "InfoMoney"
+    }
+   ]
+  },
+  {
+   "term": "rio de janeiro",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "A horas da virada do Ano Novo, 16 mil clientes seguem sem energia no Rio",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/a-horas-da-virada-do-ano-novo-clientes-seguem-sem-energia-no-rio.ghtml",
      "source": "G1"
     },
     {
-     "title": "Sargento da PM é assassinado a tiros após discussão em bar de Alagoas",
-     "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/sargento-da-pm-e-assassinado-a-tiros-apos-discussao-em-bar-de-alagoas",
+     "title": "Ministério Público do RJ pede bloqueio de R$ 10 bilhões da Light",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/ministerio-publico-do-rj-pede-bloqueio-de-r-10-bilhoes-da-light",
+     "source": "Agência Brasil"
+    }
+   ]
+  },
+  {
+   "term": "lito sousa",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Viúva de Lito Sousa chora em vídeo e revela futuro de canal sobre aviação",
+     "url": "https://www.uol.com.br/splash/noticias/2026/12/31/viuva-de-lito-sousa-anuncia-volta-do-canal-avioes-e-musicas-no-youtube.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Viúva de Lito Sousa, Mila Seidl anuncia retomada do canal Aviões e Músicas",
+     "url": "https://www.metropoles.com/celebridades/viuva-de-lito-sousa-mila-seidl-anuncia-retomada-do-canal-avioes-e-musicas",
      "source": "Metrópoles"
     }
    ]
   },
   {
-   "term": "farmnews",
-   "traffic": "200+",
+   "term": "gui negão",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Preço do boi gordo, bezerro, milho e soja em 2026",
-     "url": "https://farmnews.com.br/mercado/preco-do-boi-gordo-bezerro-milho-e-soja-em-2026/",
-     "source": "Farmnews"
+     "title": "Atacante aponta descumprimento do Corinthians e é direto sobre entrar na Justiça",
+     "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/atacante-aponta-descumprimento-do-corinthians-e-e-direto-sobre-entrar-na-justica/",
+     "source": "Rádio Itatiaia"
     },
     {
-     "title": "Sessão de quarta-feira na plataforma Agrobrazil apontou para avanço na cotação média de São Paulo e do Pará",
-     "url": "https://www.noticiasagricolas.com.br/analises/boi-agrobrazil/433736-sessao-de-quarta-feira-na-plataforma-agrobrazil-apontou-para-avanco-na-cotacao-media-de-sao-paulo-e-do-para.html",
-     "source": "Notícias Agrícolas"
+     "title": "Corinthians muda operação e negocia venda de Gui Negão por R$ 22 milhões",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/corinthians-muda-negocio-e-negocia-venda-de-gui-negao-por-r-22-milhoes.ghtm",
+     "source": "UOL"
     }
    ]
   },
   {
-   "term": "joaquín freitas",
-   "traffic": "100+",
+   "term": "dulcinéia novaes",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Freitas revela que tenta imitar Pedro nos treinos do Flamengo: \"Tenho aprendido muito\"",
-     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/freitas-revela-que-tenta-imitar-pedro-nos-treinos-do-flamengo-tenho-aprendido-muito.ghtml",
+     "title": "Repórter da Globo, Dulcineia Novaes troca Jornalismo pelo Entretenimento",
+     "url": "https://noticiasdatv.uol.com.br/noticia/televisao/reporter-de-rede-da-globo-dulcineia-novaes-troca-jornalismo-pelo-entretenimento-161611",
+     "source": "Notícias da TV"
+    },
+    {
+     "title": "Telespectadores homenageiam Dulcinéia Novaes em despedida do jornalismo",
+     "url": "https://g1.globo.com/pr/parana/videos-meio-dia-parana/video/telespectadores-homenageiam-dulcineia-novaes-em-despedida-do-jornalismo-15375531.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "paulo henrique ganso",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Ganso se despede e lamenta saída do Fluminense: \"Nem tudo depende da nossa vontade\"",
+     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/ganso-se-despede-do-fluminense-os-ciclos-se-encerram-mas-a-historia-permanece.ghtml",
      "source": "ge"
     },
     {
-     "title": "Joaquín Freitas revela bastidores da chegada ao Flamengo e sonha com título da Libertadores",
-     "url": "https://www.flamengo.com.br/noticias/futebol/joaquin-freitas-revela-bastidores-da-chegada-ao-flamengo-e-sonha-com-titulo-da-libertadores",
-     "source": "Clube de Regatas do Flamengo"
+     "title": "Com último dia de 2026, veja quem deixa o Fluminense",
+     "url": "https://odia.ig.com.br/esporte/fluminense/2026/12/7336156-com-ultimo-dia-de-2026-veja-quem-deixa-o-fluminense.html",
+     "source": "O Dia"
     }
    ]
   },
   {
-   "term": "loteria federal",
+   "term": "yeferson soteldo",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Bruno Lima: Lembra dele? Santos conta as horas para receber R$ 11 mi do Flu por Soteldo",
+     "url": "https://www.uol.com.br/esporte/colunas/bruno-lima/2026/12/31/lembra-dele-santos-conta-as-horas-para-receber-r-11-mi-do-flu-por-soteldo.htm",
+     "source": "UOL"
+    },
+    {
+     "title": "Yeferson Soteldo, do Fluminense, no Grêmio? Veja o que apuramos",
+     "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/yeferson-soteldo-do-fluminense-no-gremio-veja-o-que-apuramos,0f989ee6ca7fae501ee98f170afc6fac6j8eqman.html",
+     "source": "Terra"
+    }
+   ]
+  },
+  {
+   "term": "dona do pedaço",
    "traffic": "200+",
    "news": [
     {
-     "title": "Dose dupla: Loteria Federal 6128 repete lotéricas no 1º e no 2º prêmios; veja os bilhetes",
-     "url": "https://costanorte.com.br/loterias/dose-dupla-loteria-federal-6128-repete-lotericas-no-1-e-no-2-premios-veja-os-bilhetes.html",
-     "source": "Costa Norte"
+     "title": "A Dona do Pedaço: Vivi se apaixona por Chiclete e descobre ser prima dele",
+     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/a-dona-do-pedaco-vivi-se-apaixona-por-chiclete-e-descobre-ser-prima-dele-161088",
+     "source": "Notícias da TV"
     },
     {
-     "title": "Veja o resultado da Loteria Federal de hoje 6129 quarta-feira (30/12/26)",
-     "url": "https://www.dci.com.br/financas/loterias/loteria-federal/veja-o-resultado-da-loteria-federal-de-hoje-6129-quarta-feira-30-12-26/",
-     "source": "Jornal DCI"
+     "title": "A Dona do Pedaço: Chiclete se encanta por Vivi sem imaginar que ela é sua próxima vítima",
+     "url": "https://www.tvpop.com.br/410753/a-dona-do-pedaco-chiclete-se-encanta-por-vivi-sem-imaginar-que-ela-e-sua-proxima-vitima/",
+     "source": "TV Pop"
     }
    ]
   },
   {
-   "term": "centrão",
-   "traffic": "5000+",
+   "term": "previsão do tempo guaratuba",
+   "traffic": "100+",
    "news": [
     {
-     "title": "Lula conclui a indicação de 41 ministros",
-     "url": "https://g1.globo.com/jornal-hoje/video/lula-conclui-a-indicacao-de-41-ministros-15375245.ghtml",
+     "title": "Previsão do tempo hoje para Pontal do Paraná (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-pontal-do-parana-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
      "source": "G1"
     },
     {
-     "title": "Quem entra e quem sai da Esplanada no novo governo Lula",
-     "url": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/31/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula.htm",
-     "source": "UOL Notícias"
-    }
-   ]
-  },
-  {
-   "term": "lima duarte",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Caixa libera Saque Calamidade do FGTS de até R$ 6,2 mil para moradores de Santo Anastácio; veja como pedir",
-     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/31/caixa-libera-saque-calamidade-do-fgts-de-ate-r-62-mil-para-moradores-de-santo-anastacio-veja-como-pedir.ghtml",
+     "title": "Previsão do tempo hoje para Pontal do Paraná (PR): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "url": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pontal-do-parana-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
      "source": "G1"
-    },
-    {
-     "title": "Saque calamidade do FGTS já beneficia 22 cidades de MS a partir desta 6ª",
-     "url": "https://www.campograndenews.com.br/economia/saque-calamidade-do-fgts-ja-beneficia-22-cidades-de-ms-a-partir-desta-6a",
-     "source": "Campo Grande News"
-    }
-   ]
-  },
-  {
-   "term": "ps plus",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "PlayStation Plus revela jogos mensais de janeiro de 2027, com Ghost of Yōtei Legends e mais",
-     "url": "https://www.omelete.com.br/games/playstation-plus-jogos-mensais-janeiro-2027-ghost-of-yotei-legends-mais",
-     "source": "Omelete"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "7 filmes que se passam no Ano Novo para entrar no clima da virada",
+   "url": "https://canaltech.com.br/entretenimento/filmes-que-se-passam-no-ano-novo-para-assistir/",
+   "source": "Canaltech",
+   "date": "2026-12-31T21:03:00.000Z",
+   "desc": "Mais um ano chegando ao fim, o que significa que mais uma vez somos inundados pela sensação de recomeço, reflexão e, claro, expectativa para que o próximo ano seja melhor do que aquele que ficou para trás. No cinema, a noite de 31 de dezembro já foi palco para os mais variados tipos de histórias, sejam romances com…",
+   "deal": false
+  },
+  {
+   "title": "Quais carros a Fiat vai lançar no Brasil em 2027?",
+   "url": "https://canaltech.com.br/carros/quais-carros-a-fiat-vai-lancar-no-brasil-em-2027/",
+   "source": "Canaltech",
+   "date": "2026-12-31T20:02:00.000Z",
+   "desc": "A Fiat terá uma sequência importante de novidades no Brasil em 2027. O primeiro lançamento será o Argo X, hatch que inaugura uma nova fase de design e tecnologia da marca no país. Embora a produção e a apresentação tenham começado em 2026, as entregas e a chegada efetiva às concessionárias estão previstas para o…",
+   "deal": true
+  },
+  {
+   "title": "Cientistas trabalham para redefinir o segundo com relógios atômicos milhares de vezes mais precisos",
+   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/definicao-de-segundo/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T19:48:58.000Z",
+   "desc": "Nova geração de relógios ópticos promete revolucionar a medição do tempo a partir de 2030, com impactos na exploração espacial, nas telecomunicações, no GPS e em sistemas essenciais para o funcionamento da sociedade",
+   "deal": false
+  },
+  {
+   "title": "10 jogos que floparam forte em 2026",
+   "url": "https://canaltech.com.br/games/jogos-floparam-forte-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-31T19:00:00.000Z",
+   "desc": "O ano de 2026 foi espetacular para os jogadores, com diversos títulos de sucesso como GTA 6, The Legend of Zelda: Ocarina of Time, 007 First Light e vários outros que surpreenderam e trouxeram diversão a milhões de pessoas. Contudo, não é apenas de alegria que se vive, não é? O mercado de jogos eletrônicos também…",
+   "deal": false
+  },
+  {
+   "title": "Mega da Virada: quanto rende o prêmio de R$ 1 bilhão?",
+   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-quanto-renderia-o-premio-de-r-1-bilhao/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T18:45:00.000Z",
+   "desc": "Sorteio da Mega-Sena da Virada será realizado no dia 1º de janeiro e vai entregar o maior prêmio da história",
+   "deal": false
+  },
   {
    "title": "App e site da Caixa apresentam instabilidade a poucas horas do fim das apostas da Mega da Virada",
    "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/app-e-site-da-caixa-apresentam-instabilidade-a-poucas-horas-do-fim-das-apostas-da-mega-da-virada/",
@@ -245,22 +322,6 @@
    "date": "2026-12-31T14:24:44.000Z",
    "desc": "O mau tempo deixou mais de 1,2 milhão de pessoas sem luz e provocou o cancelamento da festa de Réveillon em Porto Alegre",
    "deal": false
-  },
-  {
-   "title": "Bancos da Europa e Ásia reforçam segurança digital após onda de ataques cibernéticos",
-   "url": "https://olhardigital.com.br/2026/12/31/inteligencia-artificial/bancos-buscam-seguranca-digital/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T14:24:25.000Z",
-   "desc": "Uso de inteligência artificial por hackers, em ataques recentes, aumenta preocupação de governos e autoridades reguladoras",
-   "deal": false
-  },
-  {
-   "title": "Sua música em qualquer lugar: as melhores caixas de som Bluetooth em promoção",
-   "url": "https://olhardigital.com.br/2026/12/31/reviews/sua-musica-em-qualquer-lugar-as-melhores-caixas-de-som-bluetooth-em-promocao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T14:20:00.000Z",
-   "desc": "Se você está procurando uma boa caixa de som Bluetooth para levar na praia, em viagens ou simplesmente para animar o dia a dia, a Amazon reúne algumas opções bem interessantes em promoção agora. Separamos três modelos que se destacam pela portabilidade, resistência e qualidade sonora — confira abaixo. JBL Go 5 –…",
-   "deal": true
   },
   {
    "title": "Firefox ganhou 8 milhões de usuários com pressão da UE sobre Google e Apple",
@@ -845,30 +906,6 @@
    "date": "2026-12-29T21:11:25.000Z",
    "desc": "Garmin Venu 3 possui suporte a mais de 30 atividades esportivas e bateria para até 14 dias. Smartwatch sai pelo menor preço registrado a partir do nosso monitoramento",
    "deal": true
-  },
-  {
-   "title": "TCL lança TV gigante de 115 polegadas com brilho de 10.000 nits",
-   "url": "https://canaltech.com.br/eletro/tcl-lanca-tv-gigante-de-115-polegadas-com-brilho-de-10000-nits/",
-   "source": "Canaltech",
-   "date": "2026-12-29T20:20:07.000Z",
-   "desc": "A TCL anunciou nesta terça-feira (29) o lançamento da X11M, sua nova TV gigante de 115 polegadas com brilho de pico de 10.000 nits. O modelo estreia na China e é um dos primeiros da marca com a nova tecnologia de tela SQD-Mini LED, que promete melhorias na reprodução de cores e no contraste. Apesar do tamanho, a TV…",
-   "deal": true
-  },
-  {
-   "title": "Jailbreak do PS5 \"ElNino\" quebra firmware 14.42 da Sony em apenas nove dias",
-   "url": "https://canaltech.com.br/games/jailbreak-do-ps5-elnino-quebra-firmware-1442-da-sony-em-apenas-nove-dias/",
-   "source": "Canaltech",
-   "date": "2026-12-29T20:17:00.000Z",
-   "desc": "Um novo jailbreak conseguiu quebrar o recente firmware 14.42 do PlayStation 5 em apenas nove dias, permitindo o desbloqueio do console. O feito foi possível graças ao exploit baseado no navegador do PS5 chamado ElNino. O firmware 14.42 chegou ao console em 15 de dezembro com correções de segurança, mas foi destravado…",
-   "deal": false
-  },
-  {
-   "title": "Google testa modo offline no Gemini para conversar com IA sem internet",
-   "url": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
-   "source": "Canaltech",
-   "date": "2026-12-29T20:03:00.000Z",
-   "desc": "O Google desenvolve um modo offline para o Gemini que permitirá aos usuários conversar com a inteligência artificial (IA) mesmo quando o celular estiver sem acesso à internet. A ferramenta utilizará um modelo de IA instalado no próprio dispositivo para gerar as respostas. A funcionalidade foi descoberta pelo portal…",
-   "deal": false
   },
   {
    "title": "Melhor monitor Alienware em 2027: qual modelo escolher?",
