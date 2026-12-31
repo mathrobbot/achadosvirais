@@ -1,24 +1,179 @@
 {
- "updated": "2026-12-31T06:59:35.751Z",
+ "updated": "2026-12-31T09:59:37.951Z",
  "searches": [
   {
-   "term": "previsão do tempo pelotas",
-   "traffic": "100+",
+   "term": "previsão do tempo salvador",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Previsão do tempo hoje para Pelotas (RS): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-pelotas-rs-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+     "title": "Confira previsão do tempo para a virada do ano em Salvador e outras regiões da Bahia",
+     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/30/confira-previsao-do-tempo-para-a-virada-do-ano-em-salvador-e-outras-regioes-da-bahia.ghtml",
      "source": "G1"
     },
     {
-     "title": "Previsão do tempo em Pelotas hoje: veja como fica o clima nesta quarta-feira",
-     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-pelotas-hoje-veja-como-fica-o-clima-nesta-quarta-feira,d6b177ba6e229df03e291c326c833468wfk489km.html",
-     "source": "Terra"
+     "title": "Calor de até 39°C e possibilidade de temporais marcam a chegada de 2027 na Bahia",
+     "url": "https://www.correio24horas.com.br/minha-bahia/calor-de-ate-39c-e-possibilidade-de-temporais-marcam-a-chegada-de-2027-na-bahia-1226",
+     "source": "Jornal Correio"
+    }
+   ]
+  },
+  {
+   "term": "assai",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Dono do Pão de Açúcar obtém desconto de R$ 7,8 bi em dívidas com a União",
+     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/30/gpa-faz-acordo-que-garante-desconto-de-76-em-dividas-federais-de-r103-bi.htm",
+     "source": "UOL Economia"
+    },
+    {
+     "title": "Grupo Pão de Açúcar fecha acordo de R$ 10,2 bi e terá desconto de 61% em dívida com a União",
+     "url": "https://www.cnnbrasil.com.br/economia/money/negocios/grupo-pao-de-acucar-fecha-acordo-de-r-102-bi-e-tera-desconto-de-61-em-divida-com-a-uniao/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "tornado",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Defesa Civil de Chapecó teve sua melhor estrutura e maior desafio em 2026",
+     "url": "https://www.chapeco.sc.gov.br/noticia/13355/defesa-civil-de-chapeco-teve-sua-melhor-estrutura-e-maior-desafio-em-2026",
+     "source": "Prefeitura de Chapecó"
+    },
+    {
+     "title": "Considerado o maior evento climático em 50 anos, tornado F2 deixa R$ 39 milhões em prejuízos e afeta mais de 7 mil pessoas em SC",
+     "url": "https://ndmais.com.br/tempo/considerado-o-maior-evento-climatico-em-50-anos-tornado-f2-deixa-r-39-milhoes-em-prejuizos-e-afeta-mais-de-7-mil-pessoas-em-chapeco/",
+     "source": "ND Mais"
+    }
+   ]
+  },
+  {
+   "term": "botafogo de futebol e regatas",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Ziyech pode deixar o Botafogo e retornar ao Marrocos",
+     "url": "https://odia.ig.com.br/esporte/botafogo/2026/12/7335714-ziyech-pode-deixar-o-botafogo-e-retornar-ao-marrocos.html",
+     "source": "O Dia"
+    }
+   ]
+  },
+  {
+   "term": "oswaldo eustáquio",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Lulinha sofre derrota na Justiça da Espanha em ação contra Oswaldo Eustáquio",
+     "url": "https://www.gazetadopovo.com.br/republica/lulinha-sofre-derrota-na-justica-da-espanha-em-acao-contra-oswaldo-eustaquio/",
+     "source": "Gazeta do Povo"
+    },
+    {
+     "title": "Juíza espanhola arquiva queixa-crime de Lulinha contra Oswaldo Eustáquio",
+     "url": "https://sentidohorario.com.br/juiza-espanhola-arquiva-queixa-crime-de-lulinha-contra-oswaldo-eustaquio/",
+     "source": "sentidohorario.com.br"
+    }
+   ]
+  },
+  {
+   "term": "globo ao vivo",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Globo desengaveta em janeiro novela esquecida com Murilo Benício nunca reprisada",
+     "url": "https://resumodasnovelas.ig.com.br/globo-desengaveta-em-janeiro-novela-esquecida-com-murilo-benicio-nunca-reprisada/",
+     "source": "Portal iG"
+    },
+    {
+     "title": "Globoplay abre 2027 com grandes novidades",
+     "url": "https://www.bastidoresdatv.com.br/televisao/globoplay-abre-2027-com-grandes-novidades",
+     "source": "Bastidores da TV"
+    }
+   ]
+  },
+  {
+   "term": "apagão",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Quedas de energia no Rio aumentam 22% na área da Light, e tempo médio sem luz cresce 42%, aponta estudo",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/quedas-de-energia-no-rio-aumentam-na-area-da-light-e-tempo-medio-sem-luz-cresce.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Rio chega à véspera do Réveillon com 36 mil clientes sem luz",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-chega-a-vespera-do-reveillon-com-36-mil-clientes-sem-luz.shtml",
+     "source": "Folha de S.Paulo"
+    }
+   ]
+  },
+  {
+   "term": "inteligência artificial",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Aline Sordili: Áudio vazado de chefe da Meta expõe o risco de delegar decisões à IA",
+     "url": "https://economia.uol.com.br/colunas/aline-sordili/2026/12/30/audio-vazado-de-chefe-da-meta-expoe-o-risco-de-delegar-decisoes-a-ia.htm",
+     "source": "UOL Economia"
+    },
+    {
+     "title": "Quem é Alexandr Wang? Entenda a polêmica envolvendo o chefe de IA da Meta",
+     "url": "https://veja.abril.com.br/tecnologia/quem-e-alexandr-wang-entenda-a-polemica-envolvendo-o-chefe-de-ia-da-meta/",
+     "source": "VEJA"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "5 motivos para você NÃO atualizar o sistema da sua smart TV",
+   "url": "https://canaltech.com.br/tv/5-motivos-para-voce-nao-atualizar-o-sistema-da-sua-smart-tv/",
+   "source": "Canaltech",
+   "date": "2026-12-31T09:00:00.000Z",
+   "desc": "Aceitar de imediato o aviso para atualizar o sistema da smart TV parece o caminho mais prático quando a notificação surge na tela de repente na tela. No entanto, polêmicas recentes sobre coleta invasiva de dados, excesso de anúncios e ajustes ocultos de imagem mostram que há motivos reais para ter cautela com esses…",
+   "deal": false
+  },
+  {
+   "title": "Mensagem de Feliz Ano Novo para WhatsApp: cartões e frases para enviar aos amigos e família no Réveillon 2027",
+   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mensagem-de-feliz-ano-novo-para-whatsapp-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-reveillon-2027/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T09:00:00.000Z",
+   "desc": "Cartões e frases podem ser compartilhados nas redes sociais, e reservam mensagens para amigos, família, companheiros e mais; confira",
+   "deal": false
+  },
+  {
+   "title": "Resumo do OD: FBI ajuda Google; Anthropic quase invadida; Grok “usa” IA rival",
+   "url": "https://olhardigital.com.br/2026/12/31/seguranca/resumo-do-od-fbi-ajuda-google-anthropic-quase-invadida-grok-usa-ia-rival/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T09:00:00.000Z",
+   "desc": "E mais: algoritmos de criptografia vulneráveis; Snapchat faz acordo; Diretor da Meta se desculpa",
+   "deal": false
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta quinta-feira 31/12/2026",
+   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-quinta-feira-31-12-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T08:55:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 31 de dezembro de 2026? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Relembre os maiores espetáculos astronômicos de 2026",
+   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/relembre-os-maiores-espetaculos-astronomicos-de-2026/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T08:00:00.000Z",
+   "desc": "O céu nos encantou em 2026 com eclipses, auroras, bolas de fogo e encontros planetários. Confira os fenômenos que marcaram o ano",
+   "deal": false
+  },
+  {
+   "title": "O que mudou na sua internet em 2026 – e o que ainda vem por aí em 2027",
+   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/o-que-mudou-na-sua-internet-em-2026-e-o-que-ainda-vem-por-ai-em-2027/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T07:03:00.000Z",
+   "desc": "Contas de adolescentes ganharam travas e as big techs vão pagar um novo tributo; entenda o que já vale e o que ainda depende de decisão",
+   "deal": false
+  },
   {
    "title": "Grok teria sido treinado indevidamente com IA da Anthropic",
    "url": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
@@ -100,28 +255,12 @@
    "deal": false
   },
   {
-   "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7199 (quarta, 30/12)",
-   "url": "https://olhardigital.com.br/2026/12/30/internet-e-redes-sociais/resultado-da-quina-de-hoje-veja-numeros-e-ganhadores-do-concurso-7199-quarta-30-12/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T23:40:00.000Z",
-   "desc": "O sorteio de R$ 9,7 milhões do concurso 7199 é realizado em São Paulo. Além dos cinco números premiados, confira como resgatar seu prêmio",
-   "deal": false
-  },
-  {
    "title": "8 melhores jogos indie lançados em 2026",
    "url": "https://canaltech.com.br/games/melhores-jogos-indie-lancados-2026/",
    "source": "Canaltech",
    "date": "2026-12-30T23:00:00.000Z",
    "desc": "O segmento de jogos indie seguiu emplacando grandes títulos após um 2025 recheado de games independentes, que chegaram até a dominar a lista de candidatos a Jogo do Ano na edição passada do The Game Awards. Apesar de manter sua força com títulos fora da curva, 2026 também foi um ano abarrotado de lançamentos AAA, como…",
    "deal": true
-  },
-  {
-   "title": "Após ataque ao Google, Anthropic barra tentativas de invasão",
-   "url": "https://olhardigital.com.br/2026/12/30/seguranca/apos-ataque-ao-google-anthropic-barra-tentativas-de-invasao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T21:39:05.000Z",
-   "desc": "Segundo uma fonte ouvida pela Reuters, a empresa não encontrou evidências de que informações ou tecnologias tenham sido comprometidas",
-   "deal": false
   },
   {
    "title": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz",
@@ -137,22 +276,6 @@
    "source": "Canaltech",
    "date": "2026-12-30T21:30:00.000Z",
    "desc": "Comprar ingresso para shows e grandes eventos concorridos no Brasil pode exigir muita paciência — e um pouco de sorte. Vendas com altas demandas normalmente incluem uma fila virtual para disputar um bilhete com milhares de pessoas. Uma das principais ticketeiras do país, a Eventim já registrou um pico de 800 mil…",
-   "deal": false
-  },
-  {
-   "title": "Anvisa proíbe produtos de limpeza e cosméticos de três empresas; veja lista",
-   "url": "https://olhardigital.com.br/2026/12/30/medicina-e-saude/anvisa-proibe-produtos-de-limpeza-e-cosmeticos-de-tres-empresas-veja-lista/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T20:52:55.000Z",
-   "desc": "As medidas foram motivadas por irregularidades sanitárias, como falhas nas boas práticas de fabricação e ausência de autorização para funcionamento",
-   "deal": false
-  },
-  {
-   "title": "Surto de cólera mata nove e infecta 766 pessoas em Moçambique",
-   "url": "https://olhardigital.com.br/2026/12/30/medicina-e-saude/surto-de-colera-mata-nove-e-infecta-766-pessoas-em-mocambique/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T20:20:32.000Z",
-   "desc": "Doença avança em meio à temporada de chuvas no país",
    "deal": false
   },
   {
@@ -217,14 +340,6 @@
    "source": "Canaltech",
    "date": "2026-12-30T19:20:52.000Z",
    "desc": "A Honor deve apostar em um novo formato de tela para seus próximos smartphones em 2027. Vazamentos revelaram que tanto o Honor 800 quanto o dobrável Honor Magic V7 terão um design mais largo que o de seus antecessores, além de melhorias nas especificações. Honor Magic V7 terá bateria maior e três câmeras O Honor Magic…",
-   "deal": false
-  },
-  {
-   "title": "Itália registra aumento de dez vezes em incidentes cibernéticos contra empresas",
-   "url": "https://olhardigital.com.br/2026/12/30/seguranca/italia-registra-aumento-de-dez-vezes-em-incidentes-ciberneticos-contra-empresas/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T19:18:35.000Z",
-   "desc": "Entre 1º de outubro e 28 de dezembro, foram identificados 1.422 episódios com impacto confirmado, contra 137 no mesmo período do ano anterior",
    "deal": false
   },
   {
@@ -732,14 +847,6 @@
    "deal": false
   },
   {
-   "title": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027",
-   "url": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-29T16:30:08.000Z",
-   "desc": "Encher o tanque nos postos brasileiros deve pesar mais no bolso nos primeiros meses de 2027. O Governo Federal planeja reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta…",
-   "deal": false
-  },
-  {
    "title": "Soundbar JBL SB180 com 3 modos de som baixa 46% no Mercado Livre",
    "url": "https://tecnoblog.net/achados/soundbar-jbl-sb180-com-3-modos-de-som-despenca-46-no-mercado-livre/",
    "source": "Tecnoblog",
@@ -1033,14 +1140,6 @@
    "source": "g1 Tecnologia",
    "date": "2026-12-24T13:03:03.000Z",
    "desc": "CEO da Meta, Mark Zuckerberg, experimenta os óculos inteligentes da Meta. Carlos Barria/Reuters A Justiça da Holanda determinou nesta quinta-feira (24) que a Meta suspenda imediatamente as vendas de seus óculos inteligentes no país. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 O tribunal entendeu que os…",
-   "deal": false
-  },
-  {
-   "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-24T08:00:00.000Z",
-   "desc": "Candidatos a emprego observam um cartaz com vagas disponíveis durante uma feira de empregos em Bengaluru, Índia. REUTERS/Priyanshu Singh Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia. Ao longo desse período, milhões de recém-formados,…",
    "deal": false
   }
  ],
