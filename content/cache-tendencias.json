@@ -1,99 +1,171 @@
 {
- "updated": "2026-12-31T15:59:05.102Z",
+ "updated": "2026-12-31T18:59:44.320Z",
  "searches": [
   {
-   "term": "robert arboleda",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "São Paulo resolve urgências com antecedência, mas ainda pende por Lucas",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/31/sao-paulo-resolve-urgencias-com-antecedencia-mas-ainda-pende-por-lucas.ghtm",
-     "source": "UOL"
-    },
-    {
-     "title": "Lucas deve ficar livre no mercado enquanto negocia renovação com o São Paulo",
-     "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/30/lucas-deve-ficar-livre-no-mercado-enquanto-negocia-renovacao-com-o-sao-paulo.ghtml",
-     "source": "ge"
-    }
-   ]
-  },
-  {
-   "term": "réveillon de copacabana",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Réveillon 2027 em Copacabana: veja como chegar, onde assistir aos shows, o que é proibido e as mudanças no trânsito",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/reveillon-2027-em-copacabana-veja-como-chegar-onde-assistir-aos-shows-o-que-e-proibido-e-as-mudancas-no-transito.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Maior do mundo, Réveillon de Copacabana mobiliza cerca de 3 mil trabalhadores",
-     "url": "https://veja.abril.com.br/brasil/maior-do-mundo-reveillon-de-copacabana-mobiliza-cerca-de-3-mil-trabalhadores/",
-     "source": "VEJA"
-    }
-   ]
-  },
-  {
-   "term": "manuel cuesta morúa",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Regime de Cuba muda detenção de líder opositor para prisão domiciliar após ataques dos EUA",
-     "url": "https://www1.folha.uol.com.br/mundo/2026/12/regime-de-cuba-muda-detencao-de-lider-opositor-para-prisao-domiciliar-apos-ataques-dos-eua.shtml",
-     "source": "Folha de S.Paulo"
-    },
-    {
-     "title": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/31/cuba-liberta-lider-opositor.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "iván angulo",
+   "term": "sargento",
    "traffic": "100+",
    "news": [
     {
-     "title": "Jogador com apenas uma partida pelo Cruzeiro fecha com time russo",
-     "url": "https://noataque.com.br/noticia/2026/12/31/jogador-com-apenas-uma-partida-pelo-cruzeiro-fecha-com-time-russo/",
-     "source": "No Ataque"
-    }
-   ]
-  },
-  {
-   "term": "suspeito",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Polícia faz força-tarefa para prender suspeito de matar empresário em Itumbiara",
-     "url": "https://g1.globo.com/go/goias/videos-bom-dia-go/video/policia-faz-forca-tarefa-para-prender-suspeito-de-matar-empresario-em-itumbiara-15374720.ghtml",
+     "title": "Sargento da PM é morto a tiros após discussão em bar em Maceió; dois são presos",
+     "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/31/sargento-da-pm-e-morto-a-tiros-apos-discussao-em-bar-em-maceio-dois-sao-presos.ghtml",
      "source": "G1"
     },
     {
-     "title": "Empresário citado no caso do secretário que matou os próprios filhos é assassinado em Itumbiara",
-     "url": "https://www.jornalopcao.com.br/ultimas-noticias/empresario-citado-no-caso-do-secretario-que-matou-os-proprios-filhos-e-assassinado-em-itumbiara-908871/",
-     "source": "Jornal Opção"
+     "title": "Sargento da PM é assassinado a tiros após discussão em bar de Alagoas",
+     "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/sargento-da-pm-e-assassinado-a-tiros-apos-discussao-em-bar-de-alagoas",
+     "source": "Metrópoles"
     }
    ]
   },
   {
-   "term": "delação premiada",
-   "traffic": "500+",
+   "term": "farmnews",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Josmar Jozino: Preso do alto escalão do PCC faz delação e pode virar o 'novo Gritzbach'",
-     "url": "https://noticias.uol.com.br/colunas/josmar-jozino/2026/12/31/preso-do-alto-escalao-do-pcc-faz-delacao-e-pode-virar-o-novo-gritzbach.htm",
-     "source": "UOL Notícias"
+     "title": "Preço do boi gordo, bezerro, milho e soja em 2026",
+     "url": "https://farmnews.com.br/mercado/preco-do-boi-gordo-bezerro-milho-e-soja-em-2026/",
+     "source": "Farmnews"
     },
     {
-     "title": "O membro do PCC que pode ser \"novo Gritzbach\"",
-     "url": "https://www.diariodocentrodomundo.com.br/integrante-alto-escalao-pcc-delacao-provita/",
-     "source": "Diário do Centro do Mundo"
+     "title": "Sessão de quarta-feira na plataforma Agrobrazil apontou para avanço na cotação média de São Paulo e do Pará",
+     "url": "https://www.noticiasagricolas.com.br/analises/boi-agrobrazil/433736-sessao-de-quarta-feira-na-plataforma-agrobrazil-apontou-para-avanco-na-cotacao-media-de-sao-paulo-e-do-para.html",
+     "source": "Notícias Agrícolas"
+    }
+   ]
+  },
+  {
+   "term": "joaquín freitas",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Freitas revela que tenta imitar Pedro nos treinos do Flamengo: \"Tenho aprendido muito\"",
+     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/freitas-revela-que-tenta-imitar-pedro-nos-treinos-do-flamengo-tenho-aprendido-muito.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Joaquín Freitas revela bastidores da chegada ao Flamengo e sonha com título da Libertadores",
+     "url": "https://www.flamengo.com.br/noticias/futebol/joaquin-freitas-revela-bastidores-da-chegada-ao-flamengo-e-sonha-com-titulo-da-libertadores",
+     "source": "Clube de Regatas do Flamengo"
+    }
+   ]
+  },
+  {
+   "term": "loteria federal",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Dose dupla: Loteria Federal 6128 repete lotéricas no 1º e no 2º prêmios; veja os bilhetes",
+     "url": "https://costanorte.com.br/loterias/dose-dupla-loteria-federal-6128-repete-lotericas-no-1-e-no-2-premios-veja-os-bilhetes.html",
+     "source": "Costa Norte"
+    },
+    {
+     "title": "Veja o resultado da Loteria Federal de hoje 6129 quarta-feira (30/12/26)",
+     "url": "https://www.dci.com.br/financas/loterias/loteria-federal/veja-o-resultado-da-loteria-federal-de-hoje-6129-quarta-feira-30-12-26/",
+     "source": "Jornal DCI"
+    }
+   ]
+  },
+  {
+   "term": "centrão",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Lula conclui a indicação de 41 ministros",
+     "url": "https://g1.globo.com/jornal-hoje/video/lula-conclui-a-indicacao-de-41-ministros-15375245.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Quem entra e quem sai da Esplanada no novo governo Lula",
+     "url": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/31/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula.htm",
+     "source": "UOL Notícias"
+    }
+   ]
+  },
+  {
+   "term": "lima duarte",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Caixa libera Saque Calamidade do FGTS de até R$ 6,2 mil para moradores de Santo Anastácio; veja como pedir",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/31/caixa-libera-saque-calamidade-do-fgts-de-ate-r-62-mil-para-moradores-de-santo-anastacio-veja-como-pedir.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Saque calamidade do FGTS já beneficia 22 cidades de MS a partir desta 6ª",
+     "url": "https://www.campograndenews.com.br/economia/saque-calamidade-do-fgts-ja-beneficia-22-cidades-de-ms-a-partir-desta-6a",
+     "source": "Campo Grande News"
+    }
+   ]
+  },
+  {
+   "term": "ps plus",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "PlayStation Plus revela jogos mensais de janeiro de 2027, com Ghost of Yōtei Legends e mais",
+     "url": "https://www.omelete.com.br/games/playstation-plus-jogos-mensais-janeiro-2027-ghost-of-yotei-legends-mais",
+     "source": "Omelete"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "App e site da Caixa apresentam instabilidade a poucas horas do fim das apostas da Mega da Virada",
+   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/app-e-site-da-caixa-apresentam-instabilidade-a-poucas-horas-do-fim-das-apostas-da-mega-da-virada/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T18:00:12.000Z",
+   "desc": "Em nota, a Caixa informou que \"os canais digitais de apostas registram elevado volume de acessos simultâneos\"",
+   "deal": false
+  },
+  {
+   "title": "10 novidades que chegaram ao Instagram em 2026",
+   "url": "https://canaltech.com.br/apps/10-novidades-que-chegaram-ao-instagram-em-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-31T18:00:00.000Z",
+   "desc": "O Instagram mudou bastante em 2026 com novas ferramentas e até uma assinatura paga com recursos exclusivos. A base do app ainda é a mesma, mas existem mais opções para editar vídeos e personalizar o feed. Outra novidade importante na rede social é o retorno aos vídeos longos na horizontal, com direito a um novo…",
+   "deal": false
+  },
+  {
+   "title": "Robôs humanoides podem render mais que carros elétricos, aposta CEO da XPeng",
+   "url": "https://olhardigital.com.br/2026/12/31/pro/robos-humanoides-da-xpeng/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T17:55:35.000Z",
+   "desc": "Executivo prevê que divisão de robótica supere os lucros da área automotiva em três ou quatro anos. Empresa chinesa planeja iniciar produção em larga escala do robô IRON em janeiro de 2027 e mira aplicações comerciais",
+   "deal": false
+  },
+  {
+   "title": "9 jogos brasileiros para ficar de olho em 2027",
+   "url": "https://canaltech.com.br/games/jogos-brasileiros-mais-esperados-para-2027/",
+   "source": "Canaltech",
+   "date": "2026-12-31T17:00:00.000Z",
+   "desc": "Após um ano repleto de jogos produzidos no Brasil, com 9 Kings saindo do Acesso Antecipado, o retorno do pioneiro Outlive e a estreia de A Investigação Póstuma, a indústria de games brasileira segue a todo vapor para 2027. Esse crescimento acontece em um momento em que o Brasil tem se destacado como uma \"grande…",
+   "deal": false
+  },
+  {
+   "title": "App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/31/app-da-caixa-sofre-instabilidade-nesta-quinta-feira.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-31T16:25:22.000Z",
+   "desc": "App da Caixa Reprodução/Caixa O site e o aplicativo da Caixa apresentam instabilidade nesta quinta-feira (31) e chegam a ficar fora do ar em alguns momentos. O problema ocorre a poucas horas do encerramento das apostas da Mega da Virada 2026, previsto para as 22h. Ao abrir o aplicativo, o usuário se deparava com a…",
+   "deal": false
+  },
+  {
+   "title": "iPhone 16e: quanto vale pagar depois em 2027?",
+   "url": "https://canaltech.com.br/smartphone/iphone-16e-quanto-vale-pagar-depois-em-2027/",
+   "source": "Canaltech",
+   "date": "2026-12-31T16:00:04.000Z",
+   "desc": "O iPhone 16e de 128 GB foi um dos destaques entre os celulares da Apple na Black Friday de 2026. O aparelho chegou a R$ 2.856 no Pix, mas depois da temporada de descontos, o preço subiu. Hoje, ainda é possível encontrar ofertas abaixo dos R$ 3.300. Na reta final de dezembro, o modelo aparece por cerca de R$ 3.199 no…",
+   "deal": false
+  },
+  {
+   "title": "Mega da virada: até que horas posso apostar?",
+   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-ate-que-horas-posso-apostar/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T16:00:00.000Z",
+   "desc": "Para este ano, a Caixa estima que o prêmio da Mega-Sena da Virada alcançará o maior valor da história",
+   "deal": false
+  },
   {
    "title": "Smartwatches em promoção: veja as melhores opções para comprar agora",
    "url": "https://olhardigital.com.br/2026/12/31/reviews/smartwatches-em-promocao-veja-as-melhores-opcoes-para-comprar-agora/",
@@ -207,36 +279,12 @@
    "deal": false
   },
   {
-   "title": "Os jogos mais aguardados de 2027: confira os principais lançamentos previstos",
-   "url": "https://olhardigital.com.br/2026/12/31/games-e-consoles/jogos-mais-aguardados-2027-calendario-lancamentos/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T14:00:00.000Z",
-   "desc": "Fable, God of War Laufey, Final Fantasy VII Revelation e Tomb Raider: Legacy of Atlantis estão entre os títulos que prometem movimentar a indústria de videogames no próximo ano",
-   "deal": true
-  },
-  {
-   "title": "Hora de renovar o som: selecionamos ótimos fones Bluetooth em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/31/reviews/hora-de-renovar-o-som-selecionamos-otimos-fones-bluetooth-em-promocao-na-amazon-4/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T14:00:00.000Z",
-   "desc": "Se você está pensando em trocar o fone ou presentear alguém com um modelo sem fio de qualidade, a hora é agora. A Amazon reúne algumas boas opções de fones Bluetooth com preços atrativos, e garimpamos três delas para facilitar a sua escolha. Dá uma olhada! Fone TWS com Display LED, Comando Touch e Case […]",
-   "deal": true
-  },
-  {
    "title": "Melhor monitor Dell: 10 modelos para comprar em 2027",
    "url": "https://tecnoblog.net/guias/melhor-monitor-dell/",
    "source": "Tecnoblog",
    "date": "2026-12-31T13:56:02.000Z",
    "desc": "De QD-OLED de 240 Hz a painéis IPS Black com Thunderbolt 4, veja quais monitores Dell valem a pena para jogos, produtividade e home office",
    "deal": false
-  },
-  {
-   "title": "DDR5 em promoção: veja uma seleção de memórias RAM gamer para turbinar seu PC",
-   "url": "https://olhardigital.com.br/2026/12/31/reviews/ddr5-em-promocao-veja-uma-selecao-de-memorias-ram-gamer-para-turbinar-seu-pc/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T13:40:00.000Z",
-   "desc": "Se o seu PC está pedindo mais desempenho, talvez seja hora de olhar para a memória RAM. A boa notícia é que a Amazon reúne agora uma seleção de módulos DDR5 da xQuant com ótimo custo-benefício — tecnologia de última geração, chips confiáveis e frequências que fazem diferença no dia a dia e nos games. […]",
-   "deal": true
   },
   {
    "title": "48% OFF: Galaxy Buds 3 FE com áudio 360 estão mais baratos na Amazon",
@@ -823,14 +871,6 @@
    "deal": false
   },
   {
-   "title": "Nissan derruba preços do Kait Advance, mas é preciso correr",
-   "url": "https://canaltech.com.br/carros/nissan-derruba-precos-do-kait-advance-mas-e-preciso-correr/",
-   "source": "Canaltech",
-   "date": "2026-12-29T20:00:00.000Z",
-   "desc": "Quer aproveitar o fim do ano para renovar a garagem? Se sim, vale a pena ficar de olho na liquidação da linha 2026 do Nissan Kait, que pode ser adquirido com bônus de até R$ 23 mil. Mas é preciso correr, já que a oferta só vale até 5 de janeiro ou até o fim dos estoques de 50 unidades. Sem exigir um usado na troca, a…",
-   "deal": true
-  },
-  {
    "title": "Melhor monitor Alienware em 2027: qual modelo escolher?",
    "url": "https://tecnoblog.net/guias/melhor-monitor-alienware/",
    "source": "Tecnoblog",
@@ -847,27 +887,11 @@
    "deal": false
   },
   {
-   "title": "6G avança com novo teste de internet ultrarrápida",
-   "url": "https://canaltech.com.br/telecom/6g-avanca-com-novo-teste-de-internet-ultrarrapida/",
-   "source": "Canaltech",
-   "date": "2026-12-29T19:32:20.000Z",
-   "desc": "A internet móvel 6G está um passo mais perto de se tornar realidade. A operadora China Telecom, em parceria com a ZTE, anunciou nesta terça-feira (29) os resultados de um novo teste de transmissão de dados que superou a velocidade de 10 Gb/s de download e 1,4 Gb/s de upload em um único dispositivo. O principal…",
-   "deal": false
-  },
-  {
    "title": "Suas imagens de IA estão piorando o calor? Calma, que a gente explica",
    "url": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra/",
    "source": "Tecnoblog",
    "date": "2026-12-29T19:27:48.000Z",
    "desc": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação.",
-   "deal": false
-  },
-  {
-   "title": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
-   "url": "https://canaltech.com.br/notebook/lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060/",
-   "source": "Canaltech",
-   "date": "2026-12-29T18:32:00.000Z",
-   "desc": "O mercado de notebooks tem recebido modelos incrivelmente leves já há alguns anos; o ASUS Zenbook A14 chegou pesando menos de 1 kg em 2025, por exemplo. Agora, até mesmo modelos com tela consideravelmente maiores, como 17 polegadas, também já se aproximam dessa marca, como o novo LG Gram Pro 17, um modelo grande e com…",
    "deal": false
   },
   {
@@ -1092,14 +1116,6 @@
    "source": "g1 Tecnologia",
    "date": "2026-12-25T06:30:41.000Z",
    "desc": "Cybercrime; hacker; crimes digitais; crimes virtuais Kevin Horvart/Unplash A agência alfandegária da Coreia do Sul informou nesta sexta-feira (25) que um ataque cibernético, supostamente realizado por inteligência artificial, comprometeu seu sistema de declaração online para viajantes, expondo os dados pessoais de…",
-   "deal": false
-  },
-  {
-   "title": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-24T18:51:47.000Z",
-   "desc": "Congresso americano restringe exportações de chips O presidente dos Estados Unidos, Donald Trump, disse nesta quinta-feira (24) que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de IA americanos, apesar do risco de retaliação chinesa. Siga o canal do g1 no WhatsApp Em entrevista à…",
    "deal": false
   }
  ],
