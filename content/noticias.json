@@ -1,4 +1,38 @@
 {
+ "bancos-da-europa-e-asia-reforcam-seguranca-digital-apos-onda-de-ataque": {
+  "title": "App do banco fora do ar? Onda de ataques hackers faz instituições fecharem portas digitais por precaução",
+  "intro": "Ficar sem acesso à conta pelo celular costuma ser sinal de problema, mas neste fim de 2026 também pode ser sinal de cuidado. Depois de uma sequência de invasões, bancos europeus e asiáticos passaram a limitar serviços na internet, endurecer a checagem de identidade e até trazer de volta conferências feitas por pessoas.",
+  "body": [
+   "O movimento foi relatado pela agência Reuters e mostra um setor disposto a perder um pouco de agilidade para não correr riscos maiores.",
+   {
+    "h": "Quem foi atingido e quem se antecipou"
+   },
+   "O caso mais visível para os clientes aconteceu em Malta. O Bank of Valletta, líder no mercado local, passou três dias com falhas em pagamentos depois de um provável ataque, que também deixou dados de correntistas expostos. O serviço voltou apenas em parte.",
+   "Na Alemanha, o Hanseatic Bank, que tem o Société Générale como principal dono, contou que detectou uma invasão e protegeu sua estrutura, sem entrar em pormenores. Já entre belgas e holandeses, houve bancos que mantiveram o atendimento online restrito por dois dias seguidos para reforçar as barreiras.",
+   {
+    "h": "A volta da conferência humana"
+   },
+   "Os grandes bancos chineses escolheram um caminho à moda antiga: funcionários voltaram a checar pagamentos de empresas. A decisão veio depois que criminosos desviaram milhões de yuans de companhias do país. Os sistemas mantidos por fornecedores externos também passaram a ser vigiados mais de perto, já que a falha de um único prestador pode afetar vários clientes dele.",
+   "Outros países da região se mexeram. O regulador indiano pediu que o setor treine a reação a dezenas de situações de fraude e invasão. No Paquistão, a autoridade monetária avisou que aplicativos e pagamentos digitais podem oscilar durante a instalação de correções, mas garantiu que o dinheiro depositado está a salvo.",
+   {
+    "h": "Governos também entraram em alerta"
+   },
+   "Na França, até a página da Assembleia Nacional foi afetada. O primeiro-ministro Sébastien Lecornu classificou a situação como inédita e disse que o governo prepara defesas com companhias do continente. Uma delas é a Mistral, de inteligência artificial, que admitiu ter passado por um incidente próprio há poucos dias.",
+   "Os italianos calculam que as ofensivas digitais do último trimestre se multiplicaram por mais de dez em um ano. Telecomunicações, energia e finanças aparecem entre os setores mais visados.",
+   {
+    "h": "Onde a inteligência artificial entra na história"
+   },
+   "O receio é que ferramentas avançadas ajudem invasores a encontrar brechas em programas com muito mais rapidez. Isso não quer dizer que a IA esteja por trás de todos os episódios recentes, pois essa ligação direta não foi feita em cada caso. A mesma tecnologia, por outro lado, pode servir à defesa, apontando movimentações estranhas antes que o estrago cresça.",
+   {
+    "h": "O que muda para quem usa banco pelo celular"
+   },
+   "Os casos citados aconteceram fora do Brasil, mas a lição vale para qualquer pessoa. Um aplicativo instável nem sempre significa invasão, porque a pausa pode ser justamente para instalar uma proteção. Na dúvida, procure os canais oficiais do banco e desconfie de links recebidos por mensagem. Manter celular e aplicativos atualizados, ativar a verificação em duas etapas e ter uma segunda forma de pagamento à mão também ajuda. Na hora de trocar de aparelho, vale colocar o tempo de atualizações de segurança na lista de critérios, ao lado de câmera e bateria."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2026/12/31/inteligencia-artificial/bancos-buscam-seguranca-digital/",
+  "date": "2026-12-31T14:24:25.000Z",
+  "written": "2026-12-31T15:59:05.004Z"
+ },
  "sem-empilhar-silicio-como-a-intel-pretende-bater-o-3d-v-cache-da-amd-n": {
   "title": "Intel Nova Lake: vazamento mostra a aposta em cache gigante para enfrentar a AMD nos games",
   "intro": "A briga pelo melhor processador para jogos deve esquentar logo no começo de 2027. Uma imagem vazada do interior do Nova Lake, próxima geração da Intel para computadores de mesa, indica que a empresa quer encarar a AMD com muito mais memória cache, só que montada de um jeito diferente da rival.",
