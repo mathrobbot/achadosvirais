@@ -1,120 +1,40 @@
 {
- "updated": "2026-12-31T00:59:39.803Z",
+ "updated": "2026-12-31T03:59:29.662Z",
  "searches": [
   {
-   "term": "lotomania 3017",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Lotomania: Prêmio acumulado é de R$ 9 milhões; confira números sorteados",
-     "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/30/lotomania-concurso-3017-sorteio-30-de-dezembro.htm",
-     "source": "UOL Notícias"
-    },
-    {
-     "title": "Lotomania: confira o resultado do concurso 3017 sorteado nesta quarta-feira (30)",
-     "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3017-sorteado-nesta-quarta-feira-30/",
-     "source": "InfoMoney"
-    }
-   ]
-  },
-  {
-   "term": "escudo das américas",
+   "term": "qual lua estamos hoje",
    "traffic": "100+",
    "news": [
     {
-     "title": "Países do Escudo das Américas pedem que Cuba 'não amplie violência'",
-     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/paises-do-escudo-das-americas-pedem-que-cuba-nao-amplie-violencia.ghtm",
-     "source": "UOL Notícias"
+     "title": "Qual a fase da Lua nesta quarta-feira (30/12/2026)? Veja o calendário",
+     "url": "https://capricho.abril.com.br/comportamento/qual-a-fase-da-lua-nesta-quarta-feira-30-12-2026-veja-o-calendario/",
+     "source": "Capricho"
     },
     {
-     "title": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
-     "source": "Agência Brasil"
-    }
-   ]
-  },
-  {
-   "term": "copa são paulo de futebol júnior",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Copinha Sil 2027",
-     "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33736",
-     "source": "Federação Paulista de Futebol"
-    },
-    {
-     "title": "Copinha 2027: RECORD inicia transmissões neste domingo (3) com jogos do Corinthians e Vasco",
-     "url": "https://esportes.r7.com/futebol/copa-sao-paulo/copinha-2027-record-inicia-transmissoes-neste-domingo-3-com-jogos-do-corinthians-e-vasco-30122026/",
-     "source": "R7 Esportes"
-    }
-   ]
-  },
-  {
-   "term": "ministros governo lula",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 16 futuros ministros; veja lista",
-     "url": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Lula confirma Rafael Fonteles na Educação e outros 20 ministros; veja lista",
-     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-anuncia-novos-ministros-live-exercito-janones.ghtm",
-     "source": "UOL Notícias"
-    }
-   ]
-  },
-  {
-   "term": "naiara azevedo",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Naiara Azevedo casa com empresário em cerimônia intimista - 30/12/2026 - Celebridades",
-     "url": "https://f5.folha.uol.com.br/celebridades/2026/12/naiara-azevedo-casa-com-empresario-em-cerimonia-intimista.shtml",
-     "source": "UOL"
-    },
-    {
-     "title": "Naiara Azevedo se casa em mansão de Goiânia; fotos",
-     "url": "https://g1.globo.com/go/goias/noticia/2026/12/30/naiara-azevedo-se-casa-em-mansao-de-goiania-fotos.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "claudio cajado",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Quem é Cláudio Cajado, o ministro do Esporte de Lula em 2027",
-     "url": "https://www.nexojornal.com.br/expresso/2026/12/30/quem-e-claudio-cajado-ministro-do-esporte-lula",
-     "source": "Nexo Jornal"
-    },
-    {
-     "title": "Cláudio Cajado é o novo Ministro do Esporte no Governo Lula 4",
-     "url": "https://www.olimpiadatododia.com.br/esportes/789138-claudio-cajado-e-o-novo-ministro-do-esporte-no-governo-lula-4/",
-     "source": "Olimpíada Todo Dia"
-    }
-   ]
-  },
-  {
-   "term": "metsul meteorologia",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Mulher morre atingida por queda de árvore durante temporal no RS",
-     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/mulher-morre-atingida-por-queda-de-arvore-durante-temporal-no-rs.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Mulher morre e homem fica ferido após carro ser atingido por árvore durante vendaval em Erechim",
-     "url": "https://gauchazh.clicrbs.com.br/passo-fundo/transito/noticia/2026/12/mulher-morre-e-homem-fica-ferido-apos-carro-ser-atingido-por-arvore-durante-vendaval-em-erechim-cmyajbft7011k015rlbss1jyx.html",
-     "source": "GZH"
+     "title": "Lua Minguante hoje (30/12): veja o horário exato em que entra a fase",
+     "url": "https://www.opovo.com.br/noticias/curiosidades/2026/12/30/lua-minguante-hoje-30-12-veja-o-horario-exato-em-que-entra-a-fase.html",
+     "source": "O POVO"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
+   "url": "https://canaltech.com.br/hardware/mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforce-e-radeon/",
+   "source": "Canaltech",
+   "date": "2026-12-31T02:06:00.000Z",
+   "desc": "A China tem trabalhado em seus próprios chips de PC nos últimos anos para depender cada vez menos do que as empresas americanas produzem. Nessa semana, a Moore Threads apresentou sua nova placa de vídeo para games e IA, a MTT S180, equipada com nada menos do que 96 GB de memória de vídeo, três vezes mais do que a…",
+   "deal": false
+  },
+  {
+   "title": "Justiça dos EUA libera lei que restringe recursos viciantes de redes sociais para menores",
+   "url": "https://olhardigital.com.br/2026/12/30/pro/justica-dos-eua-libera-lei-que-restringe-recursos-viciantes-de-redes-sociais-para-menores/",
+   "source": "Olhar Digital",
+   "date": "2026-12-31T01:27:13.000Z",
+   "desc": "Juiz federal rejeitou pedido de Google, Meta e TikTok para suspender a legislação, que entra em vigor na sexta-feira (1)",
+   "deal": false
+  },
   {
    "title": "Chefe de IA da Microsoft prevê incidente grave envolvendo IA fora de controle em 2027",
    "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-incidente-grave-envolvendo-ia-fora-de-controle-em-2027/",
@@ -298,14 +218,6 @@
    "date": "2026-12-30T19:13:05.000Z",
    "desc": "Samsung pode antecipar a apresentação em cerca de uma semana em relação ao Galaxy S26. Nova versão Pro deve ampliar a linha para quatro modelos.",
    "deal": true
-  },
-  {
-   "title": "Gravação em 360° e liberdade para escolher o enquadramento depois são os atrativos do DJI Avata 360",
-   "url": "https://olhardigital.com.br/2026/12/30/reviews/drone-dji-360/",
-   "source": "Olhar Digital",
-   "date": "2026-12-30T18:32:38.000Z",
-   "desc": "Drone com duas câmeras filma tudo ao redor em até 8K, mas exige edição, atenção às regras de voo e um investimento alto",
-   "deal": false
   },
   {
    "title": "GTA 6: Rockstar dificulta sistema de relacionamento de Jason e Lucia sem aviso",
@@ -809,14 +721,6 @@
    "source": "Tecnoblog",
    "date": "2026-12-29T16:09:53.000Z",
    "desc": "SB180 tem três modos de som, 110 W RMS de potência e conexão Bluetooth sem fios; soundbar da JBL fica quase abaixo da metade do preço em oferta no Pix",
-   "deal": false
-  },
-  {
-   "title": "ASRock revela 12 placas-mãe Z990 para novas CPUs Intel Nova Lake antes da CES 2027",
-   "url": "https://canaltech.com.br/hardware/asrock-revela-12-placas-mae-z990-para-novas-cpus-intel-nova-lake-antes-da-ces-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-29T15:36:00.000Z",
-   "desc": "A ASRock revelou sua nova geração de placas-mãe com chipset Intel Z990, preparando o terreno para os futuros processadores Intel Nova Lake (Core Ultra Series 4) antes mesmo do início da CES 2027. A linha abrange todos os segmentos do mercado, de modelos voltados para overclock extremo a opções compactas no formato…",
    "deal": false
   },
   {

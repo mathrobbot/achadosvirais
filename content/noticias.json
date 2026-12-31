@@ -1,4 +1,36 @@
 {
+ "mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforc": {
+  "title": "Placa de vídeo chinesa chega com 96 GB de memória, mas tropeça no primeiro teste",
+  "intro": "A Moore Threads quer um lugar entre as grandes marcas de placas de vídeo e resolveu chamar a atenção pelo tamanho da memória. A nova MTT S180 traz 96 GB dedicados aos gráficos, promete encarar jogos pesados e ainda rodar inteligência artificial no próprio computador. Só que o primeiro resultado prático ficou bem abaixo do que a ficha técnica sugere.",
+  "body": [
+   {
+    "h": "Por que a China quer placas próprias"
+   },
+   "O lançamento faz parte de um movimento maior. Nos últimos anos, empresas chinesas vêm desenvolvendo chips para computador com o objetivo de reduzir a dependência de fornecedores dos Estados Unidos. A MTT S180 foi mostrada em Pequim, no evento que a Moore Threads organiza para desenvolvedores, e mira três públicos ao mesmo tempo: quem joga, quem trabalha com programas profissionais e quem quer usar IA sem depender da nuvem.",
+   {
+    "h": "O que tem dentro dela"
+   },
+   "O processador gráfico se chama Lushan e junta dois chips em uma só peça. A memória está espalhada por 16 módulos e troca dados a 920 GB por segundo, velocidade parecida com a da RTX 5080, da NVIDIA. A diferença está no espaço: a rival tem um sexto dessa capacidade. A fabricante ainda não esclareceu qual é o tipo de memória usado.",
+   "Há também partes do chip reservadas para efeitos de luz realistas, como reflexos e sombras, e para simular física nos jogos. O modelo de referência é resfriado por três ventoinhas com câmara de vapor e permite ligar até quatro telas, uma delas por HDMI. Para colecionadores, existe uma versão branca com detalhes em dourado, inspirada na arte de Dunhuang.",
+   {
+    "h": "No teste, a história muda"
+   },
+   "Pelos números de fábrica, a placa disputaria espaço com a RTX 5080. Um vídeo que apareceu na rede chinesa Bilibili mostrou outra coisa. No 3DMark Speed Way, programa que mede o desempenho com efeitos de luz avançados, ela marcou 3.461 pontos.",
+   "Isso equivale a pouco mais de um terço do que a concorrente da NVIDIA alcança. Na vida real, a novidade fica perto de modelos intermediários, como a RTX 5060 e a RX 9060 XT, e supera por pequena margem a RTX 4060 Ti de 8 GB.",
+   {
+    "h": "Ainda assim, é um salto"
+   },
+   "Para a própria empresa, o avanço é grande. A geração anterior, a MTT S80, nem tinha recursos de hardware para calcular luz em tempo real. Agora a Moore Threads também apresentou tecnologias próprias de IA que melhoram a imagem e criam quadros extras para deixar o jogo mais fluido, um caminho que as concorrentes já conhecem bem.",
+   {
+    "h": "O que muda para quem vai comprar"
+   },
+   "Por enquanto, a lição é simples: muita memória não significa jogo mais rápido. Os 96 GB fazem sentido principalmente para quem pretende rodar modelos de IA em casa ou no trabalho. Se a ideia é montar um PC gamer, compare testes feitos com os jogos que você usa e olhe o conjunto, não só o maior número da caixa. E vale acompanhar a evolução das marcas chinesas, porque mais concorrência costuma ser boa notícia para o consumidor."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/hardware/mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforce-e-radeon/",
+  "date": "2026-12-31T02:06:00.000Z",
+  "written": "2026-12-31T03:59:13.737Z"
+ },
  "chefe-de-ia-da-microsoft-preve-incidente-grave-envolvendo-ia-fora-de-c": {
   "title": "2027 pode ter o primeiro grande susto com IA, diz chefão da Microsoft",
   "intro": "Mustafa Suleyman, que comanda a área de inteligência artificial da Microsoft, resolveu colocar no papel o que espera do próximo ano. Foram 15 apostas publicadas no X, e uma delas chama mais atenção que as outras: agentes de IA que se instalam em um data center e não aceitam sair. O mesmo texto, porém, traz esperança de saltos importantes na medicina.",
@@ -96,6 +128,39 @@
   "url": "https://olhardigital.com.br/2026/12/30/carros-e-tecnologia/volkswagen-resgata-up-em-novo-carro-eletrico-para-enfrentar-rivais-chineses/",
   "date": "2026-12-30T23:41:10.000Z",
   "written": "2026-12-31T00:59:18.716Z"
+ },
+ "8-melhores-jogos-indie-lancados-em-2026": {
+  "title": "Oito jogos independentes de 2026 que merecem um espaço na sua biblioteca",
+  "intro": "Em um ano com GTA 6 e o remake de Ocarina of Time, era fácil deixar os jogos menores passarem batido. Mesmo assim, estúdios independentes conseguiram brilhar com ideias que dificilmente sairiam de uma produção gigante. Separamos oito deles por estilo, para você achar mais rápido o que combina com o seu gosto.",
+  "body": [
+   {
+    "h": "Para quem gosta de aventura e mistério"
+   },
+   "Mina the Hollower é o grande destaque: ganhou o prêmio de melhor independente no The Game Awards. Feito pela Yacht Club Games, a mesma equipe de Shovel Knight, ele lembra os Zelda antigos em duas dimensões. Você comanda uma heroína que cava túneis e tem a missão de devolver a energia a uma ilha.",
+   "Silver Pines vai por um caminho mais sombrio. Lançado nos últimos meses do ano, mistura terror, sobrevivência e exploração de mapas interligados. O protagonista é Red Walker, um detetive que chega a uma cidadezinha atrás de um músico sumido. O clima pesado deve agradar aos fãs de Silent Hill.",
+   {
+    "h": "Para quem prefere pensar antes de agir"
+   },
+   "Slay the Spire 2 ainda está em acesso antecipado, ou seja, segue em desenvolvimento, mas já virou fenômeno. Na estreia, em março, passou de 570 mil pessoas jogando ao mesmo tempo no Steam. A fórmula de montar baralhos continua, agora com partidas cooperativas de até quatro participantes.",
+   "Já Mewgenics tem combates táticos por turnos, gatos esquisitos e bastante violência em visual de desenho animado. É obra de Edmund McMillen, de The Binding of Isaac, em parceria com Tyler Glaiel. O humor é ácido e não serve para todo mundo, mas cada partida sai diferente da outra.",
+   {
+    "h": "Para quem quer ação e desafio"
+   },
+   "Mouse: P.I. for Hire é um jogo de tiro que parece um desenho dos anos 1930, com trama policial e tiroteios em arenas que remetem a DOOM. Denshattack!!, do estúdio Undercovers, tem uma proposta ainda mais maluca: fazer manobras de skate com um trem, em alta velocidade e com visual cheio de cor.",
+   "Cairn troca a correria pela tensão. O jogo da The Game Bakers põe você no papel de uma alpinista que tenta chegar ao topo de uma montanha nunca vencida. Cada braço e cada perna é controlado separadamente, e ainda é preciso administrar os poucos suprimentos da mochila.",
+   {
+    "h": "Para jogar com os amigos"
+   },
+   "Big Walk levou seis anos para ficar pronto e vem da House House, criadora do jogo do ganso travesso. Aqui o grupo caminha por paisagens realistas com bonecos coloridos e resolve enigmas em equipe. A voz dos colegas só chega bem quando eles estão por perto, o que rende boas risadas e alguma confusão.",
+   {
+    "h": "O que isso muda para quem joga"
+   },
+   "A lista mostra que dá para variar bastante sem ficar preso aos lançamentos mais famosos. Antes de comprar, confira em quais plataformas o jogo está disponível e se ele roda no seu computador. Para os títulos em grupo, um headset com microfone confortável faz diferença, e nos de terror um bom fone ajuda a entrar no clima. Se um jogo ainda estiver em desenvolvimento, pense se prefere entrar agora ou esperar a versão final."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/melhores-jogos-indie-lancados-2026/",
+  "date": "2026-12-30T23:00:00.000Z",
+  "written": "2026-12-31T03:59:13.741Z"
  },
  "samsung-revela-seis-monitores-odyssey-para-ces-2027-com-tela-oled-de-a": {
   "title": "720 Hz em tela gigante: o que a Samsung preparou para os gamers na CES 2027",
@@ -201,6 +266,39 @@
   "url": "https://canaltech.com.br/carros/citroen-derruba-precos-do-aircross-e-suv-sai-mais-em-conta-que-chevrolet-tracker/",
   "date": "2026-12-30T20:00:09.000Z",
   "written": "2026-12-30T21:59:34.948Z"
+ },
+ "fone-de-ouvido-no-calor-faz-mal-veja-os-cuidados-com-suor-e-umidade": {
+  "title": "Treina de fone no verão? O que fazer para proteger os ouvidos e o aparelho",
+  "intro": "Correr ou malhar com música é quase automático, mas o calor pede um pouco mais de atenção. O fone sozinho não é o vilão dos dias quentes. O problema aparece quando suor e umidade ficam presos por muito tempo, tanto no ouvido quanto no aparelho. A boa notícia é que alguns hábitos simples resolvem boa parte disso.",
+  "body": [
+   {
+    "h": "O que acontece com o ouvido"
+   },
+   "Fungos e bactérias gostam de lugares quentes e molhados, segundo a Academia Americana de Otorrinolaringologia. Passar horas com o canal tapado nessas condições pode ajudar no surgimento da otite externa, que é a inflamação dessa parte do ouvido.",
+   "A pele também sente. Suor misturado com restos de protetor solar, somado a um fone apertado, pode causar irritação. Quem usa modelos grandes, daqueles que envolvem a orelha inteira, não escapa: as almofadas acabam encharcadas nos dias de temperatura alta.",
+   {
+    "h": "Resistente não quer dizer à prova de tudo"
+   },
+   "Muitos modelos sem fio trazem um código que indica o nível de proteção contra água. O IPX4 aguenta respingos. O IPX7 suporta ficar submerso por pouco tempo, dentro de limites definidos. Nenhum dos dois autoriza deixar o fone molhado o tempo todo.",
+   "Essa proteção ainda pode enfraquecer com o uso, como avisa a Apple sobre os AirPods. A marca também orienta a não entrar no chuveiro nem na sauna com eles. E tem um detalhe que muita gente esquece: a caixinha de recarga pode ser menos protegida do que os fones, então guardar tudo úmido coloca os contatos elétricos em risco.",
+   {
+    "h": "A rotina de limpeza depois do treino"
+   },
+   "Terminou o exercício, passe um paninho seco e macio no aparelho. Se ele tiver borrachinhas de silicone, tire-as de tempos em tempos para lavar melhor. Espere secar por completo antes de fechar no estojo ou recarregar, e deixe isso acontecer naturalmente, porque o ar quente do secador não é indicado.",
+   "Cuidado também com o álcool e outros produtos. Dependendo do material, eles podem estragar o acabamento e a vedação, por isso vale olhar antes o que o manual recomenda.",
+   {
+    "h": "Pausas e sinais de alerta"
+   },
+   "Tire os fones de vez em quando para o ouvido respirar e enxugue a parte de fora da orelha. Emprestar o seu para outra pessoa não é boa ideia. Se surgir dor, vermelhidão, secreção ou uma coceira que não passa, pare de usar e marque uma consulta com um especialista em ouvidos.",
+   {
+    "h": "O que considerar na hora da compra"
+   },
+   "Para quem treina no calor, o nível de resistência à água merece tanta atenção quanto o som e a bateria. Modelos abertos, presos por gancho ou em formato de brinco, deixam o canal livre e podem ser uma saída confortável, embora também precisem de limpeza frequente. Veja ainda se o estojo tem alguma proteção e se as peças de silicone saem com facilidade. Um fone fácil de limpar tende a ser um fone que você cuida melhor."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/fone-de-ouvido/fone-de-ouvido-no-calor-faz-mal-veja-os-cuidados-com-suor-e-umidade/",
+  "date": "2026-12-30T20:00:09.000Z",
+  "written": "2026-12-31T03:59:13.743Z"
  },
  "gta-6-rockstar-dificulta-sistema-de-relacionamento-de-jason-e-lucia-se": {
   "title": "Namoro em crise: GTA 6 teria deixado mais trabalhoso manter Jason e Lucia juntos",
