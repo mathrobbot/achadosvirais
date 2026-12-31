@@ -1,24 +1,48 @@
 {
- "updated": "2026-12-31T03:59:29.662Z",
+ "updated": "2026-12-31T06:59:35.751Z",
  "searches": [
   {
-   "term": "qual lua estamos hoje",
+   "term": "previsão do tempo pelotas",
    "traffic": "100+",
    "news": [
     {
-     "title": "Qual a fase da Lua nesta quarta-feira (30/12/2026)? Veja o calendário",
-     "url": "https://capricho.abril.com.br/comportamento/qual-a-fase-da-lua-nesta-quarta-feira-30-12-2026-veja-o-calendario/",
-     "source": "Capricho"
+     "title": "Previsão do tempo hoje para Pelotas (RS): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-pelotas-rs-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Lua Minguante hoje (30/12): veja o horário exato em que entra a fase",
-     "url": "https://www.opovo.com.br/noticias/curiosidades/2026/12/30/lua-minguante-hoje-30-12-veja-o-horario-exato-em-que-entra-a-fase.html",
-     "source": "O POVO"
+     "title": "Previsão do tempo em Pelotas hoje: veja como fica o clima nesta quarta-feira",
+     "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-pelotas-hoje-veja-como-fica-o-clima-nesta-quarta-feira,d6b177ba6e229df03e291c326c833468wfk489km.html",
+     "source": "Terra"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Grok teria sido treinado indevidamente com IA da Anthropic",
+   "url": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
+   "source": "Tecnoblog",
+   "date": "2026-12-31T05:58:59.000Z",
+   "desc": "Empresa de Elon Musk teria contornado bloqueios da Anthropic por mais de um ano.",
+   "deal": false
+  },
+  {
+   "title": "Lei do Streaming é sancionada com novo tributo e cota de 10% para obras nacionais",
+   "url": "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais/",
+   "source": "Tecnoblog",
+   "date": "2026-12-31T05:54:38.000Z",
+   "desc": "Nova legislação começa a valer em dezembro de 2027.",
+   "deal": false
+  },
+  {
+   "title": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+   "source": "g1 Tecnologia",
+   "date": "2026-12-31T05:00:01.000Z",
+   "desc": "g1 no É de Casa: Veja como proteger seus dados em caso de roubo ou perda de celular 🍾 Vai curtir o Réveillon em algum show ou festa? Em meio à diversão, também surge a preocupação com a segurança dos pertences, especialmente do celular, que guarda uma série de informações pessoais. Por isso, o g1 reuniu dicas para…",
+   "deal": false
+  },
   {
    "title": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
    "url": "https://canaltech.com.br/hardware/mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforce-e-radeon/",
@@ -972,22 +996,6 @@
    "deal": false
   },
   {
-   "title": "Países Baixos proíbem venda de óculos inteligentes da Meta",
-   "url": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
-   "source": "Tecnoblog",
-   "date": "2026-12-25T13:09:00.000Z",
-   "desc": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA.",
-   "deal": false
-  },
-  {
-   "title": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
-   "url": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
-   "source": "Tecnoblog",
-   "date": "2026-12-25T12:51:48.000Z",
-   "desc": "Desenvolvedor compara o uso da tecnologia às canetinhas emagrecedoras usadas ‘no sigilo’ por famosos de Hollywood.",
-   "deal": false
-  },
-  {
    "title": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
    "url": "https://g1.globo.com/mundo/noticia/2026/12/25/papa-leao-faz-alerta-de-natal-sobre-ia-e-guerras-globais.ghtml",
    "source": "g1 Tecnologia",
@@ -1037,6 +1045,10 @@
   }
  ],
  "puladas": {
+  "o-assalto-thriller-de-fernando-meirelles-com-pattinson-ganha-data-na-n": {
+   "motivo": "não escrita na rodada",
+   "em": "2026-12-31T06:59:28.209Z"
+  },
   "samsung-revela-seis-monitores-odyssey-para-ces-2027-com-tela-oled-de-a": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-30T21:59:17.734Z"
