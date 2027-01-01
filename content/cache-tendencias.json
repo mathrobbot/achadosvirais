@@ -1,137 +1,184 @@
 {
- "updated": "2027-01-01T06:59:32.010Z",
+ "updated": "2027-01-01T09:59:40.791Z",
  "searches": [
   {
-   "term": "musicas virada 2027",
+   "term": "luiz araújo",
    "traffic": "100+",
    "news": [
     {
-     "title": "Acreanos celebram chegada de 2027 com festa, música e queima de fogos no Centro de Rio Branco",
-     "url": "https://g1.globo.com/ac/acre/noticia/2027/01/01/acreanos-celebram-chegada-de-2027-com-festa-musica-e-queima-de-fogos-no-centro-de-rio-branco.ghtml",
-     "source": "G1"
+     "title": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores",
+     "url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+     "source": "ESPN Brasil"
     },
     {
-     "title": "Adeus, 2026! Veja FOTOS das comemorações para chegada de 2027 no Acre",
-     "url": "https://g1.globo.com/ac/acre/noticia/2027/01/01/fotos-reveillon-2027-acre.ghtml",
-     "source": "G1"
+     "title": "Dirigente do Grêmio atualiza situação de Luiz Araújo, do Flamengo: 'Temos conversas'",
+     "url": "https://www.lance.com.br/gremio/dirigente-do-gremio-atualiza-situacao-de-luiz-araujo-do-flamengo-temos-conversas.html",
+     "source": "LANCE!"
     }
    ]
   },
   {
-   "term": "mc donalds",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "McDonald's cadastra currículos para atendente de restaurante em Mogi das Cruzes e na região",
-     "url": "https://noticiasdemogi.com.br/mcdonalds-cadastra-curriculos-para-atendente-de-restaurante-em-mogi-das-cruzes-e-na-regiao/",
-     "source": "Notícias de Mogi"
-    }
-   ]
-  },
-  {
-   "term": "príncipe harry",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Retrospectiva da realeza: veja os \"bafões\" que abalaram a Coroa britânica",
-     "url": "https://www.metropoles.com/colunas/claudia-meireles/retrospectiva-da-realeza-veja-os-bafoes-que-abalaram-a-coroa-britanica",
-     "source": "Metrópoles"
-    }
-   ]
-  },
-  {
-   "term": "prefeito de angical do piauí",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Prefeito em tratamento contra leucemia passa festas de fim de ano internado e faz reflexão: 'Agradeça por tudo'",
-     "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/31/prefeito-em-tratamento-contra-leucemia.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "blue praia bar",
+   "term": "folha de sp",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Uma pessoa morre e outras dez ficam feridas após desabamento durante festa de Réveillon em Salvador",
-     "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/desabamento-morte-feridos-durante-festa-de-reveillon-em-salvador.ghtml",
-     "source": "G1"
+     "title": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
+     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
+     "source": "Estadão"
     },
     {
-     "title": "VÍDEO: Estrutura do Blue Bar no Rio Vermelho desaba em festa de Réveillon; morte de uma pessoa é confirmada",
-     "url": "https://www.bahianoticias.com.br/noticia/325263-video-estrutura-do-blue-bar-no-rio-vermelho-desaba-em-festa-de-reveillon-morte-de-uma-pessoa-e-confirmada",
-     "source": "Bahia Notícias"
+     "title": "Opinião - Vinicius Torres Freire: Quanto vale para Lula a cabeça de Marina Silva?",
+     "url": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+     "source": "Folha de S.Paulo"
     }
    ]
   },
   {
-   "term": "futebol",
+   "term": "refeição",
    "traffic": "200+",
    "news": [
     {
-     "title": "Resumo da Central: Corinthians vende André ao Napoli, Ganso se despede do Flu e Botafogo tem saídas",
-     "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/31/resumo-da-central-corinthians-vende-andre-ao-napoli-ganso-se-despede-do-flu-e-botafogo-tem-saidas.ghtml",
-     "source": "ge"
+     "title": "Vereador Sargento Leomar critica falta de aviso prévio no aumento do Restaurante Popular e cita risco de pressão na passagem de ônibus",
+     "url": "https://clubenoticia.com.br/vereador-sargento-leomar-critica-falta-de-aviso-previo-no-aumento-do-restaurante-popular-e-cita-risco-de-pressao-na-passagem-de-onibus/",
+     "source": "Clube Notícia"
     },
     {
-     "title": "Empresário relata influência de Ancelotti em escolha de André pelo Napoli",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/31/empresario-relata-influencia-de-ancelotti-em-escolha-de-andre-pelo-napoli.ghtm",
-     "source": "UOL"
+     "title": "Restaurante Popular anuncia aumento de 50% na refeição",
+     "url": "https://patosnoticias.com.br/restaurante-popular-anuncia-aumento-de-50-na-refeicao/",
+     "source": "Patos Notícias"
     }
    ]
   },
   {
-   "term": "principe harry",
-   "traffic": "1000+",
+   "term": "a praça é nossa",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Retrospectiva da realeza: veja os \"bafões\" que abalaram a Coroa britânica",
-     "url": "https://www.metropoles.com/colunas/claudia-meireles/retrospectiva-da-realeza-veja-os-bafoes-que-abalaram-a-coroa-britanica",
-     "source": "Metrópoles"
+     "title": "Com aposentaria anunciada, Carlos Alberto de Nóbrega curte sítio",
+     "url": "https://www.midianews.com.br/variedades/com-aposentaria-anunciada-carlos-alberto-de-nobrega-curte-sitio/537797",
+     "source": "MidiaNews"
     },
     {
-     "title": "Com prisão de Andrew e volta de Harry, Charles vive novo 'annus horribilis'",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/30/o-ano-da-familia-real.ghtm",
-     "source": "UOL"
+     "title": "Aos 90 anos, Carlos Alberto de Nóbrega curte piscina em sítio de 40 mil m² após fim de 'A Praça É Nossa'",
+     "url": "https://caras.com.br/casa-dos-famosos/aos-90-anos-carlos-alberto-de-nobrega-curte-piscina-em-sitio-de-40-mil-m%C2%B2-apos-fim-de-a-praca-e-nossa.phtml",
+     "source": "CARAS Brasil"
     }
    ]
   },
   {
-   "term": "carnaval 2027",
+   "term": "hoje e feriado",
    "traffic": "500+",
    "news": [
     {
-     "title": "Carnaval 2027: veja a ordem dos desfiles da Série Ouro do Rio",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2027/01/01/carnaval-2027-veja-a-ordem-dos-desfiles-da-serie-ouro-do-rio.ghtml",
+     "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
      "source": "G1"
     },
     {
-     "title": "Carnaval 2027: veja a ordem dos desfiles do Grupo Especial do Rio",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2027/01/01/carnaval-2027-veja-a-ordem-dos-desfiles-do-grupo-especial-do-rio.ghtml",
-     "source": "G1"
+     "title": "Entenda se dia 31 de dezembro é feriado ou ponto facultativo",
+     "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/31-de-dezembro-e-feriado-ou-ponto-facultativo-entenda-1.3814936",
+     "source": "Diário do Nordeste"
     }
    ]
   },
   {
-   "term": "netinho",
-   "traffic": "100+",
+   "term": "salário mínimo",
+   "traffic": "2000+",
    "news": [
     {
-     "title": "Manoel Carlos, Patrick Stewart, Laura Cardoso e Lito Sousa: relembre as perdas que marcaram 2026",
-     "url": "https://f5.folha.uol.com.br/celebridades/2026/12/manoel-carlos-patrick-stewart-laura-cardoso-e-lito-sousa-relembre-as-perdas-que-marcaram-2026.shtml",
-     "source": "UOL"
+     "title": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
+     "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Famosos baianos que morreram em 2026: relembre artistas, músicos, jornalistas e personalidades que deixaram saudade",
-     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/30/famosos-baianos-que-morreram-em-2026.ghtml",
+     "title": "Salário mínimo, aposentadoria, MEI e investimentos: O que muda a partir de 1º de janeiro de 2027",
+     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "dodf",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Codhab habilita 259 candidatos para Programa Habitacional do DF",
+     "url": "https://www.metropoles.com/distrito-federal/codhab-habilita-259-candidatos-para-programa-habitacional-do-df",
+     "source": "Metrópoles"
+    },
+    {
+     "title": "Codhab habilita 259 candidatos no Programa Habitacional do DF",
+     "url": "https://www.diariogoianiense.com.br/noticia/codhab-habilita-259-candidatos-no-programa-habitacional-do-df",
+     "source": "Diário Goianiense"
+    }
+   ]
+  },
+  {
+   "term": "dia 1 de janeiro é feriado",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Réveillon de Fortaleza 2027 tem horários definidos para shows nos três polos da festa",
+     "url": "https://www.fortaleza.ce.gov.br/noticias/reveillon-de-fortaleza-2027-tem-horarios-definidos-para-shows-nos-tres-polos-da-festa",
+     "source": "Prefeitura de Fortaleza"
+    },
+    {
+     "title": "Frota de ônibus em Fortaleza é reforçada para festas de Réveillon",
+     "url": "https://g1.globo.com/ce/ceara/videos-cetv-2-edicao/video/frota-de-onibus-em-fortaleza-e-reforcada-para-festas-de-reveillon-15375878.ghtml",
      "source": "G1"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "IA analisa fala e prevê Alzheimer com 78,5% de precisão, diz estudo",
+   "url": "https://olhardigital.com.br/2027/01/01/medicina-e-saude/ia-analisa-fala-e-preve-alzheimer-com-785-de-precisao-diz-estudo/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T09:30:00.000Z",
+   "desc": "Uma das vantagens do método é não exigir amostras biológicas ou procedimentos invasivos para detectar o Alzheimer",
+   "deal": false
+  },
+  {
+   "title": "Galaxy A57: qual é o preço justo depois da Black Friday?",
+   "url": "https://canaltech.com.br/smartphone/galaxy-a57-qual-e-o-preco-justo-depois-da-black-friday/",
+   "source": "Canaltech",
+   "date": "2027-01-01T09:00:00.000Z",
+   "desc": "O Galaxy A57 já passou pela Black Friday 2026, mas ainda pode aparecer em ofertas interessantes para quem procura um celular intermediário da Samsung. Os valores estão acima dos menores preços registrados durante o período, mas ajudam a estabelecer uma meta para as próximas promoções. Para fazer uma boa compra, vale…",
+   "deal": true
+  },
+  {
+   "title": "Lua hoje: confira a fase da Lua desta sexta-feira 1/01/2027",
+   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/lua-hoje-confira-a-fase-da-lua-desta-sexta-feira-1-01-2027/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T09:00:00.000Z",
+   "desc": "Em qual fase a Lua está hoje, 1º de janeiro de 2027? Confira e veja o calendário completo do mês",
+   "deal": false
+  },
+  {
+   "title": "Al-Nassr x Al-Hilal: onde assistir, horário e escalações do jogo do Campeonato Saudita",
+   "url": "https://olhardigital.com.br/2027/01/01/internet-e-redes-sociais/al-nassr-x-al-hilal-onde-assistir-horario-e-escalacoes-do-jogo-do-campeonato-saudita/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T08:30:00.000Z",
+   "desc": "Confira onde assistir, horário e prováveis escalações de Al-Nassr e Al-Hilal; o duelo é válido pela 17ª rodada da Campeonato Saudita",
+   "deal": false
+  },
+  {
+   "title": "Fases da Lua em janeiro de 2027: veja datas e horários",
+   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/fases-da-lua-em-janeiro-de-2027-veja-datas-e-horarios/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T08:07:00.000Z",
+   "desc": "As fases da Lua no mês de janeiro de 2027 começam no dia 7, com a Lua Nova, às 17h24 (pelo horário de Brasília)",
+   "deal": false
+  },
+  {
+   "title": "Eclipses, superluas e alinhamentos planetários: o que observar no céu em 2027",
+   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/eclipses-superluas-e-alinhamentos-planetarios-o-que-observar-no-ceu-em-2027/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T07:45:00.000Z",
+   "desc": "O céu de 2027 terá eclipses solares e lunares, superluas, chuvas de meteoros e desfiles de planetas. Confira as datas dos principais eventos",
+   "deal": false
+  },
   {
    "title": "Air fryer Mondial: quanto vale pagar depois em 2027?",
    "url": "https://canaltech.com.br/eletro/air-fryer-mondial-quanto-vale-pagar-depois-em-2027/",
@@ -253,27 +300,11 @@
    "deal": false
   },
   {
-   "title": "Smartwatches em promoção: veja as melhores opções para comprar agora",
-   "url": "https://olhardigital.com.br/2026/12/31/reviews/smartwatches-em-promocao-veja-as-melhores-opcoes-para-comprar-agora/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T15:40:00.000Z",
-   "desc": "Se você está pensando em adquirir um smartwatch, este é um bom momento para pesquisar. Reunimos três opções que estão em destaque na Amazon, com modelos para diferentes perfis — de quem quer praticidade no dia a dia a quem busca um relógio esportivo mais completo. Confira abaixo. Samsung Galaxy Fit3 — Rosé A versão […]",
-   "deal": true
-  },
-  {
    "title": "Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia",
    "url": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
    "source": "Tecnoblog",
    "date": "2026-12-31T15:31:54.000Z",
    "desc": "Novo centro de operações utiliza o Microsoft Sentinel para monitorar ambientes corporativos e ajudar empresas a identificar e responder a ameaças digitais.",
-   "deal": true
-  },
-  {
-   "title": "GTA VI no Xbox e mais: confira uma seleção de jogos em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/31/reviews/gta-vi-no-xbox-e-mais-confira-uma-selecao-de-jogos-em-promocao-na-amazon-3/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T15:20:00.000Z",
-   "desc": "Se você é fã de Xbox e está de olho em bons títulos para adicionar à coleção, a Amazon reúne agora uma seleção interessante de jogos em oferta — com destaque para o aguardado Grand Theft Auto VI, disponível em versão padrão e Ultimate Edition para Xbox Series X/S, além de um clássico de ação […]",
    "deal": true
   },
   {
@@ -293,14 +324,6 @@
    "deal": false
   },
   {
-   "title": "Hora de renovar o tablet: veja uma seleção com ótimas opções em promoção",
-   "url": "https://olhardigital.com.br/2026/12/31/reviews/hora-de-renovar-o-tablet-veja-uma-selecao-com-otimas-opcoes-em-promocao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T15:00:00.000Z",
-   "desc": "Se você estava esperando o momento certo para trocar ou comprar um tablet, esse momento chegou. Reunimos três opções que cobrem diferentes perfis de uso e orçamento — do compacto e acessível ao mais robusto e completo. Dá uma olhada nas ofertas abaixo e veja qual se encaixa melhor na sua rotina.",
-   "deal": true
-  },
-  {
    "title": "Operadoras terão de enviar alerta de pessoas desaparecidas",
    "url": "https://tecnoblog.net/noticias/operadoras-terao-de-enviar-alerta-de-pessoas-desaparecidas/",
    "source": "Tecnoblog",
@@ -309,28 +332,12 @@
    "deal": false
   },
   {
-   "title": "Som que transforma qualquer ambiente: selecionamos soundbars em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2026/12/31/reviews/som-que-transforma-qualquer-ambiente-selecionamos-soundbars-em-promocao-na-amazon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T14:40:00.000Z",
-   "desc": "Se você ainda assiste filmes e séries com o som direto da TV, está perdendo muito da experiência. As soundbars chegaram para mudar isso sem complicação: basta conectar e sentir a diferença. Separamos três opções em promoção na Amazon para diferentes perfis e necessidades — dá uma olhada. JBL Cinema SB180 Soundbar 2.1…",
-   "deal": true
-  },
-  {
    "title": "Smart TV TCL QLED de 55” tem a melhor oferta de momento na Amazon",
    "url": "https://tecnoblog.net/achados/smart-tv-tcl-qled-de-55-tem-a-melhor-oferta-de-momento-na-amazon/",
    "source": "Tecnoblog",
    "date": "2026-12-31T14:28:13.000Z",
    "desc": "T6C de 55\" conta com painel QLED 4K com suporte a Dolby Vision e HDR10+; smart TV da TCL sai 23% mais em conta em oferta no Pix",
    "deal": true
-  },
-  {
-   "title": "Ciclone extratropical causa mortes e destruição no RS na véspera do Réveillon",
-   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/ciclone-extratropical-causa-mortes-e-destruicao-no-rs-na-vespera-do-reveillon/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T14:24:44.000Z",
-   "desc": "O mau tempo deixou mais de 1,2 milhão de pessoas sem luz e provocou o cancelamento da festa de Réveillon em Porto Alegre",
-   "deal": false
   },
   {
    "title": "Firefox ganhou 8 milhões de usuários com pressão da UE sobre Google e Apple",
@@ -861,14 +868,6 @@
    "deal": false
   },
   {
-   "title": "Top da Samsung pode ter duas câmeras de 200 MP para melhorar zoom",
-   "url": "https://canaltech.com.br/smartphone/top-da-samsung-pode-ter-duas-cameras-de-200-mp-para-melhorar-zoom/",
-   "source": "Canaltech",
-   "date": "2026-12-30T10:42:39.000Z",
-   "desc": "O Galaxy S28 Ultra pode receber um sensor de 200 MP para a câmera teleobjetiva, o que permitiria ao aparelho ter duas câmeras traseiras com essa resolução. A informação foi divulgada nesta quarta-feira (30) pelo site GalaxyClub, conhecido por antecipar detalhes de aparelhos da Samsung. Ainda não há confirmação de qual…",
-   "deal": false
-  },
-  {
    "title": "VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/video-veja-as-noticias-mais-inusitadas-e-reais-de-2026-de-estatua-do-diabo-a-alerta-de-misantropia.ghtml",
    "source": "g1 Tecnologia",
@@ -1134,6 +1133,14 @@
   }
  ],
  "puladas": {
+  "galaxy-a57-qual-e-o-preco-justo-depois-da-black-friday": {
+   "motivo": "não escrita na rodada",
+   "em": "2027-01-01T09:59:23.402Z"
+  },
+  "abrir-a-geladeira-para-refrescar-a-cozinha-funciona-ciencia-explica": {
+   "motivo": "não escrita na rodada",
+   "em": "2027-01-01T09:59:23.402Z"
+  },
   "48-off-galaxy-buds-3-fe-com-audio-360-estao-mais-baratos-na-amazon": {
    "motivo": "lista de ofertas",
    "em": "2027-01-01T00:59:38.015Z"
