@@ -1,4 +1,105 @@
 {
+ "como-fazer-uma-calculadora-de-churrasco-com-o-muse": {
+  "title": "Churrasco sem sobra: a IA da Meta monta a lista de compras para você",
+  "intro": "Todo churrasqueiro já errou a mão: ou a carne acaba cedo, ou a geladeira passa a semana lotada de linguiça. Dá para resolver isso com o Muse, o agente de inteligência artificial da Meta, que consegue montar uma calculadora de churrasco sob medida. Você descreve o que quer em português, ele cria a ferramenta, e ninguém precisa escrever uma linha de código.",
+  "body": [
+   {
+    "h": "Um miniaplicativo feito só com um pedido"
+   },
+   "O recurso por trás da ideia se chama Espaço. Na prática, é um pequeno aplicativo que nasce dentro do próprio Muse a partir de uma descrição em texto. Quanto mais detalhado o pedido, melhor o resultado: vale explicar os tipos de evento, as carnes que entram na conta, as bebidas e até o estilo do visual.",
+   "No caso do churrasco, a receita usa três perfis de festa. O mais leve é pensado para um almoço de umas duas horas, com 300 g de carne para cada adulto. O clássico cobre a tarde toda e sobe a porção para 450 g. Já o que começa no almoço e entra pela noite pede 700 g. Criança conta como meia pessoa, o que evita exagero na compra.",
+   {
+    "h": "Como fica a conta na prática"
+   },
+   "Em um teste com oito adultos no perfil clássico, a lista com dois tipos de carne trouxe 2,6 kg de bovina mais 1 kg de linguiça. Com a entrada da panceta, tudo foi redistribuído: 600 g para a novata, 800 g para a linguiça e 2,1 kg para a carne de boi. A soma encolheu 100 g, efeito do arredondamento aplicado a cada item.",
+   "A cerveja segue a mesma lógica. Com seis pessoas bebendo cinco latinhas cada, são 30 latas. Se a turma for mais animada e a média subir para sete, a compra vai a 42. O ajuste é feito na hora, sem precisar refazer nada.",
+   {
+    "h": "Carvão, gelo e pão de alho também entram"
+   },
+   "O mais útil é que a lista não para na carne. Ela calcula os acompanhamentos, como pão, farofa e arroz, e mostra o vinagrete em forma de ingredientes, dizendo quantos tomates e cebolas colocar no carrinho. Também aparecem aqueles itens que sempre ficam para a última hora: sal grosso, sacos de gelo e carvão.",
+   "Se o resultado não combinar com a sua família, basta conversar com o agente. Quem tem convidados fãs de pão de alho pode pedir para aumentar a porção individual, e a ferramenta passa a usar o novo número. Lembre que são estimativas, então o bom senso de quem conhece a turma continua valendo.",
+   {
+    "h": "Onde usar e quanto custa"
+   },
+   "O Muse funciona em português no Brasil, tanto no navegador quanto em aplicativos para iPhone e celulares Android. O uso é gratuito para maiores de idade, e existem planos pagos para quem quiser assinar.",
+   {
+    "h": "O que isso muda para você"
+   },
+   "A calculadora é um bom exemplo de para onde a tecnologia está indo: em vez de procurar na loja um aplicativo que quase serve, você descreve o que precisa e recebe algo do seu jeito. Para quem vai receber gente em casa, o ganho é direto no bolso, com menos desperdício e menos corrida ao mercado no meio da festa. E a mesma ideia pode virar outras ferramentas para o dia a dia, sem custo para começar."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/apps/como-fazer-uma-calculadora-de-churrasco-com-o-muse/",
+  "date": "2027-01-01T18:00:05.000Z",
+  "written": "2027-01-01T18:59:27.008Z"
+ },
+ "8-remakes-de-jogos-mais-aguardados-para-2027": {
+  "title": "2027 será o ano da nostalgia: os clássicos que voltam de cara nova",
+  "intro": "Se você cresceu com um controle na mão, prepare a agenda. O calendário de 2027 está cheio de jogos antigos refeitos com gráficos atuais e jogabilidade repensada. Tem Lara Croft, tem o desfecho de Final Fantasy VII, tem terror da Capcom e até uma raridade do SEGA Saturn. Reunimos oito nomes para ficar de olho, sendo que um deles ainda nem tem data.",
+  "body": [
+   {
+    "h": "Janeiro abre com duas raridades"
+   },
+   "O primeiro da fila é Panzer Dragoon II Zwei: Remake, que recupera um jogo de tiro sobre trilhos famoso por exigir o máximo do Saturn. Ele passou cerca de trinta anos sem sair do console original, e a nova versão era prometida desde 2018. Os estúdios Storm Trident e MegaPixel Studio cuidam do projeto.",
+   "No dia 28 é a vez de Fate/EXTRA Record, releitura de um RPG que saiu para o PSP em 2010. As batalhas, que antes funcionavam como um pedra, papel e tesoura, agora giram em torno da montagem de baralhos. Donos de Xbox ficam de fora, mas quem joga nas demais plataformas atuais já pode experimentar a demonstração.",
+   {
+    "h": "Fevereiro é dos RPGs japoneses"
+   },
+   "Romancing SaGa 3: Destinies United pega um título de 1995 do Super Nintendo, todo em pixel art, e o transforma em um mundo 3D. Quem assina é a Xeen, que já tinha refeito o segundo jogo da série.",
+   "No mesmo mês, a Atlus lança Persona 4 Revival. Os personagens deixam o visual cabeçudo de antes e ganham proporções mais próximas da realidade. Para o público daqui, a melhor notícia é outra: haverá legendas em português brasileiro.",
+   {
+    "h": "Abril encerra uma longa espera"
+   },
+   "Final Fantasy VII Revelation sai em 8 de abril e fecha a trilogia anunciada há mais de dez anos. A história gira em torno do meteoro que pode acabar com o planeta. Entre as novidades estão Cid e Vincent como personagens controláveis, além da liberdade para voar pelo mapa na nave Highwind. Também é o primeiro capítulo que chega a todas as plataformas ao mesmo tempo, sem exclusividade para o PlayStation.",
+   {
+    "h": "Lara Croft e muito terror"
+   },
+   "Tomb Raider: Legacy of Atlantis refaz a estreia da heroína, de 1996. O original ficou conhecido pela dificuldade, em boa parte culpa da câmera e dos controles duros da época. A nova versão quer corrigir isso, liga as fases entre si e muda os enigmas.",
+   "Resident Evil Veronica traz de volta Code: Veronica, agora sempre com a câmera atrás do personagem, sem modo em primeira pessoa. O jogo será dublado em português do Brasil.",
+   "Por fim, o remake do primeiro Silent Hill. A Konami confirmou o projeto em 2025, com a Bloober Team no comando, mas não disse quando ele sai. A chegada em 2027, com um período de exclusividade no PS5, é apenas rumor.",
+   {
+    "h": "O que isso muda para quem joga"
+   },
+   "Com tanta coisa concentrada no começo do ano, vale planejar os gastos e escolher um ou dois títulos em vez de comprar tudo no lançamento. Quem não tem PlayStation ganha com a estreia simultânea de Final Fantasy, e a presença do nosso idioma em Persona e Resident Evil facilita a vida de muita gente. Antes de investir em um console, confira onde cada jogo da sua lista vai rodar, e teste as demonstrações gratuitas quando existirem."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/remakes-jogos-mais-aguardados-2027/",
+  "date": "2027-01-01T17:00:00.000Z",
+  "written": "2027-01-01T18:59:22.918Z"
+ },
+ "galaxy-s25-ou-galaxy-s26-qual-comprar-em-2027": {
+  "title": "R$ 600 separam o Galaxy S25 do S26: quando vale pagar a mais?",
+  "intro": "Quem quer um Samsung topo de linha e compacto entrou em 2027 com uma dúvida boa: levar o Galaxy S25, mais barato, ou esticar o orçamento até o Galaxy S26? Os dois são muito parecidos no uso comum, e a resposta depende mais dos seus hábitos do que da ficha técnica. A seguir, mostramos onde eles empatam, onde o mais novo ganha e qual é a melhor hora de comprar.",
+  "body": [
+   {
+    "h": "No dia a dia, quase gêmeos"
+   },
+   "Nas versões de 256 GB, ambos têm 12 GB de RAM, tela de 120 Hz com brilho forte para usar na rua e o mesmo trio de câmeras atrás, com zoom óptico de três vezes. A câmera de selfie também tem resolução igual, de 12 MP. Na mão, a diferença é mínima: o S26 tem 6,3 polegadas, apenas 0,1 a mais que o irmão mais velho.",
+   "Os chips são diferentes, com Snapdragon 8 Elite no S25 e Exynos 2600 no S26, mas nenhum dos dois sofre com mensagens, redes sociais ou fotos casuais. Se o seu uso é esse, dificilmente você vai perceber qual deles está no bolso.",
+   {
+    "h": "Onde o S26 justifica o preço"
+   },
+   "O modelo mais recente se destaca em três pontos. O primeiro é o calor: o sistema de resfriamento foi refeito e, segundo a promessa, é 20% mais eficiente, o que ajuda a manter o ritmo em partidas longas de jogos pesados.",
+   "O segundo é a tomada. Com fio, a recarga chega a 60 W, enquanto o S25 para em 45 W. Sem fio, são 25 W de um lado e 15 W do outro. A bateria cresceu de 4.000 para 4.300 mAh, mas esse ganho pouco aparece na autonomia.",
+   "O terceiro é o vídeo. O S26 filma em 8K a 30 quadros, usa o codificador APV e tem uma estabilização reforçada que trava o horizonte, ótima para quem grava correndo, pedalando ou andando.",
+   {
+    "h": "Quanto custa cada um"
+   },
+   "Pagando no Pix, o S25 sai por volta de R$ 3.500, e o S26 fica perto de R$ 4.100. No parcelado, os valores sobem para cerca de R$ 3.880 e R$ 4.500. É uma queda e tanto para o S26, que estreou a R$ 7.499.",
+   "Só que os dois já foram mais baratos. Na última Black Friday, com cupom e pagamento à vista, o S26 apareceu por R$ 3.609, e o S25 encostou nos R$ 2.999. Esses números servem de referência para saber se uma promoção é boa de verdade.",
+   {
+    "h": "O fator Galaxy S27"
+   },
+   "A próxima geração é esperada para fevereiro. Quando ela chegar, a tendência é que o S26 volte a valores próximos aos da Black Friday. Já o S25 deve ir sumindo aos poucos das grandes lojas, então quem faz questão dele não pode esperar para sempre.",
+   {
+    "h": "O que isso muda para quem vai comprar"
+   },
+   "Para quem quer gastar menos, o S25 segue como ótima compra, e a sobra de uns R$ 600 paga capa, carregador ou fone. O S26 compensa para quem joga por horas, filma bastante ou pretende ficar muitos anos com o mesmo celular. E, se o seu aparelho atual ainda aguenta, a melhor jogada é ter paciência até fevereiro e acompanhar os preços."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartphone/galaxy-s25-ou-galaxy-s26-qual-comprar-em-2027/",
+  "date": "2027-01-01T16:00:00.000Z",
+  "written": "2027-01-01T18:59:22.928Z"
+ },
  "10-carros-que-serao-lancados-no-brasil-em-2027": {
   "title": "Picapes nacionais e elétricos compactos: os carros que devem chegar às lojas em 2027",
   "intro": "Quem pensa em trocar de carro tem bons motivos para olhar o calendário de 2027 com calma. Estão previstas para o Brasil picapes inéditas de marcas tradicionais, elétricos compactos de origem chinesa e utilitários esportivos grandes com mais de um tipo de motorização. Separamos dez nomes por perfil de uso, para você entender onde cada um se encaixa.",
