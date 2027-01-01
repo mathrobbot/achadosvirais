@@ -1,152 +1,120 @@
 {
- "updated": "2026-12-31T21:59:45.980Z",
+ "updated": "2027-01-01T00:59:35.712Z",
  "searches": [
   {
-   "term": "mercado",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Ações europeias encerram 2026 com quarto ganho anual consecutivo",
-     "url": "https://economia.uol.com.br/noticias/reuters/2026/12/31/acoes-europeias-encerram-2026-com-quarto-ganho-anual-consecutivo.htm",
-     "source": "UOL Economia"
-    },
-    {
-     "title": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
-     "url": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
-     "source": "InfoMoney"
-    }
-   ]
-  },
-  {
-   "term": "rio de janeiro",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "A horas da virada do Ano Novo, 16 mil clientes seguem sem energia no Rio",
-     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/a-horas-da-virada-do-ano-novo-clientes-seguem-sem-energia-no-rio.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Ministério Público do RJ pede bloqueio de R$ 10 bilhões da Light",
-     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/ministerio-publico-do-rj-pede-bloqueio-de-r-10-bilhoes-da-light",
-     "source": "Agência Brasil"
-    }
-   ]
-  },
-  {
-   "term": "lito sousa",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Viúva de Lito Sousa chora em vídeo e revela futuro de canal sobre aviação",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/31/viuva-de-lito-sousa-anuncia-volta-do-canal-avioes-e-musicas-no-youtube.ghtm",
-     "source": "UOL"
-    },
-    {
-     "title": "Viúva de Lito Sousa, Mila Seidl anuncia retomada do canal Aviões e Músicas",
-     "url": "https://www.metropoles.com/celebridades/viuva-de-lito-sousa-mila-seidl-anuncia-retomada-do-canal-avioes-e-musicas",
-     "source": "Metrópoles"
-    }
-   ]
-  },
-  {
-   "term": "gui negão",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Atacante aponta descumprimento do Corinthians e é direto sobre entrar na Justiça",
-     "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/corinthians/atacante-aponta-descumprimento-do-corinthians-e-e-direto-sobre-entrar-na-justica/",
-     "source": "Rádio Itatiaia"
-    },
-    {
-     "title": "Corinthians muda operação e negocia venda de Gui Negão por R$ 22 milhões",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/corinthians-muda-negocio-e-negocia-venda-de-gui-negao-por-r-22-milhoes.ghtm",
-     "source": "UOL"
-    }
-   ]
-  },
-  {
-   "term": "dulcinéia novaes",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Repórter da Globo, Dulcineia Novaes troca Jornalismo pelo Entretenimento",
-     "url": "https://noticiasdatv.uol.com.br/noticia/televisao/reporter-de-rede-da-globo-dulcineia-novaes-troca-jornalismo-pelo-entretenimento-161611",
-     "source": "Notícias da TV"
-    },
-    {
-     "title": "Telespectadores homenageiam Dulcinéia Novaes em despedida do jornalismo",
-     "url": "https://g1.globo.com/pr/parana/videos-meio-dia-parana/video/telespectadores-homenageiam-dulcineia-novaes-em-despedida-do-jornalismo-15375531.ghtml",
-     "source": "G1"
-    }
-   ]
-  },
-  {
-   "term": "paulo henrique ganso",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Ganso se despede e lamenta saída do Fluminense: \"Nem tudo depende da nossa vontade\"",
-     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/ganso-se-despede-do-fluminense-os-ciclos-se-encerram-mas-a-historia-permanece.ghtml",
-     "source": "ge"
-    },
-    {
-     "title": "Com último dia de 2026, veja quem deixa o Fluminense",
-     "url": "https://odia.ig.com.br/esporte/fluminense/2026/12/7336156-com-ultimo-dia-de-2026-veja-quem-deixa-o-fluminense.html",
-     "source": "O Dia"
-    }
-   ]
-  },
-  {
-   "term": "yeferson soteldo",
+   "term": "musicas",
    "traffic": "100+",
    "news": [
     {
-     "title": "Bruno Lima: Lembra dele? Santos conta as horas para receber R$ 11 mi do Flu por Soteldo",
-     "url": "https://www.uol.com.br/esporte/colunas/bruno-lima/2026/12/31/lembra-dele-santos-conta-as-horas-para-receber-r-11-mi-do-flu-por-soteldo.htm",
-     "source": "UOL"
+     "title": "E lá se vai 2026 como mais um ano pautado pela salutar diversidade da música produzida no Brasil...",
+     "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/31/e-la-se-vai-2026-como-mais-um-ano-pautado-pela-salutar-diversidade-da-musica-produzida-no-brasil.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Yeferson Soteldo, do Fluminense, no Grêmio? Veja o que apuramos",
-     "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/yeferson-soteldo-do-fluminense-no-gremio-veja-o-que-apuramos,0f989ee6ca7fae501ee98f170afc6fac6j8eqman.html",
-     "source": "Terra"
+     "title": "Do sacode à fase zen, o ano de mudanças de Anitta na música e vida pessoal",
+     "url": "https://veja.abril.com.br/cultura/do-sacode-a-fase-zen-o-ano-de-mudancas-de-anitta-na-musica-e-vida-pessoal/",
+     "source": "VEJA"
     }
    ]
   },
   {
-   "term": "dona do pedaço",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "A Dona do Pedaço: Vivi se apaixona por Chiclete e descobre ser prima dele",
-     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/a-dona-do-pedaco-vivi-se-apaixona-por-chiclete-e-descobre-ser-prima-dele-161088",
-     "source": "Notícias da TV"
-    },
-    {
-     "title": "A Dona do Pedaço: Chiclete se encanta por Vivi sem imaginar que ela é sua próxima vítima",
-     "url": "https://www.tvpop.com.br/410753/a-dona-do-pedaco-chiclete-se-encanta-por-vivi-sem-imaginar-que-ela-e-sua-proxima-vitima/",
-     "source": "TV Pop"
-    }
-   ]
-  },
-  {
-   "term": "previsão do tempo guaratuba",
+   "term": "mariana ximenes",
    "traffic": "100+",
    "news": [
     {
-     "title": "Previsão do tempo hoje para Pontal do Paraná (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-pontal-do-parana-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "title": "Filme com Mariana Ximenes é o mais reprisado da TV em 2026; veja lista",
+     "url": "https://natelinha.uol.com.br/televisao/2026/12/31/filme-com-mariana-ximenes-e-o-mais-reprisado-da-tv-em-2026-veja-lista-252488.php",
+     "source": "NaTelinha"
+    },
+    {
+     "title": "Quincas Berro D’Água é o filme mais reprisado da TV em 2026",
+     "url": "https://pipocamoderna.com.br/2026/12/quincas-berro-dagua-filme-reprisado-2026/",
+     "source": "Pipoca Moderna"
+    }
+   ]
+  },
+  {
+   "term": "flávia alessandra",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Vestido vermelho e brincos de morango: Flávia Alessandra encanta em Natal de ‘Quem Ama Cuida’",
+     "url": "https://ffw.com.br/noticias/moda/vestido-vermelho-e-brincos-de-morango-flavia-alessandra-encanta-em-natal-de-quem-ama-cuida/",
+     "source": "FFW"
+    },
+    {
+     "title": "Quem Ama Cuida força a barra com 2 suspeitos e compromete a própria história",
+     "url": "https://noticiasdatv.uol.com.br/noticia/novelas/quem-ama-cuida-forca-a-barra-com-2-suspeitos-e-compromete-a-propria-historia-161513",
+     "source": "Notícias da TV"
+    }
+   ]
+  },
+  {
+   "term": "antónio damásio",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Morre o português António Damásio, referência mundial da neurociência",
+     "url": "https://www1.folha.uol.com.br/ciencia/2026/12/morre-o-portugues-antonio-damasio-referencia-mundial-da-neurociencia.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Morre neurocientista Antonio Damásio, aos 82 anos",
+     "url": "https://www.estadao.com.br/tecmundo/morre-neurocientista-antonio-damasio-aos-82-anos/",
+     "source": "Estadão"
+    }
+   ]
+  },
+  {
+   "term": "gusttavo lima sem barba",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Gusttavo Lima exibe novo visual sem barba e apaga todas as fotos do perfil - 30/12/2026 - Celebridades",
+     "url": "https://f5.folha.uol.com.br/celebridades/2026/12/gusttavo-lima-exibe-novo-visual-sem-barba-e-apaga-todas-as-fotos-do-perfil.shtml",
+     "source": "UOL"
+    },
+    {
+     "title": "Gusttavo Lima ganha apelido de 'Gusttavo Lima do Antigo Testamento' após mudar o visual",
+     "url": "https://www.correio24horas.com.br/em-alta/gusttavo-lima-ganha-apelido-de-gusttavo-lima-do-antigo-testamento-apos-mudar-o-visual-1226",
+     "source": "Jornal Correio"
+    }
+   ]
+  },
+  {
+   "term": "nd mais",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Florianópolis faz evento de Ano-Novo com shows nacionais",
+     "url": "https://g1.globo.com/sc/santa-catarina/videos-nsc-noticias/video/florianopolis-faz-evento-de-ano-novo-com-shows-nacionais-15375855.ghtml",
      "source": "G1"
     },
     {
-     "title": "Previsão do tempo hoje para Pontal do Paraná (PR): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
-     "url": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-pontal-do-parana-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-     "source": "G1"
+     "title": "Vai ao banco ou ao mercado? Veja o que abre e o que fecha no Réveillon e no dia 1º de janeiro em SC",
+     "url": "https://www.nsctotal.com.br/cotidiano/vai-ao-banco-ou-ao-mercado-veja-o-que-abre-e-o-que-fecha-no-reveillon-e-no-dia-1o-de-janeiro-em-sc",
+     "source": "NSC Total"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "10 melhores jogos lançados em 2026",
+   "url": "https://canaltech.com.br/games/melhores-jogos-lancados-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-31T22:57:00.000Z",
+   "desc": "O ano de 2026 foi repleto de bons jogos, que elevaram a barra do mercado e até consolidaram a atual geração — algo que demorou longos anos, mas que finalmente aconteceu. Agora que há uma infinidade de experiências intensas, para onde correr? O fim de ano chegou e possivelmente você jogou um ou dois dos maiores…",
+   "deal": true
+  },
+  {
+   "title": "Cemitério dos apps: 7 serviços encerrados em 2026",
+   "url": "https://canaltech.com.br/apps/cemiterio-dos-apps-7-servicos-encerrados-em-2026/",
+   "source": "Canaltech",
+   "date": "2026-12-31T22:00:00.000Z",
+   "desc": "O fim de 2026 também marca o encerramento de aplicativos e plataformas digitais populares. Algumas ferramentas foram substituídas por opções mais novas, enquanto outras não conseguiram manter o ritmo de inovações. O “cemitério” de apps deste ano tem o Google Assistente, que perdeu lugar para o Gemini, e até um rival…",
+   "deal": false
+  },
   {
    "title": "7 filmes que se passam no Ano Novo para entrar no clima da virada",
    "url": "https://canaltech.com.br/entretenimento/filmes-que-se-passam-no-ano-novo-para-assistir/",
@@ -224,7 +192,7 @@
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/31/app-da-caixa-sofre-instabilidade-nesta-quinta-feira.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-31T16:25:22.000Z",
-   "desc": "App da Caixa Reprodução/Caixa O site e o aplicativo da Caixa apresentam instabilidade nesta quinta-feira (31) e chegam a ficar fora do ar em alguns momentos. O problema ocorre a poucas horas do encerramento das apostas da Mega da Virada 2026, previsto para as 22h. Ao abrir o aplicativo, o usuário se deparava com a…",
+   "desc": "App da Caixa Reprodução/Caixa O site e o aplicativo da Caixa apresentam instabilidade nesta quinta-feira (31) e chegam a ficar fora do ar em alguns momentos. O problema ocorre a poucas horas do encerramento das apostas da Mega da Virada 2026, previsto para as 22h. Às 19h30, ao abrir o aplicativo, o usuário se deparava…",
    "deal": false
   },
   {
@@ -876,27 +844,11 @@
    "deal": false
   },
   {
-   "title": "Erro misterioso impede jogos antigos de PS3 de rodarem mesmo com disco intacto",
-   "url": "https://canaltech.com.br/games/erro-misterioso-impede-jogos-antigos-de-ps3-de-rodarem-mesmo-com-disco-intacto/",
-   "source": "Canaltech",
-   "date": "2026-12-29T23:20:00.000Z",
-   "desc": "O produtor de conteúdo e colecionador russo Simon Kostin chamou a atenção no início de dezembro ao relatar um possível defeito de fabricação em discos de PlayStation 3 que estaria impedindo que jogos antigos passem pela verificação de criptografia em consoles originais. As mídias físicas mais afetadas parecem ser as…",
-   "deal": false
-  },
-  {
    "title": "Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
    "url": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic/",
    "source": "Tecnoblog",
    "date": "2026-12-29T23:07:46.000Z",
    "desc": "Desenvolvedores de IA no país optam por limitar acesso de modelos proprietários à tecnologia da empresa estadunidense.",
-   "deal": false
-  },
-  {
-   "title": "Série de Harry Potter humilha House of the Dragon e quebra recordes da HBO",
-   "url": "https://canaltech.com.br/entretenimento/serie-de-harry-potter-humilha-house-of-the-dragon-e-quebra-recordes-da-hbo/",
-   "source": "Canaltech",
-   "date": "2026-12-29T21:30:00.000Z",
-   "desc": "A HBO Max anunciou nesta segunda-feira (28) que a estreia da série Harry Potter e a Pedra Filosofal alcançou 46,8 milhões de espectadores globais nos primeiros três dias. Os dois primeiros episódios estrearam na última sexta-feira (25) e já garantiram a maior estreia de série da história da HBO e da HBO Max. O segundo…",
    "deal": false
   },
   {
@@ -1157,6 +1109,10 @@
   }
  ],
  "puladas": {
+  "48-off-galaxy-buds-3-fe-com-audio-360-estao-mais-baratos-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-01T00:59:38.015Z"
+  },
   "smartwatches-em-promocao-veja-as-melhores-opcoes-para-comprar-agora": {
    "motivo": "não escrita na rodada",
    "em": "2026-12-31T15:59:05.004Z"
