@@ -1,4 +1,37 @@
 {
+ "muse-da-meta-pode-roubar-seus-dados-veja-como-se-proteger": {
+  "title": "Assistente Muse, da Meta, sabe muito sobre você: como limitar o que ele guarda",
+  "intro": "Um assistente que lê a sua caixa de entrada, acompanha a sua agenda e ainda guarda os seus gostos parece prático, e é mesmo. Só que essa praticidade tem um preço em privacidade. O Muse, assistente de IA que a Meta trouxe ao Brasil no começo de dezembro, já virou alvo de um alerta do Idec, entidade que defende os consumidores. A boa notícia é que dá para colocar limites nele em poucos minutos.",
+  "body": [
+   {
+    "h": "Afinal, ele rouba dados?"
+   },
+   "Nada indica que o aplicativo tenha sido feito com essa finalidade. O ponto é outro: ele trabalha com aquilo que você libera. Se a conta do Gmail for conectada, a ferramenta pode receber permissão para ler sozinha cada mensagem que chega. Com o Google Agenda, passa a perceber quando um compromisso muda. Quanto mais portas abertas, maior o volume de informação pessoal nas mãos do agente.",
+   "O Idec leu a política de privacidade do serviço e publicou suas ressalvas em 11 de dezembro. A principal é que o uso das conversas para treinar os modelos da empresa já vem ligado de fábrica. Ou seja, quem não quer participar precisa ir lá e desligar. A entidade lembra que pode sobrar para terceiros: dados de gente que nunca abriu o aplicativo também podem acabar entrando nesse treinamento.",
+   {
+    "h": "O perigo escondido em mensagens e páginas"
+   },
+   "Existe ainda um risco que a própria Meta admite, conhecido como injeção de comandos. Funciona assim: alguém esconde ordens maliciosas dentro de um documento, de uma página ou de um e-mail, e o robô, ao ler aquilo, pode acabar obedecendo e fazendo algo que você não pediu. Para reduzir o problema, a companhia diz que o Muse tenta identificar essas armadilhas, trabalha com acesso restrito enquanto cumpre tarefas e pede o seu aval antes de fechar uma compra ou mandar uma mensagem.",
+   {
+    "h": "Dá para fazer o Muse esquecer?"
+   },
+   "Em boa medida, sim. O agente mantém uma memória duradoura, e você pode simplesmente perguntar o que há nela. Um teste feito em conta secundária mostrou que ele sabia o modelo do telefone, o idioma, o nome da pessoa e até decisões tomadas em uma aventura interativa.",
+   "No mesmo teste, foram ensinados fatos inventados sobre uma bicicleta e, depois, veio a ordem de apagar tudo. O assistente pediu confirmação e levou uns três minutos para concluir. Questionado de novo, inclusive em outra conversa, não entregou os detalhes, mas lembrava que tinha recebido um pedido de exclusão. Não há como confirmar, de fora, que toda cópia sumiu, e a Meta avisa que a limpeza vai até onde o agente consegue alcançar.",
+   {
+    "h": "Ajustes que valem fazer hoje"
+   },
+   "Comece pelas configurações, na área Controles de dados, e desligue a opção que ajuda a aprimorar a IA da Meta. De acordo com a empresa, isso também tira as conversas antigas de treinamentos futuros. Em seguida, passe pelos conectores e remova os serviços sem uso. Se preferir manter o e-mail ligado, confira se a leitura automática está ativa.",
+   "Depois, toque no ícone do assistente, procure Identidade e abra Memória: ali é possível corrigir ou eliminar o que foi guardado. Veja também quais tarefas ele executa sem perguntar antes. Para um recomeço completo, há a redefinição do Muse, mas pense bem, porque ela não tem volta e leva junto conversas, arquivos e tarefas em andamento.",
+   {
+    "h": "O que muda para quem usa"
+   },
+   "Assistentes desse tipo ficam mais úteis conforme conhecem a gente, e é justamente aí que mora o cuidado. Antes de conectar contas, vale decidir o que realmente precisa estar ali, liberar só o necessário e revisar as permissões de tempos em tempos. Praticidade é ótima, desde que a escolha do que compartilhar continue sendo sua."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/",
+  "date": "2027-01-01T11:00:00.000Z",
+  "written": "2027-01-01T12:59:38.621Z"
+ },
  "galaxy-a57-qual-e-o-preco-justo-depois-da-black-friday": {
   "title": "Quanto vale pagar no Galaxy A57 agora que as grandes promoções passaram",
   "intro": "Quem deixou o Galaxy A57 escapar na Black Friday encontra hoje etiquetas mais salgadas. Isso não quer dizer que a chance acabou. O histórico do aparelho já mostrou até onde ele consegue cair, e esse número é a melhor ferramenta para decidir entre fechar a compra e esperar mais um pouco.",
@@ -1361,6 +1394,42 @@
   "url": "https://olhardigital.com.br/2026/12/30/pro/diretor-de-ia-da-meta-se-desculpa-apos-ofender-humanos-em-retiro/",
   "date": "2026-12-30T14:23:52.000Z",
   "written": "2026-12-30T15:59:09.466Z"
+ },
+ "steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza": {
+  "title": "Os campeões do Steam em 2026: quem faturou alto no PC e quem ficou de fora",
+  "intro": "O ano acabou e a Valve abriu o placar do Steam. A dona da maior vitrine de jogos para computador mostrou quais títulos mais renderam em 2026, com terror, corrida e sobrevivência no fundo do mar dividindo o grupo de elite. O retrato ainda é parcial, já que os números definitivos estavam previstos para esta sexta-feira, 1º de janeiro, mas já dá para entender para onde foi o dinheiro dos jogadores.",
+  "body": [
+   {
+    "h": "Como funciona a lista"
+   },
+   "Quem espera um pódio com primeiro, segundo e terceiro lugar vai se frustrar. A loja reúne cem jogos e os separa em quatro faixas, que vão do Bronze até a Platina, passando por Prata e Ouro. Dentro de cada faixa não existe ordem de vendas. Dá para saber quem está no grupo mais rentável, mas não quem ganhou de quem.",
+   {
+    "h": "Quem chegou ao topo"
+   },
+   "Na faixa mais alta aparecem Crimson Desert, Forza Horizon 6, Subnautica 2 e Resident Evil Requiem. Logo abaixo, no Ouro, chamam atenção dois veteranos que se recusam a envelhecer, GTA 5 e Cyberpunk 2077, além de Meccha Chameleon.",
+   "Uma ausência surpreende: Phantom Blade 0 reuniu muita gente jogando ao mesmo tempo na estreia e, mesmo assim, não alcançou a Platina. É um bom lembrete de que barulho no lançamento e faturamento no ano inteiro são coisas diferentes.",
+   {
+    "h": "Jogo antigo ainda manda"
+   },
+   "A faixa principal tem doze nomes, e só cinco deles são novidades de 2026, numa conta que deixa de lado o launcher de Call of Duty. A maior parte do grupo é formada por experiências multiplayer e pelos chamados jogos como serviço, aqueles que continuam recebendo conteúdo e mantendo o público por perto depois da compra. Para um lançamento, portanto, a briga não é apenas com as outras estreias, mas também com aquilo que a turma já joga toda semana.",
+   {
+    "h": "O ranking que a Valve não mostra"
+   },
+   "Para quem gosta de posição definida, a consultoria de dados GamesDiscoverCo montou a própria classificação, considerando somente os lançamentos do ano e a receita obtida no Steam. A medalha de ouro ficou com o novo Forza. Crimson Desert veio na segunda posição, e o capítulo mais recente de Resident Evil completou o trio.",
+   "Em décimo está Assassin's Creed Black Flag Resynced. Curiosamente, ele não figura em nenhuma das duas faixas mais altas divulgadas pela loja, o que mostra como o resultado muda conforme o recorte usado.",
+   {
+    "h": "O gigante que nem precisou aparecer"
+   },
+   "O maior lançamento de 2026 está fora da relação por um motivo simples: GTA 6 ainda não tem versão para computador. Ele saiu para PlayStation 5 e para os consoles Xbox Series, onde bateu recordes. E mesmo de longe fez estrago, pois duas semanas depois da chegada o faturamento do Steam encolheu, e a loja registrou sua primeira baixa em um mês de novembro. Quando a edição de PC vier, a expectativa é de novos recordes.",
+   {
+    "h": "O que isso muda para quem joga e compra"
+   },
+   "A lista funciona como um bom termômetro para escolher o próximo jogo, mas vender muito não significa combinar com você. Antes de gastar, confira se o seu computador dá conta do título e se a proposta agrada, principalmente nos jogos online, que pedem dedicação constante. E repare na força dos veteranos: nem sempre é preciso correr atrás da novidade para se divertir. Já quem sonha com GTA 6 precisa decidir entre jogar em um console atual ou ter paciência até ele desembarcar no PC."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking/",
+  "date": "2026-12-30T14:11:00.000Z",
+  "written": "2027-01-01T12:59:30.192Z"
  },
  "moore-threads-lanca-mtagr-rival-chines-do-dlss-com-upscaling-por-ia-e": {
   "title": "China entra na briga do DLSS: conheça o MTAGR, que usa IA para turbinar jogos",

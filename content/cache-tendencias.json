@@ -1,136 +1,219 @@
 {
- "updated": "2027-01-01T09:59:40.791Z",
+ "updated": "2027-01-01T12:59:38.781Z",
  "searches": [
   {
-   "term": "luiz araújo",
-   "traffic": "100+",
+   "term": "míssil",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores",
-     "url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-     "source": "ESPN Brasil"
+     "title": "O que os chips de um míssil russo derrubado na Finlândia podem revelar sobre a tese de falha técnica",
+     "url": "https://www.gazetadopovo.com.br/mundo/o-que-os-chips-de-um-missil-russo-derrubado-na-finlandia-podem-revelar-sobre-a-tese-de-falha-tecnica/",
+     "source": "Gazeta do Povo"
     },
     {
-     "title": "Dirigente do Grêmio atualiza situação de Luiz Araújo, do Flamengo: 'Temos conversas'",
-     "url": "https://www.lance.com.br/gremio/dirigente-do-gremio-atualiza-situacao-de-luiz-araujo-do-flamengo-temos-conversas.html",
-     "source": "LANCE!"
-    }
-   ]
-  },
-  {
-   "term": "folha de sp",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
-     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
-     "source": "Estadão"
-    },
-    {
-     "title": "Opinião - Vinicius Torres Freire: Quanto vale para Lula a cabeça de Marina Silva?",
-     "url": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+     "title": "Putin admite que míssil da Rússia invadiu espaço aéreo da Finlândia",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml",
      "source": "Folha de S.Paulo"
     }
    ]
   },
   {
-   "term": "refeição",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Vereador Sargento Leomar critica falta de aviso prévio no aumento do Restaurante Popular e cita risco de pressão na passagem de ônibus",
-     "url": "https://clubenoticia.com.br/vereador-sargento-leomar-critica-falta-de-aviso-previo-no-aumento-do-restaurante-popular-e-cita-risco-de-pressao-na-passagem-de-onibus/",
-     "source": "Clube Notícia"
-    },
-    {
-     "title": "Restaurante Popular anuncia aumento de 50% na refeição",
-     "url": "https://patosnoticias.com.br/restaurante-popular-anuncia-aumento-de-50-na-refeicao/",
-     "source": "Patos Notícias"
-    }
-   ]
-  },
-  {
-   "term": "a praça é nossa",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Com aposentaria anunciada, Carlos Alberto de Nóbrega curte sítio",
-     "url": "https://www.midianews.com.br/variedades/com-aposentaria-anunciada-carlos-alberto-de-nobrega-curte-sitio/537797",
-     "source": "MidiaNews"
-    },
-    {
-     "title": "Aos 90 anos, Carlos Alberto de Nóbrega curte piscina em sítio de 40 mil m² após fim de 'A Praça É Nossa'",
-     "url": "https://caras.com.br/casa-dos-famosos/aos-90-anos-carlos-alberto-de-nobrega-curte-piscina-em-sitio-de-40-mil-m%C2%B2-apos-fim-de-a-praca-e-nossa.phtml",
-     "source": "CARAS Brasil"
-    }
-   ]
-  },
-  {
-   "term": "hoje e feriado",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
-     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Entenda se dia 31 de dezembro é feriado ou ponto facultativo",
-     "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/31-de-dezembro-e-feriado-ou-ponto-facultativo-entenda-1.3814936",
-     "source": "Diário do Nordeste"
-    }
-   ]
-  },
-  {
-   "term": "salário mínimo",
+   "term": "imposto split payment",
    "traffic": "2000+",
    "news": [
     {
-     "title": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
-     "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
-     "source": "G1"
+     "title": "Comunicado Conjunto RFB/CGIBS — Receita Federal",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+     "source": "Governo Federal"
     },
     {
-     "title": "Salário mínimo, aposentadoria, MEI e investimentos: O que muda a partir de 1º de janeiro de 2027",
-     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/",
-     "source": "CNN Brasil"
+     "title": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+     "source": "G1"
     }
    ]
   },
   {
-   "term": "dodf",
+   "term": "raúl castro",
    "traffic": "200+",
    "news": [
     {
-     "title": "Codhab habilita 259 candidatos para Programa Habitacional do DF",
-     "url": "https://www.metropoles.com/distrito-federal/codhab-habilita-259-candidatos-para-programa-habitacional-do-df",
-     "source": "Metrópoles"
+     "title": "Raúl Castro fala pela 1ª vez após ataque dos EUA a Cuba, mas não o menciona",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/raul-castro-fala-pela-1-vez-apos-ataque-dos-eua-mas-nao-o-menciona.ghtm",
+     "source": "UOL Notícias"
     },
     {
-     "title": "Codhab habilita 259 candidatos no Programa Habitacional do DF",
-     "url": "https://www.diariogoianiense.com.br/noticia/codhab-habilita-259-candidatos-no-programa-habitacional-do-df",
-     "source": "Diário Goianiense"
+     "title": "Irmão de Fidel, Raúl Castro pediu à família que o mate se EUA tentarem capturá-lo",
+     "url": "https://noticias.r7.com/internacional/irmao-de-fidel-raul-castro-pediu-a-familia-que-o-mate-se-eua-tentarem-captura-lo-30122026/",
+     "source": "R7"
     }
    ]
   },
   {
-   "term": "dia 1 de janeiro é feriado",
-   "traffic": "500+",
+   "term": "zagueiro",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Réveillon de Fortaleza 2027 tem horários definidos para shows nos três polos da festa",
-     "url": "https://www.fortaleza.ce.gov.br/noticias/reveillon-de-fortaleza-2027-tem-horarios-definidos-para-shows-nos-tres-polos-da-festa",
-     "source": "Prefeitura de Fortaleza"
+     "title": "Quem é o zagueiro que busca ir na contramão dos crias da base no Flamengo",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2027/01/01/quem-e-o-zagueiro-que-busca-ir-na-contramao-dos-crias-da-base-no-flamengo.ghtm",
+     "source": "UOL"
     },
     {
-     "title": "Frota de ônibus em Fortaleza é reforçada para festas de Réveillon",
-     "url": "https://g1.globo.com/ce/ceara/videos-cetv-2-edicao/video/frota-de-onibus-em-fortaleza-e-reforcada-para-festas-de-reveillon-15375878.ghtml",
+     "title": "Corinthians acerta venda parcelada de zagueiro ao Vitória",
+     "url": "https://www.meutimao.com.br/noticias-do-corinthians/546857/corinthians-acerta-venda-parcelada-de-zagueiro-ao-vitoria",
+     "source": "Meu Timão"
+    }
+   ]
+  },
+  {
+   "term": "previsão do tempo torres",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Previsão do tempo hoje para São José do Ouro (RS): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-jose-do-ouro-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Previsão do tempo hoje para Torres (RS): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-torres-rs-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "corinthians futebol clube",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Nove jogadores encerram contrato com o Corinthians; veja quem pode seguir em 2027",
+     "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/nove-jogadores-encerram-contrato-com-o-corinthians-veja-quem-pode-seguir-em-2027.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Corinthians chega ao último dia de 2026 com nove saídas confirmadas no elenco",
+     "url": "https://www.cartacapital.com.br/esporte/corinthians-chega-ao-ultimo-dia-de-2026-com-nove-saidas-confirmadas-no-elenco/",
+     "source": "CartaCapital"
+    }
+   ]
+  },
+  {
+   "term": "millwall x wolves",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Millwall x Wolves: Wolves, 3º com 44 pontos, joga no The Den",
+     "url": "https://www.spacemoney.com.br/esportes/millwall-x-wolves-onde-assistir/",
+     "source": "SpaceMoney"
+    }
+   ]
+  },
+  {
+   "term": "previsão",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Previsão do tempo hoje para Aquidabã (SE): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
+     "url": "https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-aquidaba-se-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Previsão do tempo hoje para Lagarto (SE): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
+     "url": "https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-lagarto-se-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
      "source": "G1"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Smartwatches em promoção: veja uma seleção de modelos robustos e conectados na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/01/reviews/smartwatches-em-promocao-veja-uma-selecao-de-modelos-robustos-e-conectados-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T12:20:00.000Z",
+   "desc": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. Reunimos três modelos disponíveis na Amazon com recursos que vão desde resistência grau militar até telas full touch modernas — opções para diferentes perfis e necessidades. Confira cada um abaixo. Smartwatch com GPS, Grau Militar e…",
+   "deal": true
+  },
+  {
+   "title": "BIOS vs. UEFI: entenda as diferenças entre os firmwares e saiba qual seu PC usa",
+   "url": "https://canaltech.com.br/hardware/bios-vs-uefi-entenda-as-diferencas/",
+   "source": "Canaltech",
+   "date": "2027-01-01T12:00:08.000Z",
+   "desc": "Quem já precisou formatar o PC, ativar o perfil XMP da memória RAM ou ajustar a velocidade das ventoinhas, certamente esbarrou na sigla BIOS. Apesar de o termo ainda ser o mais popular no dia a dia, inclusive sendo usado por fabricantes em manuais e menus, a verdade é que praticamente nenhum computador moderno utiliza…",
+   "deal": false
+  },
+  {
+   "title": "Hora de trocar de iPhone: veja uma seleção com os melhores modelos em oferta na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/01/reviews/hora-de-trocar-de-iphone-veja-uma-selecao-com-os-melhores-modelos-em-oferta-na-amazon/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T12:00:00.000Z",
+   "desc": "Se você está pensando em renovar o smartphone, este é um bom momento para dar uma olhada nas ofertas de iPhones disponíveis na Amazon. Reunimos três opções da Apple — incluindo o iPhone 16e e o iPhone 15 — para facilitar sua escolha e te levar direto ao melhor negócio. Apple iPhone 16e de 128 […]",
+   "deal": true
+  },
+  {
+   "title": "Galaxy A07 ou A17? Veja uma seleção de smartphones Samsung em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/01/reviews/galaxy-a07-ou-a17-veja-uma-selecao-de-smartphones-samsung-em-promocao-na-amazon-48/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T11:40:00.000Z",
+   "desc": "Se você está de olho em um smartphone Samsung com bom custo-benefício, a Amazon tem algumas opções interessantes em promoção agora. Reunimos três modelos da linha Galaxy — entre o A07 e o A17, com variações de memória e armazenamento — para facilitar a sua escolha. Veja os destaques abaixo. Samsung Galaxy A07 — 128GB,…",
+   "deal": true
+  },
+  {
+   "title": "Calendário astronômico: janeiro terá superlua, chuva de meteoros e encontros entre astros",
+   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/calendario-astronomico-janeiro-tera-superlua-chuva-de-meteoros-e-encontros-entre-astros/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T11:30:00.000Z",
+   "desc": "Primeiro mês de 2027 reserva aproximações entre a Lua e planetas, passagem de Vênus por seu maior afastamento aparente do Sol e outros fenômenos para observar no céu",
+   "deal": false
+  },
+  {
+   "title": "Transforme sua TV com os melhores dispositivos de streaming em promoção",
+   "url": "https://olhardigital.com.br/2027/01/01/reviews/transforme-sua-tv-com-os-melhores-dispositivos-de-streaming-em-promocao-16/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T11:20:00.000Z",
+   "desc": "Se você ainda assiste TV sem um dispositivo de streaming, está perdendo uma experiência muito melhor. Separamos três ótimas opções em promoção — entre Amazon Fire TV e Roku — para quem quer praticidade, qualidade de imagem e acesso fácil aos principais aplicativos. Confira. Amazon Fire TV Stick HD — modelo mais…",
+   "deal": true
+  },
+  {
+   "title": "Hora de renovar a sala: Smart TVs 4K em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/01/reviews/hora-de-renovar-a-sala-smart-tvs-4k-em-promocao-na-amazon-114/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T11:00:28.000Z",
+   "desc": "Se você está pensando em trocar a televisão de casa, este é um bom momento para dar uma olhada no que a Amazon tem disponível. Reunimos três Smart TVs 4K — de marcas como LG e Hisense — com tecnologias que vão de processamento com inteligência artificial a suporte a HDR10+ e Dolby Atmos. Confira […]",
+   "deal": true
+  },
+  {
+   "title": "Muse da Meta pode roubar seus dados? Veja como se proteger",
+   "url": "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/",
+   "source": "Canaltech",
+   "date": "2027-01-01T11:00:00.000Z",
+   "desc": "O Muse, agente pessoal de inteligência artificial (IA) da Meta, pode acessar seus e-mails, consultar sua agenda de compromissos e até memorizar seus hábitos e preferências pessoais. A quantidade de informações à disposição da ferramenta, no entanto, acendeu um alerta sobre a privacidade dos usuários. Em 11 de…",
+   "deal": false
+  },
+  {
+   "title": "Jogos de hoje (01/01/27): onde assistir futebol ao vivo e horários das partidas",
+   "url": "https://olhardigital.com.br/2027/01/01/internet-e-redes-sociais/jogos-de-hoje-01-01-27-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T11:00:00.000Z",
+   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (01/01/27) do futebol do Brasil e do mundo na TV e no streaming",
+   "deal": false
+  },
+  {
+   "title": "Ano novo, direção nova: 7 resoluções para cumprir no trânsito em 2027",
+   "url": "https://canaltech.com.br/carros/ano-novo-direcao-nova-7-resolucoes-para-cumprir-no-transito-em-2027/",
+   "source": "Canaltech",
+   "date": "2027-01-01T10:01:00.000Z",
+   "desc": "Todo começo de ano é marcado por promessas de mudança. Tem gente que decide fazer exercícios, economizar dinheiro, viajar mais ou abandonar velhos hábitos. Mas existe uma lista de resoluções que também merece espaço: aquelas que podem transformar a maneira como dirigimos no dia a dia. No trânsito, atitudes…",
+   "deal": false
+  },
+  {
+   "title": "Voyager 1 volta a enviar dados científicos à Terra após falha e mira feito inédito",
+   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/voyager-1-volta-a-enviar-dados-cientificos-a-terra-apos-falha-e-mira-feito-inedito/",
+   "source": "Olhar Digital",
+   "date": "2027-01-01T10:00:00.000Z",
+   "desc": "Esta foi a terceira vez na história da missão que a Voyager 1 deixou de transmitir dados à Terra",
+   "deal": false
+  },
   {
    "title": "IA analisa fala e prevê Alzheimer com 78,5% de precisão, diz estudo",
    "url": "https://olhardigital.com.br/2027/01/01/medicina-e-saude/ia-analisa-fala-e-preve-alzheimer-com-785-de-precisao-diz-estudo/",
@@ -153,30 +236,6 @@
    "source": "Olhar Digital",
    "date": "2027-01-01T09:00:00.000Z",
    "desc": "Em qual fase a Lua está hoje, 1º de janeiro de 2027? Confira e veja o calendário completo do mês",
-   "deal": false
-  },
-  {
-   "title": "Al-Nassr x Al-Hilal: onde assistir, horário e escalações do jogo do Campeonato Saudita",
-   "url": "https://olhardigital.com.br/2027/01/01/internet-e-redes-sociais/al-nassr-x-al-hilal-onde-assistir-horario-e-escalacoes-do-jogo-do-campeonato-saudita/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T08:30:00.000Z",
-   "desc": "Confira onde assistir, horário e prováveis escalações de Al-Nassr e Al-Hilal; o duelo é válido pela 17ª rodada da Campeonato Saudita",
-   "deal": false
-  },
-  {
-   "title": "Fases da Lua em janeiro de 2027: veja datas e horários",
-   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/fases-da-lua-em-janeiro-de-2027-veja-datas-e-horarios/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T08:07:00.000Z",
-   "desc": "As fases da Lua no mês de janeiro de 2027 começam no dia 7, com a Lua Nova, às 17h24 (pelo horário de Brasília)",
-   "deal": false
-  },
-  {
-   "title": "Eclipses, superluas e alinhamentos planetários: o que observar no céu em 2027",
-   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/eclipses-superluas-e-alinhamentos-planetarios-o-que-observar-no-ceu-em-2027/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T07:45:00.000Z",
-   "desc": "O céu de 2027 terá eclipses solares e lunares, superluas, chuvas de meteoros e desfiles de planetas. Confira as datas dos principais eventos",
    "deal": false
   },
   {
@@ -220,14 +279,6 @@
    "deal": true
   },
   {
-   "title": "Cientistas trabalham para redefinir o segundo com relógios atômicos milhares de vezes mais precisos",
-   "url": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/definicao-de-segundo/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T19:48:58.000Z",
-   "desc": "Nova geração de relógios ópticos promete revolucionar a medição do tempo a partir de 2030, com impactos na exploração espacial, nas telecomunicações, no GPS e em sistemas essenciais para o funcionamento da sociedade",
-   "deal": false
-  },
-  {
    "title": "10 jogos que floparam forte em 2026",
    "url": "https://canaltech.com.br/games/jogos-floparam-forte-2026/",
    "source": "Canaltech",
@@ -236,35 +287,11 @@
    "deal": false
   },
   {
-   "title": "Mega da Virada: quanto rende o prêmio de R$ 1 bilhão?",
-   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-quanto-renderia-o-premio-de-r-1-bilhao/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T18:45:00.000Z",
-   "desc": "Sorteio da Mega-Sena da Virada será realizado no dia 1º de janeiro e vai entregar o maior prêmio da história",
-   "deal": false
-  },
-  {
-   "title": "App e site da Caixa apresentam instabilidade a poucas horas do fim das apostas da Mega da Virada",
-   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/app-e-site-da-caixa-apresentam-instabilidade-a-poucas-horas-do-fim-das-apostas-da-mega-da-virada/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T18:00:12.000Z",
-   "desc": "Em nota, a Caixa informou que \"os canais digitais de apostas registram elevado volume de acessos simultâneos\"",
-   "deal": false
-  },
-  {
    "title": "10 novidades que chegaram ao Instagram em 2026",
    "url": "https://canaltech.com.br/apps/10-novidades-que-chegaram-ao-instagram-em-2026/",
    "source": "Canaltech",
    "date": "2026-12-31T18:00:00.000Z",
    "desc": "O Instagram mudou bastante em 2026 com novas ferramentas e até uma assinatura paga com recursos exclusivos. A base do app ainda é a mesma, mas existem mais opções para editar vídeos e personalizar o feed. Outra novidade importante na rede social é o retorno aos vídeos longos na horizontal, com direito a um novo…",
-   "deal": false
-  },
-  {
-   "title": "Robôs humanoides podem render mais que carros elétricos, aposta CEO da XPeng",
-   "url": "https://olhardigital.com.br/2026/12/31/pro/robos-humanoides-da-xpeng/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T17:55:35.000Z",
-   "desc": "Executivo prevê que divisão de robótica supere os lucros da área automotiva em três ou quatro anos. Empresa chinesa planeja iniciar produção em larga escala do robô IRON em janeiro de 2027 e mira aplicações comerciais",
    "deal": false
   },
   {
@@ -289,14 +316,6 @@
    "source": "Canaltech",
    "date": "2026-12-31T16:00:04.000Z",
    "desc": "O iPhone 16e de 128 GB foi um dos destaques entre os celulares da Apple na Black Friday de 2026. O aparelho chegou a R$ 2.856 no Pix, mas depois da temporada de descontos, o preço subiu. Hoje, ainda é possível encontrar ofertas abaixo dos R$ 3.300. Na reta final de dezembro, o modelo aparece por cerca de R$ 3.199 no…",
-   "deal": false
-  },
-  {
-   "title": "Mega da virada: até que horas posso apostar?",
-   "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-ate-que-horas-posso-apostar/",
-   "source": "Olhar Digital",
-   "date": "2026-12-31T16:00:00.000Z",
-   "desc": "Para este ano, a Caixa estima que o prêmio da Mega-Sena da Virada alcançará o maior valor da história",
    "deal": false
   },
   {
@@ -836,35 +855,11 @@
    "deal": true
   },
   {
-   "title": "Redmi pode lançar celular com tela 16:9, chip potente e bateria grande",
-   "url": "https://canaltech.com.br/smartphone/redmi-pode-lancar-celular-com-tela-169-chip-potente-e-bateria-grande/",
-   "source": "Canaltech",
-   "date": "2026-12-30T11:34:20.000Z",
-   "desc": "A Redmi pode estar preparando seu primeiro celular com tela larga no formato 16:9. Segundo um vazamento publicado na China, o aparelho teria painel OLED de aproximadamente 6,3 a 6,4 polegadas, bordas finas e simétricas e uma bateria de grande capacidade. O projeto ainda está em fase inicial de testes e não teve seu…",
-   "deal": true
-  },
-  {
    "title": "Google afirma que hacker acessou códigos de dois modelos de IA",
    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
    "source": "g1 Tecnologia",
    "date": "2026-12-30T11:08:28.000Z",
    "desc": "Foto de arquivo mostra a sede do Google na Califórnia, nos EUA Marcio Jose Sanchez/AP Um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29). Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro em um…",
-   "deal": false
-  },
-  {
-   "title": "WhatsApp ganha animação de Ano Novo 2027 com globo e confetes; veja como ativar",
-   "url": "https://canaltech.com.br/apps/whatsapp-ganha-animacao-de-ano-novo-2027-com-globo-e-confetes-veja-como-ativar/",
-   "source": "Canaltech",
-   "date": "2026-12-30T11:01:00.000Z",
-   "desc": "O WhatsApp começou a liberar uma animação especial de Ano Novo que exibe um globo espelhado com o número 2027 e espalha confetes coloridos pela tela das conversas. O efeito pode ser ativado ao reagir a uma mensagem com um emoji específico. Segundo o portal WABetaInfo, que identificou a mudança nesta terça-feira (29),…",
-   "deal": false
-  },
-  {
-   "title": "O que eu gostaria de ver nos próximos dez anos dos esports na América Latina",
-   "url": "https://canaltech.com.br/games/o-que-eu-gostaria-de-ver-nos-proximos-dez-anos-dos-esports-na-america-latina/",
-   "source": "Canaltech",
-   "date": "2026-12-30T11:00:04.000Z",
-   "desc": "Já entrei em campeonato de CS sabendo que ia perder. E, se você me perguntar se vale a pena juntar mais quatro amigos para jogar um campeonato desses, vou falar para jogar. É assim que você melhora. Tem coisa que você faz dez vezes no treino e dá certo nas dez. Aí você pega um time melhor que o seu, tenta fazer a…",
    "deal": false
   },
   {
@@ -1122,17 +1117,25 @@
    "date": "2026-12-25T17:15:24.000Z",
    "desc": "Papa Leão XIV faz alerta sobre IA e guerras globais O rei Charles III fez um apelo nesta sexta-feira (25) para que os avanços tecnológicos não \"ofusquem\" a humanidade das pessoas em sua tradicional mensagem de Natal, na qual mencionou as mudanças provocadas pela inteligência artificial (IA) e as preocupações geradas…",
    "deal": false
-  },
-  {
-   "title": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-   "url": "https://g1.globo.com/mundo/noticia/2026/12/25/papa-leao-faz-alerta-de-natal-sobre-ia-e-guerras-globais.ghtml",
-   "source": "g1 Tecnologia",
-   "date": "2026-12-25T12:01:53.000Z",
-   "desc": "Papa Leão XIV pede que mundo \"desperte\" para riscos da inteligência artificial O papa Leão XIV exortou o mundo, em uma fervorosa mensagem de Natal nesta sexta-feira, a \"despertar\" para os riscos da inteligência artificial e para o sofrimento humano na Ucrânia e em Gaza. ✅ Siga o canal de notícias internacionais do g1…",
-   "deal": true
   }
  ],
  "puladas": {
+  "jogos-de-hoje-01-01-27-onde-assistir-futebol-ao-vivo-e-horarios-das-pa": {
+   "motivo": "não escrita na rodada",
+   "em": "2027-01-01T12:59:30.195Z"
+  },
+  "smartwatches-em-promocao-veja-uma-selecao-de-modelos-robustos-e-conect": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-01T12:58:58.365Z"
+  },
+  "hora-de-trocar-de-iphone-veja-uma-selecao-com-os-melhores-modelos-em-o": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-01T12:58:58.365Z"
+  },
+  "galaxy-a07-ou-a17-veja-uma-selecao-de-smartphones-samsung-em-promocao": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-01T12:58:58.365Z"
+  },
   "galaxy-a57-qual-e-o-preco-justo-depois-da-black-friday": {
    "motivo": "não escrita na rodada",
    "em": "2027-01-01T09:59:23.402Z"
