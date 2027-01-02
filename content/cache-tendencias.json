@@ -1,72 +1,171 @@
 {
- "updated": "2027-01-02T15:59:30.334Z",
+ "updated": "2027-01-02T18:59:18.199Z",
  "searches": [
   {
-   "term": "consultar ipva 2027",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "IPVA, multas e pedágio: veja o que muda para motoristas de Pernambuco em 2027",
-     "url": "https://www.folhape.com.br/colunistas/fmotors/ipva-multas-e-pedagio-veja-o-que-muda-para-motoristas-de-pernambuco-em-2027/61661/",
-     "source": "Folha PE"
-    },
-    {
-     "title": "IPVA 2027 com até 30% de desconto: como funciona o maior abatimento do Brasil no Amazonas",
-     "url": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-amazonas-desconto-30-por-cento-bom-condutor-aliquota-calendario/",
-     "source": "Quatro Rodas"
-    }
-   ]
-  },
-  {
-   "term": "bruna griphao",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Bela Gil mostra fotos de viagem com Anitta à Tailândia: 'Te amo'",
-     "url": "https://www.uol.com.br/splash/noticias/2026/12/31/bela-gil-mostra-fotos-de-viagem-com-anitta-a-tailandia-te-amo.ghtm",
-     "source": "UOL"
-    },
-    {
-     "title": "Após nove anos de shows na virada, Anitta escolhe a Tailândia para receber 2027",
-     "url": "https://www.portalin.com.br/cena/apos-nove-anos-de-shows-na-virada-anitta-escolhe-a-tailandia-para-receber-2027/",
-     "source": "Portal IN - Pompeu Vasconcelos"
-    }
-   ]
-  },
-  {
-   "term": "loide augusto",
-   "traffic": "100+",
-   "news": [
-    {
-     "title": "Loide Augusto publica indireta sobre futuro no Vasco: 'Desempregado'",
-     "url": "https://www.lance.com.br/vasco/loide-augusto-publica-indireta-sobre-futuro-no-vasco-desempregado.html",
-     "source": "LANCE!"
-    },
-    {
-     "title": "Loide Augusto: 'Vasco sempre me tratou bem e não quero, de forma alguma, criar polêmicas ou prejudicar a imagem do clube'",
-     "url": "https://www.netvasco.com.br/nv/399249/loide-augusto-vasco-sempre-me-tratou-bem-e-nao-quero-de-forma-alguma-criar-polemicas-ou-prejudicar-a-imagem-do-clube",
-     "source": "netvasco"
-    }
-   ]
-  },
-  {
-   "term": "signos",
+   "term": "pedro henrique flamengo",
    "traffic": "200+",
    "news": [
     {
-     "title": "Horóscopo do dia: previsão para os 12 signos em 02/01/2027",
-     "url": "https://www.cartacapital.com.br/astrologia/horoscopo-do-dia-previsao-para-os-12-signos-em-02-01-2027/",
-     "source": "CartaCapital"
+     "title": "Reforço do Flamengo para 2027 foi comprado em abril (e ainda não estreou)",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2027/01/02/reforco-do-flamengo-para-2027-foi-comprado-em-abril-e-ainda-nao-estreou.ghtm",
+     "source": "UOL"
     },
     {
-     "title": "Tarô de hoje (02/01): olhe para o passado com carinho",
-     "url": "https://claudia.abril.com.br/astrologia/taro-dia-02-01/",
-     "source": "CLAUDIA - o sentido feminino"
+     "title": "Quem é a joia comprada em 2026 que vai reforçar o Flamengo em 2027",
+     "url": "https://www.dgabc.com.br/Noticia/4377443/quem-e-a-joia-comprada-em-2026-que-vai-reforcar-o-flamengo-em-2027",
+     "source": "Diário do Grande ABC"
+    }
+   ]
+  },
+  {
+   "term": "inss aposentadoria",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Aposentadoria fica mais difícil em 2027? Entenda as novas regras e como calcular o benefício",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/aposentadoria-entenda-como-calcular.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Regras de aposentadoria do INSS ficam mais rigorosas a partir de hoje",
+     "url": "https://www.campograndenews.com.br/economia/regras-de-aposentadoria-do-inss-ficam-mais-rigorosas-a-partir-de-hoje",
+     "source": "Campo Grande News"
+    }
+   ]
+  },
+  {
+   "term": "sport recife x decisão",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Sport x Decisão: onde assistir ao vivo, horário e escalações",
+     "url": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/noticia/2027/01/02/sport-x-decisao-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "source": "ge"
+    },
+    {
+     "title": "Pernambucano 2027 terá transmissão em todos os 53 jogos",
+     "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=12941",
+     "source": "Federação Pernambucana de Futebol"
+    }
+   ]
+  },
+  {
+   "term": "uraci cardoso",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Morre Uraci Cardoso, percussionista que tocava com Zeca Pagodinho",
+     "url": "https://www.uol.com.br/splash/noticias/2027/01/02/morre-musico-que-acompanhava-zeca-pagodinho-desde-inicio-da-carreira.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Morre Uraci Cardoso, sambista e músico da banda de Zeca Pagodinho",
+     "url": "https://www.metropoles.com/celebridades/morre-uraci-cardoso-sambista-e-musico-da-banda-de-zeca-pagodinho",
+     "source": "Metrópoles"
+    }
+   ]
+  },
+  {
+   "term": "thays foi encontrada",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Caso Thays: mototaxista confessa morte de estudante desaparecida em viagem do Recife para João Pessoa",
+     "url": "https://g1.globo.com/pe/pernambuco/noticia/2027/01/02/caso-thays-mototaxista-confessa-morte-de-estudante-desaparecida-em-viagem-do-recife-para-joao-pessoa.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Mototaxista confessa morte de Thays e buscas pelo corpo continuam",
+     "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/02/mototaxista-confessa-morte-de-thays-buscas-pelo-corpo-continuam.ghtm",
+     "source": "UOL Notícias"
+    }
+   ]
+  },
+  {
+   "term": "repórter",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/02/video-reporter-atingida-bombardeio-iraque.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Iraque acusa EUA e Israel por ataques com 47 mortos",
+     "url": "https://www.gazetadopovo.com.br/mundo/iraque-acusa-eua-e-israel-por-ataques-que-deixaram-ao-menos-47-mortos-e-decreta-tres-dias-de-luto/",
+     "source": "Gazeta do Povo"
+    }
+   ]
+  },
+  {
+   "term": "valentino rossi",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Valentino Rossi muda nome da sua equipe de MotoGP",
+     "url": "https://motorsport.uol.com.br/motogp/news/valentino-rossi-muda-nome-da-sua-equipe-de-motogp/10886034/",
+     "source": "Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy"
+    }
+   ]
+  },
+  {
+   "term": "cauã reymond",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Cauã Reymond reata romance com modelo 19 anos mais jovem, diz jornal",
+     "url": "https://www.uol.com.br/splash/noticias/2027/01/02/caua-reymond-reata-romance-com-modelo-19-anos-mais-jovem-diz-jornal.ghtm",
+     "source": "UOL"
+    },
+    {
+     "title": "Quem é Luana Mandarino, a morena flagrada com Cauã Reymond no Réveillon",
+     "url": "https://entretenimento.r7.com/famosos-e-tv/quem-e-luana-mandarino-a-morena-flagrada-com-caua-reymond-na-vespera-do-reveillon-02012027/",
+     "source": "R7 Entretenimento"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Cadeia de pensamento (Chain-of-Thought): como pesquisadores monitoram as decisões de uma IA",
+   "url": "https://canaltech.com.br/inteligencia-artificial/cadeia-de-pensamento-chain-of-thought-como-pesquisadores-monitoram-as-decisoes-de-uma-ia/",
+   "source": "Canaltech",
+   "date": "2027-01-02T18:00:05.000Z",
+   "desc": "A técnica de cadeia de pensamento (Chain-of-Thought, ou CoT, na sigla em inglês) envolve fazer uma IA detalhar todo o processo usado para chegar a uma resposta específica. O método normalmente é usado para refinar as respostas da IA e atingir melhores resultados em tarefas muito complexas. Por padrão, alguns modelos…",
+   "deal": false
+  },
+  {
+   "title": "EUA usam ‘mãe de todas as bombas’ contra o Irã; conheça a arma",
+   "url": "https://olhardigital.com.br/2027/01/02/pro/eua-usam-mae-de-todas-as-bombas-contra-o-ira-conheca-a-arma/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T18:00:00.000Z",
+   "desc": "A bomba GBU-43/B é uma das armas convencionais mais poderosas do arsenal do exército dos Estados Unidos",
+   "deal": false
+  },
+  {
+   "title": "Startup desenvolve modelo de inteligência artificial com apenas quatro pessoas em 2 meses",
+   "url": "https://olhardigital.com.br/2027/01/02/inteligencia-artificial/inteligencia-artificial-statup/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T17:18:09.000Z",
+   "desc": "River AI apresenta modelo com 2,66 trilhões de parâmetros e aposta em uma arquitetura mais eficiente para reduzir custos de desenvolvimento e ampliar o acesso à inteligência artificial avançada",
+   "deal": false
+  },
+  {
+   "title": "12 jogos mais esperados para 2027",
+   "url": "https://canaltech.com.br/games/jogos-mais-esperados-para-2027/",
+   "source": "Canaltech",
+   "date": "2027-01-02T17:00:01.000Z",
+   "desc": "O ano de 2026 foi grandioso para os jogadores, com títulos como GTA 6, The Legend of Zelda: Ocarina of Time, 007 First Light e Resident Evil Requiem — todos eles elevaram o patamar de grandes franquias e conquistaram o coração de milhões de fãs. Mesmo com a barra lá em cima, tudo indica que os próximos meses serão de…",
+   "deal": false
+  },
+  {
+   "title": "Pensando em comprar o BigMe B6? Veja como ele se sai contra o Kindle Colorsoft",
+   "url": "https://canaltech.com.br/e-reader/pensando-em-comprar-o-bigme-b6-veja-como-ele-se-sai-contra-o-kindle-colorsoft/",
+   "source": "Canaltech",
+   "date": "2027-01-02T16:00:00.000Z",
+   "desc": "O BigMe B6 é uma alternativa interessante para quem procura um leitor de livros digitais com tela colorida. Equipado com Android, o aparelho permite que você tenha acesso a diversas plataformas de leitura sem precisar se limitar à loja de uma única empresa. Mas, se você já pesquisou um pouco sobre o aparelho, é bem…",
+   "deal": false
+  },
   {
    "title": "Starlink: nova antena surge no app para brasileiros. Vem aí?",
    "url": "https://tecnoblog.net/noticias/starlink-nova-antena-surge-no-app-para-brasileiros-vem-ai/",
@@ -74,6 +173,14 @@
    "date": "2027-01-02T15:43:55.000Z",
    "desc": "Modelo Mini 2 tem bateria integrada. Brasil está fora da lista de países com pré-venda.",
    "deal": false
+  },
+  {
+   "title": "Smartwatches em promoção: veja uma seleção para monitorar sua saúde com estilo",
+   "url": "https://olhardigital.com.br/2027/01/02/reviews/smartwatches-em-promocao-veja-uma-selecao-para-monitorar-sua-saude-com-estilo/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T15:40:00.000Z",
+   "desc": "Se você está pensando em investir em um smartwatch para monitorar sua saúde, receber notificações no pulso ou simplesmente modernizar o visual, este é um bom momento para dar uma olhada nas ofertas disponíveis na Amazon. Reunimos três opções que valem a atenção — com designs variados e recursos para diferentes perfis…",
+   "deal": true
   },
   {
    "title": "GTA VI no Xbox e mais: seleção de jogos em promoção na Amazon",
@@ -156,36 +263,12 @@
    "deal": true
   },
   {
-   "title": "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em oferta na Amazon",
-   "url": "https://olhardigital.com.br/2027/01/02/reviews/hora-de-dar-um-upgrade-no-armazenamento-ssds-nvme-gen4-em-oferta-na-amazon-2/",
-   "source": "Olhar Digital",
-   "date": "2027-01-02T13:20:00.000Z",
-   "desc": "Se o seu computador anda lento ou você simplesmente quer aproveitar o máximo do hardware que tem, essa é uma boa hora para investir em armazenamento rápido. Reunimos três opções de SSDs NVMe Gen4 que estão em oferta na Amazon — todas com interface M.2 2280 e velocidades que deixam os HDs tradicionais no passado. […]",
-   "deal": true
-  },
-  {
    "title": "10 animes mais aguardados para 2027",
    "url": "https://canaltech.com.br/entretenimento/animes-mais-aguardados-2027/",
    "source": "Canaltech",
    "date": "2027-01-02T13:00:05.000Z",
    "desc": "O ano de 2027 se aproxima e, com ele, novos animes que chegarão às telinhas de todos. Seja você assinante da Crunchyroll, Netflix, Prime Video, seja de outras plataformas, não vão faltar novidades para os fãs nos próximos meses. Após estreias intensas e batalhas emblemáticas, as temporadas vindouras não vão…",
    "deal": false
-  },
-  {
-   "title": "Hora de renovar o setup: seleção de notebooks em promoção na Amazon",
-   "url": "https://olhardigital.com.br/2027/01/02/reviews/hora-de-renovar-o-setup-selecao-de-notebooks-em-promocao-na-amazon-4/",
-   "source": "Olhar Digital",
-   "date": "2027-01-02T13:00:00.000Z",
-   "desc": "Se você está pensando em trocar de notebook ou presentear alguém com um computador novo, a Amazon reúne algumas boas opções em promoção agora. Separamos três produtos da categoria — entre notebooks e acessórios — que valem a atenção de quem busca desempenho, portabilidade ou praticidade no dia a dia. Samsung Galaxy…",
-   "deal": true
-  },
-  {
-   "title": "Notebooks gamer em promoção: confira uma seleção imperdível na Amazon",
-   "url": "https://olhardigital.com.br/2027/01/02/reviews/notebooks-gamer-em-promocao-confira-uma-selecao-imperdivel-na-amazon-3/",
-   "source": "Olhar Digital",
-   "date": "2027-01-02T12:40:00.000Z",
-   "desc": "Se você está em busca de um notebook gamer para turbinar suas sessões de jogo — ou até para trabalho pesado —, a Amazon reúne agora uma boa seleção de modelos com hardware robusto e preços competitivos. Reunimos três opções que valem atenção: há modelos com RTX 3050, RTX 4050, processadores AMD e Intel, e […]",
-   "deal": true
   },
   {
    "title": "PC gamer ideal e barato para rodar tudo em 2027",
@@ -652,30 +735,6 @@
    "deal": true
   },
   {
-   "title": "Citroën derruba preços do Aircross e SUV sai mais em conta que Chevrolet Tracker",
-   "url": "https://canaltech.com.br/carros/citroen-derruba-precos-do-aircross-e-suv-sai-mais-em-conta-que-chevrolet-tracker/",
-   "source": "Canaltech",
-   "date": "2026-12-30T20:00:09.000Z",
-   "desc": "Ainda dá tempo de encerrar o ano de carro novo. A Citro&euml;n está oferecendo descontos de mais de R$ 20 mil para as linhas 2026 e 2027 do Aircross de sete lugares, com bônus na entrega de um usado na troca e condições especiais para compras à vista. Como de costume, o CT Auto recomenda que os interessados confiram…",
-   "deal": true
-  },
-  {
-   "title": "Fone de ouvido no calor faz mal? Veja os cuidados com suor e umidade",
-   "url": "https://canaltech.com.br/fone-de-ouvido/fone-de-ouvido-no-calor-faz-mal-veja-os-cuidados-com-suor-e-umidade/",
-   "source": "Canaltech",
-   "date": "2026-12-30T20:00:09.000Z",
-   "desc": "Usar fones de ouvido em dias muito quentes não faz mal por si só, mas o acúmulo de suor e umidade pode favorecer o desenvolvimento de infecções e irritações na pele. Além disso, é preciso ter alguns cuidados com os próprios acessórios, mesmo que eles tenham certificação de resistência à água. Esses cuidados devem ser…",
-   "deal": false
-  },
-  {
-   "title": "Stranger Than Heaven, Until Dawn 2 e os lançamentos de jogos em janeiro de 2027",
-   "url": "https://canaltech.com.br/games/lancamentos-jogos-novos-janeiro-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-30T20:00:00.000Z",
-   "desc": "Se 2026 foi um ano intenso nos videogames, o ritmo dos jogos parece não diminuir em janeiro de 2027. Após sucessos como o remake de The Legend of Zelda: Ocarina of Time e GTA 6, o ano novo começará com aventuras que vão manter você preso aos consoles e PC. Um dos grandes destaques dessas primeiras semanas do mês é…",
-   "deal": true
-  },
-  {
    "title": "Galaxy S27 vem aí: saiba a possível data de lançamento",
    "url": "https://tecnoblog.net/noticias/galaxy-s27-vem-ai-saiba-a-possivel-data-de-lancamento/",
    "source": "Tecnoblog",
@@ -1045,6 +1104,14 @@
   }
  ],
  "puladas": {
+  "startup-desenvolve-modelo-de-inteligencia-artificial-com-apenas-quatro": {
+   "motivo": "não escrita na rodada",
+   "em": "2027-01-02T18:59:14.911Z"
+  },
+  "smartwatches-em-promocao-veja-uma-selecao-para-monitorar-sua-saude-com": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-02T18:58:40.228Z"
+  },
   "fones-bluetooth-com-boa-bateria-e-sem-fio-veja-as-melhores-opcoes-em-p": {
    "motivo": "lista de ofertas",
    "em": "2027-01-02T15:58:43.986Z"

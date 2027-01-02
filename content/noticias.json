@@ -1,4 +1,70 @@
 {
+ "startup-desenvolve-modelo-de-inteligencia-artificial-com-apenas-quatro": {
+  "title": "Quatro pessoas, 60 dias: a River AI criou uma IA gigante e vai liberar o modelo para download",
+  "intro": "Criar uma inteligência artificial de ponta costuma ser assunto para empresas enormes. A River AI resolveu testar esse limite: no último dia de 2026, a startup apresentou seu modelo de linguagem, batizado de River-1-Base e feito por um time de quatro pessoas em cerca de dois meses. A conta de computação ficou perto de US$ 7,5 milhões.",
+  "body": [
+   {
+    "h": "Time pequeno, mas nada amador"
+   },
+   "O número de funcionários engana. Quem comanda a empresa é Igor Babuschkin, que ajudou a fundar a xAI com Elon Musk e antes passou pela OpenAI e pelo Google DeepMind. Dinheiro também não falta: em agosto de 2026, a startup levantou US$ 1,1 bilhão, e entre os investidores estão a Nvidia e a divisão de investimentos da AMD.",
+   {
+    "h": "Como um modelo tão grande gasta menos"
+   },
+   "O River-1-Base soma 2,66 trilhões de parâmetros, que são os valores internos ajustados no treinamento e usados para reconhecer padrões e gerar respostas. O truque está em não ligar tudo de uma vez. Com a técnica chamada mistura de especialistas, só as partes mais úteis para cada tarefa entram em ação, algo em torno de 2% do total por unidade de informação processada.",
+   "O treinamento rodou em 2.304 placas da Nvidia. Pelas contas da startup, isso representa mais ou menos metade do esforço computacional gasto no DeepSeek-V4-Pro-Base, rival chinês usado como comparação.",
+   {
+    "h": "O que os testes mostram até agora"
+   },
+   "Nos resultados divulgados, o novato ficou na frente em matemática, com 82,2% contra 71,2% do concorrente. Em ciência de nível de pós-graduação, a vantagem foi menor: 57,1% a 51,5%. A River AI também diz ter ido melhor em programação, mas admite que perde em algumas tarefas que pedem a lembrança de fatos.",
+   "Um cuidado importante: todos esses números vieram da própria criadora. Falta que avaliadores independentes repitam os testes para saber se a vantagem se confirma.",
+   {
+    "h": "Aberto, mas não cabe no seu notebook"
+   },
+   "A empresa pretende liberar os pesos do modelo, ou seja, o conteúdo que define como ele funciona. Com eles, empresas e pesquisadores podem baixar, modificar e adaptar a tecnologia, desde que sigam a licença. A novidade pode agradar em especial à Europa, que procura depender menos de fornecedores de fora e anunciou em dezembro 20 milhões de euros para uma plataforma de IA de código aberto.",
+   "Na prática, porém, são cerca de 5,32 terabytes de arquivos, muito além do que um computador doméstico aguenta rodar. Também não se trata de um rival pronto do ChatGPT ou do Gemini: é uma base, que ainda precisa de treino extra para virar um produto.",
+   {
+    "h": "O que muda para você"
+   },
+   "Por enquanto, nada muda no seu celular ou computador, e não há motivo para trocar de aparelho por causa desse lançamento. O efeito pode vir depois. Se equipes enxutas conseguirem mesmo criar modelos fortes gastando menos, mais empresas poderão oferecer aplicativos e assistentes próprios, e quem usa tecnologia ganha opções além das gigantes de sempre. Antes de assinar qualquer serviço que prometa essa novidade, vale esperar os testes independentes."
+  ],
+  "source": "Olhar Digital",
+  "url": "https://olhardigital.com.br/2027/01/02/inteligencia-artificial/inteligencia-artificial-statup/",
+  "date": "2027-01-02T17:18:09.000Z",
+  "written": "2027-01-02T18:59:18.056Z"
+ },
+ "12-jogos-mais-esperados-para-2027": {
+  "title": "Calendário gamer de 2027: as datas já marcadas e os jogos que ainda fazem mistério",
+  "intro": "Depois de um 2026 que teve até GTA 6, quem joga videogame já pode separar espaço na agenda e no armazenamento. O ano novo começa com lançamento logo em janeiro e reúne remakes, estreias e continuações aguardadas há muito tempo. Organizamos 12 dos principais nomes pela data de chegada, do que já tem dia certo ao que ainda é segredo.",
+  "body": [
+   {
+    "h": "Primeiro semestre: quatro datas para anotar"
+   },
+   "A fila abre em 15 de janeiro com Stranger Than Heaven, do estúdio Ryu Ga Gotoku. O jogo atravessa o Japão entre as décadas de 1920 e 1970, mistura brigas de rua com cenas de cinema e serve de alicerce para a história de Like a Dragon. Sai para PC, PS5 e Xbox Series.",
+   "Em 12 de fevereiro é a vez de Lara Croft. Tomb Raider: Legacy of Atlantis refaz a aventura clássica com visual e jogabilidade atuais, e prepara o terreno para Tomb Raider Catalyst, previsto para 2028.",
+   "Abril traz Final Fantasy VII Revelation, no dia 8, com o desfecho da trilogia de remakes. Além do confronto decisivo com Sephiroth, será possível controlar Cid e Vincent Valentine. Já em 20 de maio, só no PS5, God of War Laufey coloca Faye, esposa de Kratos, no papel principal, com combate acelerado que lembra os jogos da época do PS2.",
+   {
+    "h": "Do meio do ano em diante"
+   },
+   "O remake de The Simpsons: Hit and Run deve sair por volta da metade do ano, e a Activision marcou uma apresentação para 19 de abril. Intergalactic: The Heretic Prophet, criação inédita da Naughty Dog com viagens por planetas hostis, está confirmado para 2027 apenas no PS5, sem dia definido.",
+   "No segundo semestre, a Capcom traz Resident Evil Veronica, que recria a passagem dos irmãos Claire e Chris Redfield pela ilha Rockfort, palco de experimentos da Umbrella.",
+   {
+    "h": "Pokémon em português do Brasil"
+   },
+   "Uma das melhores notícias para o público daqui é Pokémon Ventos e Ondas, a décima geração da série, feita para o Switch 2. Será a primeira totalmente traduzida para o nosso português. Mais novidades são esperadas em 27 de fevereiro, quando se comemora o Pokémon Day.",
+   {
+    "h": "Anunciados, mas ainda sem dia"
+   },
+   "Quatro jogos seguem sem previsão exata. Kingdom Hearts IV leva Sora a mundos inspirados em Zootopia, Viva e Mansão Mal-Assombrada. Xenoblade Genesis, da Monolith Soft, promete um RPG ainda maior no Switch 2. Virtua Fighter Crossroads tenta renovar um clássico da luta. E Armored Core: Prisoner's Vigil, da FromSoftware, deixa os consoles antigos para trás.",
+   {
+    "h": "O que muda para quem vai comprar"
+   },
+   "O catálogo ajuda a escolher o console. God of War Laufey e Intergalactic pedem um PS5, enquanto Pokémon e Xenoblade só fazem sentido para quem tem ou quer um Switch 2. Quem joga no PC ou no Xbox Series também terá bastante opção entre os títulos lançados para várias plataformas. Para os que ainda não têm data, o melhor é segurar a compra antecipada: dá tempo de esperar os trailers, os testes e as promoções."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/games/jogos-mais-esperados-para-2027/",
+  "date": "2027-01-02T17:00:01.000Z",
+  "written": "2027-01-02T18:59:14.904Z"
+ },
  "esses-21-carros-sairam-de-linha-no-brasil-em-2026": {
   "title": "Adeus, Frontier e Kwid elétrico: por que 21 carros deram tchau ao Brasil em 2026",
   "intro": "Todo ano tem festa de lançamento e tem despedida discreta. Em 2026, a conta das despedidas fechou em 21 carros que deixaram de ser vendidos como linha regular no país. Tem modelo popular, tem carro de luxo, tem picape conhecida e tem até elétrico que mal teve tempo de virar figurinha fácil na rua.",
@@ -132,6 +198,40 @@
   "url": "https://canaltech.com.br/hardware/pc-gamer-ideal-barato-para-rodar-tudo-em-2027/",
   "date": "2027-01-02T12:00:00.000Z",
   "written": "2027-01-02T12:59:27.326Z"
+ },
+ "fiz-um-app-com-ia-como-coloca-lo-no-ar": {
+  "title": "Seu app feito com IA está pronto? Veja os caminhos para publicar sem se enrolar",
+  "intro": "Descrever uma ideia para a inteligência artificial e receber um aplicativo funcionando ficou fácil até para quem nunca programou. A dúvida aparece logo depois: como fazer outras pessoas usarem? A resposta depende do tamanho do projeto, e dá para ir do link simples à loja de aplicativos sem pular etapas.",
+  "body": [
+   {
+    "h": "O jeito mais rápido: um link da própria ferramenta"
+   },
+   "Serviços como Lovable, Claude Code, Vercel e ChatGPT conseguem gerar um endereço para você mandar a quem quiser. A hospedagem e a parte técnica ficam por conta da plataforma, então não é preciso configurar servidor.",
+   "Esse caminho combina com testes e apps pequenos, daqueles que não pedem cadastro nem guardam informações das pessoas. O ponto fraco é a dependência: o projeto fica preso ao endereço da ferramenta e aos limites do plano que você usa nela.",
+   {
+    "h": "Quer crescer? Leve o código com você"
+   },
+   "Se a ideia é ter mais gente usando, vale pensar em um endereço só seu, lembrando que isso pode ter custo. O processo começa por baixar o código criado pela IA e guardá-lo em um repositório, como os do GitHub. Em seguida, você contrata uma hospedagem e a liga a esse repositório. A partir daí, cada alteração salva no código chega ao site publicado.",
+   "Há outro ganho nessa escolha. Se a ferramenta que criou o app mudar de preço ou encerrar as atividades, o seu trabalho continua nas suas mãos.",
+   {
+    "h": "Login e dados pedem mais cuidado"
+   },
+   "Quando o aplicativo precisa reconhecer cada usuário e lembrar o que ele criou, entra em cena o banco de dados. Também é necessário definir quem pode ver ou alterar cada coisa, tarefa que fica no back-end, a parte do sistema que o público não enxerga.",
+   "Aqui a IA sozinha pode não bastar. Mesmo que o projeto tenha nascido de uma conversa com o robô, o recomendado é chamar um profissional para revisar tudo e reduzir o risco de falhas.",
+   {
+    "h": "A etapa das lojas de aplicativos"
+   },
+   "Com a base firme, o passo seguinte é ter versões para celular. Android e iPhone têm regras, documentação e ambientes de teste próprios, por isso o app precisa ser adaptado a cada um. No caso do Android, o Google AI Studio já cria projetos em formato compatível com o sistema.",
+   "Os custos também são diferentes. Para publicar na loja do Google, a conta de desenvolvedor é paga uma só vez. Na da Apple, a cobrança se repete todo ano.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "Para quem tem uma ideia ou um pequeno negócio, a boa notícia é poder testar antes de gastar: comece pelo link da própria ferramenta, veja se as pessoas gostam e só então pense em domínio, hospedagem e lojas. Para quem apenas baixa aplicativos, a tendência é encontrar cada vez mais opções feitas desse jeito. Por isso, vale conferir quem está por trás do app antes de entregar seus dados."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/apps/fiz-um-app-com-ia-como-coloca-lo-no-ar/",
+  "date": "2027-01-02T11:00:00.000Z",
+  "written": "2027-01-02T18:59:14.911Z"
  },
  "ainda-vale-a-pena-comprar-uma-geforce-rtx-3050-em-2027": {
   "title": "RTX 3050 em 2027: para quem a placa baratinha ainda faz sentido",
