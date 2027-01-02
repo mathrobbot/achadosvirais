@@ -1,137 +1,272 @@
 {
- "updated": "2027-01-02T00:59:49.795Z",
+ "updated": "2027-01-02T12:59:27.438Z",
  "searches": [
   {
-   "term": "marco aurélio",
+   "term": "campeonato pernambucano",
    "traffic": "500+",
    "news": [
     {
-     "title": "O que a Folha pensa: Incógnita na Justiça",
-     "url": "https://www1.folha.uol.com.br/opiniao/2026/12/incognita-na-justica.shtml",
-     "source": "Folha de S.Paulo"
+     "title": "Sport x Decisão: onde assistir ao vivo, horário e escalações",
+     "url": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/noticia/2027/01/02/sport-x-decisao-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+     "source": "ge"
     },
     {
-     "title": "As ressalvas de ministros do STF a Marco Aurélio de Carvalho, futuro ministro da Justiça",
-     "url": "https://veja.abril.com.br/politica/as-ressalvas-de-ministros-do-stf-a-marco-aurelio-de-carvalho-futuro-ministro-da-justica/",
-     "source": "VEJA"
+     "title": "Pernambucano 2027 terá transmissão em todos os 53 jogos",
+     "url": "https://www.fpf-pe.com.br/pt/noticias/view.php?q=12941",
+     "source": "Federação Pernambucana de Futebol"
     }
    ]
   },
   {
-   "term": "rockets x mavericks",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Mavericks visitam Rockets em clássico do Texas",
-     "url": "https://ofluminense.com.br/mavericks-rockets-nba-1-janeiro-2027-cooper-flagg/",
-     "source": "O Fluminense"
-    }
-   ]
-  },
-  {
-   "term": "eclipse solar",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Eclipses, Superluas e Chuvas de Meteoros: Saiba o Que Observar no Céu em 2027",
-     "url": "https://forbes.com.br/forbes-tech/2027/01/eclipses-superluas-e-chuvas-de-meteoros-saiba-o-que-observar-no-ceu-em-2027/",
-     "source": "Forbes Brasil"
-    },
-    {
-     "title": "Quando acontecem os principais fenômenos astronômicos de 2027",
-     "url": "https://ultimosegundo.ig.com.br/2027-01-01/quando-acontecem-os-principais-fenomenos-astronomicos-de-2027.html",
-     "source": "Portal iG"
-    }
-   ]
-  },
-  {
-   "term": "centro-oeste paulista",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Copinha começa neste domingo com jogos em sedes da região do Centro-Oeste e Oeste Paulista",
-     "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/copinha-comeca-neste-domingo-com-jogos-em-sedes-da-regiao-do-centro-oeste-e-oeste-paulista-15377062.ghtml",
-     "source": "G1"
-    },
-    {
-     "title": "Tabela de jogos do Bahia na Copa São Paulo de Juniores – Copinha 2027",
-     "url": "https://www.olimpiadatododia.com.br/futebol/790174-bahia-copinha-2027-tabela-jogos/",
-     "source": "Olimpíada Todo Dia"
-    }
-   ]
-  },
-  {
-   "term": "bucks x 76ers",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "76ers visitam Bucks e buscam reação na NBA",
-     "url": "https://ofluminense.com.br/76ers-bucks-nba-1-janeiro-2027-horario/",
-     "source": "O Fluminense"
-    }
-   ]
-  },
-  {
-   "term": "pistons x magic",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Magic de Tristan da Silva visita Detroit no Ano-Novo",
-     "url": "https://ofluminense.com.br/orlando-magic-detroit-pistons-tristan-da-silva-1-janeiro-2027/",
-     "source": "O Fluminense"
-    }
-   ]
-  },
-  {
-   "term": "reino unido",
+   "term": "trabuco",
    "traffic": "100+",
    "news": [
     {
-     "title": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
-     "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+     "title": "Opinião - Adriana Fernandes: Menos promessas e mais boas medidas contra o pessimismo",
+     "url": "https://www1.folha.uol.com.br/colunas/adriana-fernandes/2027/01/menos-promessas-e-mais-boas-medidas-contra-o-pessimismo.shtml",
+     "source": "Folha de S.Paulo"
+    },
+    {
+     "title": "Bráulio Borges explica razão para não integrar a equipe de Trabuco e cobra ajuste fiscal",
+     "url": "https://www.gazetadopovo.com.br/economia/braulio-borges-explica-razao-para-nao-integrar-a-equipe-de-trabuco-e-cobra-ajuste-fiscal/",
+     "source": "Gazeta do Povo"
+    }
+   ]
+  },
+  {
+   "term": "praia do ervino",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "Buscas por banhista são retomadas na praia do Ervino, em São Francisco do Sul",
+     "url": "https://g1.globo.com/sc/santa-catarina/videos-jornal-do-almoco/video/buscas-por-banhista-sao-retomadas-na-praia-do-ervino-em-sao-francisco-do-sul-15376575.ghtml",
      "source": "G1"
     },
     {
-     "title": "Entra em vigor no Reino Unido lei que cria ‘geração livre do fumo’",
-     "url": "https://www.cartacapital.com.br/mundo/entra-em-vigor-no-reino-unido-lei-que-cria-geracao-livre-do-fumo/",
-     "source": "CartaCapital"
+     "title": "Corpo de jovem de 24 anos que desapareceu no mar no último dia de 2026 é encontrado em rede de pescador em SC",
+     "url": "https://ndmais.com.br/seguranca/corpo-jovem-desaparecido-mar-encontrado-rede-pescador-sc/",
+     "source": "ND Mais"
     }
    ]
   },
   {
-   "term": "tempestade",
+   "term": "previsão do tempo salvador",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Salvador terá sol e chuva fraca no primeiro fim de semana de 2027",
+     "url": "https://www.metro1.com.br/noticias/cidade/193735,salvador-tera-sol-e-chuva-fraca-no-primeiro-fim-de-semana-de-2027",
+     "source": "Rádio Metrópole"
+    },
+    {
+     "title": "Confira previsão do tempo para a virada do ano em Salvador e outras regiões da Bahia",
+     "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/30/confira-previsao-do-tempo-para-a-virada-do-ano-em-salvador-e-outras-regioes-da-bahia.ghtml",
+     "source": "G1"
+    }
+   ]
+  },
+  {
+   "term": "calendário do pis 2027",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados",
-     "source": "Agência Brasil"
+     "title": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+     "source": "G1"
     },
     {
-     "title": "Inmet emite alerta de tempestades para a Bahia e outros 20 estados",
-     "url": "https://www.correio24horas.com.br/salvador/inmet-emite-alerta-de-tempestades-para-a-bahia-e-outros-20-estados-0127",
-     "source": "Jornal Correio"
+     "title": "Abono salarial muda critério de renda e terá pagamentos em fevereiro",
+     "url": "https://jornalcontabil.com.br/noticia/abono-salarial-muda-criterio-de-renda-e-tera-pagamentos-em-fevereiro/",
+     "source": "Jornal Contábil"
     }
    ]
   },
   {
-   "term": "raptors x clippers",
+   "term": "vanessa giácomo",
    "traffic": "500+",
    "news": [
     {
-     "title": "Raptors recebem Clippers em Toronto no primeiro dia do ano",
-     "url": "https://ofluminense.com.br/clippers-raptors-nba-1-janeiro-2027-horario/",
-     "source": "O Fluminense"
+     "title": "Vanessa Giácomo curte barco com os três filhos no início de 2027",
+     "url": "https://natelinha.uol.com.br/famosos/2027/01/01/vanessa-giacomo-curte-barco-com-os-tres-filhos-no-inicio-de-2027-252681.php",
+     "source": "NaTelinha"
     },
     {
-     "title": "Raptors x Clippers hoje às 21h30: onde assistir NBA",
-     "url": "https://imprensa24h.com.br/toronto-raptors-x-los-angeles-clippers-hoje-21h30-onde-assistir-nba/",
-     "source": "Imprensa 24h"
+     "title": "Vanessa Giácomo coloca biquíni e aproveita dia de piscina com a filha caçula",
+     "url": "https://observatoriodosfamosos.com.br/coluna/rangel-querino/vanessa-giacomo-coloca-biquini-e-aproveita-dia-de-piscina-com-a-filha-cacula",
+     "source": "Observatório dos Famosos"
+    }
+   ]
+  },
+  {
+   "term": "rayo vallecano x atlético madrid",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Rayo Vallecano x Atlético de Madrid: horário, escalações e onde assistir (Campeonato Espanhol 02/01)",
+     "url": "https://www.ogol.com.br/noticias/rayo-vallecano-x-atletico-de-madrid-horario-escalacoes-e-onde-assistir-campeonato-espanhol-02-01/1298966",
+     "source": "ogol.com.br"
+    },
+    {
+     "title": "Rayo Vallecano de Madrid x Club Atlético de Madrid onde assistir: horário, transmissão e informações",
+     "url": "https://contilnetnoticias.com.br/esporte/rayo-vallecano-de-madrid-x-club-atletico-de-madrid-onde-assistir-horario-transmissao-e-informacoes/",
+     "source": "ContilNet Notícias"
+    }
+   ]
+  },
+  {
+   "term": "pagamento bolsa família calendário",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Bolsa Família terá mudanças nas datas dos pagamento em 2027; veja calendário",
+     "url": "https://jornalggn.com.br/noticia/bolsa-familia-tera-pagamentos-concentrados-em-quatro-dias-uteis-em-2027-veja-calendario/",
+     "source": "Jornal GGN"
+    },
+    {
+     "title": "Bolsa Família 2027: Veja calendário completo de pagamentos e datas para janeiro",
+     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-veja-calendario-completo-de-pagamentos-e-datas-para-janeiro/",
+     "source": "CNN Brasil"
+    }
+   ]
+  },
+  {
+   "term": "crime",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Homem levado à força de bar é encontrado amarrado e ferido às margens de rio em Teresina",
+     "url": "https://g1.globo.com/pi/piaui/noticia/2027/01/01/homem-amarrado-e-ferido-teresina.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Polícia Militar resgata homem de suposto tribunal do crime em Teresina",
+     "url": "https://www.gp1.com.br/pi/piaui/noticia/2027/1/2/policia-militar-resgata-homem-de-suposto-tribunal-do-crime-em-teresina-639686.html",
+     "source": "GP1"
     }
    ]
   }
  ],
  "news": [
+  {
+   "title": "Notebooks gamer em promoção: confira uma seleção imperdível na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/02/reviews/notebooks-gamer-em-promocao-confira-uma-selecao-imperdivel-na-amazon-3/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T12:40:00.000Z",
+   "desc": "Se você está em busca de um notebook gamer para turbinar suas sessões de jogo — ou até para trabalho pesado —, a Amazon reúne agora uma boa seleção de modelos com hardware robusto e preços competitivos. Reunimos três opções que valem atenção: há modelos com RTX 3050, RTX 4050, processadores AMD e Intel, e […]",
+   "deal": true
+  },
+  {
+   "title": "Smartwatch bom e barato? Selecionamos três opções em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/02/reviews/smartwatch-bom-e-barato-selecionamos-tres-opcoes-em-promocao-na-amazon-3/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T12:20:00.000Z",
+   "desc": "Se você está de olho em um smartwatch novo, este é um bom momento para pesquisar. A Amazon reúne algumas opções interessantes em promoção, com recursos como GPS integrado, certificação militar, resistência à água e telas modernas. Selecionamos três modelos que chamam atenção pela relação entre funcionalidades e…",
+   "deal": true
+  },
+  {
+   "title": "PC gamer ideal e barato para rodar tudo em 2027",
+   "url": "https://canaltech.com.br/hardware/pc-gamer-ideal-barato-para-rodar-tudo-em-2027/",
+   "source": "Canaltech",
+   "date": "2027-01-02T12:00:00.000Z",
+   "desc": "Montar um PC gamer virou um exercício de estratégia cada vez mais complexo, principalmente diante da alta nos preços dos componentes. Com os data centers de inteligência artificial absorvendo boa parte da produção de semicondutores e encarecendo componentes essenciais, escolher cada peça exige malabarismo para não…",
+   "deal": true
+  },
+  {
+   "title": "Hora de economizar: selecionamos os melhores iPhones Apple em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/02/reviews/hora-de-economizar-selecionamos-os-melhores-iphones-apple-em-promocao-na-amazon-6/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T12:00:00.000Z",
+   "desc": "Se você está de olho em um iPhone novo, este é o momento certo para agir. Reunimos três ótimas opções de iPhones Apple disponíveis na Amazon — entre modelos recentes e versões que já provaram seu valor. Confira cada um deles abaixo e escolha o que melhor se encaixa no seu estilo de uso. Apple […]",
+   "deal": true
+  },
+  {
+   "title": "Samsung Galaxy A07 e A17 em promoção: escolha o modelo certo para você",
+   "url": "https://olhardigital.com.br/2027/01/02/reviews/samsung-galaxy-a07-e-a17-em-promocao-escolha-o-modelo-certo-para-voce/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T11:40:00.000Z",
+   "desc": "A Samsung sempre figurou entre as marcas mais procuradas quando o assunto é custo-benefício no segmento de smartphones, e agora há três boas opções da linha Galaxy em destaque na Amazon. São modelos da família A — com telas amplas, câmeras de 50MP e bateria para o dia todo — para diferentes perfis de usuário […]",
+   "deal": true
+  },
+  {
+   "title": "Fire TV Stick, Roku e mais: selecionamos os melhores dispositivos de streaming em promoção",
+   "url": "https://olhardigital.com.br/2027/01/02/reviews/fire-tv-stick-roku-e-mais-selecionamos-os-melhores-dispositivos-de-streaming-em-promocao-2/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T11:20:00.000Z",
+   "desc": "Se você ainda não transformou sua TV em uma central de entretenimento — ou quer atualizar o que já tem —, este é um bom momento para agir. Reunimos três dispositivos de streaming que estão em promoção agora e que cobrem desde o uso básico em HD até a experiência completa em 4K. Dá uma […]",
+   "deal": true
+  },
+  {
+   "title": "Hora de renovar a sala: Smart TVs 4K em promoção na Amazon",
+   "url": "https://olhardigital.com.br/2027/01/02/reviews/hora-de-renovar-a-sala-smart-tvs-4k-em-promocao-na-amazon-115/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T11:00:29.000Z",
+   "desc": "Se você estava esperando uma boa oportunidade para trocar aquela TV antiga por um modelo mais moderno, chegou a hora. Reunimos três opções de Smart TVs 4K em promoção na Amazon — modelos de LG e Hisense que reúnem resolução de alta qualidade, recursos de inteligência artificial e suporte aos principais padrões de HDR…",
+   "deal": true
+  },
+  {
+   "title": "Fiz um app com IA. Como colocá-lo no ar?",
+   "url": "https://canaltech.com.br/apps/fiz-um-app-com-ia-como-coloca-lo-no-ar/",
+   "source": "Canaltech",
+   "date": "2027-01-02T11:00:00.000Z",
+   "desc": "Ferramentas de inteligência artificial permitem criar um aplicativo do zero em poucos minutos e sem domínio de programação. Porém, o caminho é um pouco mais elaborado para colocar o software no ar, seja por uma versão web ou como um aplicativo disponível na Play Store e na App Store. Dependendo do tamanho do projeto,…",
+   "deal": false
+  },
+  {
+   "title": "Jogos de hoje (02/01/27): onde assistir futebol ao vivo e horários das partidas",
+   "url": "https://olhardigital.com.br/2027/01/02/internet-e-redes-sociais/jogos-de-hoje-02-01-27-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T11:00:00.000Z",
+   "desc": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (02/01/27) do futebol do Brasil e do mundo na TV e no streaming",
+   "deal": false
+  },
+  {
+   "title": "O sinal que intriga cientistas que caçam matéria escura",
+   "url": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/o-sinal-que-intriga-cientistas-que-cacam-materia-escura/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T10:02:00.000Z",
+   "desc": "Detector nos EUA registrou um evento difícil de explicar; pesquisadores dizem que ainda é cedo para falar em descoberta",
+   "deal": false
+  },
+  {
+   "title": "Pode furar o sinal vermelho em emergências médicas?",
+   "url": "https://canaltech.com.br/carros/pode-furar-o-sinal-vermelho-em-emergencias-medicas/",
+   "source": "Canaltech",
+   "date": "2027-01-02T10:01:00.000Z",
+   "desc": "Imagine estar dirigindo quando um passageiro começa a passar mal e precisa de atendimento médico imediato. No caminho até o hospital, o motorista encontra um semáforo fechado e fica diante de um dilema: respeitar a sinalização ou avançar para tentar ganhar tempo? A menos que você esteja ao volante de uma ambulância, é…",
+   "deal": false
+  },
+  {
+   "title": "O que quer dizer a \"quantidade de serviços\" de uma lava-louças? Saiba antes de comprar",
+   "url": "https://canaltech.com.br/eletro/o-que-quer-dizer-a-quantidade-de-servicos-de-uma-lava-loucas-saiba-antes-de-comprar/",
+   "source": "Canaltech",
+   "date": "2027-01-02T09:00:00.000Z",
+   "desc": "A quantidade de serviços de uma lava-louças indica quantos conjuntos de pratos, copos, xícaras e talheres o eletrodoméstico consegue lavar de uma só vez. Essa informação é um dos principais pontos de atenção na hora de comprar uma máquina. No entanto, é um erro associar diretamente esse número à quantidade de pessoas…",
+   "deal": false
+  },
+  {
+   "title": "Internet lunar, Voyager 1 vive e drones “saltadores” na Lua; confira o resumo da semana!",
+   "url": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/internet-lunar-voyager-1-vive-e-drones-saltadores-na-lua-confira-o-resumo-da-semana/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T09:00:00.000Z",
+   "desc": "Também foram destaque em Ciência e Espaço: meteoro potente que cruzou o Brasil, calendário astronômico e mais!",
+   "deal": false
+  },
+  {
+   "title": "Cientistas descobrem quando 60 mil manuscritos foram escondidos em caverna na China",
+   "url": "https://olhardigital.com.br/2027/01/02/ciencia-e-espaco/cientistas-descobrem-quando-60-mil-manuscritos-foram-escondidos-em-caverna-na-china/",
+   "source": "Olhar Digital",
+   "date": "2027-01-02T09:00:00.000Z",
+   "desc": "Pesquisadores conseguiram determinar com maior precisão quando o esconderijo foi fechado",
+   "deal": false
+  },
+  {
+   "title": "Modo Eco da máquina de lavar realmente economiza água e energia?",
+   "url": "https://canaltech.com.br/eletro/modo-eco-da-maquina-de-lavar-realmente-economiza-agua-e-energia/",
+   "source": "Canaltech",
+   "date": "2027-01-02T01:00:00.000Z",
+   "desc": "O modo Eco é uma alternativa para quem quer economizar água e energia na hora de lavar as roupas. Mas, apesar de alguns modelos de máquinas de lavar terem ciclos econômicos mais demorados que os convencionais, o tempo de funcionamento não é necessariamente um indicativo de maior consumo de eletricidade. Na verdade,…",
+   "deal": false
+  },
   {
    "title": "Ainda vale a pena comprar uma GeForce RTX 3050 em 2027?",
    "url": "https://canaltech.com.br/hardware/geforce-rtx-3050-ainda-vale-a-pena-em-2027/",
@@ -149,22 +284,6 @@
    "deal": false
   },
   {
-   "title": "Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude",
-   "url": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-admite-que-compartilhou-dados-de-conversas-e-localizacao-de-usuarios-do-claude/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T21:31:46.000Z",
-   "desc": "Informações incluíam títulos de conversas, projetos e arquivos criados com o chatbot",
-   "deal": false
-  },
-  {
-   "title": "Alerta do ChatGPT sobre possível ameaça a mulher leva polícia a investigar homem em MT",
-   "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T21:14:01.000Z",
-   "desc": "Empresa responsável pelo ChatGPT identificou mensagens potencialmente ameaçadoras escritas por um usuário e comunicou o caso às autoridades",
-   "deal": false
-  },
-  {
    "title": "10 melhores séries lançadas em 2026",
    "url": "https://canaltech.com.br/entretenimento/10-melhores-series-lancadas-em-2026/",
    "source": "Canaltech",
@@ -173,68 +292,12 @@
    "deal": true
   },
   {
-   "title": "Meteoro que cruzou céu de SP e RJ liberou energia equivalente a 80 toneladas de TNT",
-   "url": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/meteoro-que-cruzou-ceu-de-sp-e-rj-liberou-energia-equivalente-a-80-toneladas-de-tnt/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T20:13:16.000Z",
-   "desc": "Cálculo foi realizado por pesquisadores brasileiros e estadunidenses a partir de registros de um satélite meteorológico",
-   "deal": false
-  },
-  {
    "title": "Quais carros a BYD vai lançar no Brasil em 2027?",
    "url": "https://canaltech.com.br/carros/quais-carros-a-byd-vai-lancar-no-brasil-em-2027/",
    "source": "Canaltech",
    "date": "2027-01-01T20:01:00.000Z",
    "desc": "A BYD prepara uma expansão importante de sua linha brasileira em 2027. A fabricante chinesa quer ampliar a presença em segmentos de grande volume e aproveitar a estrutura de Camaçari (BA) para produzir novos modelos com tecnologia híbrida plug-in flex. Entre as novidades já confirmadas estão o Dolphin GT e a picape…",
    "deal": true
-  },
-  {
-   "title": "BYD fecha 2026 como a quarta marca que mais vende carros no Brasil",
-   "url": "https://olhardigital.com.br/2027/01/01/pro/byd-fecha-2026-como-a-quarta-marca-que-mais-vende-carros-no-brasil/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T19:54:11.000Z",
-   "desc": "Montadora chinesa mais que dobrou os emplacamentos em um ano; Dolphin Mini, modelo elétrico, liderou as vendas no varejo",
-   "deal": false
-  },
-  {
-   "title": "EUA aprovam novas restrições a chips para China e arriscam tensão comercial",
-   "url": "https://olhardigital.com.br/2027/01/01/pro/eua-aprovam-novas-restricoes-a-chips-para-china-e-arriscam-tensao-comercial/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T19:33:55.000Z",
-   "desc": "Decisão pode provocar novas tensões comerciais entre Washington e Pequim, que já ameaçou adotar medidas de retaliação",
-   "deal": false
-  },
-  {
-   "title": "Robôs Optimus da Tesla jogam futebol e carregam sofá em vídeos",
-   "url": "https://olhardigital.com.br/2027/01/01/robotica/robos-optimus-da-tesla-jogam-futebol-e-carregam-sofa-em-videos/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T19:07:59.000Z",
-   "desc": "Postagens da tesla mostram a nova geração do humanoide marcando gols e executando tarefas; autonomia não foi verificada de forma independente",
-   "deal": false
-  },
-  {
-   "title": "Papa Leão XIV pede limites para IA e proibição de armas autônomas",
-   "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/papa-leao-xiv-pede-limites-para-ia-e-proibicao-de-armas-autonomas/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T18:58:44.000Z",
-   "desc": "Em sua mensagem para o Dia Mundial da Paz, o pontífice pediu a proibição de armas letais autônomas e a criação de regras internacionais obrigatórias e verificáveis para o desenvolvimento e o uso da IA",
-   "deal": false
-  },
-  {
-   "title": "O que você quer assistir em 2027?",
-   "url": "https://olhardigital.com.br/2027/01/01/cinema-e-streaming/o-que-voce-quer-assistir-em-2027/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T18:58:00.000Z",
-   "desc": "Tem magia, dragão, ogro, mundo feito de blocos e herói pra todo gosto no calendário; saiba quais grandes estreias estão agendadas para 2027",
-   "deal": false
-  },
-  {
-   "title": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
-   "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/ia-deixou-engenharia-de-software-em-grande-parte-inutil-diz-desenvolvedor-da-microsoft/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T18:15:13.000Z",
-   "desc": "Para Burke Holland, basta pedir um programa à IA; dias antes, o CEO da Microsoft se perguntou se a tecnologia vai mesmo melhorar vidas",
-   "deal": false
   },
   {
    "title": "Como fazer uma calculadora de churrasco com o Muse",
@@ -250,14 +313,6 @@
    "source": "Canaltech",
    "date": "2027-01-01T17:00:00.000Z",
    "desc": "Não é segredo para ninguém que os remakes têm dominado a indústria nos últimos anos. Em 2026, por exemplo, um dos jogos mais bem avaliados do ano foi nada menos que The Legend of Zelda: Ocarina of Time Remake. Esse cenário de jogos clássicos retornando com gráficos e jogabilidade modernizados seguirá firme e forte em…",
-   "deal": false
-  },
-  {
-   "title": "China propõe lei para controlar riscos extremos da IA",
-   "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
-   "source": "Olhar Digital",
-   "date": "2027-01-01T16:23:41.000Z",
-   "desc": "Projeto prevê poderes para o governo interromper o funcionamento de ferramentas consideradas perigosas, aplicar multas e até determinar a destruição de sistemas em situações extremas",
    "deal": false
   },
   {
@@ -701,35 +756,11 @@
    "deal": false
   },
   {
-   "title": "Novo dobrável da Motorola vaza às vésperas da CES 2027",
-   "url": "https://canaltech.com.br/smartphone/novo-dobravel-da-motorola-vaza-as-vesperas-da-ces-2027/",
-   "source": "Canaltech",
-   "date": "2026-12-30T18:10:29.000Z",
-   "desc": "A Motorola pode apresentar mais de um celular dobrável durante a CES 2027. Além do Razr Flex 27, a marca deve anunciar o Motorola Razr 27, que teve seu design revelado em um novo vazamento a poucos dias do início da feira de tecnologia. O celular deve manter boa parte da identidade visual da geração anterior, mas com…",
-   "deal": false
-  },
-  {
    "title": "TIM consegue reduzir, mas ainda tem que pagar multa de R$ 1,33 milhão",
    "url": "https://tecnoblog.net/noticias/tim-consegue-reduzir-mas-ainda-tem-que-pagar-multa-de-r-133-milhao/",
    "source": "Tecnoblog",
    "date": "2026-12-30T18:05:22.000Z",
    "desc": "Senacon mantém condenação por campanhas publicitárias que induziam consumidores a erro sobre a tecnologia 5G DSS.",
-   "deal": false
-  },
-  {
-   "title": "Abastecer na onda de calor dá prejuízo? Entenda o que acontece com a gasolina e o etanol",
-   "url": "https://canaltech.com.br/carros/abastecer-na-onda-de-calor-da-prejuizo-entenda-o-que-acontece-com-a-gasolina-e-o-etanol/",
-   "source": "Canaltech",
-   "date": "2026-12-30T18:00:00.000Z",
-   "desc": "Será que as altas temperaturas que vêm atingindo as regiões Nordeste, Sudeste e Centro-Oeste do Brasil neste fim de dezembro podem afetar o consumo de gasolina? Impulsionada pelas temperaturas de pelo menos 5 ºC acima da média, a dúvida vem afetando motoristas e tem resposta complexa: na teoria, abastecer em dias…",
-   "deal": false
-  },
-  {
-   "title": "Novo vírus infecta milhares de iPhones e rouba senhas de usuários",
-   "url": "https://canaltech.com.br/smartphone/novo-virus-infecta-milhares-de-iphones-e-rouba-senhas-de-usuarios/",
-   "source": "Canaltech",
-   "date": "2026-12-30T17:35:15.000Z",
-   "desc": "Um novo malware identificado por pesquisadores de segurança da iVerify já infectou milhares de dispositivos Apple em mais de 90 países e territórios. Batizado de P7, a ameaça é capaz de roubar senhas salvas no celular, dados de carteiras de criptomoedas e até mensagens do WeChat. O que mais chama a atenção é a forma…",
    "deal": false
   },
   {
@@ -741,27 +772,11 @@
    "deal": false
   },
   {
-   "title": "10 piores jogos lançados em 2026",
-   "url": "https://canaltech.com.br/games/piores-jogos-lancados-2026/",
-   "source": "Canaltech",
-   "date": "2026-12-30T17:00:04.000Z",
-   "desc": "O ano de 2026 foi especialmente dedicado a jogos bons, o que trouxe aos jogadores obras como GTA 6, The Legend of Zelda: Ocarina of Time e até 007 First Light — como algumas das grandes surpresas vistas nos consoles e nos computadores. Porém, não é apenas com coisa boa que os últimos meses foram agraciados. Alguns…",
-   "deal": true
-  },
-  {
    "title": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
    "url": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
    "source": "Tecnoblog",
    "date": "2026-12-30T16:21:06.000Z",
    "desc": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios.",
-   "deal": false
-  },
-  {
-   "title": "Abrir a geladeira para refrescar a cozinha funciona? Ciência explica",
-   "url": "https://canaltech.com.br/eletro/abrir-a-geladeira-para-refrescar-a-cozinha-funciona-ciencia-explica/",
-   "source": "Canaltech",
-   "date": "2026-12-30T16:08:12.000Z",
-   "desc": "Em dias de calor intenso, abrir a porta da geladeira pode parecer uma boa alternativa para refrescar a cozinha. No entanto, apesar da sensação de alívio imediato, essa prática tem o efeito contrário e pode deixar o ambiente ainda mais quente. A explicação está na forma como o sistema de refrigeração do eletrodoméstico…",
    "deal": false
   },
   {
@@ -1110,6 +1125,26 @@
   }
  ],
  "puladas": {
+  "samsung-galaxy-a07-e-a17-em-promocao-escolha-o-modelo-certo-para-voce": {
+   "motivo": "não escrita na rodada",
+   "em": "2027-01-02T12:59:07.796Z"
+  },
+  "fire-tv-stick-roku-e-mais-selecionamos-os-melhores-dispositivos-de-str": {
+   "motivo": "não escrita na rodada",
+   "em": "2027-01-02T12:59:07.796Z"
+  },
+  "hora-de-economizar-selecionamos-os-melhores-iphones-apple-em-promocao": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-02T12:58:52.341Z"
+  },
+  "notebooks-gamer-em-promocao-confira-uma-selecao-imperdivel-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-02T12:58:52.238Z"
+  },
+  "smartwatch-bom-e-barato-selecionamos-tres-opcoes-em-promocao-na-amazon": {
+   "motivo": "lista de ofertas",
+   "em": "2027-01-02T12:58:52.238Z"
+  },
   "galaxy-book-4-tem-design-fino-e-atinge-45-off-com-cupom-na-amazon": {
    "motivo": "lista de ofertas",
    "em": "2027-01-02T00:58:59.359Z"

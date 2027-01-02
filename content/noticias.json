@@ -1,4 +1,38 @@
 {
+ "pc-gamer-ideal-e-barato-para-rodar-tudo-em-2027": {
+  "title": "Dá para montar um PC gamer em 2027 sem estourar o orçamento? Veja onde gastar e onde segurar",
+  "intro": "Quem pensa em montar um computador para jogar neste começo de ano já percebeu que a conta ficou mais salgada. Os data centers de inteligência artificial estão consumindo uma parte enorme dos chips fabricados no mundo, e o reflexo aparece no preço de quase tudo que vai dentro do gabinete. Ainda assim, há um caminho razoável: mirar em Full HD e distribuir o dinheiro com critério.",
+  "body": [
+   "Jogar em 1080p pede bem menos do computador do que resoluções maiores. Isso permite usar peças intermediárias, manter os gráficos caprichados e ainda guardar fôlego para uma troca futura. Barato, de verdade, nada está no momento, mas essa é a faixa em que o gasto rende mais.",
+   {
+    "h": "Placa de vídeo leva a maior parte do dinheiro"
+   },
+   "É nela que economizar demais costuma gerar arrependimento. Duas candidatas brigam pelo posto de melhor equilíbrio: a Radeon RX 9060 XT, da AMD, e a GeForce RTX 5060, da NVIDIA. A segunda traz 8 GB de memória de vídeo, enquanto a rival pode ser encontrada com 16 GB, o dobro, e isso pesa a favor dela para quem quer ficar anos com a mesma placa.",
+   {
+    "h": "Processador: três rotas possíveis"
+   },
+   "Nenhuma dessas placas exige um processador de elite. O que muda entre as opções é principalmente o custo da memória que vem junto e o espaço para crescer depois.",
+   "Na primeira rota, o Ryzen 5 7600 usa o soquete AM5, ainda atual, e deixa a porta aberta para um chip melhor mais adiante. O 7500F é um primo dele que vale a pena se aparecer com bom desconto. O lado ruim é depender de DDR5, que está cara. A segunda rota é o Ryzen 7 5700, da geração AM4: aceita DDR4 e alivia o bolso, desde que você ainda o encontre à venda.",
+   "A terceira é da Intel. O Core i5-14400F vai bem em tarefas que usam vários núcleos e combina com placas-mãe B760, vendidas em versões para os dois tipos de memória. Seja qual for a marca, uma placa-mãe intermediária com boa dissipação na área de energia resolve.",
+   {
+    "h": "Memória e SSD: aqui o mínimo subiu"
+   },
+   "Com 8 GB já não dá para contar, e mesmo 16 GB ficam apertados nos títulos mais pesados. A recomendação para ter sossego é usar dois módulos de 16 GB, somando 32 GB. Em DDR4, procure 3.200 MHz; em DDR5, parta de 5.600 MT/s. Dói no bolso, só que a expectativa é de preços ainda maiores.",
+   "No armazenamento, pense em 1 TB no formato NVMe PCIe 4.0. Há jogos grandes que passam de 150 GB, e alguns chegam a 250 GB. Em um disco pequeno, você viveria apagando um para instalar outro.",
+   {
+    "h": "Fonte e gabinete não são lugar para improviso"
+   },
+   "Reserve verba para uma fonte confiável, entre 650 W e 700 W, com certificação 80 Plus Gold. Ela sustenta o conjunto com sobra e aguenta uma placa de vídeo mais potente no futuro. Já no gabinete, esqueça o excesso de vidro e luzes: o que importa é ter a frente perfurada e ao menos três ventoinhas bem distribuídas, para o calor não derrubar o desempenho.",
+   {
+    "h": "O que muda para quem vai comprar"
+   },
+   "A lição é definir prioridades antes de abrir o carrinho. Comece pela placa de vídeo, escolha a plataforma de acordo com o preço da memória no dia e não corte na fonte. Se o orçamento não fechar com DDR5, a montagem com DDR4 continua sendo uma saída honesta para jogar bem em 1080p. E, como a memória pode encarecer mais, adiar justamente essa peça tende a ser um mau negócio."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/hardware/pc-gamer-ideal-barato-para-rodar-tudo-em-2027/",
+  "date": "2027-01-02T12:00:00.000Z",
+  "written": "2027-01-02T12:59:27.326Z"
+ },
  "ainda-vale-a-pena-comprar-uma-geforce-rtx-3050-em-2027": {
   "title": "RTX 3050 em 2027: para quem a placa baratinha ainda faz sentido",
   "intro": "A GeForce RTX 3050 completa cinco anos de mercado neste mês e continua firme nas prateleiras, tentando quem quer jogar no PC gastando pouco. Só que o tempo passou, os jogos ficaram mais exigentes e a concorrência cresceu. A resposta curta é que ela serve para um grupo bem pequeno de pessoas. A longa vem a seguir.",
