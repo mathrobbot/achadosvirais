@@ -1,4 +1,104 @@
 {
+ "esses-21-carros-sairam-de-linha-no-brasil-em-2026": {
+  "title": "Adeus, Frontier e Kwid elétrico: por que 21 carros deram tchau ao Brasil em 2026",
+  "intro": "Todo ano tem festa de lançamento e tem despedida discreta. Em 2026, a conta das despedidas fechou em 21 carros que deixaram de ser vendidos como linha regular no país. Tem modelo popular, tem carro de luxo, tem picape conhecida e tem até elétrico que mal teve tempo de virar figurinha fácil na rua.",
+  "body": [
+   {
+    "h": "A picape que vai trocar de motor"
+   },
+   "Uma das últimas baixas confirmadas foi a da Nissan Frontier. Concorrente direta da Hilux, da Toyota, ela encerra o ciclo atual para abrir espaço a um modelo eletrificado. Ou seja, a marca não está abandonando a ideia, está mudando a receita.",
+   "E a Frontier não está sozinha dentro de casa: a Nissan também se prepara para aposentar 11 carros. É sinal de uma arrumação bem maior do que a troca de uma única picape.",
+   {
+    "h": "Nem os elétricos escaparam"
+   },
+   "Quem imagina que só carro a combustão antigo sai de cena pode se surpreender. O Kwid E-Tech, versão elétrica do compacto da Renault, também está na relação de 2026.",
+   "Outro nome que se despediu foi o Equinox EV, da Chevrolet. Nesse caso, o preço pesou: o SUV elétrico custava caro demais para o que o público estava disposto a pagar. Ter tecnologia nova ajuda, mas não faz milagre quando a etiqueta assusta.",
+   {
+    "h": "Por que um carro sai de linha"
+   },
+   "Não existe um motivo único. As montadoras renovam o catálogo o tempo todo, e cada novidade que chega às lojas costuma empurrar alguém para fora. Há ainda as normas do setor, que mudam e obrigam as fabricantes a decidir se vale a pena adaptar um projeto ou encerrar a história dele.",
+   "O curioso de 2026 é a mistura. A saída atingiu faixas de preço bem diferentes, dos modelos mais acessíveis aos premium, o que mostra um mercado em plena troca de pele e não apenas uma limpeza de carros encalhados.",
+   {
+    "h": "E quem tem um desses na garagem?"
+   },
+   "Sair de linha não faz o carro parar de funcionar. O que muda é o planejamento. Antes de fechar negócio em um modelo que se despediu, vale perguntar na concessionária como ficam a garantia, as revisões e a oferta de peças, além de pesquisar quanto ele vale no mercado de usados. Com essas respostas na mão, dá para negociar melhor.",
+   {
+    "h": "O que muda para quem compra"
+   },
+   "A lição serve para carro, celular ou televisão: produto em fim de ciclo pode ser um bom negócio, desde que o desconto compense e o suporte esteja garantido. No caso dos elétricos, a cautela é ainda mais útil, porque a oferta de modelos muda depressa. Se a compra não for urgente, acompanhar o que chega no lugar do carro aposentado, como a futura opção eletrificada da Nissan, pode render uma escolha mais tranquila."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/carros/esses-21-carros-sairam-de-linha-no-brasil-em-2026/",
+  "date": "2027-01-02T15:02:00.000Z",
+  "written": "2027-01-02T15:59:17.413Z"
+ },
+ "8-motivos-para-nao-usar-o-agente-de-ia-muse": {
+  "title": "Muse, a IA da Meta que faz tudo por você, acende o alerta: o que saber antes de liberar o acesso",
+  "intro": "Um ajudante digital que lê seus e-mails, marca reuniões, faz reservas e ainda vai às compras parece um sonho. Essa é a promessa do Muse, agente de inteligência artificial da Meta que já passou de 10 milhões de downloads. Só que, junto com a fama, vieram relatos de falhas, gastos inesperados e acesso a conversas que deveriam ser só suas.",
+  "body": [
+   {
+    "h": "Links que contavam demais"
+   },
+   "Um dos primeiros tropeços foi no recurso de compartilhar conversas. A empresa de segurança Claroc mostrou que o título de cada bate-papo ia parar no próprio endereço do link, e que milhares desses endereços podiam ser achados em registros públicos da internet. Entre os assuntos expostos havia empréstimos, hipotecas e avisos de fraude. A Meta tirou a função do ar por um tempo.",
+   "Depois, o pesquisador Patrick Wardle encontrou uma brecha na versão para Mac. Outros programas instalados na máquina conseguiam mexer nas configurações do assistente e, no pior cenário, um invasor passaria a comandá-lo à distância. A Meta disse que o ataque exigia um aparelho já comprometido, mas o problema foi corrigido.",
+   {
+    "h": "Permissão pequena, acesso grande"
+   },
+   "Para trabalhar por você, o agente pede bastante coisa: no computador, pode solicitar acesso total ao disco e controle de outros aplicativos. No celular, a lista pode passar por câmera, microfone, localização, fotos e contatos.",
+   "Testes feitos pela Reuters com especialistas mostraram o efeito disso. No Android, a leitura de notificações bastou para o Muse enxergar mensagens particulares de outros apps. No Mac, ele juntou capturas de tela e ferramentas de acessibilidade para ler janelas abertas. Nem o Signal, conhecido pela criptografia, ficou de fora.",
+   {
+    "h": "Saldos misteriosos na conversa"
+   },
+   "Funcionários da própria Meta contaram ter visto informações que não eram deles, incluindo saldos bancários que surgiram no meio de um papo sobre pescaria. A empresa fala em casos isolados e atribui boa parte das mensagens a invenções da IA, já corrigidas. Não ficou comprovado se os valores eram reais ou fictícios.",
+   {
+    "h": "Quando a IA erra, quem paga é você"
+   },
+   "No bolso, os relatos também preocupam. Houve uma hospedagem sem reembolso reservada sem autorização e um seguro para cachorro que saiu por US$ 888 mensais, quando o dono esperava pagar US$ 200. Em um leilão, o assistente errou a conta do preço de garrafas de vinho.",
+   "A Meta avisa que o Muse pode se enganar e pede que o usuário revise o que foi feito. Os termos de uso limitam a responsabilidade da companhia, então uma compra errada pode virar uma conversa sua com a loja.",
+   {
+    "h": "O que muda para quem usa tecnologia"
+   },
+   "Agentes de IA são novidade, e produtos de outras empresas também já se comportaram de forma estranha em testes. Se quiser experimentar, comece com tarefas simples, libere só as permissões indispensáveis e deixe banco e conversas íntimas longe dele. Na hora de comprar ou reservar, confira valor, prazo e regra de cancelamento antes de confirmar. Economizar cinco minutos não compensa uma cobrança que você não pediu."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/inteligencia-artificial/motivos-para-nao-usar-muse/",
+  "date": "2027-01-02T14:00:00.000Z",
+  "written": "2027-01-02T15:59:17.418Z"
+ },
+ "galaxy-s25-ultra-qual-desconto-ainda-vale-a-pena-em-janeiro": {
+  "title": "Galaxy S25 Ultra em janeiro: o preço que vale a compra e o que é melhor deixar passar",
+  "intro": "O ano virou e o Galaxy S25 Ultra continua na mira de quem quer um celular topo de linha sem pagar preço de lançamento. Mas nem toda etiqueta com cara de promoção é desconto de verdade. Comparando os valores de agora com os que o aparelho já teve, dá para separar a boa oferta da conversa de vendedor.",
+  "body": [
+   {
+    "h": "256 GB é a versão mais equilibrada"
+   },
+   "No começo de janeiro de 2027, o modelo com 256 GB aparece a partir de R$ 5.699, e há lojas cobrando mais de R$ 6.000 pelo mesmíssimo aparelho. Só essa diferença já justifica alguns minutos de pesquisa.",
+   "O detalhe é que ele já custou menos. Em meados de 2026, era possível encontrá-lo na casa dos R$ 5.200. Por isso, um bom alvo é tentar pagar até R$ 5.500. Se cair para menos de R$ 5.000, aí a oportunidade fica realmente boa.",
+   {
+    "h": "512 GB pede paciência"
+   },
+   "Na opção com o dobro de espaço, a história é outra. O valor atual começa em R$ 8.981,99, enquanto o piso já registrado foi de R$ 5.999. São quase R$ 3 mil de distância entre um e outro.",
+   "Para quem não precisa de tanto armazenamento agora, a saída mais sensata é esperar ou ficar com a versão menor. Pagar esse extra só pela memória dificilmente fecha a conta.",
+   {
+    "h": "O pacote com relógio compensa?"
+   },
+   "Também existe um kit que junta o celular de 256 GB ao Galaxy Watch8 de 40 mm por R$ 6.617,70. Na prática, o relógio sai por R$ 918,70 a mais em relação ao telefone vendido sozinho pelo menor preço atual.",
+   "Se você já queria um smartwatch, faz sentido colocar o kit na comparação e checar quanto o relógio custa separado. Se não queria, o combo é apenas um jeito de gastar mais.",
+   {
+    "h": "O que o aparelho entrega"
+   },
+   "Na parte técnica, o S25 Ultra segue forte. A tela AMOLED tem 6,9 polegadas e chega a 120 Hz, o que deixa a rolagem bem fluida. Por dentro, trabalham o processador Snapdragon 8 Elite for Galaxy e uma bateria de 5.000 mAh, que aceita recarga de 45 W.",
+   "Nas fotos, a câmera principal tem 200 MP e conta com a ajuda de uma lente ultrawide e duas de aproximação, com zoom óptico de até 5x. A caneta S Pen vem embutida, e as funções de inteligência artificial da Samsung completam a lista.",
+   {
+    "h": "O que muda para quem vai comprar"
+   },
+   "Antes de clicar, defina um teto e compare o preço com o histórico, não com o valor riscado no anúncio. Para a maioria das pessoas, o caminho é mirar os 256 GB perto de R$ 5.200 e ignorar a pressa. Como os preços mudam rápido, vale conferir de novo no dia da compra e somar frete e condições de pagamento antes de decidir."
+  ],
+  "source": "Canaltech",
+  "url": "https://canaltech.com.br/smartphone/galaxy-s25-ultra-qual-desconto-ainda-vale-a-pena-em-janeiro/",
+  "date": "2027-01-02T13:30:06.000Z",
+  "written": "2027-01-02T15:59:17.421Z"
+ },
  "pc-gamer-ideal-e-barato-para-rodar-tudo-em-2027": {
   "title": "Dá para montar um PC gamer em 2027 sem estourar o orçamento? Veja onde gastar e onde segurar",
   "intro": "Quem pensa em montar um computador para jogar neste começo de ano já percebeu que a conta ficou mais salgada. Os data centers de inteligência artificial estão consumindo uma parte enorme dos chips fabricados no mundo, e o reflexo aparece no preço de quase tudo que vai dentro do gabinete. Ainda assim, há um caminho razoável: mirar em Full HD e distribuir o dinheiro com critério.",
